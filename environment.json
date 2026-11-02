@@ -1,0 +1,8 @@
+{
+  "python": ">=3.11",
+  "runtime_dependencies": [],
+  "domain_execution": "Python standard library only",
+  "contract_validation": "Separately owned research-contracts 0.1.0 and its existing dependencies; not imported by domain SDK",
+  "external_calls": 0,
+  "purchased_spend_EUR": 0
+}
