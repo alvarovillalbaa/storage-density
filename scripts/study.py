@@ -55,6 +55,8 @@ def freeze():
     write_once("protocols/freeze.json", {"protocol_id": load(ROOT / "protocols/study.json")["protocol_id"],
         "frozen_at_utc": datetime.now(timezone.utc).isoformat(),
         "code_revision": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
+        "previous_outcomes_observed": (ROOT / "results/archive/v1/main/study.json").exists(),
+        "evidence_stage": load(ROOT / "protocols/study.json").get("evidence_stage", "first frozen synthetic study"),
         "files_sha256": tracked_inputs(), "holdout_outcomes_exist": (ROOT / "results/main/study.json").exists()})
     if load(ROOT / "protocols/freeze.json")["holdout_outcomes_exist"]:
         raise ValueError("Holdout outcome predates freeze")

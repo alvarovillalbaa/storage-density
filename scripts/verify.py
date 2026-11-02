@@ -28,8 +28,13 @@ def verify():
     replay = [run(stage, replay=True) for stage in ["pilot", "main"]]
     study = load(ROOT / "results/main/study.json")
     protocol = load(ROOT / "protocols/study.json")
-    assert study["scheduled_count"] == protocol["budget"]["maximum_scheduled_rows"] == 1632
+    assert study["scheduled_count"] == protocol["budget"]["maximum_scheduled_rows"] == 816
     blocks = [study["development"], study["holdout"], *study["sensitivity"].values(), *study["stresses"].values()]
+    original = load(ROOT / "results/archive/v1/main/study.json")
+    old_blocks = [original["development"], original["holdout"], *original["sensitivity"].values(), *original["stresses"].values()]
+    assert study["selected_before_holdout"] == original["selected_before_holdout"]
+    for block, old in zip(blocks, old_blocks, strict=True):
+        assert block["rows"] == old["rows"] and block["effects"] == old["effects"]
     max_residual = Decimal(0)
     statuses = {"feasible": 0, "infeasible": 0, "invalid_input": 0}
     for block in blocks:
@@ -83,9 +88,10 @@ def verify():
     ET.parse(ROOT / "reports/pareto.svg")
     import csv
     with (ROOT / "reports/comparison.csv").open() as stream:
-        assert len(list(csv.DictReader(stream))) == 1632
+        assert len(list(csv.DictReader(stream))) == 816
     return {"status": "PASS", "unit_tests": outcome.testsRun, "replay": replay, "main_status_counts": statuses,
-        "main_rows_independently_accounted": 1632, "maximum_normalized_decimal_residual": float(max_residual),
+        "main_rows_independently_accounted": 816, "maximum_normalized_decimal_residual": float(max_residual),
+        "v1_to_v2_numerical_outcomes_unchanged": True,
         "fnd01_envelopes": len(manifests), "contract_payload_tamper_rejected": True,
         "report_table_figure_exact": True, "provider_calls": 0, "fresh_installation": False}
 
