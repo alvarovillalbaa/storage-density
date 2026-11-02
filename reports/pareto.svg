@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470">
+<rect width="760" height="470" fill="white"/>
+<g font-family="sans-serif" fill="#182431">
+<text x="28" y="28" font-size="18">EN-02: invented continuous-duty pack sensitivity</text>
+<text x="28" y="51" font-size="12">Circle: feasible; cross: infeasible. Zero measured specimens.</text>
+<path d="M80 80V400H710" stroke="#182431" fill="none"/>
+<text x="265" y="448">Useful energy per installed mass (Wh/kg)</text>
+<text x="15" y="300" transform="rotate(-90 15 300)">Useful energy per pack volume (Wh/L)</text>
+<text x="80.0" y="420" font-size="11">0</text>
+<text x="194.0" y="420" font-size="11">20</text>
+<text x="308.0" y="420" font-size="11">40</text>
+<text x="422.0" y="420" font-size="11">60</text>
+<text x="536.0" y="420" font-size="11">80</text>
+<text x="650.0" y="420" font-size="11">100</text>
+<text x="48" y="400.0" font-size="11">0</text>
+<text x="48" y="344.0" font-size="11">20</text>
+<text x="48" y="288.0" font-size="11">40</text>
+<text x="48" y="232.0" font-size="11">60</text>
+<text x="48" y="176.0" font-size="11">80</text>
+<text x="48" y="120.0" font-size="11">100</text>
+<circle cx="428.37" cy="206.67" r="4" fill="#95531b" opacity="0.7"><title>A-p8-cool0-window0: feasible</title></circle>
+<circle cx="428.37" cy="206.67" r="4" fill="#95531b" opacity="0.7"><title>A-p8-cool0-window1: feasible</title></circle>
+<circle cx="410.93" cy="222.51" r="4" fill="#95531b" opacity="0.7"><title>A-p8-cool1-window0: feasible</title></circle>
+<circle cx="410.93" cy="222.51" r="4" fill="#95531b" opacity="0.7"><title>A-p8-cool1-window1: feasible</title></circle>
+<circle cx="369.75" cy="230.83" r="4" fill="#95531b" opacity="0.7"><title>A-p12-cool0-window0: feasible</title></circle>
+<circle cx="369.75" cy="230.83" r="4" fill="#95531b" opacity="0.7"><title>A-p12-cool0-window1: feasible</title></circle>
+<circle cx="357.58" cy="243.09" r="4" fill="#95531b" opacity="0.7"><title>A-p12-cool1-window0: feasible</title></circle>
+<circle cx="357.58" cy="243.09" r="4" fill="#95531b" opacity="0.7"><title>A-p12-cool1-window1: feasible</title></circle>
+<circle cx="328.01" cy="249.63" r="4" fill="#95531b" opacity="0.7"><title>A-p16-cool0-window0: feasible</title></circle>
+<circle cx="328.01" cy="249.63" r="4" fill="#95531b" opacity="0.7"><title>A-p16-cool0-window1: feasible</title></circle>
+<circle cx="319.05" cy="259.39" r="4" fill="#95531b" opacity="0.7"><title>A-p16-cool1-window0: feasible</title></circle>
+<circle cx="319.05" cy="259.39" r="4" fill="#95531b" opacity="0.7"><title>A-p16-cool1-window1: feasible</title></circle>
+<circle cx="554.32" cy="206.67" r="4" fill="#156e68" opacity="0.7"><title>B-p8-cool0-window0: feasible</title></circle>
+<circle cx="554.32" cy="206.67" r="4" fill="#156e68" opacity="0.7"><title>B-p8-cool0-window1: feasible</title></circle>
+<circle cx="522.57" cy="222.51" r="4" fill="#156e68" opacity="0.7"><title>B-p8-cool1-window0: feasible</title></circle>
+<circle cx="522.57" cy="222.51" r="4" fill="#156e68" opacity="0.7"><title>B-p8-cool1-window1: feasible</title></circle>
+<circle cx="426.90" cy="230.83" r="4" fill="#156e68" opacity="0.7"><title>B-p12-cool0-window0: feasible</title></circle>
+<circle cx="426.90" cy="230.83" r="4" fill="#156e68" opacity="0.7"><title>B-p12-cool0-window1: feasible</title></circle>
+<circle cx="409.61" cy="243.09" r="4" fill="#156e68" opacity="0.7"><title>B-p12-cool1-window0: feasible</title></circle>
+<circle cx="409.61" cy="243.09" r="4" fill="#156e68" opacity="0.7"><title>B-p12-cool1-window1: feasible</title></circle>
+<circle cx="353.45" cy="249.63" r="4" fill="#156e68" opacity="0.7"><title>B-p16-cool0-window0: feasible</title></circle>
+<circle cx="353.45" cy="249.63" r="4" fill="#156e68" opacity="0.7"><title>B-p16-cool0-window1: feasible</title></circle>
+<circle cx="342.59" cy="259.39" r="4" fill="#156e68" opacity="0.7"><title>B-p16-cool1-window0: feasible</title></circle>
+<circle cx="342.59" cy="259.39" r="4" fill="#156e68" opacity="0.7"><title>B-p16-cool1-window1: feasible</title></circle>
+</g>
+</svg>
