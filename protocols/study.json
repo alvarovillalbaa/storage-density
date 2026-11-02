@@ -1,5 +1,5 @@
 {
-  "protocol_id": "en02-pack-sensitivity-v2-count-correction",
+  "protocol_id": "en02-pack-sensitivity-v3-contract-verification",
   "evidence_stage": "Accounting-corrected exploratory replay of v1; outcomes already observed. Not an independent confirmatory study",
   "scope": "EN-02 section 8 permitted pack-accounting sensitivity release; no acquired empirical chemistry data",
   "hypotheses": {
@@ -38,5 +38,5 @@
   "multiplicity": "One development-selected holdout comparison; all other arms, corners and ablations descriptive. No p-values or empirical intervals",
   "empirical_validation_gate": "Pending rights-cleared whole-cell/lot/temperature calibration and holdout. Preregister independent voltage/thermal/energy/degradation error targets before measured validation",
   "review": "Human research review deferred by the user's no-review instruction; executable reproducibility and source/contract checks required",
-  "deviations": ["v1 incorrectly multiplied 2*3*2*2 as 48 designs and 1632 rows; actual frozen design grid has 24 designs and 816 rows. Independent scheduled-count assertion rejected v1. Original protocol, freeze, outputs, contracts and report are archived; original source and intact paths remain in Git commit 698b3eb. v2 corrects metadata/checks only; physics, recipes, selection and all numerical outcomes unchanged. Replay is not an independent sample"]
+  "deviations": ["v1 incorrectly multiplied 2*3*2*2 as 48 designs and 1632 rows; actual frozen design grid has 24 designs and 816 rows. Independent scheduled-count assertion rejected v1. Original protocol, freeze, outputs, contracts and report are archived; original source and intact paths remain in Git commit 698b3eb. v2 corrects metadata/checks only; physics, recipes, selection and all numerical outcomes unchanged. Replay is not an independent sample", "v2 verification called FND-01 without its required kind and keyword-only root arguments, and attempted a list rather than a per-kind exchange bundle. v3 fixes verifier calls and adds explicit protocol/dependency bindings and arm-identity tamper checks. Standalone structural/payload and per-result bundle checks passed before v3. Domain code, candidate grid and numerical outcomes remain identical to v1"]
 }

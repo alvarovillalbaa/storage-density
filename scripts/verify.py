@@ -65,20 +65,29 @@ def verify():
     for path, value in docs.items():
         assert (ROOT / path).read_bytes() == encoded(value)
         if path.startswith("results/contracts/"):
-            problems = validate(value)
+            kind = "artifact" if path.endswith("-artifact.json") else "dataset" if path.endswith("dataset.json") else "experiment" if path.endswith("experiment.json") else "result"
+            problems = validate(value, kind, root=ROOT)
             assert not problems, (path, problems)
             manifests.append(value)
-    assert not validate_bundle(manifests), validate_bundle(manifests)
     for document in manifests:
-        assert not verify_payloads(document, ROOT), verify_payloads(document, ROOT)
+        assert not verify_payloads(document, root=ROOT), verify_payloads(document, root=ROOT)
+    experiment = docs["results/contracts/experiment.json"]
+    for document in (d for d in manifests if "result_id" in d):
+        bundle = {"artifact": docs["results/contracts/en02-catalog-artifact.json"],
+            "dataset": docs["results/contracts/dataset.json"], "experiment": experiment, "result": document,
+            "bindings": {"protocol": {"locator": "protocols/study.json", "sha256": experiment["protocol_sha256"]},
+                "dependency_lock": {"locator": "environment.json", "sha256": experiment["dependency_lock_sha256"]}}}
+        assert not validate_bundle(bundle, root=ROOT), validate_bundle(bundle, root=ROOT)
+        tampered = deepcopy(bundle); tampered["result"]["arm_id"] = "not-registered"
+        assert validate_bundle(tampered, root=ROOT)
     bad = deepcopy(next(d for d in manifests if "attempted_count" in d))
     bad["attempted_count"] += 1
-    assert validate(bad)
+    assert validate(bad, "result", root=ROOT)
     with tempfile.TemporaryDirectory(prefix="en02-tamper-") as td:
         root = Path(td); (root / "configs").mkdir()
         (root / "configs/catalog.json").write_text("[]\n")
         manifest = next(d for d in manifests if d.get("artifact_id") == "en02-catalog")
-        assert verify_payloads(manifest, root)
+        assert verify_payloads(manifest, root=root)
     output = io.StringIO()
     with redirect_stdout(output):
         assert main(["simulate", str(ROOT / "examples/design.json"), str(ROOT / "examples/duty.json"), str(ROOT / "examples/state.json")]) == 0
@@ -91,7 +100,7 @@ def verify():
         assert len(list(csv.DictReader(stream))) == 816
     return {"status": "PASS", "unit_tests": outcome.testsRun, "replay": replay, "main_status_counts": statuses,
         "main_rows_independently_accounted": 816, "maximum_normalized_decimal_residual": float(max_residual),
-        "v1_to_v2_numerical_outcomes_unchanged": True,
+        "v1_to_current_numerical_outcomes_unchanged": True,
         "fnd01_envelopes": len(manifests), "contract_payload_tamper_rejected": True,
         "report_table_figure_exact": True, "provider_calls": 0, "fresh_installation": False}
 

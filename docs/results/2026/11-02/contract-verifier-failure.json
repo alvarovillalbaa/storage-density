@@ -1,0 +1,9 @@
+{
+  "phase": "v2 verification",
+  "failure": "TypeError: validate() missing required positional argument kind",
+  "cause": "Verification harness used the wrong FND-01 API signatures and bundle shape",
+  "resolution": "Read the canonical validator; supply explicit kind, keyword-only root, one result per exchange bundle and protocol/dependency digest bindings. Bind the supplied catalog artifact to its referenced manifest. Add unregistered-arm rejection",
+  "standalone_pre_v3_check": "31 envelopes passed structure, semantics and payload hashes; corrected representative bundle passed",
+  "study_change": "v3 verification tooling/version only; simulator, selection, recipes and every numerical row unchanged",
+  "historical_evidence": "v2 protocol, freeze and results retained under archive/v2 and in Git"
+}

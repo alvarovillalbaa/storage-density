@@ -5,7 +5,7 @@ from storage_density.model import CLAIM, design_parameters, encoded
 from scripts.study import ROOT, check_freeze, sha, write_once
 
 LIMITS = [CLAIM, "Zero measured specimens, chemistry calibration or lifetime validation.",
-          "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+          "Accounting-corrected replay of observed v1 outcomes; not independent confirmation.",
           "Joint parameter corners are assumed sensitivity ranges, not probability intervals."]
 
 
@@ -58,7 +58,7 @@ def build():
         "parent_dataset_ids": [], "limitations": LIMITS}
     budget = {"max_model_calls": 0, "max_tool_calls": 0, "max_input_tokens": 0, "max_output_tokens": 0,
         "max_wall_time_ms": 600000, "max_spend": {"amount": 0, "currency": "EUR"}}
-    experiment = {"schema_version": "0.1.0", "experiment_id": "en02-main-v2-count-correction", "project_id": "EN-02",
+    experiment = {"schema_version": "0.1.0", "experiment_id": "en02-main-v3-contract-verification", "project_id": "EN-02",
         "study_stage": "fixture", "protocol_id": study["protocol_id"], "protocol_sha256": sha("protocols/study.json"),
         "code_revision": freeze["code_revision"], "dependency_lock_sha256": sha("environment.json"),
         "input_artifacts": [ref("configs/catalog.json", "en02-catalog"), ref("configs/holdout.json", "en02-holdout")],
