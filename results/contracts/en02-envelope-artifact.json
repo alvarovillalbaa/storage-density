@@ -1,0 +1,30 @@
+{
+  "artifact_id": "en02-envelope",
+  "artifact_type": "ModeledStorageEnvelope-v1",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+    "Zero measured specimens, chemistry calibration or lifetime validation.",
+    "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+  ],
+  "payload_path": "results/envelope.json",
+  "payload_schema": "ModeledStorageEnvelope-v1",
+  "payload_sha256": "eff55660dbd2b9d16f4cfe85361a3cddf7d1efbe2827d419bcde05dfd48ab832",
+  "producer_version": "0.1.0",
+  "project_id": "EN-02",
+  "provenance": {
+    "created_at": "2026-11-02T08:58:30.925295+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "049a8cef38c517ad117e0727cbdca32eaba0ef83",
+    "source_refs": [
+      "docs/sources/EN-02-storage-density.md",
+      "data/manifests/catalog.json"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "Wh",
+    "mass": "kg",
+    "volume": "L"
+  }
+}
