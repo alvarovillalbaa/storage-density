@@ -1,0 +1,51 @@
+{
+  "accessed_on": "2026-11-02",
+  "dataset_id": "en02-mission-holdout-v1",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+    "Zero measured specimens, chemistry calibration or lifetime validation.",
+    "Accounting-corrected replay of observed v1 outcomes; not independent confirmation.",
+    "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+  ],
+  "parent_dataset_ids": [],
+  "payload": {
+    "artifact_id": "en02-holdout",
+    "hash_scope": "payload",
+    "locator": "configs/holdout.json",
+    "sha256": "50acc6d4070b618db5ac0cc19924ac5979c39ea825e7c97172aa5bbccbb56186"
+  },
+  "project_id": "EN-02",
+  "rights": {
+    "allowed_uses": [
+      "local reproduction",
+      "pack-accounting sensitivity"
+    ],
+    "basis": "Original authored synthetic mission fixtures; no third-party or personal records.",
+    "redistribution": "requires_review",
+    "status": "permission_confirmed"
+  },
+  "row_count": 5,
+  "schema_version": "0.1.0",
+  "sensitivity": "synthetic_only",
+  "source_url": "urn:en02:authored:mission-recipes-v1",
+  "source_version": "1",
+  "split_policy": {
+    "deduplication_policy": "Unique whole-profile IDs and digests; shared invented families are acknowledged.",
+    "grouping_key": "whole mission profile ID",
+    "holdout_access_policy": "Selection uses development outcomes only; holdout outcomes generated after freeze. Public recipes are not a blinded empirical sample.",
+    "time_policy": "Mission-relative contiguous seconds; complete profiles, no timestep split."
+  },
+  "splits": [
+    {
+      "name": "holdout",
+      "record_ids": [
+        "holdout-solar-2",
+        "holdout-pulse-2",
+        "holdout-continuous-2",
+        "holdout-cold-2",
+        "holdout-end-of-life-2"
+      ]
+    }
+  ]
+}

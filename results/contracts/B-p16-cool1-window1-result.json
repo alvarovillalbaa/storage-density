@@ -1,0 +1,35 @@
+{
+  "analysis_artifact": {
+    "artifact_id": "en02-study",
+    "hash_scope": "payload",
+    "locator": "results/main/study.json",
+    "sha256": "8e7c7b5440d7c7fde4fc8256124b468d34568a425d4074fa4b3c48109a1c9aea"
+  },
+  "arm_id": "B-p16-cool1-window1",
+  "attempted_count": 5,
+  "estimate": {
+    "method": "Paired descriptive synthetic mission means; no empirical uncertainty.",
+    "status": "reported",
+    "unit": "fraction",
+    "value": 0.05877680698967436
+  },
+  "evidence_class": "synthetic_fixture",
+  "experiment_id": "en02-main-v3-contract-verification",
+  "failed_count": 0,
+  "failures": [],
+  "independent_unit_count": 5,
+  "limitations": [
+    "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+    "Zero measured specimens, chemistry calibration or lifetime validation.",
+    "Accounting-corrected replay of observed v1 outcomes; not independent confirmation.",
+    "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+  ],
+  "metric_id": "relative-useful-density",
+  "project_id": "EN-02",
+  "result_id": "en02-B-p16-cool1-window1",
+  "scheduled_count": 5,
+  "schema_version": "0.1.0",
+  "unattempted_count": 0,
+  "unattempted_reasons": [],
+  "valid_count": 5
+}

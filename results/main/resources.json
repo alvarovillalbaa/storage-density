@@ -1,0 +1,17 @@
+{
+  "attempted_count": 816,
+  "cpu_time_s": 1.926732,
+  "ended_at_utc": "2026-11-02T09:03:01.333486+00:00",
+  "energy_measurement": null,
+  "provider_calls": 0,
+  "purchased_spend_EUR": 0,
+  "python": "3.12.14",
+  "scheduled_count": 816,
+  "semantic_input_sha256": {
+    "configs/catalog.json": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "configs/holdout.json": "50acc6d4070b618db5ac0cc19924ac5979c39ea825e7c97172aa5bbccbb56186"
+  },
+  "source_identity": "1f0e9cf00bd04e937f3e0c913a8caceab9cb6dbb",
+  "started_at_utc": "2026-11-02T09:02:59.391027+00:00",
+  "wall_time_s": 1.9423444169806316
+}

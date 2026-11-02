@@ -1,0 +1,30 @@
+{
+  "artifact_id": "en02-trace",
+  "artifact_type": "StorageTrace-v1",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+    "Zero measured specimens, chemistry calibration or lifetime validation.",
+    "Accounting-corrected replay of observed v1 outcomes; not independent confirmation.",
+    "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+  ],
+  "payload_path": "examples/trace.json",
+  "payload_schema": "StorageTrace-v1",
+  "payload_sha256": "77688f930236fe4be598aa870f01c21fc08f83db55cdcc933793e9531599a13d",
+  "producer_version": "0.1.0",
+  "project_id": "EN-02",
+  "provenance": {
+    "created_at": "2026-11-02T09:02:59.142674+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "1f0e9cf00bd04e937f3e0c913a8caceab9cb6dbb",
+    "source_refs": [
+      "docs/sources/EN-02-storage-density.md",
+      "data/manifests/catalog.json"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "power": "W",
+    "temperature": "degC"
+  }
+}

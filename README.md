@@ -26,4 +26,16 @@ cycles; run `--help` for the format and commands. No other research repository
 is needed for the demonstration. FND-01 validation is a separate offline check
 using its already available validator. Source export replay is not installation.
 
+Reproduce the complete retained study with:
+
+```sh
+PYTHONPATH=src:. python3.12 scripts/study.py replay
+```
+
+The study retains eight pilot and 816 main attempts. The final accounting and
+verification corrections preserve every numerical outcome; see the thesis for
+deviations and proof limits. Exported envelopes are under `results/contracts/`.
+The SDK supports hypothetical inputs only; measured chemistry calibration and
+physical operating qualification require a separate evidence-backed release.
+
 No redistribution license is assigned to original code in this personal release.
