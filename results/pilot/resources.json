@@ -1,0 +1,17 @@
+{
+  "attempted_count": 8,
+  "cpu_time_s": 0.008349000000000002,
+  "ended_at_utc": "2026-11-02T08:51:54.254570+00:00",
+  "energy_measurement": null,
+  "provider_calls": 0,
+  "purchased_spend_EUR": 0,
+  "python": "3.12.14",
+  "scheduled_count": 8,
+  "semantic_input_sha256": {
+    "configs/catalog.json": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "configs/pilot.json": "573bb31bf70fb14b71d1e9d7fed632af1323c6f476789219901c5d4d374eee8a"
+  },
+  "source_identity": "pre-freeze working source; committed with pilot",
+  "started_at_utc": "2026-11-02T08:51:54.245462+00:00",
+  "wall_time_s": 0.008398333913646638
+}

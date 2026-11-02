@@ -1,0 +1,76 @@
+{
+  "aging": {
+    "calendar_fraction_per_s": 1e-10,
+    "combination": "additive",
+    "cycle_fraction_per_EFC": 0.0002
+  },
+  "cell": {
+    "capacity_Ah": 5.0,
+    "mass_kg": 0.06,
+    "max_V": 4.2,
+    "max_charge_A": 3.0,
+    "max_discharge_A": 8.0,
+    "min_V": 2.8,
+    "nominal_V": 3.6,
+    "resistance_ohm": 0.012,
+    "volume_L": 0.035
+  },
+  "chemistry": "unspecified hypothetical cell",
+  "clearance_m3": 0.002,
+  "design_id": "A-p12-cool0-window0",
+  "evidence": {
+    "class": "hypothetical",
+    "observed": {},
+    "rights": "authored_synthetic",
+    "source": "urn:en02:authored:cell-A",
+    "test_conditions": "Invented constant nominal voltage, DC-bus Rint screening; no measured curves, specimens, cutoffs or rests.",
+    "version": "1"
+  },
+  "external_dimensions_m": [
+    0.5,
+    0.3,
+    0.128
+  ],
+  "mass_kg": {
+    "busbars": 1.0,
+    "controls": 0.5,
+    "enclosure": 6.0,
+    "protection": 0.8,
+    "thermal": 3.0
+  },
+  "model": "rint_thermal",
+  "parameter_set_id": "invented-cell-A-v1",
+  "schema_version": "0.1.0",
+  "soc_window": [
+    0.1,
+    0.9
+  ],
+  "temperature": {
+    "cold_current_fraction": 0.2,
+    "max_C": 55.0,
+    "min_C": -20.0,
+    "reference_C": 20.0,
+    "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+  },
+  "thermal": {
+    "auxiliary_W": 0.0,
+    "conductance_W_K": 3.0,
+    "cooling_COP": 2.0,
+    "heat_capacity_J_kgK": 900.0,
+    "target_C": 30.0
+  },
+  "topology": {
+    "parallel": 12,
+    "series": 16
+  },
+  "units": {
+    "current": "A",
+    "energy": "Wh",
+    "length": "m",
+    "mass": "kg",
+    "power": "W",
+    "resistance": "ohm",
+    "temperature": "degC",
+    "voltage": "V"
+  }
+}

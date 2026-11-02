@@ -1,0 +1,19 @@
+{
+  "catalog_version": "en02-invented-v1",
+  "evidence_class": "synthetic_fixture",
+  "source": "Original hypothetical numeric fixtures authored for EN-02 software sensitivity testing",
+  "rights": "authored_synthetic; local reproduction permitted; redistribution of original code requires separate review",
+  "observed_values": [],
+  "assumed_parameter_sets": ["invented-cell-A-v1", "invented-cell-B-v1"],
+  "chemistry_identities": "unspecified; no chemical performance ranking supported",
+  "specimens": [],
+  "test_temperature": "invented mission-relative ambient inputs; no measurements",
+  "charge_protocol_cutoffs_rests": "nominal-voltage model, assumed current/voltage/SOC bounds; no measured test protocol",
+  "sensor_uncertainty": "not applicable: no sensors or measured specimens",
+  "split_unit": "whole mission profile ID, never individual timesteps",
+  "degradation_history": "calendar and cycle loss fractions, elapsed seconds and throughput retained across continuation",
+  "calibration": "not performed; whole-cell/lot/temperature holdout required before empirical claims",
+  "exclusions": ["manufacturer datasheet ratings without reconstructable curves", "unlicensed laboratory data", "unsupported chemistry comparisons", "hardware experiments"],
+  "retention": "versioned original synthetic recipes and all study outcomes; no personal or site data",
+  "limitations": ["No independently documented chemistry parameter set acquired", "All modeled limits and lifetimes are assumptions", "Repeated simulated cycles are not independent specimens"]
+}

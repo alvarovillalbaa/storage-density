@@ -1,0 +1,8 @@
+{
+  "phase": "pre-pilot",
+  "unit_tests": {"run": 25, "passed": 24, "failed": 1},
+  "failure": "Analytic current inversion rounded 1.2 A to 1.2000000000000004 A; exact current-ceiling assertion failed",
+  "resolution": "Clamp inverted discharge current to its analytic ceiling. A second check exposed ordinary float multiplication of 0.1*12; use a 1e-12 A tolerance against the independent 1.2 A reference.",
+  "storage_guard": {"free_GiB": 29.4, "required_for_4_GiB_operation": 34.0, "status": "FAIL"},
+  "storage_action": "No dependency installation, large worktree, database or build. New small standard-library repository only."
+}
