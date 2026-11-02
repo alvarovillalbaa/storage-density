@@ -1,0 +1,31 @@
+{
+  "code_revision": "049a8cef38c517ad117e0727cbdca32eaba0ef83",
+  "files_sha256": {
+    "configs/catalog.json": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "configs/development.json": "3e776928af3cb63bba6b608788110c580918bbd92a6db77dab785b6c9bf8f162",
+    "configs/holdout.json": "50acc6d4070b618db5ac0cc19924ac5979c39ea825e7c97172aa5bbccbb56186",
+    "configs/pilot.json": "573bb31bf70fb14b71d1e9d7fed632af1323c6f476789219901c5d4d374eee8a",
+    "data/manifests/catalog.json": "81ea48bd146f91d33a3a6599ea16502e94c19c05bfd9f2e6ed97bca78eb9aa18",
+    "docs/references/model.md": "acad2805512cba62c77d5697477c5be8d6f3a445d7c54dbee25f66f297485294",
+    "environment.json": "0a292d1d0deabd600219cbf7bfeb227f322f0758020a1756c5be531227015207",
+    "protocols/study.json": "f9bcba9b299224f64563fd85e4e8e4d3df3077505049bbd0879c3882dc1953b3",
+    "scripts/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/check_source_export.py": "08fa387de3d228277a6e84d6c3576d359f51caccec24aa03561e8e820ee2782d",
+    "scripts/export_contracts.py": "cedcd6d9d879bf886d8591511ab6383b184e8044fea2e6dd3c226a86beb0e291",
+    "scripts/isolated.py": "4ec9b676168158583b4477cc4a7f91d5797ed2f9e5d3f639aa289b45cd85ee35",
+    "scripts/render_report.py": "f60e662b6c75f7e6d11c0636fe036a7226186b75cab3deb4c7646c93f93b8069",
+    "scripts/study.py": "f171c4d8978a9d127ab614e6a4515a296560e1430b8d93d5f9f3b605ffe91fad",
+    "scripts/verify.py": "2c7a091290d284cfadcbbf7320fc130b525e06c1b05f42d034a5e36c2ec19924",
+    "src/storage_density/__init__.py": "5f5be5d575542b8f8785360c3f0710f2ba3682576b663fcbf73206db6f10f5d4",
+    "src/storage_density/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/storage_density/cli.py": "038d19cef297281d38131769d9a55c25627aae7131597b4ec48c5b3d59096e2c",
+    "src/storage_density/comparison.py": "35b114335054ebd4eaa0a948c1f81f9ed3a78f10657b7079d8887f4025e369a8",
+    "src/storage_density/fixtures.py": "e96bb4655a68ae291f144d005da627edb1b2e76e7b435f7199dd6e96254a8aa7",
+    "src/storage_density/model.py": "29b909d29a4d2358fc8dba1f969ed53c2ca0e32aa534474319c4e4d0b13d2cbf",
+    "tests/unit/test_comparison.py": "b24f4025a193a6c302ee7720dca6ce12143c7d5ef9497bed980c9b6d48aa01b5",
+    "tests/unit/test_model.py": "05e43280489d93518b7630025f16607730cb9d3c417c9097d2b88336e87a632d"
+  },
+  "frozen_at_utc": "2026-11-02T08:58:30.925295+00:00",
+  "holdout_outcomes_exist": false,
+  "protocol_id": "en02-pack-sensitivity-v1"
+}
