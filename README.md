@@ -1,6 +1,6 @@
 # storage-density
 
-Last updated: 2026-11-02
+Last updated: 2026-11-03
 
 EN-02: an offline battery pack accounting, simulation and constrained sizing
 SDK. Python 3.11+; domain execution uses only the standard library.
@@ -22,7 +22,8 @@ safe-operation claim follows from these results.
 The public API is `simulate(design, duty_cycle, initial_state)`,
 `size(requirements, candidate_catalog)` and `compare(protocol)`. JSON records
 carry explicit units and immutable input hashes. The CLI also accepts CSV duty
-cycles; run `--help` for the format and commands. No other research repository
+cycles; see [SDK and CLI examples](docs/references/commands.md) or run `--help`.
+No other research repository
 is needed for the demonstration. FND-01 validation is a separate offline check
 using its already available validator. Source export replay is not installation.
 
