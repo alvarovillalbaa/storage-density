@@ -1,0 +1,313 @@
+{
+  "matched_profiles": 10,
+  "maximum_temperature_delta_C": 8.005455191906208e-05,
+  "rows": [
+    {
+      "design_id": "A-p16-cool0-window0",
+      "duty_id": "holdout-solar-2",
+      "trials": [
+        {
+          "delivered_Wh": 1160.0000000000002,
+          "final_soh": 0.9999126545377189,
+          "maximum_pack_temperature_C": 25.919161671096564,
+          "normalized_residual": 3.5633966882538754e-15,
+          "status": "feasible",
+          "step_s": 60.0
+        },
+        {
+          "delivered_Wh": 1159.9999999999995,
+          "final_soh": 0.9999126545377189,
+          "maximum_pack_temperature_C": 25.919168778189334,
+          "normalized_residual": 3.1036036095785715e-15,
+          "status": "feasible",
+          "step_s": 30.0
+        },
+        {
+          "delivered_Wh": 1160.0000000000011,
+          "final_soh": 0.9999126545377189,
+          "maximum_pack_temperature_C": 25.919172335074457,
+          "normalized_residual": 1.2931681794889191e-14,
+          "status": "feasible",
+          "step_s": 15.0
+        }
+      ]
+    },
+    {
+      "design_id": "A-p16-cool0-window0",
+      "duty_id": "holdout-pulse-2",
+      "trials": [
+        {
+          "delivered_Wh": 286.1333333333333,
+          "final_soh": 0.9999936133923669,
+          "maximum_pack_temperature_C": 25.329820803407067,
+          "normalized_residual": 1.970231952141959e-16,
+          "status": "feasible",
+          "step_s": 60.0
+        },
+        {
+          "delivered_Wh": 286.1333333333333,
+          "final_soh": 0.9999936133923669,
+          "maximum_pack_temperature_C": 25.32982901553535,
+          "normalized_residual": 1.9702315470526715e-15,
+          "status": "feasible",
+          "step_s": 30.0
+        },
+        {
+          "delivered_Wh": 286.1333333333333,
+          "final_soh": 0.9999936133923669,
+          "maximum_pack_temperature_C": 25.329833125458904,
+          "normalized_residual": 1.7732082100572025e-15,
+          "status": "feasible",
+          "step_s": 15.0
+        }
+      ]
+    },
+    {
+      "design_id": "A-p16-cool0-window0",
+      "duty_id": "holdout-continuous-2",
+      "trials": [
+        {
+          "delivered_Wh": 1160.0000000000002,
+          "final_soh": 0.9999743598747669,
+          "maximum_pack_temperature_C": 25.602428492681042,
+          "normalized_residual": 1.9517262976990574e-16,
+          "status": "feasible",
+          "step_s": 60.0
+        },
+        {
+          "delivered_Wh": 1159.9999999999995,
+          "final_soh": 0.9999743598747669,
+          "maximum_pack_temperature_C": 25.602443500044252,
+          "normalized_residual": 1.9517260892028805e-16,
+          "status": "feasible",
+          "step_s": 30.0
+        },
+        {
+          "delivered_Wh": 1160.0000000000011,
+          "final_soh": 0.9999743598747669,
+          "maximum_pack_temperature_C": 25.60245101077642,
+          "normalized_residual": 1.7565533864593149e-15,
+          "status": "feasible",
+          "step_s": 15.0
+        }
+      ]
+    },
+    {
+      "design_id": "A-p16-cool0-window0",
+      "duty_id": "holdout-cold-2",
+      "trials": [
+        {
+          "delivered_Wh": 1160.0000000000002,
+          "final_soh": 0.9999743598747669,
+          "maximum_pack_temperature_C": -9.397571507318956,
+          "normalized_residual": 1.9517262976990574e-16,
+          "status": "feasible",
+          "step_s": 60.0
+        },
+        {
+          "delivered_Wh": 1159.9999999999995,
+          "final_soh": 0.9999743598747669,
+          "maximum_pack_temperature_C": -9.397556499955746,
+          "normalized_residual": 1.9517260892028805e-16,
+          "status": "feasible",
+          "step_s": 30.0
+        },
+        {
+          "delivered_Wh": 1160.0000000000011,
+          "final_soh": 0.9999743598747669,
+          "maximum_pack_temperature_C": -9.397548989223605,
+          "normalized_residual": 1.7565533864593149e-15,
+          "status": "feasible",
+          "step_s": 15.0
+        }
+      ]
+    },
+    {
+      "design_id": "A-p16-cool0-window0",
+      "duty_id": "holdout-end-of-life-2",
+      "trials": [
+        {
+          "delivered_Wh": 1160.0000000000002,
+          "final_soh": 0.7999743598747672,
+          "maximum_pack_temperature_C": 25.601936182905316,
+          "normalized_residual": 5.855197970926493e-16,
+          "status": "feasible",
+          "step_s": 60.0
+        },
+        {
+          "delivered_Wh": 1159.9999999999995,
+          "final_soh": 0.7999743598747672,
+          "maximum_pack_temperature_C": 25.60195494210818,
+          "normalized_residual": 7.806929585414395e-16,
+          "status": "feasible",
+          "step_s": 30.0
+        },
+        {
+          "delivered_Wh": 1160.0000000000011,
+          "final_soh": 0.7999743598747638,
+          "maximum_pack_temperature_C": 25.6019643305243,
+          "normalized_residual": 7.806929064170552e-16,
+          "status": "feasible",
+          "step_s": 15.0
+        }
+      ]
+    },
+    {
+      "design_id": "B-p12-cool0-window0",
+      "duty_id": "holdout-solar-2",
+      "trials": [
+        {
+          "delivered_Wh": 1160.0000000000002,
+          "final_soh": 0.9998945432551007,
+          "maximum_pack_temperature_C": 25.65897254976512,
+          "normalized_residual": 2.786208000342031e-15,
+          "status": "feasible",
+          "step_s": 60.0
+        },
+        {
+          "delivered_Wh": 1159.9999999999995,
+          "final_soh": 0.9998945432610665,
+          "maximum_pack_temperature_C": 25.659008203100843,
+          "normalized_residual": 8.865206805556004e-16,
+          "status": "feasible",
+          "step_s": 30.0
+        },
+        {
+          "delivered_Wh": 1160.0000000000011,
+          "final_soh": 0.9998945432640494,
+          "maximum_pack_temperature_C": 25.65905260431704,
+          "normalized_residual": 9.68840254969316e-15,
+          "status": "feasible",
+          "step_s": 15.0
+        }
+      ]
+    },
+    {
+      "design_id": "B-p12-cool0-window0",
+      "duty_id": "holdout-pulse-2",
+      "trials": [
+        {
+          "delivered_Wh": 286.1333333333333,
+          "final_soh": 0.9999915497805626,
+          "maximum_pack_temperature_C": 25.297058006917485,
+          "normalized_residual": 2.7660356595057036e-15,
+          "status": "feasible",
+          "step_s": 60.0
+        },
+        {
+          "delivered_Wh": 286.1333333333333,
+          "final_soh": 0.9999915497805626,
+          "maximum_pack_temperature_C": 25.29707272945017,
+          "normalized_residual": 1.975739221039243e-15,
+          "status": "feasible",
+          "step_s": 30.0
+        },
+        {
+          "delivered_Wh": 286.1333333333333,
+          "final_soh": 0.9999915497805626,
+          "maximum_pack_temperature_C": 25.297080100401903,
+          "normalized_residual": 1.9757389531639257e-15,
+          "status": "feasible",
+          "step_s": 15.0
+        }
+      ]
+    },
+    {
+      "design_id": "B-p12-cool0-window0",
+      "duty_id": "holdout-continuous-2",
+      "trials": [
+        {
+          "delivered_Wh": 1160.0000000000002,
+          "final_soh": 0.999965980773223,
+          "maximum_pack_temperature_C": 25.519321618304463,
+          "normalized_residual": 5.863486965177061e-16,
+          "status": "feasible",
+          "step_s": 60.0
+        },
+        {
+          "delivered_Wh": 1159.9999999999995,
+          "final_soh": 0.999965980773223,
+          "maximum_pack_temperature_C": 25.519347229073105,
+          "normalized_residual": 7.817981512133143e-16,
+          "status": "feasible",
+          "step_s": 30.0
+        },
+        {
+          "delivered_Wh": 1160.0000000000011,
+          "final_soh": 0.999965980773223,
+          "maximum_pack_temperature_C": 25.519360051299856,
+          "normalized_residual": 2.931742859280637e-15,
+          "status": "feasible",
+          "step_s": 15.0
+        }
+      ]
+    },
+    {
+      "design_id": "B-p12-cool0-window0",
+      "duty_id": "holdout-cold-2",
+      "trials": [
+        {
+          "delivered_Wh": 1160.0000000000002,
+          "final_soh": 0.999965980773223,
+          "maximum_pack_temperature_C": -9.480678381695531,
+          "normalized_residual": 5.863486965177061e-16,
+          "status": "feasible",
+          "step_s": 60.0
+        },
+        {
+          "delivered_Wh": 1159.9999999999995,
+          "final_soh": 0.999965980773223,
+          "maximum_pack_temperature_C": -9.480652770926886,
+          "normalized_residual": 7.817981512133143e-16,
+          "status": "feasible",
+          "step_s": 30.0
+        },
+        {
+          "delivered_Wh": 1160.0000000000011,
+          "final_soh": 0.999965980773223,
+          "maximum_pack_temperature_C": -9.480639948700158,
+          "normalized_residual": 2.931742859280637e-15,
+          "status": "feasible",
+          "step_s": 15.0
+        }
+      ]
+    },
+    {
+      "design_id": "B-p12-cool0-window0",
+      "duty_id": "holdout-end-of-life-2",
+      "trials": [
+        {
+          "delivered_Wh": 1160.0000000000002,
+          "final_soh": 0.7999659807732231,
+          "maximum_pack_temperature_C": 25.51845813018632,
+          "normalized_residual": 3.9090082091921623e-16,
+          "status": "feasible",
+          "step_s": 60.0
+        },
+        {
+          "delivered_Wh": 1159.9999999999995,
+          "final_soh": 0.7999659807732231,
+          "maximum_pack_temperature_C": 25.518490143644474,
+          "normalized_residual": 3.90900751662191e-16,
+          "status": "feasible",
+          "step_s": 30.0
+        },
+        {
+          "delivered_Wh": 1160.0000000000011,
+          "final_soh": 0.7999659807732198,
+          "maximum_pack_temperature_C": 25.518506171428204,
+          "normalized_residual": 1.1727021511010356e-15,
+          "status": "feasible",
+          "step_s": 15.0
+        }
+      ]
+    }
+  ],
+  "scope": "Post-study numerical QA on fixed reference and selected pack, all five reserved profiles. No new empirical or confirmatory sample",
+  "status": "PASS",
+  "steps_s": [
+    60,
+    30,
+    15
+  ]
+}

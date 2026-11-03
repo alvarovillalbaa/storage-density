@@ -1,0 +1,3754 @@
+[
+  {
+    "duty_cycle": {
+      "allowed_interruption_s": 0.0,
+      "complete_cycle": false,
+      "duty_id": "holdout-solar-2",
+      "group_id": "holdout-solar-2",
+      "origin": "mission start = 0 s; constant-interval DC-bus power, no missing values",
+      "rows": [
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 0.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 60.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 120.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 180.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 240.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 300.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 360.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 420.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 480.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 540.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 600.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 660.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 720.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 780.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 840.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 900.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 960.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 1020.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 1080.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 1140.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 1200.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 1260.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 1320.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 1380.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 1440.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 1500.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 1560.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 1620.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 1680.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 1740.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 1800.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 1860.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 1920.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 1980.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 2040.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 2100.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 2160.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 2220.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 2280.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 2340.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 2400.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 2460.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 2520.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 2580.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 2640.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 2700.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 2760.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 2820.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 2880.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 2940.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 3000.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 3060.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 3120.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 3180.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 3240.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 3300.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 3360.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 3420.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 3480.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 3540.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 3600.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 3660.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 3720.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 3780.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 3840.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 3900.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 3960.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 4020.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 4080.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 4140.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 4200.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 4260.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 4320.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 4380.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 4440.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 4500.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 4560.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 4620.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 4680.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 4740.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 4800.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 4860.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 4920.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 4980.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 5040.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 5100.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 5160.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 5220.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 5280.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 5340.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 5400.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 5460.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 5520.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 5580.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 5640.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 5700.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 5760.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 5820.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 5880.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 5940.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 6000.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 6060.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 6120.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 6180.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 6240.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 6300.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 6360.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 6420.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 6480.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 6540.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 6600.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 6660.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 6720.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 6780.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 6840.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 6900.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 6960.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 7020.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 7080.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 7140.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 7200.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 7260.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 7320.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 7380.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 7440.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 7500.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 7560.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 7620.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 7680.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 7740.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 7800.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 7860.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 7920.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 7980.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 8040.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 8100.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 8160.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 8220.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 8280.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 8340.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 8400.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 8460.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 8520.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 8580.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 8640.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 8700.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 8760.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 8820.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 8880.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 8940.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 9000.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 9060.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 9120.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 9180.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 9240.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 9300.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 9360.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 9420.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 9480.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 9540.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 9600.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 9660.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 9720.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 9780.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 9840.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 9900.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 9960.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 10020.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 10080.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 10140.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 10200.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 10260.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 10320.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 10380.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 10440.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 10500.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 10560.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 10620.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 10680.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 10740.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 10800.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 10860.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 10920.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 10980.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 11040.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 11100.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 11160.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 11220.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 11280.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 11340.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 11400.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 11460.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 11520.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 11580.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 11640.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 11700.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 11760.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 11820.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 11880.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 11940.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 12000.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 12060.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 12120.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 12180.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 12240.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 12300.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 12360.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 12420.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 12480.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 12540.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 12600.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 12660.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 12720.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 12780.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 12840.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 12900.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 12960.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 13020.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 13080.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 13140.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 13200.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 13260.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 13320.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 13380.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 13440.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 13500.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 13560.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 13620.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 13680.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 13740.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 13800.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 13860.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 13920.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 13980.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 14040.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 14100.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 14160.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 14220.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 14280.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 696.0,
+          "duration_s": 60.0,
+          "load_W": 0.0,
+          "start_s": 14340.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 14400.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 14460.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 14520.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 14580.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 14640.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 14700.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 14760.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 14820.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 14880.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 14940.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 15000.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 15060.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 15120.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 15180.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 15240.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 15300.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 15360.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 15420.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 15480.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 15540.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 15600.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 15660.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 15720.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 15780.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 15840.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 15900.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 15960.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 16020.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 16080.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 16140.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 16200.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 16260.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 16320.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 16380.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 16440.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 16500.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 16560.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 16620.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 16680.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 16740.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 16800.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 16860.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 16920.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 16980.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 17040.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 17100.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 17160.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 17220.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 17280.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 17340.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 17400.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 17460.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 17520.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 17580.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 17640.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 17700.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 17760.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 17820.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 17880.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 17940.0
+        }
+      ],
+      "schema_version": "0.1.0",
+      "sensitivity_study": true,
+      "source": "urn:en02:invented-duty-v1:holdout-solar-2",
+      "units": {
+        "power": "W",
+        "temperature": "degC",
+        "time": "s"
+      }
+    },
+    "initial_state": {
+      "calendar_loss_fraction": 0.0,
+      "cycle_loss_fraction": 0.0,
+      "elapsed_s": 0.0,
+      "soc": 0.2,
+      "soh": 1.0,
+      "temperature_C": 25.0,
+      "terminal_voltage_V": 57.6,
+      "throughput_Wh": 0.0,
+      "units": {
+        "age": "s",
+        "soc": "fraction",
+        "soh": "fraction",
+        "temperature": "degC",
+        "throughput": "Wh",
+        "voltage": "V"
+      }
+    },
+    "max_installation_volume_L": 33.0,
+    "max_mass_kg": 30.0,
+    "max_pack_volume_L": 30.0,
+    "max_unmet_Wh": 1e-06,
+    "min_retention": 0.75,
+    "units": {
+      "energy": "Wh",
+      "mass": "kg",
+      "soh": "fraction",
+      "time": "s",
+      "volume": "L"
+    }
+  },
+  {
+    "duty_cycle": {
+      "allowed_interruption_s": 0.0,
+      "complete_cycle": false,
+      "duty_id": "holdout-pulse-2",
+      "group_id": "holdout-pulse-2",
+      "origin": "mission start = 0 s; constant-interval DC-bus power, no missing values",
+      "rows": [
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 580.0,
+          "start_s": 0.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 580.0,
+          "start_s": 60.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 580.0,
+          "start_s": 120.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 580.0,
+          "start_s": 180.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 580.0,
+          "start_s": 240.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 580.0,
+          "start_s": 300.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 580.0,
+          "start_s": 360.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 580.0,
+          "start_s": 420.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 580.0,
+          "start_s": 480.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 580.0,
+          "start_s": 540.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 5568.0,
+          "start_s": 600.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 580.0,
+          "start_s": 660.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 580.0,
+          "start_s": 720.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 580.0,
+          "start_s": 780.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 580.0,
+          "start_s": 840.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 580.0,
+          "start_s": 900.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 580.0,
+          "start_s": 960.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 580.0,
+          "start_s": 1020.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 580.0,
+          "start_s": 1080.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 580.0,
+          "start_s": 1140.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 580.0,
+          "start_s": 1200.0
+        }
+      ],
+      "schema_version": "0.1.0",
+      "sensitivity_study": true,
+      "source": "urn:en02:invented-duty-v1:holdout-pulse-2",
+      "units": {
+        "power": "W",
+        "temperature": "degC",
+        "time": "s"
+      }
+    },
+    "initial_state": {
+      "calendar_loss_fraction": 0.0,
+      "cycle_loss_fraction": 0.0,
+      "elapsed_s": 0.0,
+      "soc": 0.8,
+      "soh": 1.0,
+      "temperature_C": 25.0,
+      "terminal_voltage_V": 57.6,
+      "throughput_Wh": 0.0,
+      "units": {
+        "age": "s",
+        "soc": "fraction",
+        "soh": "fraction",
+        "temperature": "degC",
+        "throughput": "Wh",
+        "voltage": "V"
+      }
+    },
+    "max_installation_volume_L": 33.0,
+    "max_mass_kg": 30.0,
+    "max_pack_volume_L": 30.0,
+    "max_unmet_Wh": 1e-06,
+    "min_retention": 0.75,
+    "units": {
+      "energy": "Wh",
+      "mass": "kg",
+      "soh": "fraction",
+      "time": "s",
+      "volume": "L"
+    }
+  },
+  {
+    "duty_cycle": {
+      "allowed_interruption_s": 0.0,
+      "complete_cycle": false,
+      "duty_id": "holdout-continuous-2",
+      "group_id": "holdout-continuous-2",
+      "origin": "mission start = 0 s; constant-interval DC-bus power, no missing values",
+      "rows": [
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 0.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 60.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 120.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 180.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 240.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 300.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 360.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 420.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 480.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 540.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 600.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 660.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 720.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 780.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 840.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 900.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 960.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1020.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1080.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1140.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1200.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1260.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1320.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1380.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1440.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1500.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1560.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1620.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1680.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1740.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1800.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1860.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1920.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1980.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2040.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2100.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2160.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2220.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2280.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2340.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2400.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2460.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2520.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2580.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2640.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2700.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2760.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2820.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2880.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2940.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3000.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3060.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3120.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3180.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3240.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3300.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3360.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3420.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3480.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3540.0
+        }
+      ],
+      "schema_version": "0.1.0",
+      "sensitivity_study": true,
+      "source": "urn:en02:invented-duty-v1:holdout-continuous-2",
+      "units": {
+        "power": "W",
+        "temperature": "degC",
+        "time": "s"
+      }
+    },
+    "initial_state": {
+      "calendar_loss_fraction": 0.0,
+      "cycle_loss_fraction": 0.0,
+      "elapsed_s": 0.0,
+      "soc": 0.8,
+      "soh": 1.0,
+      "temperature_C": 25.0,
+      "terminal_voltage_V": 57.6,
+      "throughput_Wh": 0.0,
+      "units": {
+        "age": "s",
+        "soc": "fraction",
+        "soh": "fraction",
+        "temperature": "degC",
+        "throughput": "Wh",
+        "voltage": "V"
+      }
+    },
+    "max_installation_volume_L": 33.0,
+    "max_mass_kg": 30.0,
+    "max_pack_volume_L": 30.0,
+    "max_unmet_Wh": 1e-06,
+    "min_retention": 0.75,
+    "units": {
+      "energy": "Wh",
+      "mass": "kg",
+      "soh": "fraction",
+      "time": "s",
+      "volume": "L"
+    }
+  },
+  {
+    "duty_cycle": {
+      "allowed_interruption_s": 0.0,
+      "complete_cycle": false,
+      "duty_id": "holdout-cold-2",
+      "group_id": "holdout-cold-2",
+      "origin": "mission start = 0 s; constant-interval DC-bus power, no missing values",
+      "rows": [
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 0.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 60.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 120.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 180.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 240.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 300.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 360.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 420.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 480.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 540.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 600.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 660.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 720.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 780.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 840.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 900.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 960.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1020.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1080.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1140.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1200.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1260.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1320.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1380.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1440.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1500.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1560.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1620.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1680.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1740.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1800.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1860.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1920.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1980.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2040.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2100.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2160.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2220.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2280.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2340.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2400.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2460.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2520.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2580.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2640.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2700.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2760.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2820.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2880.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2940.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3000.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3060.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3120.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3180.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3240.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3300.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3360.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3420.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3480.0
+        },
+        {
+          "ambient_C": -10.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3540.0
+        }
+      ],
+      "schema_version": "0.1.0",
+      "sensitivity_study": true,
+      "source": "urn:en02:invented-duty-v1:holdout-cold-2",
+      "units": {
+        "power": "W",
+        "temperature": "degC",
+        "time": "s"
+      }
+    },
+    "initial_state": {
+      "calendar_loss_fraction": 0.0,
+      "cycle_loss_fraction": 0.0,
+      "elapsed_s": 0.0,
+      "soc": 0.8,
+      "soh": 1.0,
+      "temperature_C": -10.0,
+      "terminal_voltage_V": 57.6,
+      "throughput_Wh": 0.0,
+      "units": {
+        "age": "s",
+        "soc": "fraction",
+        "soh": "fraction",
+        "temperature": "degC",
+        "throughput": "Wh",
+        "voltage": "V"
+      }
+    },
+    "max_installation_volume_L": 33.0,
+    "max_mass_kg": 30.0,
+    "max_pack_volume_L": 30.0,
+    "max_unmet_Wh": 1e-06,
+    "min_retention": 0.75,
+    "units": {
+      "energy": "Wh",
+      "mass": "kg",
+      "soh": "fraction",
+      "time": "s",
+      "volume": "L"
+    }
+  },
+  {
+    "duty_cycle": {
+      "allowed_interruption_s": 0.0,
+      "complete_cycle": false,
+      "duty_id": "holdout-end-of-life-2",
+      "group_id": "holdout-end-of-life-2",
+      "origin": "mission start = 0 s; constant-interval DC-bus power, no missing values",
+      "rows": [
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 0.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 60.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 120.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 180.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 240.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 300.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 360.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 420.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 480.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 540.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 600.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 660.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 720.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 780.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 840.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 900.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 960.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1020.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1080.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1140.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1200.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1260.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1320.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1380.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1440.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1500.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1560.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1620.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1680.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1740.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1800.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1860.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1920.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 1980.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2040.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2100.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2160.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2220.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2280.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2340.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2400.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2460.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2520.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2580.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2640.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2700.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2760.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2820.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2880.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 2940.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3000.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3060.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3120.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3180.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3240.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3300.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3360.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3420.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3480.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1160.0,
+          "start_s": 3540.0
+        }
+      ],
+      "schema_version": "0.1.0",
+      "sensitivity_study": true,
+      "source": "urn:en02:invented-duty-v1:holdout-end-of-life-2",
+      "units": {
+        "power": "W",
+        "temperature": "degC",
+        "time": "s"
+      }
+    },
+    "initial_state": {
+      "calendar_loss_fraction": 0.19999999999999996,
+      "cycle_loss_fraction": 0.0,
+      "elapsed_s": 1999999999.9999995,
+      "soc": 0.8,
+      "soh": 0.8,
+      "temperature_C": 25.0,
+      "terminal_voltage_V": 57.6,
+      "throughput_Wh": 0.0,
+      "units": {
+        "age": "s",
+        "soc": "fraction",
+        "soh": "fraction",
+        "temperature": "degC",
+        "throughput": "Wh",
+        "voltage": "V"
+      }
+    },
+    "max_installation_volume_L": 33.0,
+    "max_mass_kg": 30.0,
+    "max_pack_volume_L": 30.0,
+    "max_unmet_Wh": 1e-06,
+    "min_retention": 0.75,
+    "units": {
+      "energy": "Wh",
+      "mass": "kg",
+      "soh": "fraction",
+      "time": "s",
+      "volume": "L"
+    }
+  }
+]

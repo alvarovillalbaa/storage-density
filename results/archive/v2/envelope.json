@@ -1,0 +1,1226 @@
+[
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "A-p8-cool0-window0",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-A-v1",
+    "rating": {
+      "cell_Wh_kg": 300.0,
+      "installation_volume_L": 18.8,
+      "mass_kg": 18.98,
+      "max_V": 67.2,
+      "max_charge_A": 24.0,
+      "max_discharge_A": 64.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 2304.0,
+      "resistance_ohm": 0.024,
+      "volume_L": 16.8
+    },
+    "soc_window_fraction": [
+      0.1,
+      0.9
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 0.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "A-p8-cool0-window1",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-A-v1",
+    "rating": {
+      "cell_Wh_kg": 300.0,
+      "installation_volume_L": 18.8,
+      "mass_kg": 18.98,
+      "max_V": 67.2,
+      "max_charge_A": 24.0,
+      "max_discharge_A": 64.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 2304.0,
+      "resistance_ohm": 0.024,
+      "volume_L": 16.8
+    },
+    "soc_window_fraction": [
+      0.2,
+      0.8
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 0.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "A-p8-cool1-window0",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-A-v1",
+    "rating": {
+      "cell_Wh_kg": 300.0,
+      "installation_volume_L": 20.3,
+      "mass_kg": 19.98,
+      "max_V": 67.2,
+      "max_charge_A": 24.0,
+      "max_discharge_A": 64.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 2304.0,
+      "resistance_ohm": 0.024,
+      "volume_L": 18.3
+    },
+    "soc_window_fraction": [
+      0.1,
+      0.9
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 15.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "A-p8-cool1-window1",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-A-v1",
+    "rating": {
+      "cell_Wh_kg": 300.0,
+      "installation_volume_L": 20.3,
+      "mass_kg": 19.98,
+      "max_V": 67.2,
+      "max_charge_A": 24.0,
+      "max_discharge_A": 64.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 2304.0,
+      "resistance_ohm": 0.024,
+      "volume_L": 18.3
+    },
+    "soc_window_fraction": [
+      0.2,
+      0.8
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 15.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "A-p12-cool0-window0",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-A-v1",
+    "rating": {
+      "cell_Wh_kg": 300.0,
+      "installation_volume_L": 21.2,
+      "mass_kg": 22.82,
+      "max_V": 67.2,
+      "max_charge_A": 36.0,
+      "max_discharge_A": 96.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 3456.0,
+      "resistance_ohm": 0.016,
+      "volume_L": 19.2
+    },
+    "soc_window_fraction": [
+      0.1,
+      0.9
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 0.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "A-p12-cool0-window1",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-A-v1",
+    "rating": {
+      "cell_Wh_kg": 300.0,
+      "installation_volume_L": 21.2,
+      "mass_kg": 22.82,
+      "max_V": 67.2,
+      "max_charge_A": 36.0,
+      "max_discharge_A": 96.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 3456.0,
+      "resistance_ohm": 0.016,
+      "volume_L": 19.2
+    },
+    "soc_window_fraction": [
+      0.2,
+      0.8
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 0.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "A-p12-cool1-window0",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-A-v1",
+    "rating": {
+      "cell_Wh_kg": 300.0,
+      "installation_volume_L": 22.7,
+      "mass_kg": 23.82,
+      "max_V": 67.2,
+      "max_charge_A": 36.0,
+      "max_discharge_A": 96.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 3456.0,
+      "resistance_ohm": 0.016,
+      "volume_L": 20.7
+    },
+    "soc_window_fraction": [
+      0.1,
+      0.9
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 15.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "A-p12-cool1-window1",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-A-v1",
+    "rating": {
+      "cell_Wh_kg": 300.0,
+      "installation_volume_L": 22.7,
+      "mass_kg": 23.82,
+      "max_V": 67.2,
+      "max_charge_A": 36.0,
+      "max_discharge_A": 96.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 3456.0,
+      "resistance_ohm": 0.016,
+      "volume_L": 20.7
+    },
+    "soc_window_fraction": [
+      0.2,
+      0.8
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 15.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "A-p16-cool0-window0",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-A-v1",
+    "rating": {
+      "cell_Wh_kg": 300.0,
+      "installation_volume_L": 23.6,
+      "mass_kg": 26.66,
+      "max_V": 67.2,
+      "max_charge_A": 48.0,
+      "max_discharge_A": 128.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 4608.0,
+      "resistance_ohm": 0.012,
+      "volume_L": 21.6
+    },
+    "soc_window_fraction": [
+      0.1,
+      0.9
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 0.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "A-p16-cool0-window1",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-A-v1",
+    "rating": {
+      "cell_Wh_kg": 300.0,
+      "installation_volume_L": 23.6,
+      "mass_kg": 26.66,
+      "max_V": 67.2,
+      "max_charge_A": 48.0,
+      "max_discharge_A": 128.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 4608.0,
+      "resistance_ohm": 0.012,
+      "volume_L": 21.6
+    },
+    "soc_window_fraction": [
+      0.2,
+      0.8
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 0.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "A-p16-cool1-window0",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-A-v1",
+    "rating": {
+      "cell_Wh_kg": 300.0,
+      "installation_volume_L": 25.1,
+      "mass_kg": 27.66,
+      "max_V": 67.2,
+      "max_charge_A": 48.0,
+      "max_discharge_A": 128.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 4608.0,
+      "resistance_ohm": 0.012,
+      "volume_L": 23.1
+    },
+    "soc_window_fraction": [
+      0.1,
+      0.9
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 15.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "A-p16-cool1-window1",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-A-v1",
+    "rating": {
+      "cell_Wh_kg": 300.0,
+      "installation_volume_L": 25.1,
+      "mass_kg": 27.66,
+      "max_V": 67.2,
+      "max_charge_A": 48.0,
+      "max_discharge_A": 128.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 4608.0,
+      "resistance_ohm": 0.012,
+      "volume_L": 23.1
+    },
+    "soc_window_fraction": [
+      0.2,
+      0.8
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 15.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "B-p8-cool0-window0",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-B-v1",
+    "rating": {
+      "cell_Wh_kg": 225.0,
+      "installation_volume_L": 18.8,
+      "mass_kg": 13.940000000000001,
+      "max_V": 67.2,
+      "max_charge_A": 40.0,
+      "max_discharge_A": 80.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 2304.0,
+      "resistance_ohm": 0.012,
+      "volume_L": 16.8
+    },
+    "soc_window_fraction": [
+      0.1,
+      0.9
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 0.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "B-p8-cool0-window1",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-B-v1",
+    "rating": {
+      "cell_Wh_kg": 225.0,
+      "installation_volume_L": 18.8,
+      "mass_kg": 13.940000000000001,
+      "max_V": 67.2,
+      "max_charge_A": 40.0,
+      "max_discharge_A": 80.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 2304.0,
+      "resistance_ohm": 0.012,
+      "volume_L": 16.8
+    },
+    "soc_window_fraction": [
+      0.2,
+      0.8
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 0.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "B-p8-cool1-window0",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-B-v1",
+    "rating": {
+      "cell_Wh_kg": 225.0,
+      "installation_volume_L": 20.3,
+      "mass_kg": 14.940000000000001,
+      "max_V": 67.2,
+      "max_charge_A": 40.0,
+      "max_discharge_A": 80.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 2304.0,
+      "resistance_ohm": 0.012,
+      "volume_L": 18.3
+    },
+    "soc_window_fraction": [
+      0.1,
+      0.9
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 15.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "B-p8-cool1-window1",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-B-v1",
+    "rating": {
+      "cell_Wh_kg": 225.0,
+      "installation_volume_L": 20.3,
+      "mass_kg": 14.940000000000001,
+      "max_V": 67.2,
+      "max_charge_A": 40.0,
+      "max_discharge_A": 80.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 2304.0,
+      "resistance_ohm": 0.012,
+      "volume_L": 18.3
+    },
+    "soc_window_fraction": [
+      0.2,
+      0.8
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 15.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "B-p12-cool0-window0",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-B-v1",
+    "rating": {
+      "cell_Wh_kg": 225.0,
+      "installation_volume_L": 21.2,
+      "mass_kg": 19.06,
+      "max_V": 67.2,
+      "max_charge_A": 60.0,
+      "max_discharge_A": 120.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 3456.0,
+      "resistance_ohm": 0.008,
+      "volume_L": 19.2
+    },
+    "soc_window_fraction": [
+      0.1,
+      0.9
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 0.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "B-p12-cool0-window1",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-B-v1",
+    "rating": {
+      "cell_Wh_kg": 225.0,
+      "installation_volume_L": 21.2,
+      "mass_kg": 19.06,
+      "max_V": 67.2,
+      "max_charge_A": 60.0,
+      "max_discharge_A": 120.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 3456.0,
+      "resistance_ohm": 0.008,
+      "volume_L": 19.2
+    },
+    "soc_window_fraction": [
+      0.2,
+      0.8
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 0.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "B-p12-cool1-window0",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-B-v1",
+    "rating": {
+      "cell_Wh_kg": 225.0,
+      "installation_volume_L": 22.7,
+      "mass_kg": 20.06,
+      "max_V": 67.2,
+      "max_charge_A": 60.0,
+      "max_discharge_A": 120.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 3456.0,
+      "resistance_ohm": 0.008,
+      "volume_L": 20.7
+    },
+    "soc_window_fraction": [
+      0.1,
+      0.9
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 15.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "B-p12-cool1-window1",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-B-v1",
+    "rating": {
+      "cell_Wh_kg": 225.0,
+      "installation_volume_L": 22.7,
+      "mass_kg": 20.06,
+      "max_V": 67.2,
+      "max_charge_A": 60.0,
+      "max_discharge_A": 120.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 3456.0,
+      "resistance_ohm": 0.008,
+      "volume_L": 20.7
+    },
+    "soc_window_fraction": [
+      0.2,
+      0.8
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 15.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "B-p16-cool0-window0",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-B-v1",
+    "rating": {
+      "cell_Wh_kg": 225.0,
+      "installation_volume_L": 23.6,
+      "mass_kg": 24.18,
+      "max_V": 67.2,
+      "max_charge_A": 80.0,
+      "max_discharge_A": 160.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 4608.0,
+      "resistance_ohm": 0.006,
+      "volume_L": 21.6
+    },
+    "soc_window_fraction": [
+      0.1,
+      0.9
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 0.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "B-p16-cool0-window1",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-B-v1",
+    "rating": {
+      "cell_Wh_kg": 225.0,
+      "installation_volume_L": 23.6,
+      "mass_kg": 24.18,
+      "max_V": 67.2,
+      "max_charge_A": 80.0,
+      "max_discharge_A": 160.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 4608.0,
+      "resistance_ohm": 0.006,
+      "volume_L": 21.6
+    },
+    "soc_window_fraction": [
+      0.2,
+      0.8
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 0.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "B-p16-cool1-window0",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-B-v1",
+    "rating": {
+      "cell_Wh_kg": 225.0,
+      "installation_volume_L": 25.1,
+      "mass_kg": 25.18,
+      "max_V": 67.2,
+      "max_charge_A": 80.0,
+      "max_discharge_A": 160.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 4608.0,
+      "resistance_ohm": 0.006,
+      "volume_L": 23.1
+    },
+    "soc_window_fraction": [
+      0.1,
+      0.9
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 15.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  },
+  {
+    "aging_assumption": {
+      "calendar_fraction_per_s": 1e-10,
+      "combination": "additive",
+      "cycle_fraction_per_EFC": 0.0002
+    },
+    "boundary": "installed pack; DC bus",
+    "calibration_status": "none",
+    "classification": "modeled/evidence-limited hypothetical envelope; not certified",
+    "design_id": "B-p16-cool1-window1",
+    "limitations": [
+      "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "Zero measured specimens, chemistry calibration or lifetime validation.",
+      "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+      "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+    ],
+    "load_range": "Only explicitly simulated mission profiles; no physical extrapolation authority",
+    "parameter_set_id": "invented-cell-B-v1",
+    "rating": {
+      "cell_Wh_kg": 225.0,
+      "installation_volume_L": 25.1,
+      "mass_kg": 25.18,
+      "max_V": 67.2,
+      "max_charge_A": 80.0,
+      "max_discharge_A": 160.0,
+      "min_V": 44.8,
+      "nominal_V": 57.6,
+      "nominal_Wh": 4608.0,
+      "resistance_ohm": 0.006,
+      "volume_L": 23.1
+    },
+    "soc_window_fraction": [
+      0.2,
+      0.8
+    ],
+    "source_parameter_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "temperature_assumption": {
+      "cold_current_fraction": 0.2,
+      "max_C": 55.0,
+      "min_C": -20.0,
+      "reference_C": 20.0,
+      "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+    },
+    "thermal_assumption": {
+      "auxiliary_W": 15.0,
+      "conductance_W_K": 3.0,
+      "cooling_COP": 2.0,
+      "heat_capacity_J_kgK": 900.0,
+      "target_C": 30.0
+    }
+  }
+]

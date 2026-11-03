@@ -1,0 +1,54 @@
+{
+  "CSV_matches_JSON": true,
+  "checks": [
+    {
+      "command": [
+        "demo"
+      ],
+      "status": "PASS"
+    },
+    {
+      "command": [
+        "validate",
+        "examples/design.json"
+      ],
+      "status": "PASS"
+    },
+    {
+      "command": [
+        "simulate",
+        "examples/design.json",
+        "examples/duty.json",
+        "examples/state.json"
+      ],
+      "status": "PASS"
+    },
+    {
+      "command": [
+        "simulate",
+        "examples/design.json",
+        "examples/duty.json",
+        "examples/state.json",
+        "--csv",
+        "examples/duty.csv"
+      ],
+      "status": "PASS"
+    },
+    {
+      "command": [
+        "size",
+        "examples/requirements.json",
+        "configs/catalog.json"
+      ],
+      "status": "PASS"
+    },
+    {
+      "command": [
+        "compare",
+        "examples/comparison.json"
+      ],
+      "status": "PASS"
+    }
+  ],
+  "scope": "T2 hypothetical inputs, standard library only"
+}

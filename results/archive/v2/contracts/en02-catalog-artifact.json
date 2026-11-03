@@ -1,0 +1,31 @@
+{
+  "artifact_id": "en02-catalog",
+  "artifact_type": "StorageDesign-list-v1",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+    "Zero measured specimens, chemistry calibration or lifetime validation.",
+    "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+    "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+  ],
+  "payload_path": "configs/catalog.json",
+  "payload_schema": "StorageDesign-list-v1",
+  "payload_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+  "producer_version": "0.1.0",
+  "project_id": "EN-02",
+  "provenance": {
+    "created_at": "2026-11-02T09:00:44.365300+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "963470b837914b3d0e17fb1e23753bb5f79cbc56",
+    "source_refs": [
+      "docs/sources/EN-02-storage-density.md",
+      "data/manifests/catalog.json"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "Wh",
+    "mass": "kg",
+    "volume": "L"
+  }
+}

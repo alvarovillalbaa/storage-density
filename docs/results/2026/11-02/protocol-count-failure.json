@@ -1,0 +1,11 @@
+{
+  "status": "v1 rejected by scheduled-count assertion",
+  "observed_rows": 816,
+  "incorrect_registered_rows": 1632,
+  "root_cause": "Planning arithmetic: 2*3*2*2 was incorrectly described as 48, rather than 24",
+  "original_intact_source_and_outputs_commit": "698b3eb",
+  "archived_paths": ["protocols/archive/v1", "results/archive/v1", "reports/archive/v1"],
+  "archive_interpretation": "Historical failed release evidence; archived v1 contract locators refer to their original layout in commit 698b3eb, not the relocated archive",
+  "resolution": "Version 2 corrects scheduling metadata and verification assertions. Every design, scenario, physical equation, selection rule and numerical outcome is preserved",
+  "evidence_limit": "All outcomes already inspected; corrected replay is not an independent sample or new confirmatory evidence"
+}

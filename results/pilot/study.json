@@ -1,0 +1,473 @@
+{
+  "attempted_count": 8,
+  "claim_limit": "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+  "effects": [
+    {
+      "attempted_count": 2,
+      "design_id": "A-p16-cool0-window0",
+      "effect_status": "reported",
+      "feasible_count": 2,
+      "mean_relative_improvement": 0.0,
+      "paired_feasible_count": 2,
+      "scheduled_count": 2
+    },
+    {
+      "attempted_count": 2,
+      "design_id": "B-p8-cool0-window0",
+      "effect_status": "not_estimated: incomplete matched feasible set",
+      "feasible_count": 1,
+      "mean_relative_improvement": null,
+      "paired_feasible_count": 1,
+      "scheduled_count": 2
+    },
+    {
+      "attempted_count": 2,
+      "design_id": "B-p12-cool0-window0",
+      "effect_status": "reported",
+      "feasible_count": 2,
+      "mean_relative_improvement": 0.3987408184679958,
+      "paired_feasible_count": 2,
+      "scheduled_count": 2
+    },
+    {
+      "attempted_count": 2,
+      "design_id": "B-p16-cool0-window0",
+      "effect_status": "reported",
+      "feasible_count": 2,
+      "mean_relative_improvement": 0.10256410256410253,
+      "paired_feasible_count": 2,
+      "scheduled_count": 2
+    }
+  ],
+  "independent_measured_specimens": 0,
+  "protocol_id": "en02-pilot-v1",
+  "protocol_sha256": "36724f2d53803356e9192ff62e6e5703425ee4b40fdfe232ea2e0a0c105d88ab",
+  "rows": [
+    {
+      "accounting": {
+        "aging_loss_Wh": 0.07032275116617666,
+        "auxiliary_Wh": 0.0,
+        "delivered_Wh": 999.9999999999991,
+        "input_Wh": 0.0,
+        "interruption_s": 0.0,
+        "normalized_residual": 4.530648385163043e-16,
+        "ohmic_loss_Wh": 3.6433010552411034,
+        "requested_Wh": 999.9999999999991,
+        "residual_Wh": 4.547473508864641e-13,
+        "stored_change_Wh": -1003.7136238064068,
+        "unmet_Wh": 1.1368683772161618e-13,
+        "unmet_auxiliary_Wh": 0.0
+      },
+      "design_id": "A-p16-cool0-window0",
+      "duty_id": "pilot-continuous-0",
+      "input_sha256": {
+        "design": "bc3eb126d2e79eec30a5a4ce98eff16b805a073812c7f542eca6b68420aee400",
+        "duty_cycle": "eb25c1be5aa443220be79296173bc5b259f7e9a3bdf86281ee2c05b8a6b297da",
+        "initial_state": "f45168c4d54973befee46d9fc239f689b6dc24e1aeac97e1a6397ef7b01af081"
+      },
+      "metrics": {
+        "cell_Wh_kg": 300.0,
+        "installation_volume_L": 23.6,
+        "mass_kg": 26.66,
+        "max_V": 67.2,
+        "max_charge_A": 48.0,
+        "max_discharge_A": 128.0,
+        "maximum_pack_temperature_C": 25.448559387802987,
+        "min_V": 44.8,
+        "modeled_retention": 0.999977859546418,
+        "nominal_V": 57.6,
+        "nominal_Wh": 4608.0,
+        "peak_delivered_W_kg": 37.50937734433608,
+        "resistance_ohm": 0.012,
+        "round_trip_efficiency": null,
+        "round_trip_status": "not_comparable: require complete cycle and matched SOC/SOH/temperature/stored energy",
+        "sustained_delivered_W_kg": 37.50937734433605,
+        "useful_Wh_L": 46.29629629629625,
+        "useful_Wh_kg": 37.50937734433605,
+        "volume_L": 21.6
+      },
+      "parameter_set_id": "invented-cell-A-v1",
+      "reasons": [],
+      "status": "feasible",
+      "unattempted_intervals": 0
+    },
+    {
+      "accounting": {
+        "aging_loss_Wh": 0.05854689032688943,
+        "auxiliary_Wh": 0.0,
+        "delivered_Wh": 999.9999999999991,
+        "input_Wh": 0.0,
+        "interruption_s": 0.0,
+        "normalized_residual": 6.796052311011477e-16,
+        "ohmic_loss_Wh": 3.6433010552411034,
+        "requested_Wh": 999.9999999999991,
+        "residual_Wh": 6.821210263296962e-13,
+        "stored_change_Wh": -1003.7018479455677,
+        "unmet_Wh": 1.1368683772161618e-13,
+        "unmet_auxiliary_Wh": 0.0
+      },
+      "design_id": "B-p8-cool0-window0",
+      "duty_id": "pilot-continuous-0",
+      "input_sha256": {
+        "design": "6893be3fd1b04d430af65c8085470b769dbceb98d3561d6d05f4037894e6f145",
+        "duty_cycle": "eb25c1be5aa443220be79296173bc5b259f7e9a3bdf86281ee2c05b8a6b297da",
+        "initial_state": "f45168c4d54973befee46d9fc239f689b6dc24e1aeac97e1a6397ef7b01af081"
+      },
+      "metrics": {
+        "cell_Wh_kg": 225.0,
+        "installation_volume_L": 18.8,
+        "mass_kg": 13.940000000000001,
+        "max_V": 67.2,
+        "max_charge_A": 40.0,
+        "max_discharge_A": 80.0,
+        "maximum_pack_temperature_C": 25.711622226880866,
+        "min_V": 44.8,
+        "modeled_retention": 0.9999560790928361,
+        "nominal_V": 57.6,
+        "nominal_Wh": 2304.0,
+        "peak_delivered_W_kg": 71.73601147776182,
+        "resistance_ohm": 0.012,
+        "round_trip_efficiency": null,
+        "round_trip_status": "not_comparable: require complete cycle and matched SOC/SOH/temperature/stored energy",
+        "sustained_delivered_W_kg": 71.73601147776176,
+        "useful_Wh_L": 59.52380952380947,
+        "useful_Wh_kg": 71.73601147776176,
+        "volume_L": 16.8
+      },
+      "parameter_set_id": "invented-cell-B-v1",
+      "reasons": [],
+      "status": "feasible",
+      "unattempted_intervals": 0
+    },
+    {
+      "accounting": {
+        "aging_loss_Wh": 0.06622549482671301,
+        "auxiliary_Wh": 0.0,
+        "delivered_Wh": 999.9999999999991,
+        "input_Wh": 0.0,
+        "interruption_s": 0.0,
+        "normalized_residual": 2.3814955973577153e-15,
+        "ohmic_loss_Wh": 2.4229644086948188,
+        "requested_Wh": 999.9999999999991,
+        "residual_Wh": 2.3874235921539366e-12,
+        "stored_change_Wh": -1002.4891899035231,
+        "unmet_Wh": 0.0,
+        "unmet_auxiliary_Wh": 0.0
+      },
+      "design_id": "B-p12-cool0-window0",
+      "duty_id": "pilot-continuous-0",
+      "input_sha256": {
+        "design": "3b8fc30f3ea4e80dd458b552065e02e9578018d0ed8f22da23135e285374a370",
+        "duty_cycle": "eb25c1be5aa443220be79296173bc5b259f7e9a3bdf86281ee2c05b8a6b297da",
+        "initial_state": "f45168c4d54973befee46d9fc239f689b6dc24e1aeac97e1a6397ef7b01af081"
+      },
+      "metrics": {
+        "cell_Wh_kg": 225.0,
+        "installation_volume_L": 21.2,
+        "mass_kg": 19.06,
+        "max_V": 67.2,
+        "max_charge_A": 60.0,
+        "max_discharge_A": 120.0,
+        "maximum_pack_temperature_C": 25.387402835685403,
+        "min_V": 44.8,
+        "modeled_retention": 0.999970634705891,
+        "nominal_V": 57.6,
+        "nominal_Wh": 3456.0,
+        "peak_delivered_W_kg": 52.46589716684156,
+        "resistance_ohm": 0.008,
+        "round_trip_efficiency": null,
+        "round_trip_status": "not_comparable: require complete cycle and matched SOC/SOH/temperature/stored energy",
+        "sustained_delivered_W_kg": 52.46589716684151,
+        "useful_Wh_L": 52.083333333333286,
+        "useful_Wh_kg": 52.46589716684151,
+        "volume_L": 19.2
+      },
+      "parameter_set_id": "invented-cell-B-v1",
+      "reasons": [],
+      "status": "feasible",
+      "unattempted_intervals": 0
+    },
+    {
+      "accounting": {
+        "aging_loss_Wh": 0.07021727128287336,
+        "auxiliary_Wh": 0.0,
+        "delivered_Wh": 999.9999999999991,
+        "input_Wh": 0.0,
+        "interruption_s": 0.0,
+        "normalized_residual": 2.269458287597411e-16,
+        "ohmic_loss_Wh": 1.8150197732989257,
+        "requested_Wh": 999.9999999999991,
+        "residual_Wh": 2.2737367544323206e-13,
+        "stored_change_Wh": -1001.8852370445811,
+        "unmet_Wh": 0.0,
+        "unmet_auxiliary_Wh": 0.0
+      },
+      "design_id": "B-p16-cool0-window0",
+      "duty_id": "pilot-continuous-0",
+      "input_sha256": {
+        "design": "577e17011fbfda77f63510037d63b5110a74bc4b5a43440a2aa4c42d07f401ac",
+        "duty_cycle": "eb25c1be5aa443220be79296173bc5b259f7e9a3bdf86281ee2c05b8a6b297da",
+        "initial_state": "f45168c4d54973befee46d9fc239f689b6dc24e1aeac97e1a6397ef7b01af081"
+      },
+      "metrics": {
+        "cell_Wh_kg": 225.0,
+        "installation_volume_L": 23.6,
+        "mass_kg": 24.18,
+        "max_V": 67.2,
+        "max_charge_A": 80.0,
+        "max_discharge_A": 160.0,
+        "maximum_pack_temperature_C": 25.24572078456382,
+        "min_V": 44.8,
+        "modeled_retention": 0.9999778992226611,
+        "nominal_V": 57.6,
+        "nominal_Wh": 4608.0,
+        "peak_delivered_W_kg": 41.35649296939619,
+        "resistance_ohm": 0.006,
+        "round_trip_efficiency": null,
+        "round_trip_status": "not_comparable: require complete cycle and matched SOC/SOH/temperature/stored energy",
+        "sustained_delivered_W_kg": 41.35649296939616,
+        "useful_Wh_L": 46.29629629629625,
+        "useful_Wh_kg": 41.35649296939616,
+        "volume_L": 21.6
+      },
+      "parameter_set_id": "invented-cell-B-v1",
+      "reasons": [],
+      "status": "feasible",
+      "unattempted_intervals": 0
+    },
+    {
+      "accounting": {
+        "aging_loss_Wh": 0.019564116727238377,
+        "auxiliary_Wh": 0.0,
+        "delivered_Wh": 246.66666666666674,
+        "input_Wh": 0.0,
+        "interruption_s": 0.0,
+        "normalized_residual": 1.2584682177236472e-15,
+        "ohmic_loss_Wh": 1.7418179598265304,
+        "requested_Wh": 246.66666666666674,
+        "residual_Wh": -3.126388037344441e-13,
+        "stored_change_Wh": -248.4280487432202,
+        "unmet_Wh": 0.0,
+        "unmet_auxiliary_Wh": 0.0
+      },
+      "design_id": "A-p16-cool0-window0",
+      "duty_id": "pilot-pulse-0",
+      "input_sha256": {
+        "design": "bc3eb126d2e79eec30a5a4ce98eff16b805a073812c7f542eca6b68420aee400",
+        "duty_cycle": "f459eddd4d51d522b873095f4cb7979b158b4a538ff0b806651c1125f66774a5",
+        "initial_state": "f45168c4d54973befee46d9fc239f689b6dc24e1aeac97e1a6397ef7b01af081"
+      },
+      "metrics": {
+        "cell_Wh_kg": 300.0,
+        "installation_volume_L": 23.6,
+        "mass_kg": 26.66,
+        "max_V": 67.2,
+        "max_charge_A": 48.0,
+        "max_discharge_A": 128.0,
+        "maximum_pack_temperature_C": 25.24430139969551,
+        "min_V": 44.8,
+        "modeled_retention": 0.9999944831908718,
+        "nominal_V": 57.6,
+        "nominal_Wh": 4608.0,
+        "peak_delivered_W_kg": 180.0450112528132,
+        "resistance_ohm": 0.012,
+        "round_trip_efficiency": null,
+        "round_trip_status": "not_comparable: require complete cycle and matched SOC/SOH/temperature/stored energy",
+        "sustained_delivered_W_kg": 26.43518022362734,
+        "useful_Wh_L": 11.419753086419757,
+        "useful_Wh_kg": 9.25231307826957,
+        "volume_L": 21.6
+      },
+      "parameter_set_id": "invented-cell-A-v1",
+      "reasons": [],
+      "status": "feasible",
+      "unattempted_intervals": 0
+    },
+    {
+      "accounting": {
+        "aging_loss_Wh": 0.018269862691111364,
+        "auxiliary_Wh": 0.0,
+        "delivered_Wh": 242.18666666666675,
+        "input_Wh": 0.0,
+        "interruption_s": 60.0,
+        "normalized_residual": 5.82919888137325e-16,
+        "ohmic_loss_Wh": 1.582503295549821,
+        "requested_Wh": 246.66666666666674,
+        "residual_Wh": -1.4210854715202004e-13,
+        "stored_change_Wh": -243.78743982490755,
+        "unmet_Wh": 4.480000000000003,
+        "unmet_auxiliary_Wh": 0.0
+      },
+      "design_id": "B-p8-cool0-window0",
+      "duty_id": "pilot-pulse-0",
+      "input_sha256": {
+        "design": "6893be3fd1b04d430af65c8085470b769dbceb98d3561d6d05f4037894e6f145",
+        "duty_cycle": "f459eddd4d51d522b873095f4cb7979b158b4a538ff0b806651c1125f66774a5",
+        "initial_state": "f45168c4d54973befee46d9fc239f689b6dc24e1aeac97e1a6397ef7b01af081"
+      },
+      "metrics": {
+        "cell_Wh_kg": 225.0,
+        "installation_volume_L": 18.8,
+        "mass_kg": 13.940000000000001,
+        "max_V": 67.2,
+        "max_charge_A": 40.0,
+        "max_discharge_A": 80.0,
+        "maximum_pack_temperature_C": 25.407865833853403,
+        "min_V": 44.8,
+        "modeled_retention": 0.9999892937408871,
+        "nominal_V": 57.6,
+        "nominal_Wh": 2304.0,
+        "peak_delivered_W_kg": 325.0502152080344,
+        "resistance_ohm": 0.012,
+        "round_trip_efficiency": null,
+        "round_trip_status": "not_comparable: require complete cycle and matched SOC/SOH/temperature/stored energy",
+        "sustained_delivered_W_kg": 49.63858714217396,
+        "useful_Wh_L": 14.41587301587302,
+        "useful_Wh_kg": 17.373505499760885,
+        "volume_L": 16.8
+      },
+      "parameter_set_id": "invented-cell-B-v1",
+      "reasons": [
+        "service_interruption",
+        "unmet_demand"
+      ],
+      "status": "infeasible",
+      "unattempted_intervals": 0
+    },
+    {
+      "accounting": {
+        "aging_loss_Wh": 0.019153856045315623,
+        "auxiliary_Wh": 0.0,
+        "delivered_Wh": 246.66666666666674,
+        "input_Wh": 0.0,
+        "interruption_s": 0.0,
+        "normalized_residual": 1.8348776406595165e-15,
+        "ohmic_loss_Wh": 1.1494251686642143,
+        "requested_Wh": 246.66666666666674,
+        "residual_Wh": 4.547473508864641e-13,
+        "stored_change_Wh": -247.8352456913767,
+        "unmet_Wh": 1.5158245029548804e-14,
+        "unmet_auxiliary_Wh": 0.0
+      },
+      "design_id": "B-p12-cool0-window0",
+      "duty_id": "pilot-pulse-0",
+      "input_sha256": {
+        "design": "3b8fc30f3ea4e80dd458b552065e02e9578018d0ed8f22da23135e285374a370",
+        "duty_cycle": "f459eddd4d51d522b873095f4cb7979b158b4a538ff0b806651c1125f66774a5",
+        "initial_state": "f45168c4d54973befee46d9fc239f689b6dc24e1aeac97e1a6397ef7b01af081"
+      },
+      "metrics": {
+        "cell_Wh_kg": 225.0,
+        "installation_volume_L": 21.2,
+        "mass_kg": 19.06,
+        "max_V": 67.2,
+        "max_charge_A": 60.0,
+        "max_discharge_A": 120.0,
+        "maximum_pack_temperature_C": 25.22036658836387,
+        "min_V": 44.8,
+        "modeled_retention": 0.9999927033954908,
+        "nominal_V": 57.6,
+        "nominal_Wh": 3456.0,
+        "peak_delivered_W_kg": 251.83630640083942,
+        "resistance_ohm": 0.008,
+        "round_trip_efficiency": null,
+        "round_trip_status": "not_comparable: require complete cycle and matched SOC/SOH/temperature/stored energy",
+        "sustained_delivered_W_kg": 36.975965622345484,
+        "useful_Wh_L": 12.847222222222227,
+        "useful_Wh_kg": 12.94158796782092,
+        "volume_L": 19.2
+      },
+      "parameter_set_id": "invented-cell-B-v1",
+      "reasons": [],
+      "status": "feasible",
+      "unattempted_intervals": 0
+    },
+    {
+      "accounting": {
+        "aging_loss_Wh": 0.019499523006954768,
+        "auxiliary_Wh": 0.0,
+        "delivered_Wh": 246.66666666666674,
+        "input_Wh": 0.0,
+        "interruption_s": 0.0,
+        "normalized_residual": 4.477777930949529e-15,
+        "ohmic_loss_Wh": 0.8577461880234428,
+        "requested_Wh": 246.66666666666674,
+        "residual_Wh": 1.1084466677857563e-12,
+        "stored_change_Wh": -247.54391237769823,
+        "unmet_Wh": 1.8947806286936004e-14,
+        "unmet_auxiliary_Wh": 0.0
+      },
+      "design_id": "B-p16-cool0-window0",
+      "duty_id": "pilot-pulse-0",
+      "input_sha256": {
+        "design": "577e17011fbfda77f63510037d63b5110a74bc4b5a43440a2aa4c42d07f401ac",
+        "duty_cycle": "f459eddd4d51d522b873095f4cb7979b158b4a538ff0b806651c1125f66774a5",
+        "initial_state": "f45168c4d54973befee46d9fc239f689b6dc24e1aeac97e1a6397ef7b01af081"
+      },
+      "metrics": {
+        "cell_Wh_kg": 225.0,
+        "installation_volume_L": 23.6,
+        "mass_kg": 24.18,
+        "max_V": 67.2,
+        "max_charge_A": 80.0,
+        "max_discharge_A": 160.0,
+        "maximum_pack_temperature_C": 25.13307837030627,
+        "min_V": 44.8,
+        "modeled_retention": 0.9999945023764572,
+        "nominal_V": 57.6,
+        "nominal_Wh": 4608.0,
+        "peak_delivered_W_kg": 198.51116625310175,
+        "resistance_ohm": 0.006,
+        "round_trip_efficiency": null,
+        "round_trip_status": "not_comparable: require complete cycle and matched SOC/SOH/temperature/stored energy",
+        "sustained_delivered_W_kg": 29.14648075938399,
+        "useful_Wh_L": 11.419753086419757,
+        "useful_Wh_kg": 10.201268265784398,
+        "volume_L": 21.6
+      },
+      "parameter_set_id": "invented-cell-B-v1",
+      "reasons": [],
+      "status": "feasible",
+      "unattempted_intervals": 0
+    }
+  ],
+  "scenario_groups": [
+    "pilot-continuous-0",
+    "pilot-pulse-0"
+  ],
+  "scheduled_count": 8,
+  "sizing": [
+    {
+      "attempted_count": 4,
+      "catalog_sha256": "4de74fb7762d2ef1df930c1679e61e1e6466a1fe32455e22d00f19a06c615517",
+      "claim_limit": "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "conventional_design_id": "B-p8-cool0-window0",
+      "conventional_status": "feasible",
+      "feasible_count": 4,
+      "infeasible_count": 0,
+      "invalid_input_count": 0,
+      "pareto_design_ids": [
+        "B-p8-cool0-window0"
+      ],
+      "requirements_sha256": "78b33e8eed06b3c7d8b60ca2598226fae3039a1ce436d9c91795be12955f845d",
+      "scheduled_count": 4,
+      "selected_design_id": "B-p8-cool0-window0"
+    },
+    {
+      "attempted_count": 4,
+      "catalog_sha256": "4de74fb7762d2ef1df930c1679e61e1e6466a1fe32455e22d00f19a06c615517",
+      "claim_limit": "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+      "conventional_design_id": "B-p12-cool0-window0",
+      "conventional_status": "feasible",
+      "feasible_count": 3,
+      "infeasible_count": 1,
+      "invalid_input_count": 0,
+      "pareto_design_ids": [
+        "B-p12-cool0-window0"
+      ],
+      "requirements_sha256": "f0f19675167d3ba9b9a94428ecaaf082b18877b43d928d87a44a2e1e2892b482",
+      "scheduled_count": 4,
+      "selected_design_id": "B-p12-cool0-window0"
+    }
+  ]
+}

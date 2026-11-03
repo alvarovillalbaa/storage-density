@@ -1,0 +1,41 @@
+{
+  "protocol_id": "en02-pack-sensitivity-v1",
+  "scope": "EN-02 section 8 permitted pack-accounting sensitivity release; no acquired empirical chemistry data",
+  "hypotheses": {
+    "H1": "Nominal cell Wh/kg ranking may reverse after installed overhead and mission losses",
+    "H2": "Matched feasible sets and minimum-mass packs depend on the duty cycle",
+    "H3": "Development-selected design improves useful Wh per installed kg by at least 10% against fixed reference on every held-out matched scenario and registered joint sensitivity corner; conditional modeled finding only"
+  },
+  "reference_design_id": "A-p16-cool0-window0",
+  "comparison": "48 frozen configurations: 2 invented cell sets x 3 parallel topologies x 2 cooling strategies x 2 SOC windows; fixed 16-series topology",
+  "boundary": "DC bus; all carried/enclosed pack hardware, no external cooling; rectangular pack envelope and additional clearance",
+  "pilot": "Two separate whole missions, four fixed arms, eight attempts. Retained; excluded from selection and holdout",
+  "split": "Five whole development mission groups and five distinct held-out mission groups with higher intensity. No timestep split, physical specimens or calibrated chemistry generalization",
+  "selection": "Use development only: require all five matched feasible pairs; maximize mean relative useful Wh/kg improvement; lexicographic design_id tie-break. Freeze that design for holdout; other holdout comparisons descriptive",
+  "primary_metric": {
+    "name": "relative useful Wh per installed kg improvement",
+    "unit": "fraction",
+    "direction": "higher",
+    "denominator": "all five scheduled matched scenario pairs, including failures as incomplete evidence",
+    "aggregation": "equal-weight descriptive mission means; no effect estimate if any pair is infeasible or invalid"
+  },
+  "secondary_metrics": ["useful Wh/L", "delivered Wh", "unmet Wh", "interruption s", "peak and sustained W/kg", "pack temperature degC", "modeled SOH", "matched full-cycle efficiency or null", "energy residual", "wall and CPU seconds"],
+  "constraints": "Identical initial states, demand, interruption allowance, 30 kg mass, 30 L pack, 33 L installation and 0.75 minimum modeled retention. Infeasible and invalid outcomes retained separately",
+  "baseline": "Fixed reference plus conventional nominal-energy/peak-power minimum-mass sizing. Simulate the selected static candidate and retain failures",
+  "ablations": ["cell versus installed mass accounting", "bookkeeping versus Rint/thermal", "additive versus maximum accumulated aging", "SOC windows, cooling and topology factorial"],
+  "correlated_sensitivity": {
+    "adverse": "resistance and aging rates x1.2, overhead mass x1.1, specific heat x0.9 jointly",
+    "favorable": "resistance and aging rates x0.8, overhead mass x0.9, specific heat x1.1 jointly",
+    "interpretation": "assumed joint model/parameter corners, not calibrated probability or confidence intervals"
+  },
+  "stresses": ["60 degC outside envelope", "20x continuous load", "0.70 initial SOH below retained-capacity requirement", "1 L pack-volume cap"],
+  "sample_size": "Exhaustive bounded synthetic configuration grid and five mission families; no sampling-power or empirical population claim. Zero independent measured specimens",
+  "failure_policy": "No row removal, retries or parameter repair. Invalid input, infeasible service/operating constraints and successful feasible execution remain separate; scheduled=attempted=feasible+infeasible+invalid",
+  "stopping": "Exactly 1632 main comparison rows: 240 development + 240 holdout + 4*240 sensitivity + 4*48 stress. No outcome-driven extension. Retain all rows; any software correction requires v2 and preservation of v1",
+  "budget": {"maximum_scheduled_rows": 1632, "wall_time_limit_s": 600, "provider_calls": 0, "tool_calls": 0, "purchased_spend_EUR": 0},
+  "QA": "normalized energy residual <0.001 with change in stored energy included; seeded operating/constraint failures detected; independent Decimal ledger and known-current analytic fixture",
+  "multiplicity": "One development-selected holdout comparison; all other arms, corners and ablations descriptive. No p-values or empirical intervals",
+  "empirical_validation_gate": "Pending rights-cleared whole-cell/lot/temperature calibration and holdout. Preregister independent voltage/thermal/energy/degradation error targets before measured validation",
+  "review": "Human research review deferred by the user's no-review instruction; executable reproducibility and source/contract checks required",
+  "deviations": []
+}

@@ -1,0 +1,629 @@
+{
+  "candidate_catalog": [
+    {
+      "aging": {
+        "calendar_fraction_per_s": 1e-10,
+        "combination": "additive",
+        "cycle_fraction_per_EFC": 0.0002
+      },
+      "cell": {
+        "capacity_Ah": 5.0,
+        "mass_kg": 0.06,
+        "max_V": 4.2,
+        "max_charge_A": 3.0,
+        "max_discharge_A": 8.0,
+        "min_V": 2.8,
+        "nominal_V": 3.6,
+        "resistance_ohm": 0.012,
+        "volume_L": 0.035
+      },
+      "chemistry": "unspecified hypothetical cell",
+      "clearance_m3": 0.002,
+      "design_id": "A-p16-cool0-window0",
+      "evidence": {
+        "class": "hypothetical",
+        "observed": {},
+        "rights": "authored_synthetic",
+        "source": "urn:en02:authored:cell-A",
+        "test_conditions": "Invented constant nominal voltage, DC-bus Rint screening; no measured curves, specimens, cutoffs or rests.",
+        "version": "1"
+      },
+      "external_dimensions_m": [
+        0.5,
+        0.3,
+        0.14400000000000002
+      ],
+      "mass_kg": {
+        "busbars": 1.0,
+        "controls": 0.5,
+        "enclosure": 6.0,
+        "protection": 0.8,
+        "thermal": 3.0
+      },
+      "model": "rint_thermal",
+      "parameter_set_id": "invented-cell-A-v1",
+      "schema_version": "0.1.0",
+      "soc_window": [
+        0.1,
+        0.9
+      ],
+      "temperature": {
+        "cold_current_fraction": 0.2,
+        "max_C": 55.0,
+        "min_C": -20.0,
+        "reference_C": 20.0,
+        "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+      },
+      "thermal": {
+        "auxiliary_W": 0.0,
+        "conductance_W_K": 3.0,
+        "cooling_COP": 2.0,
+        "heat_capacity_J_kgK": 900.0,
+        "target_C": 30.0
+      },
+      "topology": {
+        "parallel": 16,
+        "series": 16
+      },
+      "units": {
+        "current": "A",
+        "energy": "Wh",
+        "length": "m",
+        "mass": "kg",
+        "power": "W",
+        "resistance": "ohm",
+        "temperature": "degC",
+        "voltage": "V"
+      }
+    },
+    {
+      "aging": {
+        "calendar_fraction_per_s": 1e-10,
+        "combination": "additive",
+        "cycle_fraction_per_EFC": 0.0002
+      },
+      "cell": {
+        "capacity_Ah": 5.0,
+        "mass_kg": 0.08,
+        "max_V": 4.2,
+        "max_charge_A": 5.0,
+        "max_discharge_A": 10.0,
+        "min_V": 2.8,
+        "nominal_V": 3.6,
+        "resistance_ohm": 0.006,
+        "volume_L": 0.04
+      },
+      "chemistry": "unspecified hypothetical cell",
+      "clearance_m3": 0.002,
+      "design_id": "B-p12-cool0-window0",
+      "evidence": {
+        "class": "hypothetical",
+        "observed": {},
+        "rights": "authored_synthetic",
+        "source": "urn:en02:authored:cell-B",
+        "test_conditions": "Invented constant nominal voltage, DC-bus Rint screening; no measured curves, specimens, cutoffs or rests.",
+        "version": "1"
+      },
+      "external_dimensions_m": [
+        0.5,
+        0.3,
+        0.128
+      ],
+      "mass_kg": {
+        "busbars": 0.5,
+        "controls": 0.5,
+        "enclosure": 1.5,
+        "protection": 0.8,
+        "thermal": 0.4
+      },
+      "model": "rint_thermal",
+      "parameter_set_id": "invented-cell-B-v1",
+      "schema_version": "0.1.0",
+      "soc_window": [
+        0.1,
+        0.9
+      ],
+      "temperature": {
+        "cold_current_fraction": 0.2,
+        "max_C": 55.0,
+        "min_C": -20.0,
+        "reference_C": 20.0,
+        "source": "urn:en02:invented-envelope-v1; sensitivity assumption, not evidenced physical limit"
+      },
+      "thermal": {
+        "auxiliary_W": 0.0,
+        "conductance_W_K": 3.0,
+        "cooling_COP": 2.0,
+        "heat_capacity_J_kgK": 900.0,
+        "target_C": 30.0
+      },
+      "topology": {
+        "parallel": 12,
+        "series": 16
+      },
+      "units": {
+        "current": "A",
+        "energy": "Wh",
+        "length": "m",
+        "mass": "kg",
+        "power": "W",
+        "resistance": "ohm",
+        "temperature": "degC",
+        "voltage": "V"
+      }
+    }
+  ],
+  "protocol_id": "en02-cli-demo-v1",
+  "reference_design_id": "A-p16-cool0-window0",
+  "scenarios": [
+    {
+      "duty_cycle": {
+        "allowed_interruption_s": 0.0,
+        "complete_cycle": false,
+        "duty_id": "pilot-continuous-0",
+        "group_id": "pilot-continuous-0",
+        "origin": "mission start = 0 s; constant-interval DC-bus power, no missing values",
+        "rows": [
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 0.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 60.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 120.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 180.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 240.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 300.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 360.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 420.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 480.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 540.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 600.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 660.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 720.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 780.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 840.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 900.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 960.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 1020.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 1080.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 1140.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 1200.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 1260.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 1320.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 1380.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 1440.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 1500.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 1560.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 1620.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 1680.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 1740.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 1800.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 1860.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 1920.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 1980.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 2040.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 2100.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 2160.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 2220.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 2280.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 2340.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 2400.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 2460.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 2520.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 2580.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 2640.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 2700.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 2760.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 2820.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 2880.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 2940.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 3000.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 3060.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 3120.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 3180.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 3240.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 3300.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 3360.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 3420.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 3480.0
+          },
+          {
+            "ambient_C": 25.0,
+            "charge_W": 0.0,
+            "duration_s": 60.0,
+            "load_W": 1000.0,
+            "start_s": 3540.0
+          }
+        ],
+        "schema_version": "0.1.0",
+        "sensitivity_study": true,
+        "source": "urn:en02:invented-duty-v1:pilot-continuous-0",
+        "units": {
+          "power": "W",
+          "temperature": "degC",
+          "time": "s"
+        }
+      },
+      "initial_state": {
+        "calendar_loss_fraction": 0.0,
+        "cycle_loss_fraction": 0.0,
+        "elapsed_s": 0.0,
+        "soc": 0.8,
+        "soh": 1.0,
+        "temperature_C": 25.0,
+        "terminal_voltage_V": 57.6,
+        "throughput_Wh": 0.0,
+        "units": {
+          "age": "s",
+          "soc": "fraction",
+          "soh": "fraction",
+          "temperature": "degC",
+          "throughput": "Wh",
+          "voltage": "V"
+        }
+      },
+      "max_installation_volume_L": 33.0,
+      "max_mass_kg": 30.0,
+      "max_pack_volume_L": 30.0,
+      "max_unmet_Wh": 1e-06,
+      "min_retention": 0.75,
+      "units": {
+        "energy": "Wh",
+        "mass": "kg",
+        "soh": "fraction",
+        "time": "s",
+        "volume": "L"
+      }
+    }
+  ]
+}

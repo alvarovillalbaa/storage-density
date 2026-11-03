@@ -1,0 +1,479 @@
+{
+  "analysis_plan": "One development-selected holdout comparison; all other arms, corners and ablations descriptive. No p-values or empirical intervals",
+  "arms": [
+    {
+      "arm_id": "A-p8-cool0-window0",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "A-p8-cool0-window1",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "A-p8-cool1-window0",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "A-p8-cool1-window1",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "A-p12-cool0-window0",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "A-p12-cool0-window1",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "A-p12-cool1-window0",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "A-p12-cool1-window1",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "A-p16-cool0-window0",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "A-p16-cool0-window1",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "A-p16-cool1-window0",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "A-p16-cool1-window1",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "B-p8-cool0-window0",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "B-p8-cool0-window1",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "B-p8-cool1-window0",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "B-p8-cool1-window1",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "B-p12-cool0-window0",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "B-p12-cool0-window1",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "B-p12-cool1-window0",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "B-p12-cool1-window1",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "B-p16-cool0-window0",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "B-p16-cool0-window1",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "B-p16-cool1-window0",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "B-p16-cool1-window1",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 600000
+      },
+      "configuration_ref": "configs/catalog.json",
+      "configuration_sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+      "kind": "classical"
+    }
+  ],
+  "code_revision": "963470b837914b3d0e17fb1e23753bb5f79cbc56",
+  "dependency_lock_sha256": "0a292d1d0deabd600219cbf7bfeb227f322f0758020a1756c5be531227015207",
+  "experiment_id": "en02-main-v2-count-correction",
+  "failure_policy": "No row removal, retries or parameter repair. Invalid input, infeasible service/operating constraints and successful feasible execution remain separate; scheduled=attempted=feasible+infeasible+invalid",
+  "independent_unit": "Five authored whole mission profiles; zero independent measured specimens.",
+  "input_artifacts": [
+    {
+      "artifact_id": "en02-catalog",
+      "hash_scope": "payload",
+      "locator": "configs/catalog.json",
+      "sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f"
+    },
+    {
+      "artifact_id": "en02-holdout",
+      "hash_scope": "payload",
+      "locator": "configs/holdout.json",
+      "sha256": "50acc6d4070b618db5ac0cc19924ac5979c39ea825e7c97172aa5bbccbb56186"
+    }
+  ],
+  "input_manifests": [
+    {
+      "artifact_id": "en02-catalog-manifest",
+      "hash_scope": "manifest",
+      "locator": "results/contracts/en02-catalog-artifact.json",
+      "sha256": "173967b5032ca49f9b118ce00793159714ecd6585b36caaf07e82104daed1657"
+    },
+    {
+      "artifact_id": "en02-missions-manifest",
+      "hash_scope": "manifest",
+      "locator": "results/contracts/dataset.json",
+      "sha256": "5c8bd6a0a240bdcc0aa915327fdd35ccea52e0bdc5bd8e8dc2e1d5c5e2c6a8d5"
+    }
+  ],
+  "limitations": [
+    "Hypothetical pack-accounting sensitivity; modeled/evidence-limited envelope, no certification.",
+    "Zero measured specimens, chemistry calibration or lifetime validation.",
+    "Accounting-corrected v2 replay of observed v1 outcomes; not independent confirmation.",
+    "Joint parameter corners are assumed sensitivity ranges, not probability intervals."
+  ],
+  "metrics": [
+    {
+      "aggregation": "Equal-weight mean across five complete paired mission profiles.",
+      "definition": "Useful Wh/installed kg relative to matched fixed reference.",
+      "denominator": "Every scheduled held-out mission; incomplete feasible pairs suppress estimate.",
+      "direction": "descriptive",
+      "metric_id": "relative-useful-density",
+      "unit": "fraction"
+    }
+  ],
+  "primary_metric_id": "relative-useful-density",
+  "project_id": "EN-02",
+  "protocol_id": "en02-pack-sensitivity-v2-count-correction",
+  "protocol_sha256": "6e4f1377847846f0a6cb2c21bb743562d7cde2822b52bfa0b773873a471e6f59",
+  "repetitions_per_scenario": 1,
+  "scenario_ids": [
+    "holdout-solar-2",
+    "holdout-pulse-2",
+    "holdout-continuous-2",
+    "holdout-cold-2",
+    "holdout-end-of-life-2"
+  ],
+  "schema_version": "0.1.0",
+  "seed_policy": "No random generation, sampling or optimizer; exhaustive fixed grid.",
+  "split_policy": "Separate pilot/development/holdout complete profile IDs; no timestep splitting.",
+  "stopping_rule": "Exactly 816 main comparison rows: 120 development + 120 holdout + 4*120 sensitivity + 4*24 stress. All registered v1 designs/scenarios retained without change. No outcome-driven extension",
+  "study_stage": "fixture"
+}

@@ -1,0 +1,18 @@
+{
+  "calendar_loss_fraction": 0.0,
+  "cycle_loss_fraction": 0.0,
+  "elapsed_s": 0.0,
+  "soc": 0.8,
+  "soh": 1.0,
+  "temperature_C": 25.0,
+  "terminal_voltage_V": 57.6,
+  "throughput_Wh": 0.0,
+  "units": {
+    "age": "s",
+    "soc": "fraction",
+    "soh": "fraction",
+    "temperature": "degC",
+    "throughput": "Wh",
+    "voltage": "V"
+  }
+}

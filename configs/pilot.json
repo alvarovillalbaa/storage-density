@@ -1,0 +1,667 @@
+[
+  {
+    "duty_cycle": {
+      "allowed_interruption_s": 0.0,
+      "complete_cycle": false,
+      "duty_id": "pilot-continuous-0",
+      "group_id": "pilot-continuous-0",
+      "origin": "mission start = 0 s; constant-interval DC-bus power, no missing values",
+      "rows": [
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 0.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 60.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 120.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 180.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 240.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 300.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 360.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 420.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 480.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 540.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 600.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 660.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 720.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 780.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 840.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 900.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 960.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 1020.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 1080.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 1140.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 1200.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 1260.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 1320.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 1380.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 1440.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 1500.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 1560.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 1620.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 1680.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 1740.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 1800.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 1860.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 1920.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 1980.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 2040.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 2100.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 2160.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 2220.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 2280.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 2340.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 2400.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 2460.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 2520.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 2580.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 2640.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 2700.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 2760.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 2820.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 2880.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 2940.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 3000.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 3060.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 3120.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 3180.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 3240.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 3300.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 3360.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 3420.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 3480.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 1000.0,
+          "start_s": 3540.0
+        }
+      ],
+      "schema_version": "0.1.0",
+      "sensitivity_study": true,
+      "source": "urn:en02:invented-duty-v1:pilot-continuous-0",
+      "units": {
+        "power": "W",
+        "temperature": "degC",
+        "time": "s"
+      }
+    },
+    "initial_state": {
+      "calendar_loss_fraction": 0.0,
+      "cycle_loss_fraction": 0.0,
+      "elapsed_s": 0.0,
+      "soc": 0.8,
+      "soh": 1.0,
+      "temperature_C": 25.0,
+      "terminal_voltage_V": 57.6,
+      "throughput_Wh": 0.0,
+      "units": {
+        "age": "s",
+        "soc": "fraction",
+        "soh": "fraction",
+        "temperature": "degC",
+        "throughput": "Wh",
+        "voltage": "V"
+      }
+    },
+    "max_installation_volume_L": 33.0,
+    "max_mass_kg": 30.0,
+    "max_pack_volume_L": 30.0,
+    "max_unmet_Wh": 1e-06,
+    "min_retention": 0.75,
+    "units": {
+      "energy": "Wh",
+      "mass": "kg",
+      "soh": "fraction",
+      "time": "s",
+      "volume": "L"
+    }
+  },
+  {
+    "duty_cycle": {
+      "allowed_interruption_s": 0.0,
+      "complete_cycle": false,
+      "duty_id": "pilot-pulse-0",
+      "group_id": "pilot-pulse-0",
+      "origin": "mission start = 0 s; constant-interval DC-bus power, no missing values",
+      "rows": [
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 500.0,
+          "start_s": 0.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 500.0,
+          "start_s": 60.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 500.0,
+          "start_s": 120.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 500.0,
+          "start_s": 180.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 500.0,
+          "start_s": 240.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 500.0,
+          "start_s": 300.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 500.0,
+          "start_s": 360.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 500.0,
+          "start_s": 420.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 500.0,
+          "start_s": 480.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 500.0,
+          "start_s": 540.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 4800.0,
+          "start_s": 600.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 500.0,
+          "start_s": 660.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 500.0,
+          "start_s": 720.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 500.0,
+          "start_s": 780.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 500.0,
+          "start_s": 840.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 500.0,
+          "start_s": 900.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 500.0,
+          "start_s": 960.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 500.0,
+          "start_s": 1020.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 500.0,
+          "start_s": 1080.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 500.0,
+          "start_s": 1140.0
+        },
+        {
+          "ambient_C": 25.0,
+          "charge_W": 0.0,
+          "duration_s": 60.0,
+          "load_W": 500.0,
+          "start_s": 1200.0
+        }
+      ],
+      "schema_version": "0.1.0",
+      "sensitivity_study": true,
+      "source": "urn:en02:invented-duty-v1:pilot-pulse-0",
+      "units": {
+        "power": "W",
+        "temperature": "degC",
+        "time": "s"
+      }
+    },
+    "initial_state": {
+      "calendar_loss_fraction": 0.0,
+      "cycle_loss_fraction": 0.0,
+      "elapsed_s": 0.0,
+      "soc": 0.8,
+      "soh": 1.0,
+      "temperature_C": 25.0,
+      "terminal_voltage_V": 57.6,
+      "throughput_Wh": 0.0,
+      "units": {
+        "age": "s",
+        "soc": "fraction",
+        "soh": "fraction",
+        "temperature": "degC",
+        "throughput": "Wh",
+        "voltage": "V"
+      }
+    },
+    "max_installation_volume_L": 33.0,
+    "max_mass_kg": 30.0,
+    "max_pack_volume_L": 30.0,
+    "max_unmet_Wh": 1e-06,
+    "min_retention": 0.75,
+    "units": {
+      "energy": "Wh",
+      "mass": "kg",
+      "soh": "fraction",
+      "time": "s",
+      "volume": "L"
+    }
+  }
+]
