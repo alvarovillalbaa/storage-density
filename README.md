@@ -1,9 +1,13 @@
 # storage-density
 
-Last updated: 2026-11-03
+Last updated: 2026-11-04
 
 EN-02: an offline battery pack accounting, simulation and constrained sizing
 SDK. Python 3.11+; domain execution uses only the standard library.
+
+Development delivery is integrated in [PR #1](https://github.com/alvarovillalbaa/storage-density/pull/1).
+[Release status](docs/release-status.json) records verification and remaining
+scientific evidence requirements.
 
 ```sh
 PYTHONPATH=src python3.12 -m storage_density demo

@@ -1,0 +1,130 @@
+{
+  "spec": "EN-02",
+  "status": "complete_for_source_permitted_pack_accounting_sensitivity_release",
+  "checked_at_utc": "2026-11-03T23:00:47Z",
+  "scope_authority": "EN-02 section 8 permits pack-accounting sensitivity when data cannot support comparative chemistry claims. User authorized implementation/Git publication without human review.",
+  "published_merge_sha": "db6233d9a101dc51d20367149c15b3b26ef15c27",
+  "published_source_tree": "4544e6a60105c73cac1642e3af74453ae527bc13",
+  "requirements": [
+    {
+      "id": "T01",
+      "status": "PASS",
+      "evidence": "Mass, external volume/clearance, energy/power, life and temperature definitions frozen",
+      "artifact": "docs/references/model.md"
+    },
+    {
+      "id": "T02",
+      "status": "PASS_PERMITTED_SENSITIVITY_SCOPE",
+      "evidence": "All 24 candidates explicitly hypothetical, sourced/rights marked; missing empirical catalog and exclusions retained",
+      "artifact": "data/manifests/catalog.json"
+    },
+    {
+      "id": "T03",
+      "status": "PASS",
+      "evidence": "25 T2 tests; 816 Decimal ledgers; normalized residual 4.092728e-13; seeded operating/constraint violations",
+      "artifact": "docs/results/2026/11-02/verification.json"
+    },
+    {
+      "id": "T04",
+      "status": "PASS_PROTOCOL_ONLY",
+      "evidence": "Whole-profile synthetic splits and separate empirical specimen/lot/temperature calibration requirements; no measured validation claimed",
+      "artifact": "protocols/study.json"
+    },
+    {
+      "id": "T05",
+      "status": "PASS",
+      "evidence": "Matched constraints, bounded exhaustive sizing, conventional comparator, full failed-candidate ledger and model/accounting ablations",
+      "artifact": "results/main/study.json"
+    },
+    {
+      "id": "T06",
+      "status": "PASS_WITH_USER_REVIEW_WAIVER",
+      "evidence": "Pareto table/figure, thesis, sensitivity/null findings, failure/deviation analysis and exact reproduction; human research review deferred",
+      "artifact": "reports/thesis.md"
+    },
+    {
+      "id": "API_AND_OFFLINE_DEMO",
+      "status": "PASS",
+      "evidence": "simulate/size/compare; six documented commands; JSON/CSV equivalence; no installation or other running project",
+      "artifact": "docs/results/2026/11-03/cli.json"
+    },
+    {
+      "id": "CYCLE_LIFETIME_BOUNDARIES",
+      "status": "PASS_SOFTWARE_ONLY",
+      "evidence": "Matched terminal-state gate for efficiency, explicit auxiliaries, degradation energy/history, cell/pack mass and m3/L checks",
+      "artifact": "docs/references/model.md"
+    },
+    {
+      "id": "UNCERTAINTY",
+      "status": "PASS_SENSITIVITY_ONLY",
+      "evidence": "Correlated parameter corners/model-form results; zero measured specimens; no fabricated calibrated interval",
+      "artifact": "reports/thesis.md"
+    },
+    {
+      "id": "FND01",
+      "status": "PASS",
+      "evidence": "31 envelopes, file integrity, protocol/dependency bindings, result/arm identity and tamper rejection",
+      "artifact": "results/contracts/experiment.json"
+    },
+    {
+      "id": "FROZEN_PROTOCOL_AND_FAILURES",
+      "status": "PASS",
+      "evidence": "Original pre-outcome history preserved; failed v1/v2 archives and receipts retained; v3 exploratory replay is numerically unchanged",
+      "artifact": "protocols/study.json"
+    },
+    {
+      "id": "REPRODUCTION_AND_BUDGET",
+      "status": "PASS",
+      "evidence": "824-attempt exact replay in gitless network-disabled export; no calls/spend; temporary export removed; 60/30/15 s numerical QA",
+      "artifact": "docs/results/2026/11-03/source-export.json"
+    },
+    {
+      "id": "PUBLICATION",
+      "status": "PASS",
+      "evidence": "Private repository PR #1 confirmed closed/merged; merged tree equals published feature head; local main fast-forwarded",
+      "artifact": "https://github.com/alvarovillalbaa/storage-density/pull/1"
+    }
+  ],
+  "artifact_sha256": {
+    "docs/references/model.md": "acad2805512cba62c77d5697477c5be8d6f3a445d7c54dbee25f66f297485294",
+    "data/manifests/catalog.json": "81ea48bd146f91d33a3a6599ea16502e94c19c05bfd9f2e6ed97bca78eb9aa18",
+    "configs/catalog.json": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "protocols/study.json": "b54b3ef4526b3372aca5adc83c0da20663f273d9303fe2782606cd32367587a0",
+    "protocols/freeze.json": "363ebd3ffc080c96aef0c34f90e889f4479244227f97aa92bb506fac7f2a52a1",
+    "results/main/study.json": "8e7c7b5440d7c7fde4fc8256124b468d34568a425d4074fa4b3c48109a1c9aea",
+    "results/pilot/study.json": "ca14e25b7f7fb4d3bfba884a11e4a60ea29a98d9e3cd5ebfe7dd35a413d1d29b",
+    "results/envelope.json": "bc4443111c858e128f10a5ee8720fb898e8183fb3b3a3ce2d7e2dcf79e378b6b",
+    "reports/thesis.md": "108858222f2b87455b7cf64fcc1ec18e2438975d747d6362a47405daba78a31a",
+    "reports/pareto.svg": "a7baae04afa3ac987bab3ee09c7117f7b5288a3fd24ec9db5e2f28720f12679b",
+    "reports/comparison.csv": "ac807b7bad15847eaf43483fb0e3143471a4b4a6956dc23de380bdf3d3f2da5d",
+    "docs/references/acceptance.md": "9bd05521cc92f8b1f11867789db4dc303cd793f0f36ce0cfa54108e98e675140",
+    "docs/references/commands.md": "a77edef31bc9e89b8f95f671c315d9fea6dd89d6566af7fe53cc454cdde9f163",
+    "docs/results/2026/11-02/verification.json": "5326d30c6637f39269ad8b5c43fbb025f9c366eb71df884d7625616f228563ac",
+    "docs/results/2026/11-03/source-export.json": "7350aaa66f82099d4274e4deb41bce13396d99127b5016097e236bcda1736f0a",
+    "docs/results/2026/11-03/cli.json": "0eb17f4cb36be847e9a5921fabdfbdaff7f93fc3c16db571c3be4fa79bb309a0",
+    "docs/results/2026/11-03/step-size.json": "cdbb5a980018b4aee9bd419b6edfde132311c139db1d58e0f9d0e3e6145e96ff"
+  },
+  "isolated_verified_revision": "0bcc19b47483ea5963ed6b1c228f95ed0d29d7a7",
+  "changes_since_isolated_export": [
+    "docs/results/2026/11-03/source-export.json",
+    "docs/results/2026/11-03/step-size.json"
+  ],
+  "temporary_export_removed": true,
+  "task_bytecode_removed": [
+    "scripts/__pycache__",
+    "tests/unit/__pycache__",
+    "src/storage_density/__pycache__"
+  ],
+  "new_installations": 0,
+  "required_remaining_development_actions": [],
+  "unverified_scientific_or_extension_gates": [
+    "Measured chemistry/voltage/thermal/energy/degradation validation",
+    "External aircraft mission comparison",
+    "Calibrated prediction/lifetime intervals",
+    "Independent human research review (deferred by user)",
+    "Fresh installation",
+    "Hosted CI",
+    "Hardware/product/flight qualification"
+  ],
+  "next_scientific_action": "Acquire rights-cleared specimen/lot data and externally supplied missions; preregister independent error tolerances before calibration and empirical holdout."
+}
