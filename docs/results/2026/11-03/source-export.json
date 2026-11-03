@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "revisions": {
+    "storage": "0bcc19b47483ea5963ed6b1c228f95ed0d29d7a7",
+    "contracts": "0060f9af3a4158136b546f2b8ca195c49182d498"
+  },
+  "archive_sha256": {
+    "storage": "08867e9168c97aae9def1a17535e2d22b67a8d3893df90ac05324f13f7876b4a",
+    "contracts": "6dfeae2f74ca9d175ea2fa953076391e5aaff2dd73d71295950063edebfdbb00"
+  },
+  "export_bytes": 6871040,
+  "network": "denied by Python audit hook",
+  "mode": "gitless source exports; existing read-only FND-01 dependencies",
+  "fresh_installation": false,
+  "temporary_resources_removed": true,
+  "returncode": 0,
+  "stdout": "{\n  \"status\": \"PASS\",\n  \"unit_tests\": 25,\n  \"replay\": [\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"pilot\",\n      \"scheduled_count\": 8\n    },\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"main\",\n      \"scheduled_count\": 816\n    }\n  ],\n  \"main_status_counts\": {\n    \"feasible\": 632,\n    \"infeasible\": 184,\n    \"invalid_input\": 0\n  },\n  \"main_rows_independently_accounted\": 816,\n  \"maximum_normalized_decimal_residual\": 4.092728e-13,\n  \"v1_to_current_numerical_outcomes_unchanged\": true,\n  \"fnd01_envelopes\": 31,\n  \"contract_payload_tamper_rejected\": true,\n  \"report_table_figure_exact\": true,\n  \"provider_calls\": 0,\n  \"fresh_installation\": false\n}\n",
+  "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.083s\n\nOK\n"
+}
