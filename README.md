@@ -1,5 +1,9 @@
 # storage-density
 
+<!-- project-family:start -->
+> **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Energy
+<!-- project-family:end -->
+
 Last updated: 2026-11-04
 
 EN-02: an offline battery pack accounting, simulation and constrained sizing
