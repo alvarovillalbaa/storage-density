@@ -1,0 +1,18 @@
+{
+  "version": "en02/stanford-switch-latency/1.0.0",
+  "dataset_doi": "10.17632/kxsbr4x3j2.2",
+  "projection_sha256": "b0ad245b934f36bfb2184ec32f4d59eebf410c0873b0a348b47ab9a1df64490d",
+  "parent_receipt_sha256": "039a0b3eb2eeafa68d367b2164f8118307741c334b8824430502e998a0005935",
+  "question": "What floor margin buys enough time for a delayed disconnect, and what terminal work is surrendered by a shared instead of a per-trace guard?",
+  "cohort": {"models": ["LFP", "NCA", "NMC"], "cells": [1, 2, 3, 4, 5, 6], "temperature_C": [5, 25], "label_rate_C": [1, 3], "raw_samples": 154170},
+  "floor_V": "3",
+  "readout_bias_halfwidth_V": "0.025",
+  "threshold_codes_per_V": 1000,
+  "delay_s": ["0", "0.1", "0.5", "1", "2", "5", "10"],
+  "fixed_additional_guard_mV": [0, 5, 10, 25, 50],
+  "model": "Set time zero at the first recorded step-5 sample. Treat archived voltage and positive discharge current as piecewise linear in time. Latch the command at the first continuous readout at or below the threshold, including time zero. Use a persistent readout bias in the declared box and a constant response delay. Current continues on the archived trace until disconnection. The modeled action must complete by the first true at-or-below floor touch. Earlier operation before the first sample is out of scope.",
+  "optimization": "For each delay determine the least integer millivolt threshold for each trace and for the whole cohort. Keep no feasible threshold when the time-zero action misses the deadline even with maximum advance. Verify at +bias and verify failure one integer millivolt lower. At -bias, integrate the terminal power to the earliest disconnection and report the extra work given up by using the common instead of the per-trace minimum threshold and the total foregone work versus an ideal zero-delay unbiased stop.",
+  "inverse": "Report the maximum supported response delay for fixed integer guard increments above the zero-delay bias-only threshold. Take the worst trace and retain its identity. These are bounds inside the archived interpolated model.",
+  "primary": "Compare the shared threshold increments and the mean earliest-corner work surrendered at delays of 1 and 5 seconds. Use all 72 registered discharge traces. Report group or cell differences descriptively without treating repeated conditions as independent.",
+  "limits": "Retrospective single-cell archive sensitivity. Time and energy between recorded samples depend on interpolation. No sampled comparator, changing bias, connected string, transistor transient, current redistribution, physical delay distribution or deployable protection preference is validated."
+}

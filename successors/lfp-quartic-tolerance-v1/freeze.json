@@ -1,0 +1,21 @@
+{
+  "files_sha256": {
+    "README.md": "a4bfa48e50ea3c125303458d1f36da6809adf8679a5c2eee91c7996c128df7bc",
+    "audit_quartic.py": "66c7ea2a3920cc3cc423e0613c0bbc12b4d25ecf0cbe001672e8003717567868",
+    "protocol.json": "c28d22ba93d1dd866ce470c99728f26dfd2218ed804e59b56dbc03978398dc6a",
+    "run_quartic.py": "b497583148e61566ae835ab6f3dd77a18c443401c27abca0f1d2cd7d6b458409"
+  },
+  "source_sha256": {
+    "docs/results/2026/12-03/lfp-gap-topology-verification.json": "fc833466612f303838ed3a3142d8b07ef2bba741c16e40ae2b6582da4f56ca4c",
+    "successors/lfp-gap-topology-v1/README.md": "5781219859b46e878b4853f340beb3ed6716a1b9bc3b3063eaebaef61d17094e",
+    "successors/lfp-gap-topology-v1/audit.py": "eb23d5d12a91610b06fdfa9eef17ee2805d9ee60b2163722e8362fc439a475dc",
+    "successors/lfp-gap-topology-v1/freeze.json": "56acf68da91f8d6493cff9ca8ffd98012c974bb17bd32e0185896fd1aacaf77a",
+    "successors/lfp-gap-topology-v1/protocol.json": "e7f1756e889d4c9c4a202ed9510f623c00e9faf036b5d51c49c7542fb7b5c1ad",
+    "successors/lfp-gap-topology-v1/results/first-attempt.json": "15680b014fda08c90c681ce275cd315923218e90c1bb56ba650abff8e26e3599",
+    "successors/lfp-gap-topology-v1/results/study.json": "1a9181975152fc698cca881a5561a88cbf2ebd6841f89893a5c0663111e998af",
+    "successors/lfp-gap-topology-v1/study.py": "f5a1f2cbfd653bc714a7737d3b9307bf5b9d74194bdc7e18e7fdf5c2b52671e8",
+    "tools/verify_hakadi_alignment_export.py": "8e3cef24d35f82cbbb90fe7f797673a2dc20e8da007f8217fa0cab8676238707",
+    "tools/verify_lfp_gap_topology.py": "17794ea2ca3034cf29fcf5f17e953aeb2f2ea11c68e572baa7f431e7811e837f"
+  },
+  "study": "en02/lfp-quartic-tolerance/1.0.0"
+}

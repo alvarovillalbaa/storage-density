@@ -1,0 +1,19 @@
+{
+  "all_prior_results_exposed": true,
+  "before_first_complete_surface_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "0b491a7bec513c4ce5f328eb96db932b0edf0f0eb464a1e9f105754fd0637111",
+    "audit.py": "09ce8646c78b16e45bc1338bc7d5912c107ecc86ad62f50bd974c8a1bbd097ac",
+    "kernel.py": "50466acf95f7a7cf495a4f6f2d693a263793c977ce406f32c1fc89d552109191",
+    "protocol.json": "967801215f4ffcee689c6aabb88993c0443445953fd1bc1fc86ae480ffd71896",
+    "record.py": "161283a683154a795b62b9adf0bb574a662b1977f62fc83b0e8a8b22cd1ba152",
+    "reference.md": "d44db68384da5da1bb5e21fad39bdfe30996f17ea0ba6fcd187c4f3fd4b75245",
+    "source-binding.json": "7432c0fc05aa3d6e6566f1ca9a2745fe412d94b77c0e78f81cbb1faf1d363db4",
+    "source-review.md": "5f380025c5bf48877216f7593dfa7ee182d9d283f8e8da9d71f31880cb3c4768",
+    "study.py": "3146deac2b984f07e922e9b96d63f22b668a41d5c1db489bf0588a7e16727323",
+    "tests/unit/test_surface.py": "837c9a4fb8bba1af9c174a367e437527142869492d0bd512070f145e1edeaf2d"
+  },
+  "recorded_at": "2026-11-21T00:20:56.124197+00:00",
+  "version": "en02/surface-energy/1.0.0"
+}

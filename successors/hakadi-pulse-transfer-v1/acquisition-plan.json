@@ -1,0 +1,12 @@
+{
+  "source": "MaxMax-embedded/hakadi_soidum_ion_18650",
+  "commit": "a13c42d6191927a813bdb9e4ea525579c1c8a130",
+  "directory": "Measurement_Data/HPPC_Test",
+  "license": "CC0-1.0",
+  "selection": "Use the plain HPPC test number 2 for each of the two cell labels 1 and 2 in the existing paired static-discharge study. Keep both selected bodies and all source-row identities. Pulse mode, chronology and available depth determine which matched responses are measurable.",
+  "files": [
+    {"name": "hppc_test_hakadi1500mah_1-2.csv", "cell": 1, "bytes": 7012579, "git_blob_sha1": "c66a48d7b535f22b9b7ff1e3b51f096e03a0851d"},
+    {"name": "hppc_test_hakadi1500mah_2-2.csv", "cell": 2, "bytes": 6868839, "git_blob_sha1": "176cb9af8a66f645327c6e3aebfd3055bd07b391"}
+  ],
+  "exploration": "The first body was fetched to check transport availability and header format before both bodies were staged. Selection uses label and test number from the commit directory listing. No pulse response or transfer result was used for selection."
+}

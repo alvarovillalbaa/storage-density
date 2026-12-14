@@ -1,0 +1,7 @@
+{
+  "study": "en02/warwick-core-surface-thresholds/1.0.0",
+  "role": "Exploratory continuous threshold comparison after the first 30 C result. Keep the original digitization, uncertainty allowances, figure and outcomes.",
+  "base_freeze_sha256": "e0ad8814e420c4835f580a2ce885de41f219a68f1f5c61fbe8dcfb65bcd67a3f",
+  "base_result_sha256": "1c436ada12b81d45a12efbd86e93a533ec32948c2c0aaa6f5a29bc75c438b925",
+  "display_anchors_C": [29,30,31,32,33,34,35]
+}

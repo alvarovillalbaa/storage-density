@@ -1,0 +1,14 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "e69e34ad0959c2507198a3b3af674407782262d85d13f3303dbab60ba6f7bf85",
+    "model.py": "1b9446414190ccebb02f5f77d262b4210f951d4d01a286a60ec6cca13e72f041",
+    "protocol.json": "25b7a60b44d538dfe520c271e3a721b09b63888da57594bf5c955c0580e40fed",
+    "run.py": "284ced5e0547cd5850a2e784ce1a96051478156b9cfab65a2a659da1b4b415cc",
+    "source.py": "8d317b7b76d0ed8d95e9b282127034bf09cf583d9b67f47fbedb80ac80d1f73b",
+    "tests/test_thermal.py": "285b5c6a9a19ef01cc515b98eac6fc03b88d81ead1b7adf289eb5dae91e12128",
+    "thermal_audit.py": "a46f1fbda99c6a13fe0d905b978f121d3df7729b1e78fb1ad0d3f8ef50bee54a"
+  },
+  "recorded_at": "2026-11-25T04:50:47.683949+00:00",
+  "version": "en02/nasa-thermal-transfer/1.0.0"
+}

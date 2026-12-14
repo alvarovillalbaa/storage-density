@@ -1,0 +1,55 @@
+{
+  "audit_tolerances": {
+    "MSE_V2": "1e-9",
+    "coefficient_absolute": "2e-7",
+    "energy_Wh": "1e-7",
+    "prediction_V": "2e-8"
+  },
+  "diagnostics": {
+    "macro_RMSE_V": "0.050",
+    "maximum_absolute_per_record_terminal_energy_relative_error": "0.01",
+    "maximum_absolute_voltage_error_V": "0.150",
+    "relative_voltage_improvement_required_each_evaluation_cell": "0.10"
+  },
+  "evaluation": "All released discharge samples after the first,all discharges retained. Model sees observed current path,time and V0 only;no subsequent voltage,Capacity,SOC,cycle-end or temperature feature. Physical between-sample current/voltage remains unverified.",
+  "evaluation_cells": [
+    "B0027",
+    "B0028"
+  ],
+  "execution_gate": "Fit and independent fit audit must be exclusive and externally hash-bound before first evaluation claim or evaluation-cell decode. No selection or refitting on target errors.",
+  "fitting": "Equal mean squared error weight per discharge,exclude the anchored first sample. Quadratic incremental-Ah trend shared by both models;nonnegative R0 and Rp with active-set constrained least squares.",
+  "initial_condition": "One measured V0 per discharge and explicit zero RC state. Incremental charge starts at0 for that record;this is not a physical SOC/SOH reset.",
+  "interpretation": "Exploratory current-conditioned benchmark and authored diagnostics,not calibrated physical validation,parameter identification,external population inference or operating authority.",
+  "limits": [
+    "Only the pinned four source-labeled NASA histories and declared current/V0-conditioned discharge proxy. No unknown-load forecast or physical continuous waveform accuracy is established.",
+    "B0025 fits;exposed B0026 selects tau;B0027/B0028 are first locally decoded after exclusive fitted coefficients and independent fit-audit hashes. Public/global prior exposure and independent experimental batches cannot be ruled out.",
+    "All original discharged records/samples are used after initial-anchor exclusion for scoring. No observed Capacity,post-initial voltage,temperature or cycle-end feature;no target-driven sample window,parameter normalization,model selection or refitting.",
+    "Incremental Ah and zero initial RC state are declared coordinates/assumptions,not a reset or identification of true SOC,SOH,initial polarization,absolute OCV or material properties. Effective coefficients are not physically calibrated parameter intervals.",
+    "Equal-record sample loss,nonnegative resistance active sets and fixed numerical guards/tau grid are predeclared. Independent Decimal normal equations/metrics share source tree traversal and model assumptions;no independent full MATLAB reader or formal checker.",
+    "Relative10% improvement and absolute50mV/150mV/1% diagnostics remain separate authored exploratory criteria. No physical,thermal,lifetime,pack,chemistry superiority,population-confidence or operating qualification follows.",
+    "Terminal energies use interpolated nodal voltage/current products;physical and exact continuous RC energy remain unverified across sampling gaps. Source temperature is retained for provenance without fitting thermal behavior.",
+    "Source authenticity,earlier histories,sensor uncertainty,source processing,global holdout purity and redistribution license remain unresolved. Previous acquisition exclusions,voltage duplicate and all scientific first/negative outcomes remain unchanged.",
+    "Storage Guard fails. No new downloads,dependencies,environments,copied source export,fresh installation,publication,infrastructure or recovered-laptop merge."
+  ],
+  "maximum_report_bytes": 2097152,
+  "new_downloads_or_dependencies": 0,
+  "question": "Does one passive RC memory branch improve complete locally withheld cell voltage reconstruction and sample-linear terminal-energy error over a matched Rint proxy?",
+  "registration": "Before any new fitting or target-cell decode. B0025/B0026 intake is exposed;B0027/B0028 bytes already exist in the pinned source ZIP but have not been decoded by this workstream. Public benchmark/global prior exposure cannot be ruled out.",
+  "selection": "Minimum B0026 macro mean squared error;ascending tau tie order with absolute1e-12 V2 tie tolerance. Baseline is fit once with matching trend and weights.",
+  "selection_cells": [
+    "B0026"
+  ],
+  "selection_tie_absolute_MSE_V2": "1e-12",
+  "source_duplicate_rule": "Compare complete Time/Voltage histories across all four source-labeled cells after coefficient seal. Retain metrics but deny clean heldout admission if duplicate/invalid/source-order problems are found. No outcome-dependent specimen or row replacement.",
+  "tau_grid_s": [
+    "1",
+    "5",
+    "20",
+    "100"
+  ],
+  "training_cells": [
+    "B0025"
+  ],
+  "trend_degree": 2,
+  "version": "en02/nasa-voltage-model/1.0.0"
+}

@@ -1,0 +1,20 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "a461cd60464d6f62bb7ac2cd376190aec966e46c8e76d29414cd9a8d7443476c",
+    "audit.py": "2973a4a7606958499239c1206ba9fd4d34cf3a6f0a0c821e41d5f7a77ddd3b71",
+    "kernel.py": "ebdc9215f6a8716e63bf0cfb3e0bf3541e122144689858b82e2f2f1888b5a621",
+    "protocol.json": "cc8ca810f9415e86609f0fd26fc54318e1169e5337b520ebedbf7841c982582a",
+    "record.py": "905c63aaab993196f4b5d276f62ece74b0660b1033c24b7e176e6262df63151c",
+    "reference.md": "8a3d54d19c29f1c1bf37fa7ce74532790623ad58f96dd77d7ea213b76377e24e",
+    "source-binding.json": "7ec52d3f1e3bd4f19bf8b2a7276b6803811ddc89e2f8a6b4d1ce0002ce6de594",
+    "source-review.json": "c100fa0a700eb425f5ec95cce2e833d9dfc07df215b8615c45ac2377e8bb610e",
+    "sources.py": "ef99342bdc65e1ab5d77b352284e178f01c9cf7ba8ffbf6f92e23b2a3eaa5dba",
+    "study.py": "d765234b9daa14f1d51c78bed8c921c330598f36bbb2e5a75cb0f64374285be9",
+    "tests/unit/test_continuum.py": "8ff7fd64172af488d5f5c883ce2eccc856a7623a664a7f05189350158bfd0993"
+  },
+  "parent_outcomes_exposed": true,
+  "recorded_at": "2026-11-20T19:53:57.975951+00:00",
+  "version": "en02/continuum-dual/1.0.0"
+}

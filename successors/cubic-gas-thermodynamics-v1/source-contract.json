@@ -1,0 +1,121 @@
+{
+  "files": {
+    "successors/gas-thermodynamics-v1/freeze.json": {
+      "bytes": 20717,
+      "sha256": "76d8ffc88a7c5f430545ab65192a67ee38e3513abbd842d69417ac5fbca80fc2"
+    },
+    "successors/gas-thermodynamics-v1/reference.json": {
+      "bytes": 5524,
+      "sha256": "b7572fcab0ab06146c669eac1f6fd7bdfbb74d172fc54546f2e048381052379e"
+    },
+    "successors/gas-thermodynamics-v1/results/T1000-all_high.json": {
+      "bytes": 6818,
+      "sha256": "cf27d86c2a641ea539dba3608d744a834ab478d54fe65b985842cf1653189c3f"
+    },
+    "successors/gas-thermodynamics-v1/results/T1000-all_low.json": {
+      "bytes": 6817,
+      "sha256": "f72e57cef7d78db2859404e65df7aa37d1b9222d2578f6b877792d1bf05c19a0"
+    },
+    "successors/gas-thermodynamics-v1/results/T1000-hydrogen_high.json": {
+      "bytes": 6558,
+      "sha256": "5b430d0a228c383e78c6842f72d10e7007e63c00ffbf8449a8ad0463d9444bb2"
+    },
+    "successors/gas-thermodynamics-v1/results/T1000-oxygen_high.json": {
+      "bytes": 6555,
+      "sha256": "9fad889bfc3d401faa2fbee487703586d362f161bc4ec1dff67b5b8655d9d011"
+    },
+    "successors/gas-thermodynamics-v1/results/T1000-reference.json": {
+      "bytes": 6280,
+      "sha256": "b33f3c51daa6894c782085c27143440a0471bb84a843a3d5e47e79deda86d102"
+    },
+    "successors/gas-thermodynamics-v1/results/T1000-water_high.json": {
+      "bytes": 6549,
+      "sha256": "a369d5c651ecdc6ad10650a6d1d4d1687754fe03ceddd1182631389644813eff"
+    },
+    "successors/gas-thermodynamics-v1/results/T500-all_high.json": {
+      "bytes": 6875,
+      "sha256": "c5d4117352a89bf78ccdbaaa5edf7e62e976eeda4a8863e62eb01b6201e6851f"
+    },
+    "successors/gas-thermodynamics-v1/results/T500-all_low.json": {
+      "bytes": 6875,
+      "sha256": "e70b3614f8d489e1adfaa24440d2e36be3b11f96826c45c58e17f793e44dc723"
+    },
+    "successors/gas-thermodynamics-v1/results/T500-hydrogen_high.json": {
+      "bytes": 6741,
+      "sha256": "5ab07a04442e07ce8ca98cd822d10e38b0c6407cb0c3e70ae9d0c250fcfd8589"
+    },
+    "successors/gas-thermodynamics-v1/results/T500-oxygen_high.json": {
+      "bytes": 6734,
+      "sha256": "90db441b069934203ca1a0a43d3e5f1c8878bf13ed46a20e108a88f1f90cc2c3"
+    },
+    "successors/gas-thermodynamics-v1/results/T500-reference.json": {
+      "bytes": 6523,
+      "sha256": "e9d29581153024ca43b2fa49250f457db690913e41790ebea075bc87314dad48"
+    },
+    "successors/gas-thermodynamics-v1/results/T500-water_high.json": {
+      "bytes": 6734,
+      "sha256": "39227e038b2929b63fac2ec8bd1379123ec0e3bb71fac166c05c30c7d44d6b40"
+    },
+    "successors/gas-thermodynamics-v1/results/T700-all_high.json": {
+      "bytes": 7177,
+      "sha256": "d8ede6449c1bed6263003509482475064fea9956764b4b609f711b4f5bd64dfc"
+    },
+    "successors/gas-thermodynamics-v1/results/T700-all_low.json": {
+      "bytes": 7176,
+      "sha256": "84421f750a99e4973cd11482d11e78691a17b67cad6109c7f3e2f798e65a7fc6"
+    },
+    "successors/gas-thermodynamics-v1/results/T700-hydrogen_high.json": {
+      "bytes": 7038,
+      "sha256": "f50a2605a8c04a306e8c5f58b94a9da9758ab8f1e2da27db5a22a9c46f551155"
+    },
+    "successors/gas-thermodynamics-v1/results/T700-oxygen_high.json": {
+      "bytes": 7036,
+      "sha256": "b1485a9f4c462d3091dde023e6ecd14a3dd5ce6046a9d123551f86965088f044"
+    },
+    "successors/gas-thermodynamics-v1/results/T700-reference.json": {
+      "bytes": 6821,
+      "sha256": "83d7a1565ac46f3d13c545ff5621d15bfba3a746f7b19a1edf85dc2e8898828a"
+    },
+    "successors/gas-thermodynamics-v1/results/T700-water_high.json": {
+      "bytes": 7034,
+      "sha256": "2885099b2336486bdd48f5208259b362c35853f50eb68d6031aa3a1c94a618cb"
+    },
+    "successors/water-nonideality-v1/freeze.json": {
+      "bytes": 1504,
+      "sha256": "a1cbebcddbfa04f59998a045ac0d78a5f0eafe536cf69488e5c0b637dba8c58b"
+    },
+    "successors/water-nonideality-v1/results/independent.json": {
+      "bytes": 56089,
+      "sha256": "f2fd72b861a28a001934c407f5ffd6c62bcc7c3951c993e73662d893dacf1e01"
+    },
+    "successors/water-nonideality-v1/results/study.json": {
+      "bytes": 39960,
+      "sha256": "690c82630c4db05e8de00f1481df31e3301230f05cbeb84211d64a9760af0071"
+    }
+  },
+  "ordered_ideal_cases": [
+    "successors/gas-thermodynamics-v1/results/T500-reference.json",
+    "successors/gas-thermodynamics-v1/results/T500-all_low.json",
+    "successors/gas-thermodynamics-v1/results/T500-all_high.json",
+    "successors/gas-thermodynamics-v1/results/T500-hydrogen_high.json",
+    "successors/gas-thermodynamics-v1/results/T500-oxygen_high.json",
+    "successors/gas-thermodynamics-v1/results/T500-water_high.json",
+    "successors/gas-thermodynamics-v1/results/T700-reference.json",
+    "successors/gas-thermodynamics-v1/results/T700-all_low.json",
+    "successors/gas-thermodynamics-v1/results/T700-all_high.json",
+    "successors/gas-thermodynamics-v1/results/T700-hydrogen_high.json",
+    "successors/gas-thermodynamics-v1/results/T700-oxygen_high.json",
+    "successors/gas-thermodynamics-v1/results/T700-water_high.json",
+    "successors/gas-thermodynamics-v1/results/T1000-reference.json",
+    "successors/gas-thermodynamics-v1/results/T1000-all_low.json",
+    "successors/gas-thermodynamics-v1/results/T1000-all_high.json",
+    "successors/gas-thermodynamics-v1/results/T1000-hydrogen_high.json",
+    "successors/gas-thermodynamics-v1/results/T1000-oxygen_high.json",
+    "successors/gas-thermodynamics-v1/results/T1000-water_high.json"
+  ],
+  "same_NIST_reference_R_J_mol_K": "8.31446261815324",
+  "schema_id": "en02/cubic-source-contract/1.0.0",
+  "source_status": "exposed previously; reused computational inputs; no new physical confirmation",
+  "water_comparison_Rsp_kJ_kg_K": "0.461526",
+  "water_study": "successors/water-nonideality-v1/results/study.json"
+}

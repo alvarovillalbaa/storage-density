@@ -1,0 +1,15 @@
+{
+  "files": {
+    "README.md": "2726705262e9225f2da8e5631d4520fd23c9a41e09a8e732f1daaa845d46a759",
+    "bounds.py": "96f94a54fff303bebc66366de9d6903fe2b91b25091e1d35afe9da18fd820960",
+    "development.json": "94ab4b9875761fbb1c3b547a372ab083f4034df601fff7b0fd37f8564fb1eeea",
+    "interval.py": "825d4657ac205d7e41bfd2f81268d8d40db0fce455f91cf1fca40f9c6150aaed",
+    "protocol.json": "29356aa866122d15005fc0cd65330c6211c4c6ec9a45899d7dcbe7b18f9a2a78",
+    "reference.md": "be6a1ca35e4d26969b204f02347177aa645173f1cabc4c850fb04f81d037d661",
+    "reference.py": "ddc32d6c97dbe11b413e119506996899731d8f08afae7bf995a7e6115435c5ef",
+    "source-contract.json": "62d6f542f181912eb8776241f92d2b31c0f09ae9dd63e3bd3b6cfd9f5f3d5779",
+    "study.py": "659c4caabd6c5dfbdd0cc964beed006fe5dd752e192d15d6d9f8ef7f26f28377",
+    "tests/unit/test_bounds.py": "27902a6fbf75fe82f77ee6f671966cd0a67849fdc5101462ac722fe2da00de84"
+  },
+  "version": "en02/binary-global/1.0.0"
+}

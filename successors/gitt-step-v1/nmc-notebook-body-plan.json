@@ -1,0 +1,8 @@
+{
+  "member": "example_code.ipynb",
+  "header_established": "Exact206local header0-255has version20,flags8,method8,nameexample_code.ipynb,18name bytes and32extra bytes. Compressed data starts at80. Central-directory size/CRC retained;descriptor is outside the requested data.",
+  "request": {"id":"nmc-notebook-deflate","range":"bytes=80-119496","maximum_bytes":119417,"url":"https://data.mendeley.com/public-files/datasets/98thdkgp8z/files/8f1c2470-88ef-46af-9b9f-a806248b3a06/file_downloaded"},
+  "object_ETag": "\"ed05bb0dacd60ecc5088e4a1ee87dca1\"",
+  "decode": "Raw DEFLATE only,bounded343779decoded bytes,CRC322180a847,eof/no trailing data. Parse notebook JSON and inspect source cells only;never execute source code or unpickle data.",
+  "policy": "One public HTTPSGET,HTTP1.1,TLS verified,If-Match exactETag,at most3HTTPSredirects,no retries/authentication,30smaximum. Require206/exactrange/ETag/length;no whole-archive hash claim."
+}

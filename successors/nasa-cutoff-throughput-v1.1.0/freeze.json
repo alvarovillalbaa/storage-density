@@ -1,0 +1,11 @@
+{
+  "before_first_anchored_calculation": true,
+  "files_sha256": {
+    "README.md": "8fae1c79cdf3413b1e48254c9f068200387784fbdb2963d8c72dd08ac2d7e3bc",
+    "anchored.py": "47ae156cb3fe7c811ee3ee6138e719b0c8a1602c2b758c651d25f634d740efcc",
+    "protocol.json": "813d1888c933df4899bbe0611decad2649468842e43b31298b42de1e84385c46",
+    "run_anchored.py": "45d59d137d17aff47413ec97289a99fcd2961d610c3c9a26bba0124ad686706e",
+    "tests/test_anchored.py": "92c3f8c44ad58fea38682c7fc93655566775748d6c81d864d05d1314f28b1ae4"
+  },
+  "version": "en02/nasa-cutoff-throughput/1.1.0"
+}

@@ -1,0 +1,10 @@
+{
+  "artifact": "en02/hakadi-terminal-window-exchange/1.0.0",
+  "predecessor_receipt_sha256": "e54d08e1876c55ea97dc9a1d023b19c2952eb7e74555c50423069c818e0b2719",
+  "cutoffs_mV": [2050, 3800, 5],
+  "threshold_halfwidth_mV": 25,
+  "work_rule": "Integrate the piecewise-linear terminal voltage times current through first contact. The sensitivity uses the previous sample at the raised cutoff and the first sample at the lowered cutoff.",
+  "power_rule": "Multiply each cutoff by the minimum recorded current through that cutoff's interpolated first contact.",
+  "units": {"cutoff": "mV", "work": "Wh", "power": "W"},
+  "scope": "Four archived standalone Hakadi discharge traces. No charge or pack parameters are inferred."
+}

@@ -1,0 +1,14 @@
+{
+  "study": "en02/hakadi-charge-quarter-window/1.0.0",
+  "count_frontier_receipt_sha256": "6494480496b0203702d019d0987a84b99eed32bdc75adfbe0d6dac38d4e34191",
+  "cases": [[40227, 82], [40650, 81], [40704, 81], [41000, 80]],
+  "half_inverse_bisections": 28,
+  "common_mean_bisections": 12,
+  "refinement_limit": 4096,
+  "target_enclosure_width_A": "1/5000000",
+  "new_continuity_candidates": 16,
+  "primary": "At each registered half-window minimum string count, bound the least possible largest absolute difference between the two cells' four 2.5-second means. Keep the same ten-second power floor, voltage clearance and exact agreement within the two five-second halves.",
+  "method": "Split every eligible start interval where any quarter shifts onto a current knot. Use exact quadratic ranges for the four means and the first-half mean. Screen every cross-cell pair for overlap in full and half current and for sufficient upper power. Bound the exact feasible pair by intersecting the opposing quarter differences in each half. Subdivide competitive pairs. For sufficiency, use an inherited continuity witness or a rechecked sign-changing first-half witness over invertible full-current pieces, then enclose each quarter across its certified start support.",
+  "audit": "Reparse the four original recharge traces, compute power bounds by independent quadrature, compute current extrema from endpoint and midpoint interpolation, and reconstruct all pair bounds with a reverse common-current sweep.",
+  "scope": "A finite-archive trace sensitivity with exact interpolation and author-selected time windows. Current resolution, specimen transfer and synchronous recharge through the pack stock trajectory remain outside the certificate."
+}

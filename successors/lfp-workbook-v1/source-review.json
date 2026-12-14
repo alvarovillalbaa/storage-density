@@ -1,0 +1,16 @@
+{
+  "reviewed_on": "2026-11-20",
+  "source_assessors": 1,
+  "workbook_Header_read": true,
+  "local_workbook_body_git_blob_verified": true,
+  "source_commit_signature_or_physical_history_authenticated": false,
+  "Header_locators": {"DOI":"B4","publication_date":"B5","authors":"B6","license":"B12","battery_rows":"18:19","common24h_duration":"N18 merged through N25","DAQ_equipment":"A32:H32","conditions":"A40:B46","selected_sheet_inventory":"A61:F64"},
+  "conditions": "Header confirms60snominal sampling,23degC+/-2degCambient setpoint,10GOhminput impedance and24hcommon duration. BATT_001/002are source labels,not authenticated physical serial/lot. Nominal1100/1500mAh,3.3/3.2V,12.6/35mOhm values are not new calibrated parameter fits.",
+  "metrology_boundary": "E32lists multiple ranges but no selected per-record range. F32literally prints Voltage:52microV(0.1V)-1.920microV(10V),plus50ppmsample-rate timing;the decimal/grouping meaning and applicability are not resolved here. G32lists16bits/50ns;neither these nor chamber specifications are per-point uncertainty. No1mVphysical error budget is admitted.",
+  "related_article": {"doi":"10.3390/batteries11050186","url":"https://www.mdpi.com/2313-0105/11/5/186","selected_sections_read":"3-5methods and adjacent text","full_article_review":false,"method_notes":"Paper describes1slogging,an FIRmoving-average filter,APRconditioning at0.5C,ten cells and a24h/voltage-stability reference. Header/READMEdescribe60sraw data and APRstandard charge1C. These source descriptions are retained separately;neither disagreement nor association authenticates row-level equivalence or a processing chain."},
+  "failed_access": [{"url":"https://doi.org/10.21227/651q-8v82","result":"web tool reported inaccessible;no DOI-host body verified or retry"}],
+  "workflow_intake": "An initial guessed positive-spectrum-v1/source-review.json was absent;actual source lineage was located through sources.pyand passive-relaxation-v1/source-review.json before acquisition. No missing source contents are claimed read.",
+  "rights": "Source HeaderB12and existing README/LICENSEdeclareCCBY4.0. Attribute VOICILA,ENACHE,VILCIU,SERITAN,IEEEDataPort10.21227/651q-8v82,and related publication. No remote publication or source endorsement.",
+  "new_measurements": 0,
+  "physical_validation": false
+}

@@ -1,0 +1,6 @@
+{
+  "version": "1.0.1",
+  "freeze_sha256": "e02cad80f30924c9973ec23a69856b0a98d92ae2c187fc0a9d29ebeda3297826",
+  "study_sha256": "7bc051a0005eed05616f44c22f9ea3493b8a5fba14b0e6376f13de11dce29e29",
+  "change": "When independent partial quadrature hits the requested charge exactly, collapse both bounds to the exact linearly interpolated voltage. Reuse all other checks. Preserve the frozen source, first outcome and failed audit."
+}

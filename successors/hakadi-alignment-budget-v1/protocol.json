@@ -1,0 +1,12 @@
+{
+  "study": "en02/hakadi-alignment-budget/1.0.0",
+  "robust_receipt_sha256": "15e59be66700a164324d3317b538c8716bcbec6a924f7f858d200bce30f1b3ff",
+  "cells_requiring_inverse_search": ["1"],
+  "maximum_shift_Ah": "1/20",
+  "maximum_error_V": "1/40",
+  "families": ["nominal_symmetric", "negative_edge_anchored"],
+  "search_width_Ah": "1/20000",
+  "width_target_V": "1/100000000",
+  "maximum_rounds_per_fit": 12,
+  "interior_cut_bits": 24
+}

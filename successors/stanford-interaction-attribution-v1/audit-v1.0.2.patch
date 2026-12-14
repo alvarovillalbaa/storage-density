@@ -1,0 +1,19 @@
+--- audit.py
++++ audit.py
+@@ -116,10 +116,14 @@
+     grid = [-offset, -offset / 2, D(0), offset / 2, offset]
+     possible = [[p.hit(cutoff + delta) for delta in grid] for p in profiles]
+-    low_and_high = [(stops[0], stops[-1]) for stops in possible]
++    low_and_high = [(stops[-1], stops[0]) for stops in possible]
+     record = trace["offset_attribution"]
+-    if all(end is not None for pair in low_and_high for end in pair):
++    observed = all(end is not None for pair in low_and_high for end in pair)
++    if observed and all(end[1] > 0 for end in low_and_high[0]):
+         energies = [work_deficit(group) for group in product(*low_and_high)]
+         for expected, value in zip(trace["energy_error_Wh_box"], (min(energies), max(energies)), strict=True):
+             agrees(expected, value)
+         counts["offset_energy_vertices"] += len(energies)
++    else:
++        require(trace["energy_error_Wh_box"] is None, "undefined multiplicative offset range")
++        counts["undefined_offset_energy_ranges"] += 1
+     if record["status"] == "bounded":

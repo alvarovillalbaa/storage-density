@@ -1,0 +1,15 @@
+{
+  "version": "en02/stanford-series-bypass/1.0.0",
+  "question": "How much terminal work can ideal permanent cell bypass recover after the first cell cutoff under the same minimum string voltage?",
+  "registration": "Reuse all published Stanford stand-alone cell traces and the previously exposed six-cell cutoff cases. Freeze the arm definitions, thresholds, censoring and audit before calculating bypass outcomes.",
+  "series_receipt_sha256": "0eaddfb75028f40b498eed8674b4511c3664aeef9089eabb2f587909962500b7",
+  "dataset_doi": "10.17632/kxsbr4x3j2.2",
+  "cell_cutoffs_V": ["2.7", "3.0", "3.2"],
+  "bus_floors_V": ["0", "12", "15", "18"],
+  "per_bypassed_cell_drop_V": ["0", "0.05", "0.10"],
+  "model": "Maintain the common extracted charge coordinate of the inherited six-cell series reconstruction. Stop-on-first uses all six cells until the earliest individual cutoff, the output floor, or loss of source support. Permanent bypass removes every cell at its first cutoff, including ties and initial cutoffs, and keeps all supported cells above cutoff in series. The remaining cells follow their unchanged standalone charge-voltage profiles. Deliverable string voltage equals the sum of active cell voltages less the registered constant drop for each bypassed cell. Work is the exact integral of deliverable voltage in Ah over uninterrupted supported service.",
+  "events": "At each active-set segment check the output floor at the right-limit starting voltage and every union knot, with the first at-or-below voltage ending service immediately. Include the left-limit voltage of a segment at its closing event. Stop immediately when any active record ends without an observed cell cutoff. A confirmed floor crossing takes precedence on that same segment. Retain all-cells-removed as distinct from voltage-floor and support stops. Never restart after a floor crossing.",
+  "primary": "At the 3.0 V cell cutoff and zero bypass drop, compare exact incremental work for 12, 15 and 18 V string floors. Report how many strings recover positive energy, work and percentage of independently usable work missed by the no-bypass comparator. Compare the fixed arm at 18 V to the earlier first-cell score. Retain both ideal and constant droop results, censoring cases and a no-floor zero-drop energy closure control.",
+  "exact_onset": "If the first cell cutoff is observed and a positive-length surviving segment begins there, report the strict supremum string floor for any bypass gain at each drop. This is the lesser of the lowest pre-bypass bus voltage and the first post-bypass voltage. For an initial bypass only the post-bypass voltage applies. Leave it undefined when no surviving segment can be observed.",
+  "limits": "Conditional topology and energy comparison using separate cell records, with no switching dynamics, electrical discharge control, measured converter efficiency, changing thermal or shared current effects, re-entry or physical pack validation. The voltage thresholds and drop values are modeled comparison inputs rather than approved setpoints."
+}

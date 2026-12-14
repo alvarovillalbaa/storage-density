@@ -1,0 +1,35 @@
+{
+  "artifact_id": "EN-02:new-cell-transfer:registration:369b7c0933f9fee45389f8b038b0f0c49a4151dd8c8ac2debf8bdafbed9e5409",
+  "artifact_type": "ProspectiveVoltageTransferRegistration",
+  "evidence_class": "derived",
+  "limitations": [
+    "Preparation and authored software controls only;no new source acquisition,README inspection,MAT decoding,cell scores,independent audit or empirical replay.",
+    "Old ETag and source size derive from retained directory;live refresh failed DNS and sandbox escalation was rejected. No current object-state assertion.",
+    "Four fixed models and all source discharges required;new cell labels are not authenticated independent lots or new laboratory experiments.",
+    "No physical parameter,pack,thermal,lifetime or operating-authority claim;source rights and metrology remain unresolved."
+  ],
+  "payload_path": "registration.json",
+  "payload_schema": "en02/new-cell-transfer/1.0.0",
+  "payload_sha256": "369b7c0933f9fee45389f8b038b0f0c49a4151dd8c8ac2debf8bdafbed9e5409",
+  "producer_version": "en02/new-cell-transfer/1.0.0",
+  "project_id": "EN-02",
+  "provenance": {
+    "created_at": "2026-11-18T12:26:39.945451Z",
+    "parent_artifact_ids": [
+      "EN-02:monotone-charge:evaluation:2d2d34d21c1f7df2a335f0d7a8846062ce4b812c1dbcc86cb6c4248c34ff7119"
+    ],
+    "producer_revision": "1c5ff09917a07c2445f23d378ee9869cae766311",
+    "source_refs": [
+      "https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/",
+      "source-contract.json SHA256 1883e169d39a7418084c9854c568f506ef08d81bde7c2c6d4b7a15a635a48101"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "charge": "Ah",
+    "current": "A",
+    "energy": "Wh",
+    "time": "s",
+    "voltage": "V"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "study": "en02/hakadi-charge-voltage-tolerance/1.0.0",
+  "quarter_tolerance_verification_sha256": "7ef870e9799e665095e39b37a0c82254425061bbc55a7443b9e2aef654e33943",
+  "voltage_tick_V": "1/10000",
+  "tolerance_A": "1/10000",
+  "outer_current_units_per_A": 1000000,
+  "maximum_subdivisions_per_case": 16384,
+  "cases": [
+    {"count": 80, "quarter_witness_cap_ticks": 41000},
+    {"count": 81, "quarter_witness_cap_ticks": 40650},
+    {"count": 82, "quarter_witness_cap_ticks": 40227}
+  ],
+  "question": "What is the first 0.1 mV-grid per-cell cap that admits each of the 80, 81 and 82 string configurations at the fixed TalTech power floor and 100 microamps of allowed absolute difference in each quarter mean?",
+  "method": "Check rational centers of the inherited quarter-current support intervals to give a feasible upper cap. Inherit the power-only exclusions and the verified fixed-tolerance exclusions. Sweep all recorded native start pieces up to the seed cap. Each pair box has an exact power upper bound, a current discrepancy lower bound, and a voltage lower bound from its affine rolling endpoints and common interior samples. Explore the smallest voltage bound first. Evaluate rational endpoints and midpoints, retaining the best eligible cap, then bisect unresolved boxes. Report the resulting grid bracket and a rational attaining witness.",
+  "audit": "Reparse the observed traces and repeat with exact quadrature, independent current interpolation, reversed fourth-quarter sweep, and affine voltage interpolation from the two endpoint weights. Check the witnesses with the literal maximum over each full ten-second window.",
+  "scope": "Per-window voltage and terminal power under the declared piecewise-linear archive and fixed dispatch. Voltage calibration, synchronous operation, and pack charge acceptance along the stock trajectory remain separate questions."
+}

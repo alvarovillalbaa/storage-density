@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:en02:standard-thermodynamics:1.0.0",
+  "title": "Fixed JANAF standard-state water-formation producer payload",
+  "type": "object",
+  "required": ["schema_version", "producer_project", "evidence_class", "input_sha256", "producer_code_sha256", "faraday_C_mol_exact", "dataset", "conditions", "reaction_basis", "species_ledger", "thermodynamics", "mass_accounting", "uncertainty_status", "unsupported_claims"],
+  "additionalProperties": false,
+  "$defs": {"decimal": {"type": "string", "pattern": "^-?(0|[1-9][0-9]*)(\\.[0-9]+)?$"}, "hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"}},
+  "properties": {
+    "schema_version": {"const": "en02/standard-thermodynamics/1.0.0"},
+    "producer_project": {"const": "EN-02"},
+    "evidence_class": {"const": "sourced_standard_state_calculation"},
+    "input_sha256": {"$ref": "#/$defs/hash"}, "producer_code_sha256": {"$ref": "#/$defs/hash"},
+    "faraday_C_mol_exact": {"const": "96485.3321233100184"},
+    "dataset": {"type": "object", "required": ["dataset_id", "dataset_version", "transcription_sha256", "source_urls", "mass_source_urls", "mass_convention"], "additionalProperties": false,
+      "properties": {"dataset_id": {"const": "nist-janaf-fourth-edition-298.15K-v1"}, "dataset_version": {"type": "string"}, "transcription_sha256": {"$ref": "#/$defs/hash"}, "source_urls": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "string"}}, "mass_source_urls": {"type": "array", "items": {"type": "string"}}, "mass_convention": {"type": "string"}}},
+    "conditions": {"type": "object", "required": ["temperature_K", "standard_pressure_Pa", "activities", "gas_reference", "water_product_phase"], "additionalProperties": false,
+      "properties": {"temperature_K": {"const": "298.15"}, "standard_pressure_Pa": {"const": "100000"}, "activities": {"const": "unity"}, "gas_reference": {"const": "ideal_gas"}, "water_product_phase": {"enum": ["liquid", "ideal_gas"]}}},
+    "reaction_basis": {"const": {"H2_consumed_mol": "1", "O2_consumed_mol": "0.5", "H2O_produced_mol": "1", "electron_mol": "2"}},
+    "species_ledger": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "object", "required": ["species_id", "role", "phase", "moles", "molar_mass_g_mol", "mass_g", "supply", "standard_formation_enthalpy_J_mol", "standard_entropy_J_mol_K", "source_url", "source_table"], "additionalProperties": false,
+      "properties": {"species_id": {"enum": ["H2_g", "O2_g", "H2O_l", "H2O_g"]}, "role": {"enum": ["reactant", "product"]}, "phase": {"enum": ["liquid", "ideal_gas"]}, "moles": {"$ref": "#/$defs/decimal"}, "molar_mass_g_mol": {"$ref": "#/$defs/decimal"}, "mass_g": {"$ref": "#/$defs/decimal"}, "supply": {"enum": ["onboard", "external", null]}, "standard_formation_enthalpy_J_mol": {"$ref": "#/$defs/decimal"}, "standard_entropy_J_mol_K": {"$ref": "#/$defs/decimal"}, "source_url": {"type": "string"}, "source_table": {"type": "string"}}}},
+    "thermodynamics": {"type": "object", "required": ["reaction_enthalpy_J_mol_water", "reaction_entropy_J_mol_water_K", "reaction_gibbs_J_mol_water", "reversible_electrical_work_J_mol_water", "enthalpy_release_J_mol_water", "reversible_heat_rejection_J_mol_water", "reversible_voltage_V", "thermoneutral_voltage_V"], "minProperties": 8, "maxProperties": 8, "additionalProperties": {"$ref": "#/$defs/decimal"}},
+    "mass_accounting": {"type": "object", "required": ["all_consumed_reactants_kg_per_mol_water", "onboard_consumed_reactants_kg_per_mol_water", "external_consumed_reactants_kg_per_mol_water", "water_product_kg_per_mol_water", "reactant_product_mass_residual_kg_per_mol_water", "reversible_electrical_Wh_per_kg_all_consumed_reactants", "reversible_electrical_Wh_per_kg_onboard_consumed_reactants", "enthalpy_release_Wh_per_kg_all_consumed_reactants", "enthalpy_release_Wh_per_kg_onboard_consumed_reactants"], "minProperties": 9, "maxProperties": 9, "additionalProperties": {"$ref": "#/$defs/decimal"}},
+    "uncertainty_status": {"const": "central_tabulated_values_only_no_uncertainty_model"},
+    "unsupported_claims": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+  }
+}

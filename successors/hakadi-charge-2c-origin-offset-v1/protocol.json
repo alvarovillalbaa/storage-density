@@ -1,0 +1,13 @@
+{
+  "study": "en02/hakadi-charge-2c-origin-offset/1.0.0",
+  "widened_alignment_verification_sha256": "2988b997e799369fc0c1016fb5ad91f9dbc65fd025596b73c3e806a698d5a74e",
+  "count": 83,
+  "caps_ticks": [40400, 40760],
+  "outer_current_units_per_A": 1000000,
+  "target_bracket_width_Ah": "1/100000",
+  "maximum_subdivisions_per_case": 16384,
+  "question": "What is the smallest differential opening charge that permits charge-coordinate equality at an archive recharge window meeting the inherited 83-string power, voltage and quarter-current limits?",
+  "objective": "Minimize absolute cell-1-minus-cell-2 opening offset over continuous start pairs and admissible static bias and phase-transition charges. Preserve the worst static bias corners for window feasibility.",
+  "stopping": "Stop each cap when a feasible point and a complete lower bound differ by at most 0.01 mAh, the cover is exhausted, or the subdivision budget is reached. Retain the actual bracket and unresolved status.",
+  "scope": "Two archived post-2C traces, elapsed time origins at each first preceding discharge sample, nominal channel timing and fixed continuous window starts. The opening-charge offset is an additive coordinate parameter."
+}

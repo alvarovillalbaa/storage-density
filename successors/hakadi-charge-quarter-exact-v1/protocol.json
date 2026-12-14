@@ -1,0 +1,10 @@
+{
+  "study": "en02/hakadi-charge-quarter-exact/1.0.0",
+  "quarter_window_receipt_sha256": "0ac28a19a01f8da5004f558e0f829e6293719073b9826dd231a8fa7664656293",
+  "increments_over_half_window_minimum": [1, 2],
+  "maximum_low_rank_subdivisions_per_pair": 128,
+  "primary": "At each registered voltage cap, determine whether either of the first two larger string counts supports a ten-second recharge pair with all four quarter means exactly equal and enough summed terminal power.",
+  "method": "Cover all voltage-eligible windows at the less restrictive of the two power requirements. Screen pair boxes with exact current and power intervals. Express four mean equalities as linear equations in u squared, u, v squared, and v for normalized window starts u and v. Eliminate rank-four and rank-three cases; reconstruct linear or quadratic roots with exact rational or quadratic-field arithmetic. Try literal slices and bounded interval subdivision on lower-rank cases. Preserve unresolved cases if the available proof cannot exclude them.",
+  "controls": "Check the four native coverage domains with independent raw-sample parsing, exact Simpson power quadrature, midpoint interpolation of current polynomials, reverse current-overlap sweep, and a different pivot order. Verify both starts lie in their archived voltage-eligible pieces and evaluate exact power at every algebraic witness used.",
+  "scope": "Exact equality in the piecewise-linear current archive. The discrete meter values, interpolant and per-window power test do not identify physically synchronized charge acceptance along the dispatch stock trajectory."
+}

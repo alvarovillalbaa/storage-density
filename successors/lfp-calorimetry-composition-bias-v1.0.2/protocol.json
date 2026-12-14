@@ -1,0 +1,5 @@
+{
+  "study": "en02/lfp-calorimetry-composition-bias/1.0.2",
+  "audit_correction_freeze_sha256": "8163fcfd8e0892aa2d0ed8de0eec94e7bf724f9ad6b5c026bb9922c052c7d836",
+  "scope": "Compare the original and revised scientific fields in their canonical JSON representation, and run the corrected independent proof"
+}

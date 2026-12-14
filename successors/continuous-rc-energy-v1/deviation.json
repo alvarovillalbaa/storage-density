@@ -1,0 +1,14 @@
+{
+  "coefficients_refitted": false,
+  "frozen_parent_bytes_changed": false,
+  "kind": "additive_observable_extension",
+  "new_confirmation": false,
+  "parent": "en02/nasa-voltage-model/1.0.0",
+  "postfreeze_deviations": [],
+  "preseal_choices": [
+    "Use all four already exposed cells, both frozen models and complete untrimmed records.",
+    "Use a high-order stable polynomial route versus independent high-precision closed exponential moments; no new physical circuit, parameter or heat identification."
+  ],
+  "reason": "The parent integrates linearly interpolated nodal model voltage, not the continuous proxy equation. This successor changes the energy observable only and adds its passive-circuit storage/loss decomposition.",
+  "schema_version": "continuous-rc-deviation/1.0.0"
+}

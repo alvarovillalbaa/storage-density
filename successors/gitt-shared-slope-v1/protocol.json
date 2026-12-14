@@ -1,0 +1,33 @@
+{
+  "version": "en02/gitt-shared-slope/1.0.0",
+  "question": "Can the mid-pulse and subsequent relaxation voltages share the signed slope of an isolated rectangular-pulse diffusion response when both switch times may vary within their observed sample gaps?",
+  "scope": "Exploratory full-cohort reuse of exposed NMC811/graphite records. The voltage fits have independent intercepts and a shared signed coefficient. Two preselected relaxation windows are paired with the same 10–30 s active window.",
+  "active_window_s": [10, 30],
+  "relaxation_windows_s": {"10-30": [10, 30], "10-60": [10, 60]},
+  "budgets_V": ["1/10000", "1/2000", "1/1000", "1/500", "1/200"],
+  "active_threshold_A": "1/2",
+  "near_nominal_current_tolerance_A": "1/200",
+  "root_bits": 54,
+  "audit_root_bits": 86,
+  "source_files_sha256": {
+    "successors/coexistence-brackets-v1/record.py": "a838c33be93255f108815486e8979a5754fff51cbef187a780665091dc3c6e48",
+    "successors/finite-scale-v1/record.py": "6dd18003a75b70d07188dad6ab8e7270731a48b33402e4ddf365724407985289",
+    "successors/gitt-pulse-v1/protocol.json": "16ed17d77e6fa4babf34a3186728f55fa8ea6d11237773ac1d63d0e96d63c04c",
+    "successors/gitt-pulse-v1/record.py": "cc433ef20504bf18915bad88559ac640bd315e99e3786a95b47f3872b1b0397f",
+    "successors/gitt-pulse-v1/results/study.json": "795a8604942dec81fb27b0179b6bb98614561a00a6b390a1f81fd312663710ca",
+    "successors/gitt-recovery-v1/results/audit.json": "51f0093b9c6b8dad19162ec83cf271882658c401a67227b434a07bc00d444109",
+    "successors/gitt-recovery-v1/results/source-rows.csv.gz": "59b23dbb22723fda49c1cd347b3cdbad0b2c3f2ad1a3aa8f80d3e303f91f326c",
+    "successors/gitt-recovery-v1/results/study.json": "c6c0934eb21608356a8b9d35a43c97a79b0b7eed6179da284f954914ad1e2da7",
+    "successors/half-mean-global-v1/record.py": "b6a60f1fe6eb10541d740bedd0aadd0977bfe55123f27c488b71f729e0b5fa36",
+    "successors/off-half-coexistence-v1/record.py": "db0442858155ca93a098c4010007fa040d57b46c59a491d56b99b06787aee20e",
+    "successors/off-half-global-v1/record.py": "b9b6f9f1feaafb0a2f8765c141408887ca0868a245aefc2f277e6eb9b3c105fe",
+    "successors/projection-defect-v1/record.py": "09cc6f69d0dcec56dc03de2bedca4bcf678d34829d56e2005496974894905a22"
+  },
+  "source_cohort": {"traces": 5, "source_rows": 176320, "pulses": 190, "paired_window_roles": 380},
+  "limits": [
+    "Threshold-based sample timing is conditional. Both windows use observed source-clock membership.",
+    "Separate voltage offsets absorb constant branch offsets including an instantaneous current-dependent voltage jump.",
+    "Whole-box exclusion, one timing witness, and uniform-in-timing compatibility have different meanings.",
+    "A shared slope is only a voltage-shape test of an isolated rectangular pulse with one effective local diffusion amplitude. Real cell histories and separate electrode contributions remain unresolved."
+  ]
+}

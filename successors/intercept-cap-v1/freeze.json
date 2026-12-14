@@ -1,0 +1,21 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "fd10541581886b744b470917a620b3432581ab21620c5689be7e913bbb4f5513",
+    "audit.py": "a8db8237f0e0bf587575b8ac87d31b2851dd53562bc2af1de0827b29498407af",
+    "deviation.md": "e8e9dbe36a1bbc698bd2d1a047cf7a57f5dc5b7f1532f02e4290d32615a49bdc",
+    "inputs.json": "e432fe8fa8a1c7bfa4a113ca4586a60a47fef3687486a5437ed631216487280c",
+    "model.py": "899119a2cf904d91ad15f754db34a72afa0c2ba4531faf1a46b9100389bcb5c5",
+    "protocol.json": "adbed4bd7f2e2aad616d211db24e48f9a776871d3f73d58312b7a747be39b421",
+    "record.py": "7266d051b026bd949ad0eee9addc9e2f810e56c3969c92453c142dd43b1e76fb",
+    "reference.md": "57bcc37b2802e1d587d7b5114517774dc2ca62a84931427a904eeb066fbab84c",
+    "source-binding.json": "6922f29b7d064166f57c07fa257edfd0ce5bd83e42fba3e8d92e42d5ad8e7618",
+    "sources.py": "b4714e0fb699f448b83a99f41caebb445a4f441a2a6ff48feec82a60987be0d2",
+    "study.py": "bdd0123d3eaa52a80553bb0a239db196f6ebfb7cbb7516b893b45ed2654278ee",
+    "tests/unit/test_cap.py": "fc1763d44678f34f645bd361090be6c57875a7635c336ba668171be8fb9741e1"
+  },
+  "recorded_at": "2026-11-20T14:45:14.655020+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "en02/intercept-cap/1.0.0"
+}

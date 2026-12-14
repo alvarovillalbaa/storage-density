@@ -1,0 +1,29 @@
+{
+  "version": "en02/m50-rest-forecast/1.0.0",
+  "question": "How accurately can the first ten minutes of post-discharge rest predict terminal voltage at 30, 60 and 120 minutes on an excluded LG M50 cell?",
+  "dataset_doi": "10.5281/zenodo.4032561",
+  "producer_pins": {
+    "m50-lab-transfer-v1": {
+      "freeze": "0c2e39b2a3fd08eb7d16c2b8b9ef6f2c2d701c62050c004ec5c1319a886f1b17",
+      "study": "50cb3727028cdd7541104c97df3850444b52f53b1efe1c33e599e4bff6246d49"
+    },
+    "m50-energy-recovery-v1": {
+      "freeze": "1d4fae580a73677ee6de910e94484330997fd06f412f1b682b618930dad20f77",
+      "study": "58d86091d3ada80f6a8fecfc592ffc034edaf125697e495ed9a1af2992117caf"
+    }
+  },
+  "cell_ids": ["02", "03", "04"],
+  "discharge_steps": [7, 12, 17, 22],
+  "prefix_targets_s": [30, 60, 120, 240, 360, 600],
+  "forecast_targets_s": [1800, 3600, 7200],
+  "max_sample_gap_s": 30,
+  "tau_grid_s": [15, 30, 60, 120, 240, 480, 900, 1800, 3600, 7200, 14400, 28800],
+  "diagnostic_absolute_error_V": "0.005",
+  "arms": ["persistence", "pooled_donor", "same_current_donor", "exponential_prefix", "inverse_root_prefix", "exponential_donor_tau", "inverse_root_donor_tau"],
+  "admission": "Use the zero-current two-hour rests immediately following all twelve accepted discharges, including the three 7.5 A discharges with unobserved recharge. Verify terminal rest observations against frozen recovery results and validate the two logged clocks. Equal step timestamps keep the last publisher record at that timestamp.",
+  "information_cutoff": "Use the last logged observation at or before each of the six prefix targets. Only those observations and nominal current are supplied from the target rest to the prediction function. Interpolate the three scoring values with the surrounding rest points, or take the last sample at a coincident timestamp. No reference requires extrapolation.",
+  "shapes": "For h(t) = -exp(-t/tau) or h(t) = -1/sqrt(t+tau), use Vhat(t)=Va + A*(h(t)-h(ta)), where Va and ta are the last causal prefix observation. Fit A by prefix least squares subject to A>=0. The prefix-only arm selects tau by early sum of squared errors. The donor-calibrated arm selects one tau per fold and family by minimum summed absolute error at all three horizons in the other two cells, fitting a separate prefix amplitude per donor trace. Ties choose the smaller tau.",
+  "comparators": "Persistence uses Va. Pooled and same-current donor arms add the corresponding mean increment from each donor's causal anchor to its later measured voltage, with no target-late value used. Withhold every record of the target cell from donor calibration.",
+  "metrics": "Primary horizon is 7200 s. Retain signed errors, MAE, worst absolute error, counts at or below an authored 5 mV diagnostic, and errors split by cell and current across all three horizons. Report observed voltage and cell-temperature changes and the final hour drift. Comparisons are paired within one lab campaign, with no independence assumption across current or time within a cell.",
+  "scope": "Late recorded terminal voltage at zero recorded current. A finite extrapolation tests predictive utility only. The same protocol order and selected cutoff can mix rate, cell temperature, history and depth of discharge. The fitted shapes do not identify diffusion, heat, true OCV, SOC or energy closure."
+}

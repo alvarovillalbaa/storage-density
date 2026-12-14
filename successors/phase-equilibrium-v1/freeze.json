@@ -1,0 +1,15 @@
+{
+  "files": {
+    "README.md": "e4722a9d16d61407177de0ae414b7de72dc55800067a1eb7d8ef59c68ddd588c",
+    "audit.py": "ce193199dce4b760edb9305e20f5744e84399bfe092dfe3d7f7b1a5b8bb792c8",
+    "development.json": "7c9b73f26ab0530235e57c6ddf89f8eb53f6260b1b9a949b1768e7613f748b3d",
+    "flash.py": "5d73e2f08d0b737e2716a0cd8175b0588f94931e0e668c459d019e03b8fa7beb",
+    "helmholtz_minimum.py": "eab51b043a3afcb06ce11b02f9a6fa28a86daafb63b8063f3bca8ad9da012ced",
+    "protocol.json": "bc5000ced3ed965aa34ec95ee428f508eaee3c1ed1b3cad602acaa22b372148f",
+    "reference.md": "43c2c1bdbba97791e8c67b3cd4d5d367ccf9a4e04b2afbf7b11dc1d8f0c92c94",
+    "source-contract.json": "5e9bdf8e5b921662d124fa969b3053a4754276202421920718a0ddd102aa7a3a",
+    "study.py": "c1c5cec5b2678ab2c9582b09476f9112b5f0286323e8ca0c2314f9134ac62da6",
+    "tests/unit/test_flash.py": "dfcce605c5644e3d3282924298a333ee0c3cbf031e395059ebf63a23bd53cbe1"
+  },
+  "version": "en02/phase-equilibrium/1.0.0"
+}

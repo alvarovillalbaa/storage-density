@@ -1,0 +1,12 @@
+{
+  "study": "en02/hakadi-charge-start-jitter/1.0.0",
+  "rolling_span_verification_sha256": "cd73562de0435863c6da589fd8544e45594458b30efdb1dd1d010fbd11e02cfb",
+  "radius_tick_ms": "1/10",
+  "maximum_radius_ticks": 1000,
+  "outer_current_units_per_A": 1000000,
+  "maximum_subdivisions_per_probe": 8192,
+  "maximum_power_refinements_per_witness": 24,
+  "question": "What is the largest start-time uncertainty radius on the 0.1 ms grid that admits two independent 10 s archive windows at each inherited count and cap, with the same four quarter-average current limits, independent static sensor biases, and 1 W terminal-power reserve?",
+  "method": "Each recorded window start can move independently by any constant offset in the closed interval. Erode the voltage-eligible start domains by the radius. Check exact quarter-average current extrema over all shifts. Enclose worst-case power with piecewise Bernstein bounds. Use monotonicity in the radius, certifying every probe by a witness or by covering all nominal start pairs with exclusion bounds. Preserve any open bracket at the subdivision budget.",
+  "scope": "A sensitivity of the inherited piecewise-linear archive model. The uncertainty changes the origins of the windows while keeping their durations fixed. The quarter test covers four corresponding fixed quarters. The radius is per trace, with a possible relative displacement of twice the radius. Neither hardware timing nor joint pack operation is measured."
+}

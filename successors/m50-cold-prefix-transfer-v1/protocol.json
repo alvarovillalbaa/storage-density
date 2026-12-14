@@ -1,0 +1,15 @@
+{
+  "study": "en02/m50-cold-prefix-transfer/1.0.0",
+  "parent_receipt_sha256": "fb3c762b23d99ac3ef8b6e06d368c0ff98de60cdc05eb4b008aed903aafed8f7",
+  "target_temperatures_C": [5, 25],
+  "mean_discharge_current_A": ["99/20", "101/20"],
+  "target_ids": [1, 2, 3, 4, 5, 6],
+  "anchors_V": ["37/10", "18/5", "7/2"],
+  "cutoffs_V": ["17/5", "33/10", "16/5", "31/10", "3"],
+  "primary_cutoff_V": "16/5",
+  "references": ["chen_25C", "stanford_25C", "stanford_same_temperature"],
+  "primary": "At 5 C and 3.2 V, compare the absolute Chen 25 C donor median with forecasts adding the median donor remaining work to target work measured through 3.7, 3.6 and 3.5 V. For each arm give six-cell MAE, maximum error, mean signed error, bracket-guaranteed gains and the range of observed target work fractions consumed. Report the matched 25 C results and both Stanford controls without selecting an anchor after evaluation.",
+  "donors": "Use all three Chen cells and five Stanford labels per reference after excluding the target's published cell label at both temperatures. Retain room-temperature and matched-temperature controls even when identical. No target data after the anchor enter any per-cell prediction. If a required contact is missing, retain the comparison as censored.",
+  "adjacent_sample_model": "At each first contact retain chronological adjacent-sample work bounds and exact linear-in-time integration of voltage times current. Translation bounds use independent target-prefix and donor-contact brackets with a nonnegative donor remainder. For an arm and the absolute comparison, bound absolute loss gain over their marginal prediction brackets and a shared target work bracket. These are deterministic work enclosures; the rectangular model allows dependencies other than the shared actual value to vary independently.",
+  "scope": "The published Stanford labels define exclusion groups, and six matched labels do not imply independent temperature replicates or causal thermal attribution. The anchors and endpoints were previously exposed in parent work. No matched 5 C Chen discharge, lot holdout, electrochemical mechanism identification or pack qualification."
+}

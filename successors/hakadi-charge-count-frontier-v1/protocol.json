@@ -1,0 +1,12 @@
+{
+  "study": "en02/hakadi-charge-count-frontier/1.0.0",
+  "half_window_receipt_sha256": "71f2f51398837eb204a3d8949303d27440398a27bd0b63e2e6d013189ea23dd0",
+  "cases": [[40227, 82], [40650, 81], [40704, 81]],
+  "continuity_candidates": 64,
+  "inverse_bisections": 28,
+  "refinement_limit": 0,
+  "mean_current_tolerance_A": "1/1000000",
+  "primary": "At each registered voltage, evaluate the first candidate count above the previously proved charge exclusion. Find whether both five-second means can match exactly while complete-window average power reaches the same TalTech floor. Preserve witnessed bounds and unresolved candidates.",
+  "controls": "Reconstruct all phases independently, compare the pinned same-cap smaller-count exclusion, and replay the continuity witnesses and all tested power floors.",
+  "scope": "A finite set of voltage caps in the independently recorded Hakadi archive with matching integrated charge in both halves. This is a conditional resource comparison at the TalTech power floor. Simultaneous current waveforms, availability across state of charge and real series-pack performance remain open."
+}

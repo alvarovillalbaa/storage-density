@@ -1,0 +1,76 @@
+{
+  "complete_electrical_cohort_rest_minutes": [
+    4,
+    8,
+    10,
+    16,
+    32
+  ],
+  "dataset": "10.17632/98thdkgp8z.1",
+  "object_ETag": "\"ed05bb0dacd60ecc5088e4a1ee87dca1\"",
+  "phase": "headers",
+  "policy": "One public HTTPSGETper exact range,HTTP1.1,TLS verified,If-Match objectETag,at most3HTTPSredirects,no retries/authentication,30smaximum. Require206/exactrange/ETag/length. No whole-archive SHAclaim or numeric-code execution.",
+  "requests": [
+    {
+      "CRC32": "f1aeb749",
+      "compressed_bytes": 375970,
+      "decoded_bytes": 1335081,
+      "end": 11373696,
+      "id": "nmc-iv-4-header",
+      "maximum_bytes": 256,
+      "member": "I-V_cycler_tr_4mins.npy",
+      "rest_label_minutes": 4,
+      "start": 11373441,
+      "url": "https://data.mendeley.com/public-files/datasets/98thdkgp8z/files/8f1c2470-88ef-46af-9b9f-a806248b3a06/file_downloaded"
+    },
+    {
+      "CRC32": "56303953",
+      "compressed_bytes": 618986,
+      "decoded_bytes": 2311260,
+      "end": 11749767,
+      "id": "nmc-iv-8-header",
+      "maximum_bytes": 256,
+      "member": "I-V_cycler_tr_8mins.npy",
+      "rest_label_minutes": 8,
+      "start": 11749512,
+      "url": "https://data.mendeley.com/public-files/datasets/98thdkgp8z/files/8f1c2470-88ef-46af-9b9f-a806248b3a06/file_downloaded"
+    },
+    {
+      "CRC32": "3f2aafab",
+      "compressed_bytes": 735718,
+      "decoded_bytes": 2796194,
+      "end": 12368854,
+      "id": "nmc-iv-10-header",
+      "maximum_bytes": 256,
+      "member": "I-V_cycler_tr_10mins.npy",
+      "rest_label_minutes": 10,
+      "start": 12368599,
+      "url": "https://data.mendeley.com/public-files/datasets/98thdkgp8z/files/8f1c2470-88ef-46af-9b9f-a806248b3a06/file_downloaded"
+    },
+    {
+      "CRC32": "b799da47",
+      "compressed_bytes": 1087174,
+      "decoded_bytes": 4258910,
+      "end": 13104674,
+      "id": "nmc-iv-16-header",
+      "maximum_bytes": 256,
+      "member": "I-V_cycler_tr_16mins.npy",
+      "rest_label_minutes": 16,
+      "start": 13104419,
+      "url": "https://data.mendeley.com/public-files/datasets/98thdkgp8z/files/8f1c2470-88ef-46af-9b9f-a806248b3a06/file_downloaded"
+    },
+    {
+      "CRC32": "cebf1629",
+      "compressed_bytes": 2020486,
+      "decoded_bytes": 8163630,
+      "end": 14191950,
+      "id": "nmc-iv-32-header",
+      "maximum_bytes": 256,
+      "member": "I-V_cycler_tr_32mins.npy",
+      "rest_label_minutes": 32,
+      "start": 14191695,
+      "url": "https://data.mendeley.com/public-files/datasets/98thdkgp8z/files/8f1c2470-88ef-46af-9b9f-a806248b3a06/file_downloaded"
+    }
+  ],
+  "selection": "All five electrical members in the directory. Separate heat-sensor members and Mac resource forks are not electrical records;not acquired or used for thermal claims."
+}

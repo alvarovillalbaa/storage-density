@@ -1,0 +1,28 @@
+{
+  "all_prior_results_exposed": true,
+  "before_first_complete_reconciliation": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "45aad240e967cbe2dc98cd066a104dbcf748d027c663f3351b4703e923ab22da",
+    "acquire.py": "037a183e2590caf3b8794dc76317e42fd9069c92c5a5a09e38eacf8bc2f3407e",
+    "acquire_v1_0_1.py": "72cac0cc3d585f09ba8d4413a9b4de9aa575de0d1b9301bf6aacd40f9297a572",
+    "acquisition-fetch-v1-failure.json": "fc0c45030f402a28579ba15f9e2eefa0cdf32b2ccf80ebe6bb4c5c26f81ec041",
+    "acquisition-plan.json": "ceb8a58fb4ecfd0b96d158d6939762410b4b3f44d001a9d3ca45ac3dccdaa0d3",
+    "acquisition.json": "fdd74156b07c07495dabfaf497f46dadaf82a646b235a79a011032000baf94db",
+    "audit.py": "e4574bddaa494ba3c98007a4bc79b1b1d997935c29512f79b042dcec80383f20",
+    "fetch-base64-metadata.json": "53a151596b52bf02fef62d29eeafce2839f7386bc6f5f43df0afa7e2405406d1",
+    "header-transcription.json": "b101432fe2d5435e7b86e9a455f2111aef5e630927c5837e9a9c711835dce134",
+    "protocol.json": "fc2ffb24a1d63f4ac1aa2bf96c78bb136b94c713e5805dc1bf1bc7ff9ba7d4f0",
+    "reader.py": "a6d741d54cfb2ba8dc9b0697176ae8592547d1de81b59f89828c88157ce831af",
+    "record.py": "9cc7326a17dceeb1e02d2a9c7dd05fe6b4ea09b9230b91afe28d53501692ba4d",
+    "reference.md": "f9165fc6a844b0907f368d7d827e3a5d750cb10bdabf85ae58f69a3ea643dce2",
+    "source-binding.json": "5974f73110ebfad8efe4ce0e52260276bc38b7619533b9ef2916ad79b0486585",
+    "source-review.json": "98006d2bd3da69b73e9396d4fe393c6bab2263582434ca922b482f38f155304c",
+    "source/ocv_relaxation_24h.xlsx": "9b8c541675256c08c24cc6ebeb486a46d07c533a70bf4dabcca4955dba90e08a",
+    "study.py": "eb17ab16780bf34db53515e24321b610bfa36225cea6b8a4d2a0b9e76acddc7d",
+    "tests/unit/test_workbook.py": "7a805c039ab2031d37ef089160ac6d630ae19cf103616c1f275f5212fcea8e28",
+    "transport-plan-v1.0.1.json": "6871e8ec61647c611f129c25533142237d58c382b1777e36e8acf08e127aa1f2"
+  },
+  "recorded_at": "2026-11-20T21:21:07.238353+00:00",
+  "version": "en02/lfp-workbook/1.0.0"
+}

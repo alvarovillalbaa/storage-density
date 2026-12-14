@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "8baa456f8e87df4cc1b58ef340f4489385b8690e0ee26093f349735a2ca9b0aa",
+    "audit.py": "8c11423fde270f7453f4b093f144af7e3cbdbdfca45686b50509ef886ffdbe30",
+    "kernel.py": "a9a3debd30021e28d921449653333990113f733521bbb1e6b3029538886bac0d",
+    "protocol.json": "df07155ac43a950d1a2a20c92b84d0b839a1336fc0e9ad2bc7789ead55e3b011",
+    "record.py": "77803d210017f175adc2b9571a7586d70acb9b033376a41c7834ca4bcdd221a4",
+    "reference.md": "965d870833924c51253ec760ee1980e0ca13b7316080f60eca7419c678100e17",
+    "source-binding.json": "b806768db9a363bab5588cc8151456ce0d71ab96753f62bd581d5c5c8eb385b7",
+    "source-review.md": "54c2bf0c73daff75468f0dd5e188b8e66abeadb23521cc3114cf4b887f484bf5",
+    "study.py": "ebd739df263d59d005d3ae93c4d03ff9d0e635dddd6e28bd2afa4bd48bb34324",
+    "tests/test_reflection.py": "1f04955ef707f669182a13eda270096adeb5860ecc76f9c5a7fca8cab018106f"
+  },
+  "old_outcomes_and_authored_controls_exposed": true,
+  "recorded_at": "2026-11-21T11:43:55.534683+00:00",
+  "version": "en02/reflection-minimum/1.0.0"
+}

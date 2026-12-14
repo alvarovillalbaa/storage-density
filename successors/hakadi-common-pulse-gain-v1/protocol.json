@@ -1,0 +1,9 @@
+{
+  "study": "en02/hakadi-common-pulse-gain/1.0.0",
+  "previous_receipt_sha256": "ec412dcbb21dd554f216c4add3260a0bd0397a6daf41d74228ef85692a1e7328",
+  "width_target_V": "1/3000",
+  "maximum_splits_per_window": 512,
+  "primary": "For each frozen pulse response window, enclose the minimum worst-cell excess maximum absolute residual over the two archived attained cellwise affine fits, floored at zero. Use one shared nonnegative gain and independently adjustable charge translation and affine offset and slope for each specimen.",
+  "secondary": "Report the implied interval for the minimum excess above the two unknown exact cellwise optima, using their archived lower bounds for the upper endpoint. Report whether a shared-gain witness reaches the prior descriptive 25 mV ceiling for both cells.",
+  "scope": "Exploratory reuse of both published Hakadi specimens, their frozen 1C and 2C discharges, and the same measured early and end pulse summaries. Between-specimen sensitivity within these traces; no held-out or chemistry-wide validation."
+}

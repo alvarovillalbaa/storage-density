@@ -1,0 +1,11 @@
+{
+  "dataset": "10.17632/68rs3d99zc.2",
+  "metadata_status": "Official snapshot/root file list are HTTP200and declare version2,non-confidential data,and CCBY-NC3.0. Root listing contains README.rtf and cell_properties.png;no numerical files selected yet.",
+  "requests": [
+    {"id":"README.rtf","url":"https://data.mendeley.com/public-files/datasets/68rs3d99zc/files/6b752492-6031-44dc-900e-ccec08d4fee6/file_downloaded","bytes":2652,"sha256":"d6e491f80bad851cd37df40740f622e9d7dd46e0b2f7a795492c9a73942d2b26"},
+    {"id":"cell_properties.png","url":"https://data.mendeley.com/public-files/datasets/68rs3d99zc/files/19373913-f820-4f07-8930-5d85c467942b/file_downloaded","bytes":399886,"sha256":"7a37e0c00577608a18343cf443b59a98c4bb8056a62024c5c9896aae1d5a6bde"},
+    {"id":"folders-root-v2","url":"https://data.mendeley.com/public-api/datasets/68rs3d99zc/folders?parent_id=root&version=2","maximum_bytes":1048576}
+  ],
+  "policy": "One curl GET each,HTTPS/TLS verified,no retries or authentication,30smaximum. Official public-file routes may redirect at most3times to HTTPSobject storage;canonical folder metadata must not redirect. Verify registered document bytes/hashes before interpretation. Preserve all failures.",
+  "use": "Local noncommercial research/attribution only. No commercial reuse,publication or native SDK promotion. No mass,capacity,current or unit inferred from filenames alone."
+}

@@ -1,0 +1,11 @@
+{
+  "study": "en02/lfp-calorimetry-composition-bias/1.0.0",
+  "three_reads_receipt_sha256": "f03981bb7d4aa1836d5f1176e30c151f7c8a14f97bc2a3faba90616562ad8ec5",
+  "total_composition_halfwidth": "0.00145",
+  "common_fractions": ["0", "0.25", "0.50", "0.75", "1"],
+  "independent_heat_error_per_read_J_mol": "1",
+  "stationary_enclosure_rounds": 28,
+  "gain_bracket_units_per_one": 100000,
+  "gap_report_units_per_J_mol": 10000,
+  "scope": "Compare the best two-read calorimeter gain tolerance on the inherited composition grid as the same total composition error is allocated between common offset and independent residual"
+}

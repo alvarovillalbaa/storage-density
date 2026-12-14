@@ -1,0 +1,12 @@
+{
+  "classification": "prefreeze development, not registered source outcomes",
+  "registered_PR_conditions_evaluated": false,
+  "first_authored_tests": {"tests":8,"failures":1,"both_runtimes":"Python3.12.14 and3.11.16","cause":"Chemical first-law test performed Decimal arithmetic in caller default precision28; 4.449811629175346439888733551e-29 residual exceeded its1e-50 arithmetic threshold.","correction":"Test now uses private Decimal70 context. Scientific model/tolerance unchanged."},
+  "source_gate_development_denial": {"cause":"Strict lexical transcription rejected1296400 versus provider1296400.0.","correction":"Preserve all three provider pc scalar strings including .0; numerical values unchanged."},
+  "final_authored_tests_per_runtime":9,
+  "final_authored_tests_passed_both_runtimes":true,
+  "owner_native_verification": {"status":"PASS","tests":25,"pilot_attempts":8,"main_attempts":816,"independent_main_ledgers":816,"FND_envelopes":31,"original_outcomes_unchanged":true,"runtime":"existing Python3.12.14, read-only dependencies"},
+  "source_gate": {"upstream_raw_bindings":23,"ideal_payloads":18,"species":3,"exact_provider_Git_blobs_and_SHA256_checked":true},
+  "storage": {"preflight_exit":2,"free_GiB_observed":10.9,"required_GiB":34.0,"installations":0,"new_environments":0,"source_exports":0},
+  "limits":"Authored T2 cases check arithmetic and boundaries. Native replay checks old hypothetical pack results. Neither validates PR physical accuracy. No registered PR reaction/water outcome exists at this checkpoint."
+}

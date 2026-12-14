@@ -1,0 +1,18 @@
+{
+  "study": "en02/gitt-rest-pooling/1.0.0",
+  "source_receipt_sha256": {
+    "slope": "ef16b89f044c0b67e1f78b219fdd9724a4cd3629d67da3ea28ffc87d410fe1bc",
+    "transfer": "0e3bc740fe2edba9e1e1796cdba5ba9e77db7b6cf047ec2794866c20d1593ad7",
+    "pulse": "e55e5ad11450f4a8d15f999a9bbc7518a73f35134c67318c2303ffd5acee0299",
+    "recovery": "5794c95e94da9b984b72fc90c2ae59bec2ba3a5ad9c037e7b0e967b2d5027e57"
+  },
+  "labels_minutes": [4, 8, 10, 16, 32],
+  "families": ["ZERO_HISTORY", "EQUAL_HISTORY", "COMMON_ZERO_TO_TWO"],
+  "policies": ["local_rate_cap", "held_out_rate_cap", "without_rate_cap"],
+  "primary_budget_V": "1/2000",
+  "charge_spread_threshold_Ah": "1/80",
+  "charge": "At every recorded pulse start, enclose signed discharge charge integrated from that file's first sample. Within each adjacent sample interval the unknown current stays between its recorded endpoints, with no overshoot. Integrate both endpoints of this range exactly. The charge comparison allows each record to take any value in its own interval. Half the nominal 25 mAh pulse step is the descriptive spread threshold. This gives a relative charge comparison; unknown starting SOC and intersample overshoot remain outside it.",
+  "pooling": "Use every prior slope-projection decision, grouped by common residual allowance and original pulse ordinal. Keep singleton roles separate. For each multi-record group and history family, use directed certified slope intervals with local, transferred and no rate cap. Allow each file its own nuisance terms. Assess a common slope, the minimum spread over records and whether slope can be nondecreasing or nonincreasing with rest duration. For each order, bound the smallest Lipschitz slope variation per minute and save inner witnesses. If a file's projection is excluded or unverified, retain that source status separately.",
+  "verification": "Re-decode the entire lossless current tape independently and re-evaluate pulse charge. Check all slope witnesses and sharp lower slope-variation requirements using forward reachable intervals and infinitesimal rate reduction.",
+  "scope": "Exploratory reuse of selected voltage windows of one full cell, with a nominal ordinal match. No common initial SOC measurement, causal rest-duration effect, temperature calibration, electrode diffusion coefficient, independent specimen or pack transfer."
+}

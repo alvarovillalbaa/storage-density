@@ -1,0 +1,9 @@
+{
+  "study": "en02/yuan-gitt-sparse-reading/1.0.0",
+  "parent_receipt_sha256": "1c8ebe533fd3a4d5c4d020ecec3df221010705d6721d4aeb7a27961c1bdad08c",
+  "reading_halfwidth_mV": 1,
+  "maximum_discarded_samples": [0, 1, 2],
+  "primary": "Across the same 200 complete rests and six durations, find the sharp outer limits of the three-hour voltage when at most the registered number of prefix readings can be arbitrary. All retained readings receive the same independent 1 mV interval. Check whether the widened held-out reading interval actually intersects an attainable set and whether the outer midpoint halfwidth meets 10 mV.",
+  "controls": "Exactly reproduce zero-discard endpoints and coverage from the prior experiment. Keep the 5 mV uniform allowance as a historical comparator. Validate each retained chord and endpoint witness and use the exact certificates to prove that no better endpoint or missed compatible assignment exists. Tiny exhaustive deletion rosters check the pruning rule.",
+  "scope": "A sensitivity to sparse untrusted readings, not an instrument diagnosis. The held-out reading is never removed or used to select the forecast limits. Retain every rest, each infeasible prefix and each measured miss. All outcomes reuse the same observed rests."
+}

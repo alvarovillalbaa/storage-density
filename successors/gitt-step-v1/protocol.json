@@ -1,0 +1,67 @@
+{
+  "version": "en02/gitt-step-preparation/1.0.0",
+  "question": "How does a recorded current-interruption voltage/current ratio depend on sampling delay, without identifying physical R0 or equilibrium?",
+  "stage": "PREPARATION_ONLY; complete source-body acquisition refused",
+  "external_preregistration": false,
+  "source_numeric_rows_exposed_before_freeze": 0,
+  "candidate": {
+    "DOI": "10.17632/98thdkgp8z.1",
+    "complete_electrical_member_rest_labels_minutes": [4, 8, 10, 16, 32],
+    "reported_cell": "one 1Ah NMC811/graphite pouch cell; physical serial not authenticated",
+    "reported_conditions": "20degC;1C discharge pulses;2.5percent SOC resolution;varied rest",
+    "reported_instrument": "Neware BTS4000 5V6A;source metrology not reviewed",
+    "license": "CC BY 4.0",
+    "units_from_author_notebook": {"time": "s", "current": "A", "voltage": "V"},
+    "current_sign_convention": "not authenticated; preserve signed values",
+    "whole_archive_publisher_SHA256_verified": false
+  },
+  "authored_sampling_rules": {
+    "active_abs_current_at_least_A": 0.5,
+    "rest_abs_current_at_most_A": 0.01,
+    "intermediate_band": "retain all source samples;last active before each maximal rest run after prior rest run",
+    "after_first_rest_offsets_s": [0, 1, 10, 60],
+    "selection": "first actual sample at or after offset within same maximal rest run;no interpolation",
+    "missing_target": "UNSUPPORTED_OFFSET;never borrow a sample beyond rest run",
+    "no_prior_active": "NO_PRECEDING_ACTIVE;retain all four offset slots",
+    "clock": "source order;equal timestamps counted;any reversal refuses entire record;no sorting/dropping",
+    "ratio": "(V_after-V_before)/(abs(I_before)-abs(I_after)) in ohm;keep its sign",
+    "signed_ratio": "also retain (V_after-V_before)/(I_after-I_before)",
+    "step_time": "only sample bracket width recorded;no inferred instantaneous current or voltage",
+    "sensitivity_scope": "authored fixed current thresholds;not a universal detection or instrument-uncertainty rule"
+  },
+  "binary_intake": {
+    "maximum_decoded_member_bytes": 16777216,
+    "maximum_rows_per_member": 250000,
+    "format": "NPY1.0,1Dobject array,protocol3 narrow data-only opcode interpreter",
+    "source_compatibility": "only first source header schema exposed;full numeric pickle compatibility unverified",
+    "source_code_execution": false,
+    "arbitrary_unpickling": false,
+    "numpy_or_scipy_dependency": false,
+    "integrity": "exact206ranges/objectETag/localZIPheader/DEFLATEend/decodedlength/CRC32/localSHA256;no whole-ZIP SHAclaim"
+  },
+  "counterexample": {
+    "evidence_type": "authored isothermal one-RC mathematical identity;not measured data",
+    "current_A": "1",
+    "U_V": "4",
+    "last_active_voltage_V": "3.8",
+    "last_active_time_s": "-20",
+    "first_rest_time_s": "0",
+    "recorded_relaxation_amplitude_V": "0.1",
+    "tau_s": "100",
+    "unobserved_switch_delays_s": ["1", "10"],
+    "recorded_rest_times_s": ["0", "1", "10", "60"],
+    "identity": "Rp=0.1*exp(delay/100);R0=0.2-Rp;V_rest(t)=4-Rp*exp(-(t+delay)/100)=4-0.1*exp(-t/100)",
+    "scope": "different positive R0/Rp and switch times reproduce every recorded current/voltage pair;this model example does not prove all GITT parameters unidentifiable",
+    "numeric_reference": "separate Decimal80 identity check;tolerance1e-70V;serialized40decimalplaces"
+  },
+  "future_recovery": "new versioned acquisition/admission only;preserve first refusal,freeze,source bodies and preparation outputs;unsupported source format requires deviation before numerical analysis",
+  "limits": [
+    "No complete measured trace acquired or analyzed",
+    "No empirical resistance,equilibrium,OCV,SOC,diffusion,entropy,thermal,life or pack-energy calibration",
+    "No source-independent specimen validation or chemistry ranking",
+    "LFP four-rate candidate deferred in full;three small files are not substituted",
+    "No native API or downstream EN03/AE05 artifact admission",
+    "No hardware experiment,operating authority,publication or recovered-laptop merge",
+    "Synthetic controls establish their stated arithmetic only"
+  ]
+}

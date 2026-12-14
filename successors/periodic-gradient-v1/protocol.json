@@ -1,0 +1,10 @@
+{
+  "study": "en02/periodic-gradient/1.0.0",
+  "parent_verification_sha256": "c1649ca79b24c27e0081d4153aa06cba9e6cdd3d665fcfc0d4973db0d9e37807",
+  "question": "How does replacing free endpoints by a periodic boundary change equilibrium and local uniform stability at the same dimensionless stiffness?",
+  "scope": "The original scalar regular-solution potential, fixed mean and positive squared-gradient penalty on a unit interval. The periodic class consists of H1 fields with equal endpoint traces. The free class is the original H1 interval without fixed endpoint values.",
+  "method": "Prove the exact equality of the periodic infimum at b and the free-endpoint infimum at 4b by a balanced antipodal cut and a reflected lift. Apply it to all 147 verified threshold views and 1470 grid roles at their authored numeric b. Keep the 20 inherited threshold intervals interval-valued.",
+  "local": "Use the same dimensionless mobility and time. The periodic first-mode Hessian is f''(mean)+4b. Keep growing, marginal and decaying roles separate.",
+  "audit": "Check every scaled threshold, grid relation and local sign by exact rationals. Lift both composition orientations of the ten archived rational lower witnesses. Verify the density of each affine segment along the composition coordinate, exact mean, periodic seam and the fourfold derivative integral.",
+  "limits": "Boundary-condition sensitivity of a dimensionless equilibrium model. No assigned material, physical length, kinetics, phase diagram for a device, pack consequence or operating authority."
+}

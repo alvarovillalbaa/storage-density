@@ -1,0 +1,12 @@
+{
+  "study": "en02/gitt-current-width/1.0.0",
+  "parent_receipt_sha256": "85d5afaa3aa2aafc11f4d808859485c8cbcbc99b62bd1a1c54a31fa1f08e79aa",
+  "offset_spans_and_rate_multiples": {
+    "0": ["1"],
+    "25/2": ["1", "2", "9/4", "5/2", "3", "4"]
+  },
+  "primary": "For each offset span and within-file slope-rate multiple, find the smallest fraction of the inherited current-integral radius needed to fit all 39 GITT windows with one current path per file. Evaluate every frozen history family, both voltage-decline cap roles and both directed slope projections. Keep unavailable fits explicit.",
+  "parameter": "Each between-start block uses center=(lower+upper)/2 and radius=(upper-lower)/2 in mAh. A common fraction in [0,1] scales each block radius, with an independent mixing choice inside the scaled interval. The corresponding trajectory is the convex blend of the trapezoidal interpolant and an endpoint-bounded current path. Fraction 0 uses the exact trapezoidal increments, fraction 1 is the joint-current study.",
+  "verification": "Retain offsets, corrected charges, mixtures and a common Lipschitz slope witness for each feasible directed minimum. Independently rebuild the current integrals and exclude stricter fractions using strict affine perturbation. Cross-check both mathematical endpoints against the frozen trapezoidal and joint-current controls.",
+  "scope": "Retrospective sensitivity in one NMC811/graphite full-cell dataset at the frozen residual budget. A fraction measures modeled integral freedom. No inferred real waveform, measured starting charge, diffusion coefficient or causal rest effect."
+}

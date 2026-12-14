@@ -1,0 +1,10 @@
+--- audit.py
++++ audit.py
+@@ -116,6 +116,6 @@
+     grid = [-offset, -offset / 2, D(0), offset / 2, offset]
+     possible = [[p.hit(cutoff + delta) for delta in grid] for p in profiles]
+-    low_and_high = [(stops[0], stops[-1]) for stops in possible]
++    low_and_high = [(stops[-1], stops[0]) for stops in possible]
+     record = trace["offset_attribution"]
+     if all(end is not None for pair in low_and_high for end in pair):
+         energies = [work_deficit(group) for group in product(*low_and_high)]

@@ -1,0 +1,16 @@
+{
+  "version": "en02/stanford-interaction-map/1.0.0",
+  "question": "Across which cutoff ranges does the same-cell multiplicative cold and rate forecast provably overestimate delivered energy under shared or independent threshold offsets?",
+  "parent_receipt_sha256": "9e459b54b1ce3737c4a1e079d436066e65ba645f4b444f8262980a7d8480ccd4",
+  "sign_method_receipt_sha256": "c1f864fffd57e86616cc12f6b9454f5bace616f50ddd60d669756b8454e23b15",
+  "source_doi": "10.17632/kxsbr4x3j2.2",
+  "nominal_cutoff_mV": [2700, 3200],
+  "offset_mV": 25,
+  "primary_mV": [2900, 3100],
+  "minimum_robust_cells": 16,
+  "cohort": "Reuse the same 18 cell identities (six per model) and four discharges per cell. Integrate extracted charge from observed current, use charge-linear voltage chords and the inherited first crossing. Error is cold times high-rate energy divided by warm reference energy minus observed combined-condition energy. Retain exact zero-work at-start outcomes, right censoring and an undefined zero reference.",
+  "bounds": "Use closed 1 mV cutoff bins and first-crossing monotonicity. Compare exact nominal cutoff, a common offset within a cell and independent offsets across its four roles. Reuse the overflow and extrema operations from the sealed Warwick cutoff analysis. Also report a lower bound on the number of cells that overestimate under a single offset shared across the complete cohort. This joint bound takes the minimum certified count over all reachable nominal bins. Use sign certificates for the entire bin; keep unclassified and unsupported regions.",
+  "primary": "Require at least 16 cells to be certified overestimates in every bin from 2900 through 3100 mV under independent offsets. Report the longest qualifying interval containing 3000 mV, the cells that qualify across that whole interval, and whether the stronger fixed-cell requirement passes for the primary range. Keep separate results by the three exact model labels and for all calibration modes. Do not assume a unique zero or independent specimens across bins.",
+  "verification": "Reproduce all published parent cutoff anchors and independent extrema at 2700, 3000 and 3200 mV. Independently reconstruct charge, energy and prior to crossing from the retained Stanford projection. Recheck the entire sign matrix and shared-offset bounds.",
+  "limits": "The threshold offsets are modeled and the 1 mV enclosure has unresolved bins. This is measured-cell archive evidence under a fixed chord model, with a reused cohort and nominal labeled rates. No absolute SOC, causal rate isolation, chemistry-wide ranking, physical uncertainty distribution or pack calibration."
+}

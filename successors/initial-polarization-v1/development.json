@@ -1,0 +1,17 @@
+{
+  "controls_receipt": "docs/results/2026/11-18/initial-polarization-authored-first.json",
+  "controls_receipt_sha256": "25bd75aff88c06b44189d3fbad5c879aa6d2be80c188be1bf07b62ddffe4818b",
+  "data_tier": "T2 authored information-boundary/circuit fixtures",
+  "preseal_corrections": [
+    "Derived the record numeric comparison count as29*336=9744,then added156 separate Decimal summary comparisons,for9900. This was corrected before any scientific capture.",
+    "Two attempted documentation patches had mismatched context and were rejected atomically; the corrected patch added the projection floor and analytic noise-amplification bound. No scientific evaluation had run."
+  ],
+  "runtime_versions": [
+    "Python3.12.14",
+    "Python3.11.16"
+  ],
+  "schema_version": "initial-polarization-development/1.0.0",
+  "source_exposure": "No new prefix/suffix outcome computed before this seal; all parent fits and complete cell records already exposed.",
+  "status": "PASS_AUTHORED_CONTROLS_BEFORE_SOURCE_EVALUATION",
+  "unit_controls_per_runtime": 17
+}

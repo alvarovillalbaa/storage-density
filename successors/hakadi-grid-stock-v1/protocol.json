@@ -1,0 +1,8 @@
+{
+  "study": "en02/hakadi-grid-stock/1.0.0",
+  "parent_receipt_sha256": "0b5d6d8e45f8906e5b51335dfe6a95a3311bbd670222d8d82053d63482ed66a4",
+  "units": {"cutoff": "uV", "power": "terminal_nW_per_series_pair", "work": "terminal_nWh_per_series_pair"},
+  "primary": "At every grid, extra common offset and string count in the pinned fixed-cutoff request, compute the largest robust usable work at a fixed cutoff that satisfies the AC power requirement throughout the timer range.",
+  "proof": "Use the adjacent failing and passing integer-microvolt power probes to find the smallest admissible grid setting. At this setting separately enclose power at the lowest common offset and longest timer, and work at the highest common offset and shortest timer. Verify the extrema, the smallest admissible setting and task lineage independently.",
+  "limits": "Reconstructed cell discharges with the inherited independent offsets, opening imbalance, terminal conversion, additive sharing and timer model. Charge acceptance and installed operation require separate evidence."
+}

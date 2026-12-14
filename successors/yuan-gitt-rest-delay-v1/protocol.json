@@ -1,0 +1,18 @@
+{
+  "study": "yuan-gitt-rest-delay-v1",
+  "acquisition_sha256": "c78a5746c3187f19792f68bf0aa8c4bda5c144b05dff6885dc2fc6707b984817",
+  "archive_sha256": "b4fa11eed6469c7e0bde046bcacd88495854fceb333705eb254a65ecf1061500",
+  "cohort": "All five CSV members from additional_cells_3hrest with original source rows, excluding the initialization rest from the GITT comparison",
+  "cell_labels": ["11", "13", "14", "15", "16"],
+  "expected_pulses_per_polarity_and_cell": 20,
+  "nominal_pulse_duration_s": 3600,
+  "reference_s": 10800,
+  "landmarks_s": [60, 180, 600, 1800, 3600, 7200],
+  "thresholds_mV": [1, 5, 10],
+  "early_flatness": {
+    "from_s": 60,
+    "to_s": 180,
+    "change_at_most_mV": 1,
+    "later_deviation_above_mV": 10
+  }
+}

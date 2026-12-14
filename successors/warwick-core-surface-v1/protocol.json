@@ -1,0 +1,21 @@
+{
+  "study": "en02/warwick-core-surface/1.0.0",
+  "threshold_C": "30",
+  "chamber_setpoint_C": "25",
+  "horizontal_reference": {"zero_s_x": [159, 162], "at_250000_s_x": [1249, 1252], "span_s": 250000},
+  "horizontal_radius_px": 1,
+  "vertical_padding_px": 2,
+  "reading_error_K": ["0", "0.25"],
+  "cycle_edges_x": [510, 565, 628, 691, 753, 816, 879, 942, 1005, 1068, 1131, 1193, 1256, 1319, 1382],
+  "panels": [
+    {"cell": "1", "y_scan_inclusive": [14, 170], "forty_C_y": [11, 13], "twenty_five_C_y": [154, 157]},
+    {"cell": "2", "y_scan_inclusive": [225, 380], "forty_C_y": [221, 224], "twenty_five_C_y": [364, 367]},
+    {"cell": "3", "y_scan_inclusive": [435, 591], "forty_C_y": [431, 434], "twenty_five_C_y": [574, 578]}
+  ],
+  "color_rules": {
+    "surface": {"min_B_minus_R": 27, "min_G_minus_R": 14, "min_B_minus_G": 8},
+    "core": {"min_R_minus_G": 25, "min_R_minus_B": 35}
+  },
+  "primary": "A displayed cycle has a blind interval when the entire expanded core envelope is above 30 C and the entire expanded surface envelope is below 30 C on at least one jointly legible column. Count all registered cycles and cells for both offset assumptions. Retain display-coordinate intervals and ambiguous columns. Report a conservative span between centers for every contiguous marked run.",
+  "scope": "Quantitative digitization of an experiment's published raster, under the stated positional and reading-error model. This does not recover raw time samples, validate a production sensor policy, transfer to Stanford or aircraft, or represent independent population estimates."
+}

@@ -1,0 +1,19 @@
+{
+  "study": "en02/hakadi-sodium-voltage-window/1.0.0",
+  "source_extract_sha256": "1e9ccc32b988a1c479cdd7c813b02f216af3c46ad02ada2189085ce5f0e1cf77",
+  "source_csv_sha1": "d865e02cc7914eca5f714609b4727c5f8ee18a70",
+  "charge_method_sha256": "2eb34e2add79f239b43922da6928c7ad6d6334487e46e5aaebfa46606d5ced31",
+  "cell_ids": [1, 2],
+  "label_rates_C": [1, 2],
+  "cutoffs_V": ["16/5", "3", "27/10", "5/2", "2", "3/2"],
+  "primary_cutoff_V": "3",
+  "reference_cutoff_V": "2",
+  "threshold_sensitivity_V": "1/40",
+  "listed_cell_mass_kg": "3/80",
+  "maximum_sample_gap_ms": 250,
+  "charge_inversion_bits": 52,
+  "selection": "Use the source's paired cell labels 1 and 2, test number 1 and the plain 1C and 2C static-test filename series. Include every contiguous step-2, mode-3 row. A next-instruction row with the old mode is outside the selected window. Use the measured discharge current and retain separate test histories.",
+  "primary": "Compare terminal work in Wh and its fraction of the 2 V work at a shared 3 V cutoff on each selected run. At the same cutoff decompose the paired 1C minus 2C work into a matched extracted-charge voltage term and a signed charge-reach term. Preserve 3.2, 2.7, 2.5, 2.0 and 1.5 V contacts and censoring.",
+  "sensitivity": "For each first contact combine the neighboring samples with an independent effective cutoff displacement of up to 25 mV per trace and cutoff. Report enclosures and any unbounded comparisons. The 2 V retention ratio is one by identity at 2 V.",
+  "scope": "Room-temperature bench records from a student experiment on two specimens, with nominal filename rates and reported listed mass. No numeric chamber setpoint or instrument calibration is assumed. Extracted charge is relative to the first included sample. No pack, cold, electrode-mechanism or population inference."
+}

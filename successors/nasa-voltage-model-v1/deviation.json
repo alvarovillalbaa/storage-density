@@ -1,0 +1,14 @@
+{
+  "postseal_deviations": [],
+  "preseal_choices": [
+    "Keep quadratic charge trend matched in both models;no trend-degree search.",
+    "Use source full records without target-voltage clipping. Report sample-interpolated energy rather than asserting continuous RC energy or measured between-sample waveform.",
+    "Validate disjoint whole-cell roles and original early-design values before sealing."
+  ],
+  "prior_findings_reinterpreted": false,
+  "registered_fits_or_evaluations_executed": 0,
+  "scope": "New exploratory model fitting is authorized by this successor;the original intake no-fit statement remains true for its own frozen stage.",
+  "source_cells_decoded_by_this_stage": [],
+  "stage": "before first numerical fit or evaluation",
+  "version": "en02/nasa-voltage-model/1.0.0"
+}

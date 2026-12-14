@@ -1,0 +1,27 @@
+{
+  "version":"en02/binary-global/2.0.0",
+  "question":"Can boundary-valid curvature, monotone reduction and fair traversal close the all-composition/all-volume PR supporting-plane question at the original tolerance and budget?",
+  "registration":"All parent conditions,means,phase solutions and v1 indeterminate outcomes are exposed. Freeze new bounds,checker and traversal before evaluating registered fluid cases. No case is held out or newly measured.",
+  "domain":["0","1","-32","12"],
+  "domain_coordinates":["x_O2","w=ln(v/b-1)"],
+  "epsilon_G_over_RT":"0.000001",
+  "maximum_boxes":8191,
+  "maximum_depth":40,
+  "maximum_report_bytes":8388608,
+  "decimal_precision":64,
+  "plane_decimal_places":40,
+  "counts":"Six reused cases:two exposed source anchors times three unchanged O2/water interaction cards. H2 absent. Both derivative/value channels must admit each accepted leaf;tails cover all other physical volumes.",
+  "traversal":"FIFO breadth first. Split the larger failing-channel interval variation score. Zero axes eliminated by every failing channel;normalized side length breaks an all-zero score tie. Child order lower then upper. No outcome-driven expansion.",
+  "bounds":"Exact-rational quadratic range,monotone faces,boundary-valid lower entropy curvature,closed analytical derivatives and retained AD of simplified expression plus alternate scalar value. Natural,convex,mean-value and interior Taylor lower bounds.",
+  "negative_witness":"An exact rational point in a pending cell whose primary and alternate upper bounds are below minus epsilon is a counterexample to that registered approximate plane only. It is not a physical instability or device claim.",
+  "serialization":"Sorted compact JSON plus newline,within the unchanged8MiB cap. First claims and outputs are exclusive writes. Stderr progress is outside output bytes.",
+  "proof_limits":[
+    "Only complete-domain epsilon supporting-plane and candidate-gap bounds under the retained PR model,serialized states and trusted interval implementation. No exact coexistence or machine-checked formal proof.",
+    "The analytical and AD derivative routes share the retained directed Decimal kernel and mathematical identities;they are not independent interval libraries. Their derivations remain reviewable trust assumptions.",
+    "All source cases,phase solutions and v1 failures are exposed.No new observation,measurement holdout,parameter fit,empirical validation,physical uncertainty interval,original source reduction or temperature-scale correction.",
+    "Only nonreacting binary O2/water with H2 absent and fixed T/P/species totals. No reaction,other species,kinetics,adiabatic path,observed phase amount or installed performance.",
+    "Unresolved cells or failing tails remain indeterminate. A negative point invalidates the approximate plane only. No candidate global gap is reported without a complete certificate.",
+    "All earlier frozen versions,first outputs,empirical discrepancies and development failures remain immutable. V2 changes bounds,traversal,checker and serialization only;the tolerance,domain,visit/depth/report caps and physical parameters are unchanged.",
+    "Storage Guard fails. Use bounded stdlib computation in existing runtimes. No installation,source export,fresh-installation,provider,publication or physical operating authority."
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "archive_boundary": "Official archive HEAD redirected to a signed object and returned403. Preserve the header privately and do not retry/bypass that archive route. No archive body was received or admitted. Public individual file routes remain separately listed by official metadata.",
+  "purpose": "Inspect only the first256bytes of the individually public C/6MATfile to determine whether its68MBsize is an uncompressed representation that could fit the existing persisted-source budget after lossless streaming compression. Do not select/drop scientific rows or call a prefix the complete file.",
+  "request": {"id":"c6-format-prefix","url":"https://data.mendeley.com/public-files/datasets/68rs3d99zc/files/f931b3fd-e793-4f80-8226-bedae6a61365/file_downloaded","range":"bytes=0-255","maximum_bytes":256,"expected_total_bytes":68378136},
+  "policy": "One public HTTPSGET,TLS verified,at most3HTTPSredirects,no retries/authentication,30smaximum. Require206and matchingContent-Range before admitting format metadata. No original full-file SHAclaim or numerical analysis."
+}

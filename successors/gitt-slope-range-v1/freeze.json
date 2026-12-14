@@ -1,0 +1,14 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "77d18c5fe72a614d98750f2dc473c61661a749b20f365b56a8f7378b79503d2a",
+    "projection.py": "7fd5232fcc58f554ce8683ffacd0a4a6ea4e8888a25d056639b5a282d89b4d39",
+    "projection_audit.py": "215638aec891a6f05b018210772a47dca207d76654254f6f8ab672a8a3670db1",
+    "projection_source.py": "a1de332670ec9f8c770b6845cace0030be158e32c8a535f67372cd4ec91b9524",
+    "protocol.json": "87d107e8e9fe98eef44deb6790497e6526fe8d9c453418d57b09b09b6339fa3a",
+    "run.py": "35fbd50baccf624b7b526ee2a4a2c538a538f532aae12b70fe4cdcc1011ffad9",
+    "tests/test_projection.py": "8ddfc680e74ef46c8486166aad26b53c3bbe17617f934f227d92d3ef301716be"
+  },
+  "recorded_at": "2026-11-25T02:42:30.585548+00:00",
+  "version": "en02/gitt-slope-range/1.0.0"
+}

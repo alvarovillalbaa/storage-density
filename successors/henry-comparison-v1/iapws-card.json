@@ -1,0 +1,35 @@
+{
+  "schema_id": "en02/iapws-g7-henry-card/1",
+  "source": "IAPWS G7-04,September2004",
+  "source_url": "https://iapws.org/technical-guidance/release/HenGuide.download",
+  "source_pages": {"definition_and_equations":2,"coefficients":3,"RMS":6,"program_benchmarks":8},
+  "solvent": "H2O",
+  "Tc_K": "647.096",
+  "pc_Pa": "22064000",
+  "saturation_coefficients": [
+    {"a":"-7.85951783","b":"1"},
+    {"a":"1.84408259","b":"1.5"},
+    {"a":"-11.7866497","b":"3"},
+    {"a":"22.6807411","b":"3.5"},
+    {"a":"-15.9618719","b":"4"},
+    {"a":"1.80122502","b":"7.5"}
+  ],
+  "solutes": {
+    "H2_g": {"A":"-4.73284","B":"6.08954","C":"6.06066","fit_Tmin_K":"273.15","fit_Tmax_K":"636.09","reported_high_T_ln_kH_RMS":"0.0517"},
+    "O2_g": {"A":"-9.44833","B":"4.43822","C":"11.42005","fit_Tmin_K":"274.15","fit_Tmax_K":"616.52","reported_high_T_ln_kH_RMS":"0.0377"}
+  },
+  "benchmarks": [
+    {"solute":"H2_g","T_K":"300","ln_kH_over_1GPa":"1.9702"},
+    {"solute":"H2_g","T_K":"400","ln_kH_over_1GPa":"1.8464"},
+    {"solute":"H2_g","T_K":"500","ln_kH_over_1GPa":"1.0513"},
+    {"solute":"H2_g","T_K":"600","ln_kH_over_1GPa":"-0.1848"},
+    {"solute":"O2_g","T_K":"300","ln_kH_over_1GPa":"1.5024"},
+    {"solute":"O2_g","T_K":"400","ln_kH_over_1GPa":"1.8832"},
+    {"solute":"O2_g","T_K":"500","ln_kH_over_1GPa":"1.1630"},
+    {"solute":"O2_g","T_K":"600","ln_kH_over_1GPa":"-0.0276"}
+  ],
+  "benchmark_half_last_place":"0.00005",
+  "definition": "kH=lim_xsolute->0 fsolute(liquid)/xsolute at the pure-solvent vapor-liquid saturation boundary;pressure units,not p/x with ideal vapor assumed.",
+  "RMS_scope":"Published ln-fit RMS above333.15K,not formal uncertainty,confidence intervals or pointwise bounds.",
+  "rights":"Copyright2004 IAPWS;cover permits publication in whole or part with attribution to IAPWS."
+}

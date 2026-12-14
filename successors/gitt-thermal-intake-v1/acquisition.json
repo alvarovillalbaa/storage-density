@@ -1,0 +1,16 @@
+{
+  "HTTP_status_chain": [],
+  "body_bytes": 0,
+  "body_sha256": null,
+  "curl_returncode": 6,
+  "new_measurements": 0,
+  "raw_path": "raw/nmc-complete.zip",
+  "recorded_at": "2026-11-21T16:37:40.996433+00:00",
+  "retries": 0,
+  "selected_headers": {},
+  "signed_redirect_queries_or_cookies_retained": false,
+  "source_code_execution": false,
+  "status": "REFUSED",
+  "stderr": "curl: (6) Could not resolve host: data.mendeley.com\n",
+  "url": "https://data.mendeley.com/public-files/datasets/98thdkgp8z/files/8f1c2470-88ef-46af-9b9f-a806248b3a06/file_downloaded"
+}

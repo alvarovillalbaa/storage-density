@@ -1,0 +1,11 @@
+{
+  "study": "en02/hakadi-charge-matched-mean/1.0.0",
+  "voltage_sizing_receipt_sha256": "a52861834ea12fd544d49db7d7f97cb70cf9d07e12a51b42d1a67d47d0799f10",
+  "voltage_checkpoints_ticks": [39761, 40227, 40650, 41000, 42000],
+  "power_tick_W": "1/1000000",
+  "primary": "Require that the two archive windows have exactly the same ten-second mean current, a necessary condition on integrated charge for series connection. The cells may use different recorded phases and window times, but both must stay within the same voltage cap. Compare with the prior independent-window power requirements at 80, 81 and 82 strings and at 4.10 V and the unrestricted archive.",
+  "method": "The rolling mean current is quadratic and the rolling mean power cubic between combined native and shifted knots, clipped to all admissible start intervals. Compute the exact current range including any interior vertex. Bound the mean power by its cubic Bernstein coefficients, rounded out to microwatts. Only pieces with intersecting current ranges can pair. Maximize the sum of upper bounds across all overlapping pairs. A shared current in the overlap is attained within each piece by continuity, giving a witness of at least the sum of their lower power bounds.",
+  "inverse": "At 80 strings, use proved failure and attainment endpoints to bisect the common cap on the 0.1 mV grid. At most ten additional probes. Stop at an indivisible bracket or the first indeterminate probe. If the full archive excludes 80 strings or has no proved attaining pair, retain that outcome.",
+  "audit": "Recompute all fixed and inverse settings from the independent literal reader, Simpson quadrature, exact mean-current midpoint values and a sweep in descending right endpoint order. Check that the retained lower witness has a common current and lies inside the complete voltage-clipped time support.",
+  "scope": "A necessary equal-integrated-charge condition under the interpolated recharge archive. It permits different instantaneous current shapes and independent times within the separate tests. Synchronized series charging and delivery throughout a dispatch state-of-charge trajectory remain open."
+}

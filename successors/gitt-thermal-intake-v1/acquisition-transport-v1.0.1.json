@@ -1,0 +1,20 @@
+{
+  "version": "en02/gitt-thermal-acquisition/1.0.1",
+  "predecessor": "acquisition.json",
+  "reason": "The one registered ordinary curl request terminated with exit6/DNS and zero received bytes. Preserve it. Use the already available Node tool transport for one independently registered bounded request to the same official public object;no permission denial,bypass,proxy/DNS override or environment change.",
+  "registered_before_alternate_request": true,
+  "url": "https://data.mendeley.com/public-files/datasets/98thdkgp8z/files/8f1c2470-88ef-46af-9b9f-a806248b3a06/file_downloaded",
+  "expected_body_bytes": 16213529,
+  "retained_publisher_sha256": "5e4ff4ddbfa6e51263f08ea1b3722e0dd3e30d526f2cf7b82ab345f6e37f71c1",
+  "object_ETag": "\"ed05bb0dacd60ecc5088e4a1ee87dca1\"",
+  "raw_path": "raw/nmc-complete-node.zip",
+  "maximum_HTTPS_redirects": 3,
+  "maximum_wall_seconds": 45,
+  "retries": 0,
+  "selected_headers_only": true,
+  "signed_redirect_queries_or_cookies_retained": false,
+  "archive_gate_required_after_transport": true,
+  "article_body_403_retried": false,
+  "new_environments": 0,
+  "new_measurements": 0
+}

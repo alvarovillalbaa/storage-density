@@ -1,0 +1,14 @@
+{
+  "controls_receipt": "docs/results/2026/11-18/continuous-rc-authored-first.json",
+  "controls_receipt_sha256": "c7c768683ddbab28fe806aba8958f6c3a15ae3c0226cfc03f53dc816d770d770",
+  "data_tier": "T2 authored circuits",
+  "numeric_method": "Degree20 analytic series on h/tau<=.25; no numerical order/threshold tuning on source-energy outcomes.",
+  "prior_source_knowledge": "Parent coefficients, cell metadata, nodal errors and negative results exposed before this question. No new source-energy evaluation yet.",
+  "runtimes": [
+    "Python3.12.14",
+    "Python3.11.16"
+  ],
+  "schema_version": "continuous-rc-development/1.0.0",
+  "status": "PASS_AUTHORED_CONTROLS_BEFORE_SOURCE_EVALUATION",
+  "unit_controls_per_runtime": 15
+}

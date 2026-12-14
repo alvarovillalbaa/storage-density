@@ -1,0 +1,21 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "1c8e4f23c4f12aee2d23144882bb6d424dd77082ffe6dd70266cfd483853a1d9",
+    "audit.py": "4eac5dc51b7983d912219a7524568fd896e9a80970cf9ca6f94378b53fcdd0d1",
+    "bounds.py": "892bdd4201bb9a4a49f68ab79b6bebd04a8861bb5f35fa7800b0b26533cca996",
+    "proposals.json": "625b5a68f1f0188669030a78f29ad50eef1e3c5a339c5877be80985f1b64cb4c",
+    "propose.py": "da468a39955b05b586268f21456bb9c008d9a8567bf45495a60840bb23aace5c",
+    "protocol.json": "efdb52dc102aff1a58eb9910443cc816d62afeb991e312428da4fc783e5f4fe3",
+    "record.py": "a838c33be93255f108815486e8979a5754fff51cbef187a780665091dc3c6e48",
+    "reference.md": "2492fc2821e1110c50ad68b3988bfcf348b0eb8aa17557358bf5b33b766bc086",
+    "run.py": "48e770153b2ea90a3759e85aca17fd8b50bd9407d12136a613922d229adc3cf6",
+    "source-binding.json": "02d1d47eebb5f1e1edbaf7016b930cd48e4d778442373a1981b1a17a1d086960",
+    "study.py": "ba75295b8abe700f4d35f0ce5e37daf5bae9aeaabec1504d0ce6bf3c93bc6e77",
+    "tests/unit/test_brackets.py": "ada4b5c928ac38f68cf7341eb0607670410c57956f07d428f2c02b771dc47362"
+  },
+  "prior_intervals_and_floating_proposal_estimates_already_exposed": true,
+  "recorded_at": "2026-11-24T20:58:33.118629+00:00",
+  "version": "en02/coexistence-brackets/1.0.0"
+}

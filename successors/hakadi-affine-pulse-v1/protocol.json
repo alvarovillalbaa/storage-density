@@ -1,0 +1,16 @@
+{
+  "study": "en02/hakadi-affine-pulse/1.0.0",
+  "previous_receipt_sha256": "4d23aa9c950b3d60841f2beaabd8b394f2b96d8a452fe52310b6c13cee57fbe3",
+  "cells": [1, 2],
+  "response_windows": ["early", "end"],
+  "anchors_Ah": ["3/20", "3/10", "9/20", "3/5", "3/4", "9/10", "21/20", "6/5"],
+  "shared_shift_radius_Ah": "1/20",
+  "pulse_charge_model": "recorded",
+  "gain_arms": ["zero", "unit", "free_nonnegative"],
+  "fit_width_target_V": "1/4000",
+  "comparison_residual_V": "1/40",
+  "maximum_shift_splits_per_fit": 256,
+  "primary": "Determine whether the measured pulse contribution strictly improves the best maximum sustained voltage fit after admitting one affine background in extracted charge per cell. Compare zero, unit and unrestricted nonnegative gain over a continuous shared charge translation.",
+  "secondary": "Report both pulse windows, describe whether each optimum clears 25 mV, and retain all interval-limited outcomes. Conclude strict improvement only when the free upper endpoint lies below the zero lower endpoint.",
+  "scope": "These are reused published measurements. The affine background is a sensitivity assumption. The fitted gain and the 25 mV comparison target are not independently validated physical estimates or engineering limits."
+}

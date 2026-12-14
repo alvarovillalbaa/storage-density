@@ -1,0 +1,22 @@
+{
+  "version": "en02/continuous-rc-energy/1.0.0",
+  "question": "How does continuous integration of the frozen voltage proxy change terminal energy, and does its passive storage/loss balance close?",
+  "registration": "Parent fits, errors and all four cells are exposed. Freeze this additive analysis before computing new continuous-energy outcomes. No refit or new independent confirmation.",
+  "cells": ["B0025", "B0026", "B0027", "B0028"],
+  "expected_discharge_records_per_cell": 28,
+  "expected_original_samples_per_cell": 16338,
+  "models": ["rint", "oneRC"],
+  "parent": "successors/nasa-voltage-model-v1",
+  "initialization": "q=z=0 and source V0/i_initial per record, unchanged from parent; not physical SOC/SOH/polarization identification",
+  "current_path": "Complete untrimmed source discharge current, discharge-positive, piecewise linear at original timestamps",
+  "coefficients": "Frozen parent's baseline and selected oneRC-tau-100 fitted packet; no new selection, fitting or target-driven window",
+  "primary": {"Taylor_degree": 20, "maximum_substep_h_over_tau": 0.25, "maximum_substeps_per_original_interval": 4096, "summation": "math.fsum", "quadrature": "Exact monomial integration of analytic polynomial approximation"},
+  "independent": {"precision": 70, "method": "Closed exponential moments on original intervals and source charge-work primitive, no primary numerical code import"},
+  "tolerances": {"record_energy_absolute_Wh": "1e-8", "final_state_absolute": "2e-9", "parent_node_voltage_absolute_V": "2e-9", "primary_interval_balance_absolute_Wh": "2e-11", "independent_interval_balance_absolute_Wh": "1e-45", "primary_loss_negative_tolerance_Wh": "1e-14"},
+  "record_metrics": ["source work", "terminal work", "ohmic dissipation", "RC resistor dissipation", "RC port work", "RC storage change", "ledger residual", "charge-work primitive difference", "parent interpolant energy", "continuous minus parent energy", "observed sample-linear energy error", "final q/z", "maximum parent-node voltage difference", "local Taylor tail estimate"],
+  "failed_record_policy": "Retain a structured failed record, deny complete numerical acceptance; no replacement or favorable truncation",
+  "independent_check_scope": "All original interval identities plus complete-record energy/final-state totals; authored primary controls and original-node agreement. Not independent comparison of every primary substep transfer.",
+  "physical_interpretation": "Mathematical passive-circuit storage/dissipation identity for empirical voltage proxy; not calibrated chemical energy, capacitance, heat, thermal/life or pack validation",
+  "old_voltage_hypothesis": "Preserve NOT_MET and all first bytes; continuous integration does not change nodal RMSE",
+  "resource_policy": "Standard library and existing runtimes only; no new source download, installation, copied source export, publication or hardware operation"
+}

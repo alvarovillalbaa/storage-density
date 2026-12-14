@@ -1,0 +1,19 @@
+{
+  "files": {
+    "README.md": "80dc2c7df1873a30488a2b63a6f61c35e3fa92b0f43aba4fc54b3e67691d3f2b",
+    "audit.py": "6da548241ddb4166df0697ef5ad9a7a3cb6541a269c83d1db1ed055d35b1e033",
+    "development.json": "57b6b9e690078e785bee55162f02ca7924bbb85b4e1ee5bf220a7774ca2d1ac2",
+    "observations.json": "ee1c965d32a56618e08dc7dc420dca58975d38da2c32be149c29eb90f4e6f3ef",
+    "oxygen.py": "8d8338cfdd3bed11707468444386caebaf084f1f75464b8ed3d188f71d16457f",
+    "protocol.json": "9e7a626e9a68c687172696d6223b38d72e64409a635b6d4bdd0fad63247b15a3",
+    "reference.md": "2ac0be025c76a6a403570fee60ba92d534183306453ebf630a9d9c274b6b84ae",
+    "reference.py": "250bb8f8fed72329a3741e18c6d6b4be97952dafec991d8ed2c789f1a0e9b738",
+    "source-audit.json": "5037d49b6825cf8a1dd7ed4c89898ba09f57dc64e61ac73ae1b593614baff3f6",
+    "source-contract.json": "9ac20c9da79f39682f7152eb1eaf7a7b22c302af22d208cbda080f1bdfc479ac",
+    "sources/Cramer1982-RI8706.pdf": "5d9d84c12e2681543eaa57a11761cf6584ddb31c65596c7763bb1e8c842d3be0",
+    "sources/Harvey2003.pdf": "a0f4da71e2f1380a2440516f966a7108a7b75683f5f50c7c40b554aadc265569",
+    "study.py": "01083e96a47401fddcc86bef190abcad172cbebb257f8a3eb378c7c148ae60fc",
+    "tests/unit/test_oxygen.py": "fee8eb7bd3137be9d76b1d459f41194abb228745d8a2609de620aef54ead6ac9"
+  },
+  "version": "en02/oxygen-observation/1.0.0"
+}

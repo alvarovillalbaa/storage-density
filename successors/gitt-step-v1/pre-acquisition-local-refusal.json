@@ -1,0 +1,10 @@
+{
+  "status": "PRESERVED_LOCAL_SETUP_REFUSAL",
+  "scientific_matrix_started": false,
+  "attempts": [
+    {"id":"snapshot-v2","curl_exit_code":23,"http_code":"000","received_bytes":0},
+    {"id":"files-root-v2","curl_exit_code":23,"http_code":"000","received_bytes":0}
+  ],
+  "reason": "The output source directory had not been created. curl failed opening its local header/body destination before any response or source bytes.",
+  "correction": "Create the task-owned source directory,then perform the planned single successful HTTPGET per URL. No source,selection,license,timeout or byte limit changes. No scientific outcome has been inspected."
+}

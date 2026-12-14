@@ -1,0 +1,15 @@
+{
+  "before_first_new_source_range_GET": true,
+  "files_sha256": {
+    "README.md": "44168d1d740d85a90760245f5f5f23a0da029dc9fd0e79fe0a887d70abd22c46",
+    "deviation.json": "7be01eee8fc35ea7170451ecab29e84514663c38eceb5dc52c31d37df6a66ccb",
+    "protocol.json": "0c12dd8bff89f26f86ef31fe2618813650b32b73ba9947d40898cf37c0efa106",
+    "source-binding.json": "137d610118cc7c884b45e5483959a40ca5d5114dcba15a1280eff02d751f6b44",
+    "source-review.json": "7fca040e8ed72d7aca5df18b515dcd39ecd315f3c92ac5683c3f1b646b759225",
+    "tests/test_transport.py": "e040ea071db3272a5c80d6fbb868b9bf5f9b31afef301c757d63dad95f1132d6",
+    "transfer.py": "a277f8cabf8d627d76ae031c7ed7e7c2bd2f3fffc2bd2c1ebd7e3288a2d15d0f"
+  },
+  "recorded_at": "2026-11-19T05:08:38.152719+00:00",
+  "scientific_registration_unchanged": true,
+  "version": "en02/new-cell-curl-transport/1.0.1"
+}

@@ -1,0 +1,47 @@
+{
+  "documents": [
+    {
+      "bytes": 1413410,
+      "extracted_text_sha256": "973614a55fde8f19b4e5bf82e7c7bd5bdd18c25a65a2d32537ed634a88fa05bc",
+      "metadata_url": "https://stacks.cdc.gov/view/cdc/201794",
+      "official_SHA512": "0b1605d8d9149ee46e5f8ecf7fab94998ea845f7d6854991f61bee2a63ab9d2dd8955b5e829fee0d3f1df53c6eb71a6a6206cb37befc36a9667b8e9e607d0eed",
+      "official_SHA512_verified": true,
+      "official_url": "https://stacks.cdc.gov/view/cdc/201794",
+      "raw_path": "sources/Cramer1982-RI8706.pdf",
+      "rights": "Public Domain explicitly recorded by CDC Stacks;official SHA512 matches.",
+      "sha256": "5d9d84c12e2681543eaa57a11761cf6584ddb31c65596c7763bb1e8c842d3be0",
+      "visual_audit_PDF_pages": [
+        12,
+        13,
+        16
+      ]
+    },
+    {
+      "bytes": 119671,
+      "extracted_text_sha256": "ecb86957f0b59eeb4da59e47551e06539cd9b50b4d9f26329bf2bcc3a2740698",
+      "official_url": "https://www.nist.gov/system/files/documents/mml/acmd/fluids_modeling/Harvey-831840.pdf",
+      "raw_path": "sources/Harvey2003.pdf",
+      "rights": "Local reference copy for inspection;copyright notice retained.No general redistribution license inferred.Factual source-lineage metadata only transcribed.",
+      "sha256": "a0f4da71e2f1380a2440516f966a7108a7b75683f5f50c7c40b554aadc265569",
+      "visual_audit_PDF_pages": [
+        4
+      ]
+    }
+  ],
+  "independent_holdout_acquired": false,
+  "methods_read": "Cramerpp3-6,8:experiment,pressure/fugacity reduction and experimental error;NIST2003 Section2,Table1,Section5.2 and Cramer reference entry. Full reports not audited.",
+  "previous_access_failure_preserved": true,
+  "raw_replicates_ingested": false,
+  "rendered_page_sha256": {
+    "research-cramer-method-12.png": "60f2072f5c90653a5ef23880ff6a3f3ac840af1e5f2033480655d1ce75d0a506",
+    "research-cramer-method-13.png": "f32485ca986fc8508f34451cf823e0826451b3a9b4f9a426b113dbffb5bb8d70",
+    "research-cramer-table5.png": "459d88db228e40cc83dd7b8e98b63c2097faeacd024c1e371787df0516d7df3d",
+    "research-harvey-sources.png": "564aa230231f6db596fcea3e695d0c695cf64be7638011f314f22fd18d3a0cc4"
+  },
+  "rendering": "Existing Poppler;bounded PNGs visually inspected.No font/cache permissions changed despite Fontconfig warning.",
+  "retrieved_at_UTC": "2026-11-17T22:55:14.139553+00:00",
+  "schema_version": "en02/oxygen-source-audit/1",
+  "temperature_scale_inference_performed": false,
+  "transcription": "All26 pure-water oxygen means from CramerTable5 Water block;totalP,reportedC,kMPa. Salt and smoothed tables excluded. NISTTable1 family15considered/13accepted;individual fit membership unknown.",
+  "visual_audit_performed_before_registered_comparison": true
+}

@@ -1,0 +1,11 @@
+{
+  "kind": "additive_conditioning_study",
+  "new_independent_confirmation": false,
+  "new_per_record_prefix_scalars_estimated": true,
+  "parent_first_results_changed": false,
+  "parent_global_coefficients_and_tau_refitted": false,
+  "postfreeze_deviations": [],
+  "reason": "The original proxy assumes zero initial RC state; its V0 anchor requires an accompanying source-level shift when adding an initial-state scalar. This successor fits only per-record prefix scalars and a generic-bias comparator,using an identical late score window.",
+  "schema_version": "initial-polarization-deviation/1.0.0",
+  "source_boundary": "All four source-labeled cells reused and exposed; chronological prefix/score separation is not whole-cell validation."
+}

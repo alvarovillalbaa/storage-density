@@ -1,0 +1,9 @@
+{
+  "schema_version": "new-cell-transfer-deviation/1.0.0",
+  "relationship": "Prospective transfer of existing frozen quadratic and monotone models,not replacement of exposed-data outcomes",
+  "changed": "New source labels B0045-B0048 selected by archive order and byte cap before payload access",
+  "retained": "All4models,coefficients,tau,initial-voltage/current conditioning,equal-record loss,absolute diagnostics and prior failures",
+  "not_assumed": "No known same temperature/profile,independent lot,complete source history,physical parameter validity,source rights or global blindness",
+  "current_limit": "Acquisition unavailable because ordinary DNS failed and sandbox escalation was automatically rejected;no empirical evaluation yet",
+  "failure_policy": "Retain acquisition refusals and any first scientific result;post-freeze scientific changes require successor version"
+}

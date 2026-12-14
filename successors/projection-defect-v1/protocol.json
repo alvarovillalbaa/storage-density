@@ -1,0 +1,27 @@
+{
+  "version": "en02/projection-defect/1.0.0",
+  "question": "How large can the unrestricted mean-half global-energy advantage and the sharp reflection-projection penalty be at every accepted finite-interface stiffness?",
+  "registration": "Exploratory extension before the first complete new matrix. All finite-scale and reflection outcomes already exposed. Not independent confirmation, external preregistration or a novelty claim.",
+  "cohort": {"finite_profiles": 48, "legacy_period_controls": 19, "period_jobs": 67, "infinite_limits": 12, "legacy_no_orbit_cards": 23},
+  "model": "Keep E_b[c]=integral[f_w(c)+b*c_s^2/(2*pi^2)], c in H1([0,1]),0<=c<=1,mean1/2. The old unique reflected antisymmetric fundamentals minimize their entire class for0<b<2(w-2). Every exact source b=2/J^2 remains inside its accepted interval. No classical Neumann derivative is imposed on general competitors.",
+  "sharp_deficit": "For u=c-1/2,v=(u+u reflected)/2,z=(u-u reflected)/2,positive entropy cross terms and gradient orthogonality give E_b[u]-E_b[z]>=E_b[v]-E_b[0]. Rescaling the even half to the unit interval identifies its full mean-half energy with stiffness4b. Thus sup_admissible_u(E_b[z]-E_b[u])=E_b[0]-M(4b),attained by an even reflected minimizer at4b. This exact variational identity is proved;the numerical sharp value is not evaluated. All67source intervals put4b in a regime already characterized by the parent theorem.",
+  "global_gap": "The parent class minimum C(b) satisfies0<=C(b)-M(b)<=D_b,where D_b is the sharp projection deficit. Even-mode Poincare gives E_b[u]-E_b[z]>=integral V_(w-2b)(v),so D_b<=U(w-2b)=-min V_(w-2b). The entropy quartic gives the additional upper3*max(w-2-2b,0)^2/16. Neither a positive D nor a positive upper proves C(b)>M(b).",
+  "symmetry": "For every global minimizer,or any field of energy<=C(b),the even component obeys integral v^2<=3*max(w-2-2b,0)/4. This follows from the same quartic lower and Jensen. It is an L2 squared bound,not a pointwise composition tolerance,kinetic stability or proof that asymmetry occurs.",
+  "uniform_intervals": "For each source[blo,bhi],use delta_hi=max(w-2-2blo,0) to bound the effective bulk floor uniformly. Use q=max(w-2-2bhi,0)/2 as one fixed cosine squared amplitude in v(s)=sqrt(q)*cos(2*pi*s). Its full interval energy below uniform gives a strict lower for D on the whole card when certified. Zero-friction-style analogies or an actual global-minimum failure are not inferred.",
+  "primary": "Effective-well root atanh(2a)/a=lambda uses128positive series terms,160bit outward rounded powers and96exact bisection steps on[0,1/4]. Positive jobs require2<lambda<=2.1. Potential depth uses128entropy terms with an explicit geometric tail. Cosine entropy uses48central-binomial terms plus a positive tail. Final depth/cosine reports are outward80bit dyadic intervals.",
+  "audit": "No primary kernel/study import. Range-reduced192bit integer logarithms separately locate the same96root decisions. A midpoint evaluation with a root-Taylor curvature remainder encloses the well minimum. The exact log/square-root closed form rebuilds cosine energies;both separate high-precision constructions round to the same80bit report intervals. The old integer log/root primitives are shared accepted source code. Source quadrature and old global proofs are pinned premises,not rerun or independent human review.",
+  "source_retention": "All67jobs,60finite-source roles,42legacy cards and their hashes remain. Twelve zero-depth infinite limits and23no-orbit cards stay separate,without positive-b/global-energy claims. The44finite and19legacy inherited global certificates remain inherited;the four below-gate finite profiles remain globally unresolved. Fifteen old below-gate grid roles and56off-half critical intervals are not relabeled.",
+  "units": {"composition": "1", "b": "1", "free_energy": "dimensionless per original functional", "projection_deficit": "dimensionless energy", "even_component_L2_squared": "composition squared on unit interval"},
+  "limits": [
+    "Authored dimensionless regular-solution model,not measured chemistry,independent specimens or a battery-energy comparison",
+    "Sharp projection identity is theoretical;reported positive intervals bound that deficit,not its exact value or the actual fundamental/global energy gap",
+    "Four positive global-gap uppers do not establish non-global branches;no new all-stiffness/off-half global classification or relabeling of old cases",
+    "L2 symmetry bounds do not imply pointwise composition,kinetic stability,mobility,physical time or experimental phase behavior",
+    "Old period/branch/global proofs are shared pinned premises;no new full-period quadrature,formal proof assistant or independent human proof review",
+    "No physical length,temperature,gradient coefficient,interfacial Joules,voltage,Wh/kg,pack benefit or native/consumer admission",
+    "No new measurement,empirical source body,environment,source copy,publication,hardware,operating authority or recovered-laptop reconciliation;fresh export/install remains storage-gated"
+  ],
+  "new_measurements": 0,
+  "physical_validation": false,
+  "operating_authority": "none"
+}

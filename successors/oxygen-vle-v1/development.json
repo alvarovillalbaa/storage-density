@@ -1,0 +1,47 @@
+{
+  "analytic_fixture": {
+    "KO2": "5",
+    "Kwater": "0.5",
+    "exact_liquid_O2": "1/9",
+    "exact_vapor_O2": "5/9",
+    "independent_seed": [
+      "0.02",
+      "0.7"
+    ],
+    "primary_seed": [
+      "0.04",
+      "0.6"
+    ]
+  },
+  "coverage": [
+    "two nonlinear solvers against analytic constant-K solution",
+    "logit inversion",
+    "invalid/trivial-phase admission",
+    "iteration budgets",
+    "exact constructed parcel and H2 absence",
+    "independent apparent-Henry factorization identity"
+  ],
+  "empirical_validation": false,
+  "new_environments_or_dependencies": 0,
+  "parameters_fitted": false,
+  "parent_conditions_means_and_disagreements_exposed": true,
+  "performed_before_seal_and_registered_evaluation": true,
+  "registered_fluid_conditions_evaluated_in_development": false,
+  "runtime_tests": [
+    {
+      "exit_code": 0,
+      "runtime": "3.12",
+      "stderr": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.092s\n\nOK\n",
+      "stdout": "",
+      "tests": 10
+    },
+    {
+      "exit_code": 0,
+      "runtime": "3.11",
+      "stderr": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.092s\n\nOK\n",
+      "stdout": "",
+      "tests": 10
+    }
+  ],
+  "schema_version": "en02/oxygen-vle-development/1"
+}

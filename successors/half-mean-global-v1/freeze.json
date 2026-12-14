@@ -1,0 +1,17 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "65d2767e2edb6fdd4c47a36116d9562726be70f6df2f1bad1c8dcc322e0f0c6b",
+    "protocol.json": "1d059f453b99183d47ece0e0a0d687c92cc680d7605e3d06032613b1ae7f8e43",
+    "record.py": "b6a60f1fe6eb10541d740bedd0aadd0977bfe55123f27c488b71f729e0b5fa36",
+    "reference.md": "ce2134349f7f7319a1f876a5804993a1b5fdc32199b4dcd04d30aa3478e29d62",
+    "run.py": "e635c58774a9db1b7e19a43ccc778144ffd24af6b9de8d0b193f1b9b9b3b3ad2",
+    "source-binding.json": "bb15a4fa14da98b8368430dbeb20f877e9ad3861a3b6e1bc1dd63e9fc19fb9f5",
+    "study.py": "2def7f33068f3a1a72aa9398d0823b0ef94546f88d0ba2035eb09f2ff5fc80fe",
+    "tests/unit/test_half_mean.py": "956940e9977ba934e0d420decd436f071139032f0ed7e4f9c5681238a77f5719"
+  },
+  "recorded_at": "2026-11-24T16:53:44.446051+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "en02/half-mean-global/1.0.0"
+}

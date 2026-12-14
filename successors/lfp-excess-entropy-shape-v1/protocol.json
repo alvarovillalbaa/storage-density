@@ -1,0 +1,9 @@
+{
+  "study": "en02/lfp-excess-entropy/1.1.0",
+  "excess_entropy_receipt_sha256": "4c28f6cdad53780e33a0d447f869a1406f5dacc1f4f4da161d33cbb3b69da201",
+  "li_poor_apex_cells": 64,
+  "li_rich_witness": "Midpoint of the fixed-excess Li-rich apex composition enclosure for each branch",
+  "comparison": "Require the inherited Li-poor graphical temperature and composition bands and require Li-rich closure by the upper graphical temperature",
+  "status_rule": "Exclude the affine excess-curvature family only when each full-band cell is strictly negative at both Li-poor temperature endpoints",
+  "lineage": "An exploratory six-point check per branch after version 1.0.0 motivated the continuous certificate; the graphical targets and frozen fits are inherited without adjustment."
+}

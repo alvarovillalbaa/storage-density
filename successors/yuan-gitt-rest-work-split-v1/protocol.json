@@ -1,0 +1,11 @@
+{
+  "study": "en02/yuan-gitt-rest-work-split/1.0.0",
+  "parent_depth_receipt_sha256": "f6fc9b2b5dab4181bf1b73b60704f1783b768f72c0c31515e2878504609d7f2b",
+  "terminal_receipt_sha256": "771a6d3c9a49da1c11a6d0301fe3ac2a2ece5c27549ffdaf2c3745a52d49db86",
+  "transfer_receipt_sha256": "58fff95bdd042aa8a1e09ff3c6d44b650a6f3de4809966a25e5acc4758294d48",
+  "depths": ["1/4", "1/2", "3/4", "1"],
+  "method": "Pair each logged pulse with the voltage measured after that same pulse. Weight the reference by the portion of each pulse included in the matched depth from the reversal. Compare the same 30-minute anchor on both runs to use of the native rest end. The latter changes only the long-run anchor to 180 minutes.",
+  "primary": "Preserve the exact terminal work at all 40 parent windows. Report terminal work minus rest-reference work for both branches, the three charge-minus-discharge components and their short-minus-long contrasts. Measure the effect of reference timing separately on each component.",
+  "continuous": "Compute exact extrema and sign lengths of finite-rest gaps and their campaign contrasts for every positive common depth. Merge the boundaries of the four pulse-width sequences, leaving terminal interpolation and within-pulse residual variation unaltered at the registered work windows.",
+  "evidence": "Same five cell types, ten retrospective runs and 400 pulses as the parent. A right-endpoint finite-rest reference is an accounting convention. Equilibrium, state-of-charge equivalence, heat and causal rest effects remain open."
+}

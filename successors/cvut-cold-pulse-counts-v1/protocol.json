@@ -1,0 +1,8 @@
+{
+  "study": "en02/cvut-cold-pulse-counts/1.0.0",
+  "temperature_C": [-15, -5],
+  "configuration": ["sodium_16V", "sodium_14.4V", "lead_14.4V"],
+  "deadline_landmarks_s": [60, 600, 1800, 3600, 7200, 10800],
+  "requirement": "Analyze how many complete pulses are available by a deadline under the reported chamber schedule, and how the sodium-versus-lead ordering depends on the weight of the minus 15 C scenario. Evaluate every deadline regime and retain both possible first-pulse statuses.",
+  "boundary": "Use the first 30-second rest, the three-second pulse and five-minute gaps as the paper's scheduled sequence. The derived counts assume successive valid pulses up to the reported count. No inferred sub-second waveform, measured energy, interpolation to other temperatures or probability of future hardware success."
+}

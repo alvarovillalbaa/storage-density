@@ -1,0 +1,10 @@
+{
+  "study": "en02/hakadi-charge-2c-progress/1.0.0",
+  "channel_lag_verification_sha256": "e50a156739e8542b30bf76fd4e94f75f5f88b99d8d886cf14395d58f4016d016",
+  "caps_ticks": [40400, 40760],
+  "inherited_lag_radius_ms": 20,
+  "outer_current_units_per_A": 1000000,
+  "question": "Where can the 83-string recharge windows occur on each archived post-2C charge trajectory, and can their cumulative charge coordinates agree if both traced phase starts are assigned a common series-current origin?",
+  "method": "Cover all nominal start pairs passing the voltage, worst static corner power, and quarter-current conditions. Zero start error and zero channel offset are necessary members of the inherited uncertainty sets. Filter pairs with exact quarter interval-distance and pair cubic power upper bounds. Project every surviving start box onto time from the first observed recharge sample, cumulative nominal charge and work, and charge under both current bias corners. Derive a signed mismatch interval and a lower bound on absolute mismatch from the paired projections. Compute the coordinates of the inherited robust witness for comparison.",
+  "scope": "A necessary outer projection of independently archived horizons. A common-origin interpretation requires the same cumulative series current since the respective first recorded recharge samples. The original origin may differ in a pack. Terminal work through a recharge prefix is gross input energy and carries no stored-energy or SOC calibration."
+}

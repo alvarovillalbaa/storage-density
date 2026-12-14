@@ -1,0 +1,16 @@
+{
+  "version": "en02/stanford-matched-charge/1.0.0",
+  "question": "When cooling or raising the rate reduces energy to cutoff on the same published cell, how much occurs on the common extracted-charge interval and how much lies beyond it?",
+  "atlas_freeze_sha256": "a8404a9f8a5b0f94e1ff90bf0dfe5ba0b1ffbd92199f2c7390d54c78486280d7",
+  "atlas_result_sha256": "9e9bcf8584b1960777b18f2c57d69aaabba8edbe6b4dda56f1e50f8cac24e401",
+  "source_doi": "10.17632/kxsbr4x3j2.2",
+  "nominal_cutoffs_V": ["2.7", "3.0", "3.2"],
+  "cutoff_sensitivity_radii_V": ["0.010", "0.025"],
+  "time_bisection_bits": 48,
+  "design": "Use the same 72 published step-5 discharges and match by model and the source cell index across the 5/25 C by 1C/3C matrix. Compare lower versus higher temperature at each rate, with 25 C as the reference, and lower versus higher rate at each temperature, with 1C as the reference. Include all six specimens per model.",
+  "nominal_endpoints": "Compute extracted Ah and delivered Wh from the first step-5 sample to the first interpolated downward crossing. Keep immediate stops at zero and preserve censoring. Match all 216 inherited energy rows.",
+  "decomposition": "For a reference and stressed run, let q be the lesser extracted charge to cutoff. Voltage contribution is reference-minus-stressed energy on [0,q]. Charge-reach contribution is the remaining difference in energy beyond q. Bound the charge-to-time inversion on each trace with dyadic bisection of the monotone integral of the linear current. Keep a signed decomposition in Wh, with no ratio when its denominator can vanish.",
+  "sensitivity": "For each modeled radius use the atlas's early/late sample brackets at the upper/lower effective cutoff. Compute a common charge interval. Anchor the voltage difference at its lower end and bound its additional change by the minimum and maximum difference of terminal voltages over that common charge interval. Subtract the voltage interval from the total energy difference to enclose the charge-reach term. Retain the conservative count where total loss is positive and the charge-reach contribution exceeds the voltage contribution.",
+  "primary": "At 3.0 V, report the positive-loss and charge-reach-dominance counts and mean decomposition for all 72 matched comparisons, including both separate axes and the four temperature/rate roles for every model. Retain 2.7 and 3.2 V, both offset sensitivities, and exact arithmetic controls.",
+  "scope": "The shared charge coordinate starts at the first recorded discharge sample. This is an accounting comparison conditional on actual recorded curves and the cutoff convention. Charge preparation, self-heating, test order, absolute state of charge and electrochemical mechanisms can vary with condition. No irreversible capacity fade, safety threshold or installed-pack performance is inferred."
+}

@@ -1,0 +1,17 @@
+{
+  "version": "en02/gitt-thermal-acquisition-transport/1.0.2",
+  "registered_before_archive_request": true,
+  "transport": "Existing native Chrome public download through CUA; ordinary existing browser network configuration",
+  "reason": "Independent ordinary curl and Node transports returned DNS errors before response or body; public dataset page visibly loads in Chrome. No permission denial is being retried.",
+  "dataset_page": "https://data.mendeley.com/datasets/98thdkgp8z/1",
+  "url": "https://data.mendeley.com/public-files/datasets/98thdkgp8z/files/8f1c2470-88ef-46af-9b9f-a806248b3a06/file_downloaded",
+  "expected_body_bytes": 16213529,
+  "retained_publisher_sha256": "5e4ff4ddbfa6e51263f08ea1b3722e0dd3e30d526f2cf7b82ab345f6e37f71c1",
+  "raw_path": "raw/nmc-complete-browser.zip",
+  "limits": "One ordinary download of the exact listed file, saved directly into this stage; stop on security/authentication warnings or unexpected body. No browser setting, DNS, proxy, permission, login or extension changes. No source execution. Previously failed outputs retained.",
+  "transport_header_proof": "Native browser UI does not expose final HTTP status, redirect chain, ETag or If-Match. Do not claim these. Archive admission requires exact retained length and publisher SHA256 plus the complete directory and CRC gate.",
+  "maximum_new_source_body_bytes": 16213529,
+  "maximum_new_evidence_bytes": 50331648,
+  "numeric_thermal_rows_decoded_before_freeze": 0,
+  "operating_authority": "none"
+}

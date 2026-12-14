@@ -1,0 +1,52 @@
+{
+  "coverage": [
+    "Three physical roots and independent all-volume Helmholtz comparison",
+    "Identical-component TPD equals ideal KL contribution",
+    "Higher-G same-composition branch has positive TPD relative selected branch",
+    "Exact feasible species-conserving lever rule",
+    "Distinct pseudo-mixture constructive fractionation counterexample and independent finite-G agreement",
+    "Identical split has no gain",
+    "Private context,invalid inputs,source closure and483/1008/4410 count assertions"
+  ],
+  "empirical_validation": false,
+  "performed_before_seal_and_registered_matrix": true,
+  "pseudo_fixtures": {
+    "bulk_recipes": [
+      "0.5",
+      "0.8"
+    ],
+    "common_pseudo_fluid": {
+      "Tc_K": "800",
+      "acentric": "0.1",
+      "pc_Pa": "5000000"
+    },
+    "different_pseudo_Tc_K": [
+      "100",
+      "200",
+      "800"
+    ],
+    "finite_amount_fraction": "1/100",
+    "interactions": "all zero",
+    "pressures_Pa": [
+      "850000",
+      "2000000"
+    ],
+    "temperature_K": "640"
+  },
+  "registered_source_EOS_states_evaluated_in_development": false,
+  "runtime_tests": {
+    "3.11": {
+      "failures": 0,
+      "tests": 9
+    },
+    "3.12": {
+      "failures": 0,
+      "tests": 9
+    }
+  },
+  "schema_version": "phase-witness-development/1",
+  "sources": {
+    "Michelsen1982": "Publisher403;full text not read.",
+    "primary_author_PDF": "Hua,Brennecke,Stadtherr1997 parsed pages4-5;no visual audit.No interval-global algorithm implemented."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "study": "en02/lfp-calorimetry-pair/1.0.0",
+  "quintic_margin_receipt_sha256": "f035621b4f55199bb17b3ff4920c604825718a26bb49de2cc4b7ad6f4baf2761",
+  "target_law": "degree_six_candidate",
+  "alternative_laws": ["degree_five_control", "original_closures", "original_contacts"],
+  "temperature_C": "300",
+  "nominal_composition_domain": ["0.225", "0.435"],
+  "minimum_nominal_pair_spacing": "0.04",
+  "composition_halfwidths": ["0", "0.001", "0.005"],
+  "previous_point_pair": ["0.23", "0.33"],
+  "tangent_refinement_steps": 10,
+  "stationary_root_bisections": 31,
+  "separation_tolerance_J_mol": "0.3",
+  "maximum_examined_boxes": 1501,
+  "composition_frontier": {
+    "independent_heat_error_per_read_J_mol": "1",
+    "radius_bounds": ["0.001", "0.005"],
+    "radius_grid_step": "0.00005",
+    "separation_tolerance_J_mol": "0.02"
+  },
+  "source": "Dodd, Yazami and Fultz Figure 6 and the two accepted thermodynamics receipts. The cited published DSC sweep is a different observable and does not calibrate this pair."
+}

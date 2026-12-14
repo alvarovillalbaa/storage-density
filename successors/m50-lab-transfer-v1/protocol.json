@@ -1,0 +1,23 @@
+{
+  "version": "en02/m50-lab-transfer/1.0.0",
+  "chen_doi": "10.5281/zenodo.4032561",
+  "stanford_doi": "10.17632/kxsbr4x3j2.2",
+  "stanford_freeze_sha256": "592d25e97e58d1dcc6621825fd5a6b8115013dcc23867c9edcd15164effafbdd",
+  "stanford_first_result_sha256": "ca3620e209de1c765fa4b96184674210a2d1b6b5b9c538fae9dcd9735a809851",
+  "matched": {"model": "NMC", "ambient_c": 25, "label_rate_c": 1, "mean_current_a": [4.95, 5.05]},
+  "chen_cells": ["02", "03", "04"],
+  "chen_discharge_steps": {
+    "7": {"cycle_c": 2, "label_rate_c": 0.1, "current_a": 0.5},
+    "12": {"cycle_c": 3, "label_rate_c": 0.5, "current_a": 2.5},
+    "17": {"cycle_c": 4, "label_rate_c": 1.0, "current_a": 5.0},
+    "22": {"cycle_c": 5, "label_rate_c": 1.5, "current_a": 7.5}
+  },
+  "cutoffs_v": [2.7, 3.0, 3.2],
+  "chen_maximum_step_gap_s": 31.0,
+  "chen_mean_current_tolerance_a": 0.05,
+  "stanford_decimation_stride": 30,
+  "primary": "Compare Chen 5 A E(3.2 V)/E(2.7 V) stop brackets against the envelope of the six Stanford 5 A brackets at 25 C, classifying disjoint, contained or partially overlapping. Also compare absolute Wh, and compare the Stanford absolute median predictor with predicting from the target's measured 2.7 V Wh times the Stanford median ratio.",
+  "secondary": "Repeat the comparison for 3.0 V. Report Chen cellwise retention from 0.1C through 1.5C and the sensitivity of the Stanford scores to retaining every 30th row plus the final row. Compare complete-step energy reconstruction to the original Chen energy-counter difference.",
+  "registration": "Inspect publisher identities, headers, phase labels, current levels and time gaps before scoring cutoff energy. Select normal discharge steps 7, 12, 17 and 22 in D mode for all three published Chen cells. Step 2 precedes the normal full-charge sequence.",
+  "limits": "The nominally matched 5 A discharges come from independent published archives at 25 C setpoint. Different preparation, specimens, instruments and sampling remain. Brackets condition on the logged endpoints and reconstructed power. Population, pack and intrinsic chemistry claims are out of scope."
+}

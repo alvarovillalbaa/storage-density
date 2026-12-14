@@ -1,0 +1,23 @@
+{
+  "version":"en02/quartet-moment/1.0.0",
+  "question":"Do exact four-point closed Hausdorff moment constraints strengthen necessary arbitrary-positive-spectrum exclusions on the18exposed LFP relaxation traces?",
+  "registration":"Freeze before the complete voltage matrix. Source outcomes and clock geometry are already exposed. This is a retrospective conditional model-class gate,not a new specimen or independent confirmation.",
+  "selection":"All starts in each of the three inherited source-index windows and eight registered source-index strides. Require three exactly equal differences of the actual printed rational timestamps. Do not snap to a nominal minute clock,interpolate,drop a failed voltage tuple,or silently remove nonuniform/empty roles. The complete candidate CSV includes exact-clock rejections as mask -1. Strides are source indices,not asserted elapsed minutes.",
+  "model":"Oriented y(t)=B+sum A_k exp(-t/tau_k),A_k>=0,tau_k>0,constant parameters. On t,t+h,t+2h,t+3h the differences d_n=y_n-y_(n+1) are moments sum A_k exp(-t/tau_k)(1-x_k)x_k^n with x_k=exp(-h/tau_k) in(0,1). B cancels. No fixed time-constant dictionary or intercept cap.",
+  "necessary_closure":"The larger degree2moment cone on closed[0,1] has d0>=0,d1>=d2>=0,d0*d2>=d1^2. For d1,d2>0,atoms at0 and d2/d1 with masses d0-d1^2/d2 and d1^2/d2 represent it. If d1=0,the inequalities force d2=0,and mass d0 at0 suffices. Endpoint atoms can fail finite positive-tau realization. Separate quartets can require inconsistent spectra or shared voltages;passing all selected tuples is not whole-trace feasibility.",
+  "box_gate":"For each authored uniform voltage budget,decide exactly whether four closed voltage intervals meet that closure. Increasing z0 to A=y0+epsilon can only help. Choose z3=max(D,2v-u),where u=z1,v=z2,D=y3-epsilon,E=y3+epsilon. BranchI uses z3=D,v>=D,u>=2v-D,u>=v,u<=A and the two middle boxes;maximize strictly concave Q=(A-u)(v-D)-(u-v)^2 on its polygon. BranchII uses D<=2v-u<=E,u>=v,u<=A,the middle boxes,and2u-v<=A;any polygon point works. Exact rational vertices,edge stationary points and the interior stationary point resolve BranchI,including zero-area polygons. Source voltages must scale to integers exactly;this is arithmetic normalization,not instrument resolution.",
+  "fast_certificates":"Raw closure tuples,common box intersections,and explicitly checked rational witnesses admit the local closure. Strict linear separators or the nonnegative spectral square(x-r)^2 with its exact voltage-box L1 allowance refute it. Remaining cases use complete polygon decisions. No numerical solver,tolerance,rounded determinant or unproven finite-tau reconstruction.",
+  "independent_audit":"Reparse all source text through the separately pinned Decimal intake. Import neither primary model nor study. Enumerate half-plane line intersections,then all boundary stationary points and the interior stationary point;use direct independent inequalities for fast certificates. Reconcile every full candidate CSV row,group,count,strict refusal,and old shape comparison. Shared source pins,written theorem,normalization and model premise remain;not a proof assistant or independent empirical review.",
+  "comparison":"For each54trace/window and three budgets,retain the old exact whole-window monotone-convex result and the new selected-quartet result. Only a new refusal where the old gate passes counts as an additional exclusion. A fixed-catalogue failure is not arbitrary-spectrum exclusion. Empty roles are explicit,not admissions.",
+  "phase_wall_seconds":900,
+  "maximum_new_evidence_bytes":8388608,
+  "new_measurements":0,
+  "new_source_bodies":0,
+  "budgets_are_authored":true,
+  "finite_positive_tau_realization_established":false,
+  "global_trace_realization_established":false,
+  "physical_validation":false,
+  "equilibrium_voltage_identified":false,
+  "operating_authority":"none",
+  "failure_policy":"Exclusive first results;preserve nulls,clock exclusions,empty roles and first failures. Frozen scientific changes need successor and deviation. Reuse existing stdlib runtimes;no install,source copy,hardware,publication or recovered-laptop merge."
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": "phase-equilibrium-development/1.0.1",
+  "performed_before_successor_seal_and_registered_replay": true,
+  "new_source_card_EOS_evaluated_in_successor_development": false,
+  "original_v1_outcomes_exposed": true,
+  "correction": "Bounded initial-K contrast expansion only;independent solver,audit,gates and21 physical inputs unchanged.",
+  "pseudo_fluid": {"temperature_K":"640", "pressure_Pa":"2000000", "Tc_K":["100","200","800"], "pc_Pa":"5000000", "acentric":"0.1", "recipe_extent":"0.8", "interactions":"zero"},
+  "new_pseudo_seed_fixtures": {"K":["2","3","0.5"], "bulk_compositions":[["0.001","0.002","0.997"],["0.7","0.299","0.001"]], "EOS_evaluations_for_these_seed_fixtures":0},
+  "final_preseal_runtime_tests": {"3.12":{"tests":10,"failures":0},"3.11":{"tests":10,"failures":0}},
+  "original_failed_audit_preserved": true,
+  "global_interval_algorithm_implemented": false,
+  "empirical_validation": false
+}

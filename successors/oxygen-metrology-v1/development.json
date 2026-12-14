@@ -1,0 +1,9 @@
+{
+  "schema_version":"en02-oxygen-metrology-development/1.0.0",
+  "data_tier":"T2",
+  "authored_controls":16,
+  "first_authored_control_attempt":"PASS",
+  "source_boxes_or_new_metrics_computed_before_freeze":false,
+  "pre_freeze_changes":["Count each independently reconstructed certificate predicate when executed rather than assuming a fixed total.","Retain and check overlap of the independent molar-volume formula before scaled-form interval containment."],
+  "outcome_selected_physics_or_threshold_changes":false
+}

@@ -1,0 +1,566 @@
+{
+  "producer_evaluation_sha256": "2d2d34d21c1f7df2a335f0d7a8846062ce4b812c1dbcc86cb6c4248c34ff7119",
+  "records": [
+    {
+      "cell_id": "B0025",
+      "operation_index": 4,
+      "voltage_time_sha256": "2fecd412c61de545653bf299ddb5a7b7f834abe74fd1b262c9ba3683621eadeb"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 6,
+      "voltage_time_sha256": "481a89b5ad424f7ae2255e5d1c802d60791dd828f6e8f95788c456d8ab5c0ba1"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 8,
+      "voltage_time_sha256": "6b88c03f2465ea70c749f919ca9e5784fcd042fc76fefcd74969bd8faaa6efc5"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 10,
+      "voltage_time_sha256": "7c8d21133d67e65f5a7cc1476453ea5b557211b37b0598f4f584fdd2fdfd632c"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 12,
+      "voltage_time_sha256": "36f6dd0e854a49678d9ca1ecf29e9cac5209f6ef1ebd95beadfd6263ebda8388"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 16,
+      "voltage_time_sha256": "fd4c14310b41e92b44c4d30c76c95bc6aa93d42bb0637aed0564a1bd5059308c"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 20,
+      "voltage_time_sha256": "0d88175b8e5951dd52fb5147e7aae83bf85d96c23784717396693cf3935b55e8"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 23,
+      "voltage_time_sha256": "82bd0c8cf08e84f2afe4caa8be2a916b9500a587bd785d72f87a92a11b6d538b"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 25,
+      "voltage_time_sha256": "fb144e5255fd90acbe7d374f2f04a6f279f3f8d70f81efa89bec8c9d9a0361bd"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 27,
+      "voltage_time_sha256": "21b961ec1f9a5014a25f5f000fdc5ddf6adc85c14eca49d4b73d2bc0b266b2df"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 31,
+      "voltage_time_sha256": "ae17dd1e249dacf49f82002492a6e8cccef3d651de989b00826a807b1cc1339a"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 35,
+      "voltage_time_sha256": "57863d55f7c05a06e7d007f0ef4b6640e27131536a2e5557d8305bd4d770c054"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 37,
+      "voltage_time_sha256": "e8072f2239a0b9438b53c962dc731af3a99b0913799f92e80faa2f7b24e7052b"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 39,
+      "voltage_time_sha256": "aebccbfe6fcf189a5b0420382671ed2ce24d4d9872c83e22b91820d4c9631431"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 41,
+      "voltage_time_sha256": "9c4d42bdad77747131c2df446629454f1b9de1f90c921a63a6c2c953c81a318f"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 43,
+      "voltage_time_sha256": "376473422adee082919c475fee62f1b3dfc02c4a3040cd6e39f15185b5cef2b4"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 47,
+      "voltage_time_sha256": "e074e37e396a527688d9f745bf5ad7a89dad3a05063306995f345ae680762dbf"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 51,
+      "voltage_time_sha256": "83d443203c86bce85d2f29133869f86fd7eb9d5929654220c7bb182c7eb1def6"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 53,
+      "voltage_time_sha256": "93393cdd07a20bdbd8bc6572ff4a7f5a617d4d1a95dd09b2dfa648c252b1c375"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 55,
+      "voltage_time_sha256": "3540c895181eb4fed5070ec72d59d88ff5c9fbbf83080acf8b11edddd79123ae"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 57,
+      "voltage_time_sha256": "aa3562833b27d4059b15b6221fc6ec162e7ccf11443cc591b32ec0d0e6d14709"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 59,
+      "voltage_time_sha256": "ef24d9a57be6152db8aa04aaac2f495cce38e990ecd705e5f8853345d8be2374"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 66,
+      "voltage_time_sha256": "3a5475d6bbccee8327ccbb42563e68cbbf015bf402687bcf0a2997ea0d0a06c9"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 68,
+      "voltage_time_sha256": "b2d4730054939b75f8399f4d95795c9dd3483976bded330f0c275f03a0db25d9"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 70,
+      "voltage_time_sha256": "83794b21d4f474257bd6d30fa3f1af27c0cbf411bf445ba2ceb5a763f5d1f48f"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 72,
+      "voltage_time_sha256": "13a05c78b892e22d0f0c9776c1e5cde07af1abb4effcbd4ec383f4b4585ffbbf"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 74,
+      "voltage_time_sha256": "6185a00410a78b1592a6ba180154dcfb10b68d3b340ee3e8b863ccd0f34d62d7"
+    },
+    {
+      "cell_id": "B0025",
+      "operation_index": 78,
+      "voltage_time_sha256": "33f2a524f1ba13863ad55c2e640dd75e55fb1b45a017ed453735ce9f27ba2f45"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 4,
+      "voltage_time_sha256": "844881d50f086484fa6f65f9931182504e04b301c57cd4445b2f2fe8fce51c41"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 6,
+      "voltage_time_sha256": "b11e2a1040c88e064df4e276fceec7d847ed23108b6305933fe36c11e4deb7d5"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 8,
+      "voltage_time_sha256": "f71345d9d5b86a0b66ae261a3ba70308410fedd63c934956f43167f1f631bea4"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 10,
+      "voltage_time_sha256": "53fd31495f0275bfbcc066da58320846efe0c04b480ee3ac763a95a6975042ab"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 12,
+      "voltage_time_sha256": "8cb5ae108641738f2a9896a926d15c63e7e55d866f7441bd0138a06a00c49b06"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 16,
+      "voltage_time_sha256": "0b3e7aa82612f388ed18a1e6c39eece39abd54eee669611ce4e613f6c37b2a37"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 20,
+      "voltage_time_sha256": "c0091903def48f4f9bd92db2f1e759278343e5c79e611ccb06d013dcf4ebde10"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 23,
+      "voltage_time_sha256": "5afdd22937c9d44422d5713ab930e98db5ba9b365df858490273ba2930d7a162"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 25,
+      "voltage_time_sha256": "0a6a428ac227d6e0104a0f8133a44806762b53b16c0a04faa8b614b453065a15"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 27,
+      "voltage_time_sha256": "526dcaf9eb0ddb7dda2997b67b67bb808d9513be8ff8313c28be59a4765d4600"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 31,
+      "voltage_time_sha256": "e9575cdd991cc2e2aa5de723d7d2ff11bf1206bdd561d119cbcdede603b302e1"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 35,
+      "voltage_time_sha256": "d096010f340aa46c4ea93d0b6242e4ae59e7a69dcb624a5e9572062325f2a2b6"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 37,
+      "voltage_time_sha256": "af5578d86d054cf757e6b2471b119d4b41f5e028862387a31749a89499e288a5"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 39,
+      "voltage_time_sha256": "6ea6af1b6c90b37121a85049a6509776ca30f9010df630768d6d38ba2f5c7211"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 41,
+      "voltage_time_sha256": "461db302625886a56e279ee15e396a7c3f1c1785f31ce946faffa09d08845711"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 43,
+      "voltage_time_sha256": "1520918ed8e0e1326a7f5841f71aa74e183ed6d0eedac4019abafdc86fe66623"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 47,
+      "voltage_time_sha256": "fb332327f556e032dd1fb783c32bfc87c4e1508f484d101076dd8b48c4636142"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 51,
+      "voltage_time_sha256": "b8d29f71db8e71e4b94040859453d5f370e971b0ca2a5800f61e860edde4b745"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 53,
+      "voltage_time_sha256": "5d341a994da6b6d7d00ccb88a424f656a2ce2fad4fbb5e3b077b40c0a2af89a6"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 55,
+      "voltage_time_sha256": "abb5fa3f64ce27e1f6961840030325fc0bf8ee31340edfebe291623c219ef8bd"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 57,
+      "voltage_time_sha256": "5691d1f2b48285a7b00c42731ba32454a1eecac6f5dd3d0ffb0b82726aa20d96"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 59,
+      "voltage_time_sha256": "3c68ee791d4ba5f8073a353ad3d3eabb45cae9d9469704e6a5eef29b869306f1"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 66,
+      "voltage_time_sha256": "00031e2e96facb69c7f7888aebb999c7df2c277602e44f4da1f717106dcc73dc"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 68,
+      "voltage_time_sha256": "751796271b9bdb1b942c00e20a6c77539912cac20440c3de9880d151e14a516c"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 70,
+      "voltage_time_sha256": "1eb4d22953c1a0fbd797914dbced7a938e80a8d4d8b2c2e057553d478a5fa828"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 72,
+      "voltage_time_sha256": "1024c9673137492109788a2c01f4af126e6bc3f1e72cd453a333a5bf1106a45e"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 74,
+      "voltage_time_sha256": "161fb0f6cd03f6b508a714497c7f351eb01f19b29484822be8148a9ebba93cb1"
+    },
+    {
+      "cell_id": "B0026",
+      "operation_index": 78,
+      "voltage_time_sha256": "c9c45df4e771889548238f8000ca5942075f06c104a50877a7a93ff4cb3137ff"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 4,
+      "voltage_time_sha256": "46fd358b5affaf83ba749fb0f8021c32f6b04884b336e8f7382e3694b575b177"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 6,
+      "voltage_time_sha256": "08474ecc2b6586806e81deef86251b505332757a0b864bb06d74010db5af4c78"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 8,
+      "voltage_time_sha256": "935c803435dbb26afb95bc0b591e5c8ab6ca962a5d4673bca814878abccfc574"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 10,
+      "voltage_time_sha256": "7f133125094880f4fcb7deb7d87f37089eebf5d73d92ee2379d7235e93607496"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 12,
+      "voltage_time_sha256": "ad6205e1cb4240c92850e1efe74042622c2eb35ebcf5fde6a8c77208a309a25a"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 16,
+      "voltage_time_sha256": "6440555accddfa30bb377eb2ddc820b5720ddcb9d4d14274d64cad0ccadf87cf"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 20,
+      "voltage_time_sha256": "09e6a5ec63aac1c05cb102aa1dba97a07232484dfd3cc3a71e6d0c69f075794d"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 23,
+      "voltage_time_sha256": "1e9ba95faa4ac7e000cf09761b88f4ece7ced57f77bc1f26720ded9268d81303"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 25,
+      "voltage_time_sha256": "6b34033f7d388a8112eb64c452e0e531ada74a84946d1537b22d73c85d73ef39"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 27,
+      "voltage_time_sha256": "a17b4c3c856f0c4639b02034a13b1f6e1a4dc8ef01cc8408d253b35bc9bbc21e"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 31,
+      "voltage_time_sha256": "869887936240411858e36f5e438fd046b2eca5ea460f2bc55c3fecbc84cfdb84"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 35,
+      "voltage_time_sha256": "25d179cdf6737b4ba1d336cf65b77c4b4d7b6af1ed207d1d673b013bd6ffb4b0"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 37,
+      "voltage_time_sha256": "5e4285c88e9570803a5a1d26fb49fe73a2e710f7dca7d6465f32028364a45650"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 39,
+      "voltage_time_sha256": "e3e4eb1e11721a79387d2d600d66ce4beba3bb02b21c612b030a7dd17b248deb"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 41,
+      "voltage_time_sha256": "d65d8b003958074516e914395f4afe6414651101b99289478a15d88d4657792c"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 43,
+      "voltage_time_sha256": "c899661fdccfb427317c37a7e425e0f03cbc5102e1fb646a7f4ffb2cc1e791b4"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 47,
+      "voltage_time_sha256": "81e7fe5b4cf14741dc8ed4f2380a1c33df8b0c4ba59dc74a05005b8a1948b324"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 51,
+      "voltage_time_sha256": "d73b7863d5ab06e30305c884fedd5c42ae02213674bda2fb545bb57d090c7631"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 53,
+      "voltage_time_sha256": "e79502c817333a39ecafb79e7c29ed0fa106c8828b267992ed55eb27dc6540ad"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 55,
+      "voltage_time_sha256": "38e8b989637938a7c8a7264f47a4648e2a2ebd013064805202b8d63d735116c1"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 57,
+      "voltage_time_sha256": "a1af238bd9b6d3d58a266f1e304658b34ef127ada2f28b3c1bafff7d25969b74"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 59,
+      "voltage_time_sha256": "1e90d582575d205b5e43b4a24b2c2b26b15b6bd31d3af106213da073340eecdd"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 66,
+      "voltage_time_sha256": "fbcc2933a424bcaef391352d6c82e0b284ea46e6d576798640182cb5d720c4ba"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 68,
+      "voltage_time_sha256": "5263d0c665002cdd2e509e2b46bcb39e40fd2470ff08340db16d9764c212e8be"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 70,
+      "voltage_time_sha256": "98af704881e96f738c0bbda3f32d89c8aa8577cede87dbe036ac6ad03b18b725"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 72,
+      "voltage_time_sha256": "f068c0cbd42ae2b52b2e32c9fe46afae2c85364a7aff4826783d33d28d7dfa6d"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 74,
+      "voltage_time_sha256": "7e4b5c1496b3fa71f032cb9f5f5e3042ef460d6d6b824d21cecc17c772149fa4"
+    },
+    {
+      "cell_id": "B0027",
+      "operation_index": 78,
+      "voltage_time_sha256": "32df5e5966c54015819dbbf3339441e0dd6847c3eb7055ff9bd6e7308e612062"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 4,
+      "voltage_time_sha256": "fc853a6fc25b2772491a5be7fb2d1c8329f98f0c9d3bfcad08251200a89632d3"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 6,
+      "voltage_time_sha256": "c044b621e9c90c1f13ffdb4808980856c2e651adea6f99a9a5bca69726b2a673"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 8,
+      "voltage_time_sha256": "f922e971bc49956a96daab85e57f778de6f99518ee6aadda202016d13fd5f36e"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 10,
+      "voltage_time_sha256": "82926af0eb355f081bc35b73058249a1861841fe665ad927ceeff46df75982b0"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 12,
+      "voltage_time_sha256": "390f97cf8cfff0d9918009ef1ab9a9b74e903caf1c7216898219540c71df3991"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 16,
+      "voltage_time_sha256": "30409a5c2c32bd94d6dec6eb5fca0dff2c54b1f6eeee92c910ddcebe2cfdfcb4"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 20,
+      "voltage_time_sha256": "42a754b9aed63ad41e1ab145e70db8193f4376fc4e9f3f4d021864765120f51b"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 23,
+      "voltage_time_sha256": "4ec1db5478d98c287a5d85a061403919de255e6e69295b58f65418d0f04d1d0e"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 25,
+      "voltage_time_sha256": "0e3c6a2fdb9bda1a2eff4748e83ba6bc0da03f75ddd91fe3d17c58a6a3d9a8df"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 27,
+      "voltage_time_sha256": "9156ad14601fa6dfb36ef2687518e7776dd4898d21ea4dd6b9fc5c5b852d9e65"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 31,
+      "voltage_time_sha256": "1db8c6bbfa11a7f3cafb9e654cfb0ed19f2fcfe92668802f1966ca0f513190e7"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 35,
+      "voltage_time_sha256": "9f8c08c67f6ba22da90462a20623510043340c76a86f3c863fd27d4269b59cef"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 37,
+      "voltage_time_sha256": "f7e1ec8ede361b8ab611ffe46b0b10120bcf9d39fc3fa0d47c0c0c73521ec0ff"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 39,
+      "voltage_time_sha256": "f79b79be48e177843740dd14cf09e14af598992488c61a35566d950d3cf860be"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 41,
+      "voltage_time_sha256": "9459280daf4a6bd6643592f63dba7030bc7fa7acf68eafe60da94a1b57d3038f"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 43,
+      "voltage_time_sha256": "2c6a21d5faba22f2d64a1c9f0e038ebdf16a51ebcf3d8a718427e5e231642cab"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 47,
+      "voltage_time_sha256": "a36070b64ae5955807b9806069a1a7b812ac561e7666a52bd78feb284fa45890"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 51,
+      "voltage_time_sha256": "74d1312dff1a4f8174601bb37e3c433e0584ea3605660fb5b8f5849af1710654"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 53,
+      "voltage_time_sha256": "3cc24d08e93f03133876a17e2e1e3928d20ab45c2f0a574c1ee69df4d30e3ea7"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 55,
+      "voltage_time_sha256": "8ca07613de27acb8867a8558d40babda87ec64e687e2ca674db5ca449a431b83"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 57,
+      "voltage_time_sha256": "4a5935ce72462b2afb0760127adbb150ed3326070a90dd247b586c288fe3e3b1"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 59,
+      "voltage_time_sha256": "b90d784c8f0b390a74f1ebb4378a6deb725661065bd3bf5a93bcfe8671f78450"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 66,
+      "voltage_time_sha256": "c641d8f1731f1068467ba6a2f67c6438203565a179fd837e1186c3b3db8678a8"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 68,
+      "voltage_time_sha256": "ee2a43d6fe8d59791290a10f1963737b4ddc9c96ab520da087368315434187fa"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 70,
+      "voltage_time_sha256": "7923e9da6f5c0c565478490c3ef3baa82e16d211c75d92ade8f45d8bd3404bd2"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 72,
+      "voltage_time_sha256": "11d545bb4643e0d5438dc66e8cda903f1e13d73cae315d1a9b13bdc49d29d461"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 74,
+      "voltage_time_sha256": "d49329889041e7a8ee156fd3cd9c7c9540a564f7a7160ea37ee1c3e0699a51fe"
+    },
+    {
+      "cell_id": "B0028",
+      "operation_index": 78,
+      "voltage_time_sha256": "0f3eca7b5679c61a9603cc91ceb7860a974042e4987a2a534ab80b7ddb84ed6d"
+    }
+  ],
+  "schema_version": "prior-cell-exposure/1.0.0"
+}

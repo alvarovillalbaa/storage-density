@@ -1,0 +1,17 @@
+{
+  "study": "en02/m50-rest-alignment/1.0.0",
+  "source_doi": "10.5281/zenodo.4032561",
+  "source_freeze_sha256": "0c2e39b2a3fd08eb7d16c2b8b9ef6f2c2d701c62050c004ec5c1319a886f1b17",
+  "recovery_freeze_sha256": "1d4fae580a73677ee6de910e94484330997fd06f412f1b682b618930dad20f77",
+  "gitt_receipt_sha256": "63afd709aadd015073036cc982481ebb4f22cb841c739a74b1d2775655018bde",
+  "cells": ["02", "03", "04"],
+  "discharge_steps": [7, 12, 17, 22],
+  "delays_s": [60, 180],
+  "maximum_landmark_lag_s": "30",
+  "initial_feasible_halfwidth_mV": "500",
+  "bisection_steps": 14,
+  "maximum_cycle_steps": 24,
+  "origin_span_roles": ["common_origin", "gitt_finite_span"],
+  "model_roles": ["order_relaxation", "finite_droop"],
+  "scope": "A separate archived campaign on three LG M50 cells following full discharges at four current rates. Compare the same graph assumptions and exact NMC GITT comparator. One endpoint per discharge per delay. The rest curves are refitted on the comparison cohort. This comparison does not transfer a calibrated NMC curve or duplicate the GITT pulse protocol."
+}

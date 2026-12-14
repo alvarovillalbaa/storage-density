@@ -1,0 +1,12 @@
+{
+  "study": "en02/hakadi-charge-2c-jitter-allowance/1.0.0",
+  "offset_jitter_verification_sha256": "fecec512d80e0c469040205683c660f538174c900a523e7f96c9efbd54cec714",
+  "count": 83,
+  "radius_tick_ms": "1/10",
+  "allowance_tick_mAh": "1/1000",
+  "cap_and_radius_ticks": [[40600, 11], [40760, 0], [40760, 18], [40760, 50], [40760, 100], [40760, 157], [40760, 158], [40760, 258]],
+  "power_roles": ["dispatch", "dispatch_with_reserve"],
+  "maximum_subdivisions_per_case": 16384,
+  "maximum_power_refinements_per_witness": 24,
+  "outer_current_units_per_A": 1000000
+}

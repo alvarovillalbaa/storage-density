@@ -1,0 +1,14 @@
+{
+  "study": "en02/hakadi-sodium-coupled-cutoff/1.0.0",
+  "parent_receipt_sha256": "e54d08e1876c55ea97dc9a1d023b19c2952eb7e74555c50423069c818e0b2719",
+  "native_voltage_ticks_per_V": 10000,
+  "nominal_cutoff_ticks": [20500, 32000],
+  "offset_radius_ticks": 250,
+  "checkpoints_ticks": [20500, 25000, 27000, 30000, 32000],
+  "directed_inversion_bits": 52,
+  "registration": "Registered after the discrete voltage-window split and before evaluating the coupled continuous cases.",
+  "primary": "Certify the sign of charge-reach minus matched-charge voltage contribution on all native cutoff intervals and the final endpoint for each specimen. Compare independent versus common cutoff displacement. Keep both the sign of total work loss and the possibility of both contribution orderings.",
+  "physics": "Use the linear-in-time terminal voltage and measured current, integrate them on the same extracted-charge history, and establish both voltage derivative inequalities on the full relevant prefixes. Adjacent-sample charge brackets are inherited uncertainty sets, not calibrated probabilities.",
+  "audit": "Reintegrate raw integer samples via the independent Simpson method, rebuild first-stop ticks from first occurrences, and independently invert the matched charge at strict corner bounds.",
+  "scope": "Four room-temperature tests on two labelled specimens. No inferred rest voltage, impedance mechanism, temperature law, or pack-level claim."
+}

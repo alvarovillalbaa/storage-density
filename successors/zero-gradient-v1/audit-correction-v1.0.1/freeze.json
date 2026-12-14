@@ -1,0 +1,12 @@
+{
+  "before_first_corrected_audit": true,
+  "files_sha256": {
+    "README.md": "f9fa5e9e0d78f13cdfd613ef367d049a87213d43f352be1aba3615ddc5a59ed4",
+    "corrected_audit.py": "1cf52de3287c3e2c7471c118a49978ddf2ca2584469e80f8d51fbfacb1697c3b",
+    "tests/test_symmetry.py": "866d25ca2d37b987a92ddbd372c232bb138bb256f15496b18a784e41bd8df812"
+  },
+  "original_study_sha256": "a4b70fa109da6fcfd98bdff3fae40bdbb9de100108e639d92f4bee2796f348db",
+  "parent_freeze_sha256": "6d1d6a46f2cce7df0b17c7931073691a655823fae6c4b6d6a8d39f1366057c72",
+  "source_outcomes_already_exposed": true,
+  "version": "en02/zero-gradient-audit/1.0.1"
+}

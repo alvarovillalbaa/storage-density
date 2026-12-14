@@ -1,0 +1,14 @@
+{
+  "before_first_refinement_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "0a1d192b213d148a563c8505f879773871b5cfec2354c3488de2675f89b84d62",
+    "protocol.json": "74595a1070e8dc07cf9079292fffe6760f17dd94657d9124be0f01152205df4d",
+    "refine.py": "6866b97ce64d9afcb7af7771077dca2a34437f681711d9dfe3edd1dfdfc46582",
+    "refine_audit.py": "5743d2e9515426f3a88053900dc6261020bcbf8d2f68653721cadb8c480b727c",
+    "tests/unit/test_moments.py": "9bc3ada813743052570be57662cc14edbfdd8debff87e36e6e049c0fcc1a00a7"
+  },
+  "parent_outcomes_already_exposed": true,
+  "recorded_at": "2026-11-19T16:29:44.975797+00:00",
+  "version": "en02/global-energy/1.0.1"
+}

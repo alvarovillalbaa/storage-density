@@ -1,0 +1,15 @@
+{
+  "files": {
+    "README.md": "be2eb854e59a20d3ad0b2ec33c21a8e5f0a8916dd5fc79831040ec8e9d06acc4",
+    "audit.py": "baef193a7a70ce48707c8bff75bca3772496532b6b13e042d4e0c92df325dd1f",
+    "development.json": "cfcce5eeb6636e481f30e11c72cf8b5f371ebc3d5d9dd2f4fc3e0dcec827e50c",
+    "phase.py": "88acdcb65f2f87d972f4b167ba438c58a1ec9d42fd3802d83491d2f7ed8ac3c5",
+    "protocol.json": "5bb54cf95f26339899bb0dda6ed3e4fd4205645144f3aa678d50da426aa34eaa",
+    "reference.md": "5dffb2c47f358c1531c8a08b79a49c67c50d3987064ec0c4317cb3d87839e72a",
+    "reference.py": "423b568abe70001f9c4d31db0ae20a0771a20052ac03182f889a9f8ba9bf7f77",
+    "source-contract.json": "9e4e18325b8c2f9b742843c8b0f6d73c50830cd6f54464d6879c8cd6ca52bcd0",
+    "study.py": "0a1b5d7a8b290d1c378ee2b4cec00da2645aaf73b6b40327ee3889e7a1c49e6b",
+    "tests/unit/test_phase.py": "c5f05e770c09018d014deef32279af9f722c267abf4eb35ca9e8216b9117942e"
+  },
+  "version": "en02/phase-witness/1.0.0"
+}

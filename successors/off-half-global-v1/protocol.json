@@ -1,0 +1,16 @@
+{
+  "version": "en02/off-half-global/1.0.0",
+  "views": 147,
+  "grid_roles": 1470,
+  "target_views": 36,
+  "bernstein_degree": 40,
+  "positivity_floor": "1/100",
+  "max_interval_splits": 6,
+  "units": {"composition": "1", "bulk_interaction": "1", "scaled_stiffness": "1", "excess_energy": "1"},
+  "limits": [
+    "One-dimensional scalar regular-solution energy on the unit interval at fixed mass and free endpoints.",
+    "Global variational conclusions for the inherited exact parameter grid and the stated sufficient inequalities.",
+    "Source cases and floating proposal outcomes were already exposed. The rational certificates use the entire admissible field class.",
+    "Composition and stiffness are dimensionless. Calibration, kinetics, pack performance and operating authority require separate evidence."
+  ]
+}
