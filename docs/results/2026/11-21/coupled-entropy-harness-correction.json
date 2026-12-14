@@ -1,0 +1,21 @@
+{
+  "change": "Only contracts --check path to receipt. Original negative evidence preserved; corrected negative receipt to be captured separately.",
+  "corrected_checker": {
+    "path": "tools/check_coupled_entropy.py",
+    "sha256": "e4cf276fa857b18212aa078296ba9d48b2860f12931d533357056d65bf10120f"
+  },
+  "failed_FND_execution_occurred": false,
+  "original_checker": {
+    "path": "tools/history/coupled-entropy-checker-v1.0.0.py",
+    "sha256": "df313a5b6008bdd4bae7cec8c8461dfb9ee4c8037a4bfdb5efd17e5966368d34"
+  },
+  "original_negative_receipt": {
+    "path": "docs/results/2026/11-21/coupled-entropy-negative-v1.0.0.json",
+    "sha256": "8f7cecba01185c5207d4782f7cd861d2e1151461b37628b49073ed429e71e78e"
+  },
+  "reason": "Unused contracts --check branch compared the last artifact file instead of its receipt. Found by inspection after successful original negative capture and before any FND capture/check.",
+  "scientific_files_or_results_changed": false,
+  "status": "CORRECTED_BEFORE_FND_EXECUTION",
+  "tolerances_changed": false,
+  "version": "coupled-entropy-verification-harness/1.0.1"
+}

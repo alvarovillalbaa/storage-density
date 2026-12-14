@@ -1,0 +1,73 @@
+{
+  "baseline_commit": "1c5ff09917a07c2445f23d378ee9869cae766311",
+  "checks": [
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:successors/chemistry-screening-v1/src python3.12 -m unittest discover -s successors/chemistry-screening-v1/tests",
+      "exit_code": 0,
+      "result": "PASS",
+      "tests": 9
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python3.12 -m unittest discover -s tests/unit",
+      "exit_code": 0,
+      "result": "PASS",
+      "tests": 25
+    },
+    {
+      "command": "PYTHONPATH=src:. python3.12 scripts/study.py replay",
+      "exit_code": 0,
+      "main_scheduled_count": 816,
+      "pilot_scheduled_count": 8,
+      "result": "PASS; exact retained outcomes"
+    },
+    {
+      "check": "scripts.study.check_freeze()",
+      "discovered_frozen_files": 23,
+      "protocol_id": "en02-pack-sensitivity-v3-contract-verification",
+      "result": "PASS"
+    },
+    {
+      "check": "git diff --no-index --check /dev/null FILE",
+      "files": [
+        "successors/chemistry-screening-v1/README.md",
+        "successors/chemistry-screening-v1/examples/chemistry-screening-v1.json",
+        "successors/chemistry-screening-v1/results/example-result.json",
+        "successors/chemistry-screening-v1/src/storage_chemistry_v1.py",
+        "successors/chemistry-screening-v1/tests/test_chemistry_v1.py",
+        "docs/references/chemistry-screening-v1.md"
+      ],
+      "result": "PASS; no whitespace diagnostics (new-file diff exit 1 accepted)"
+    }
+  ],
+  "example": {
+    "complete_reactant_mass_kg": 0.036,
+    "external_reactant_mass_kg": 0.032,
+    "independent_measured_specimens": 0,
+    "path": "successors/chemistry-screening-v1/results/example-result.json"
+  },
+  "initial_failure_retained": {
+    "detail": "An exact list equality differed by about 2e-13 Wh/kg because .018*3 has a binary float representation. Replaced exact bit comparison with independent scaling arithmetic tolerance at 10 decimal places; physical equations unchanged.",
+    "stage": "new analytic test before final verification",
+    "test": "stoichiometric scaling"
+  },
+  "limits": [
+    "Atom/charge balance does not establish reaction pathway, reversibility or thermodynamic feasibility.",
+    "Voltage, atomic masses, inactive mass and utilization remain explicit caller assumptions.",
+    "No measured chemistry ranking, battery lifetime, volumetric model, hardware qualification or empirical validation.",
+    "No dependencies installed; no commit, push, PR, or remote publication."
+  ],
+  "preservation": {
+    "new_code_outside_old_discovery": true,
+    "old_freezer_globs_extended": false,
+    "old_src_tests_protocols_configs_results_changed": false
+  },
+  "recorded_at_utc": "2026-11-16T18:50:43.581203+00:00",
+  "scope": "Additive chemistry-screening/1.0.0 analytic sensitivity; no old outcome replacement",
+  "source_sha256": {
+    "successors/chemistry-screening-v1/README.md": "f7ffd82410f5ef10341d51549260ded192c5844ed6cb225d3919578ac1d4b8a3",
+    "successors/chemistry-screening-v1/examples/chemistry-screening-v1.json": "d292a80cf01dccff4b48008a8f2e7515bb3dbe3572480f47a456565beadaded2",
+    "successors/chemistry-screening-v1/results/example-result.json": "09747aad5a6f2d8a46ea7ee09e68b257b83029452d3697264e70a86e07c9cdca",
+    "successors/chemistry-screening-v1/src/storage_chemistry_v1.py": "f7c420b071aefc8020a789a5770ecc28a9aea79cbe2dd1911e5eb81c42455d21",
+    "successors/chemistry-screening-v1/tests/test_chemistry_v1.py": "30c583277ba8bb5777b5b52612e8bb525ca655e205e00accf3b022949c621981"
+  }
+}

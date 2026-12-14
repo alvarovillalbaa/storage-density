@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "study": "en02/m50-prefix-lab-transfer/1.0.0",
+  "date": "2026-11-28",
+  "checkout_head": "1c5ff09917a07c2445f23d378ee9869cae766311",
+  "freeze_sha256": "4b9217f2b28142e2a3d9874558cf1a44f806072f5a82e2b8c91acd9a9a93ec95",
+  "study_sha256": "c3c98fb9f97b53ff90eb7102dd464639a207b851b70e3f2a0b35d1455c9df552",
+  "source": {
+    "stanford_doi": "10.17632/kxsbr4x3j2.2",
+    "chen_doi": "10.5281/zenodo.4032561",
+    "first_target_cutoff_V": 3.7,
+    "selected_current_A": 5,
+    "selected_chamber_setting_C": 25,
+    "stanford_cells": 6,
+    "chen_cells": 3
+  },
+  "results": {
+    "cross_lab_mae_Wh_at_3_2_V": {
+      "chen": {
+        "absolute": 1.157055,
+        "prefix_shift": 0.672471,
+        "prefix_scale": 0.573708
+      },
+      "stanford": {
+        "absolute": 1.939996,
+        "prefix_shift": 0.734053,
+        "prefix_scale": 1.60737
+      }
+    },
+    "cross_lab_mae_Wh_at_3_0_V": {
+      "chen": {
+        "absolute": 0.866535,
+        "prefix_shift": 0.381951,
+        "prefix_scale": 0.999938
+      },
+      "stanford": {
+        "absolute": 1.257036,
+        "prefix_shift": 0.567863,
+        "prefix_scale": 2.649886
+      }
+    },
+    "cross_lab_roles": 63,
+    "additive_point_improvements": 61,
+    "additive_conservative_sampling_improvements": 49,
+    "scaled_point_improvements": 50,
+    "scaled_conservative_sampling_improvements": 33
+  },
+  "checks": {
+    "owner_unit_tests_passed": 25,
+    "workspace_unit_tests_passed": 23,
+    "synthetic_contacts_and_bracket_controls": "PASS",
+    "independent_audit": {
+      "cell_cutoff_donor_roles_checked": 126,
+      "forecasts_checked": 378,
+      "forecasts_scored": 378,
+      "source_samples": 21079,
+      "source_stops_checked": 81,
+      "status": "PASS",
+      "study_sha256": "c3c98fb9f97b53ff90eb7102dd464639a207b851b70e3f2a0b35d1455c9df552"
+    },
+    "export_files": 25,
+    "replay_python": "Python 3.11.16",
+    "audit_python": "Python 3.12.14",
+    "incorrect_pin_refusals": 2
+  },
+  "evidence_scope": "Retrospective transfer between the archived matched discharges. Prediction uses each target through 3.7 V and donor histories across the requested cutoffs. Laboratory protocol, measured temperature, specimens and instrumentation differ.",
+  "files_sha256": {
+    "successors/m50-prefix-lab-transfer-v1/README.md": "6fc4c44f7a7306b86bc7fc17dae94e34a3a9acf92f5125e9a1daaced61d64190",
+    "successors/m50-prefix-lab-transfer-v1/audit_prefix_transfer.py": "4e681141fd0ff67410bc2b52b6f94cbfd64a64fb2f87c3007c6413b7990dca4b",
+    "successors/m50-prefix-lab-transfer-v1/freeze.json": "4b9217f2b28142e2a3d9874558cf1a44f806072f5a82e2b8c91acd9a9a93ec95",
+    "successors/m50-prefix-lab-transfer-v1/protocol.json": "a5312208f877b67234d0f79141e73af188f1b1a31a5194e7437d67caa707c7e0",
+    "successors/m50-prefix-lab-transfer-v1/results/audit.json": "ffe1841c8da1ebab5ef9d2885904b9e9b17311bd866f0347242b4ab857ddb5ca",
+    "successors/m50-prefix-lab-transfer-v1/results/export-manifest.json": "d064f088c6c83bd8a01ac656a7b3eefd676538bfc26c7ca12525c9c9fda64d38",
+    "successors/m50-prefix-lab-transfer-v1/results/first-attempt.json": "fccc16777b72de66498defe838169d5d07a0e1b2af8a1e92c34a83b4296e501f",
+    "successors/m50-prefix-lab-transfer-v1/results/study.json": "c3c98fb9f97b53ff90eb7102dd464639a207b851b70e3f2a0b35d1455c9df552",
+    "successors/m50-prefix-lab-transfer-v1/run_prefix_transfer.py": "a22b8d9c1de55b9f29562c2e5e0a63a050fe8c240d5b3b4d521d97d6c0b6763e",
+    "docs/results/2026/11-28/m50-prefix-lab-transfer-findings.md": "97e436ade61171328478fa41dd7652bc29e0c9d280df3cfdd60f4807e17b569a"
+  }
+}

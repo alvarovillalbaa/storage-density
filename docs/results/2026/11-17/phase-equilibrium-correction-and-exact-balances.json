@@ -1,0 +1,13 @@
+{
+  "corrected_study_sha256": "713fc4a04bdf25b0531bb665ce082349e180772a46d371951456d494831ba37c",
+  "exact_rational_predicates": 336,
+  "exact_rational_raw_readback_cases": 21,
+  "exposed_case_inputs_identical": 21,
+  "gates_and_diagnostic_grid_unchanged": true,
+  "independent_solver_and_audit_byte_identical": true,
+  "original_seed_failures_preserved": 7,
+  "original_study_sha256": "1bfca30c8d5d0191341e07289d678a2e1123d15757d285a042f510a680abfe4f",
+  "previous_successful_rows_exact_numeric_and_diagnostic_parity": 14,
+  "reused_cases_are_new_confirmation": false,
+  "status": "PASS"
+}

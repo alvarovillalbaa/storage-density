@@ -1,0 +1,35 @@
+{
+  "artifact_id": "en02-henry-comparison-v1",
+  "artifact_type": "ExternalCorrelationHenryComparison",
+  "evidence_class": "derived",
+  "limitations": [
+    "41of42 authored20percent reference screens fail;arithmetic integrity is not physical qualification.",
+    "IAPWS empirical correlation comparison at infinite dilution and pure-water saturation,not raw experimental holdout or finite-composition phase validation.",
+    "No retuning,statistical confidence intervals,global phase certificate or operating authority.",
+    "FND verifies envelope/raw integrity only."
+  ],
+  "payload_path": "successors/henry-comparison-v1/results/study.json",
+  "payload_schema": "en02/henry-comparison/1.0.0",
+  "payload_sha256": "f86b93bd14da286fedcc41b0635def1aef67d3dd54222106299b2ceddfa5956c",
+  "producer_version": "1.0.0",
+  "project_id": "EN-02",
+  "provenance": {
+    "created_at": "2026-11-17T21:35:44.580779+00:00",
+    "parent_artifact_ids": [
+      "en02-phase-equilibrium-v1.0.1"
+    ],
+    "producer_revision": "sha256:0edb84b88c6e9f326d00d9b54e63476700385cf6fd1b3b5f392ba9169c944a1f",
+    "source_refs": [
+      "urn:sha256:477c5b7489a23832ed8abdb1d7b3bdf2db5ca9a5fb87e72f185f162d037c1b45",
+      "urn:sha256:1e258e8d68e02ec7fb207f99c8e344ee41c13b28302165b262853096eead42b5"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "Henry_constant": "Pa",
+    "pressure": "Pa",
+    "reference_log": "dimensionless",
+    "relative_error": "dimensionless",
+    "temperature": "K"
+  }
+}

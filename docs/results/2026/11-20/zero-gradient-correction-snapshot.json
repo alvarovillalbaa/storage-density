@@ -1,0 +1,25 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 1243,
+      "mtime_ns": "1795175685972272270",
+      "sha256": "f9fa5e9e0d78f13cdfd613ef367d049a87213d43f352be1aba3615ddc5a59ed4"
+    },
+    "corrected_audit.py": {
+      "bytes": 3115,
+      "mtime_ns": "1795175685941371002",
+      "sha256": "1cf52de3287c3e2c7471c118a49978ddf2ca2584469e80f8d51fbfacb1697c3b"
+    },
+    "freeze.json": {
+      "bytes": 623,
+      "mtime_ns": "1795175686437330214",
+      "sha256": "a6ac944a124e2cb62d987dd533c1d8613d857a77c8859f6bf18567f561c46d63"
+    },
+    "tests/test_symmetry.py": {
+      "bytes": 561,
+      "mtime_ns": "1795175686046523130",
+      "sha256": "866d25ca2d37b987a92ddbd372c232bb138bb256f15496b18a784e41bd8df812"
+    }
+  },
+  "freeze_sha256": "a6ac944a124e2cb62d987dd533c1d8613d857a77c8859f6bf18567f561c46d63"
+}

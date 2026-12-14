@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "version": "en02/nasa-cutoff-throughput/1.1.0",
+  "design_freeze_sha256": "7052f38be0b8f330aa65ea098f661b195dd9cc736242979b2d29ba7cc2160f63",
+  "freeze_sha256": "f8012ab480feac3e054644a99336d821dfdc9fc1d48793941567c51175dc8d07",
+  "study_sha256": "fc1e172eeeb70cf2f4657413b8f9e5a800385ccb4ab79fd336ca3bc45cc51802",
+  "scalar_receipt_sha256": "57f8fd82c6a9e3213cf0f0fc2ae7ae1d23e3617d47b64c63b03167cc1b81ff1f",
+  "original_capture": {"status": "INTERRUPTED", "exit_code": 130, "scientific_payload_written": false},
+  "byte_identical_replays": ["Python 3.11", "Python 3.12.14"],
+  "counts": {"source_discharges": 388, "timed_event_boundaries": 349, "direct_record_arm_checks": 976},
+  "timely_stops": {
+    "nominal_1_A_scalar_ceiling": 25,
+    "nominal_1_A_two_term_ceiling": 29,
+    "nominal_2_A_scalar_transfer": 14,
+    "nominal_2_A_two_term_transfer": 8,
+    "nominal_2_A_scalar_ceiling": 16,
+    "nominal_2_A_two_term_ceiling": 16
+  },
+  "focused_unit_tests": 6,
+  "owner_unit_tests": 25,
+  "synthetic_exact_arrangement_comparisons": 36,
+  "frozen_readme_link_alias": "docs/results/2026/11/25/nasa-cutoff-throughput-verification.json",
+  "git_diff_check": "PASS",
+  "evidence_scope": "Previously exposed cold-cell traces, with recorded current and a measured initial anchor. Both within-cohort ceilings are exact for the registered coefficient family."
+}

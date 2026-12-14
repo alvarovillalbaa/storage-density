@@ -1,0 +1,60 @@
+{
+  "canonical_outputs_modified": false,
+  "denials": 6,
+  "pristine_baseline_checks": 3749,
+  "reference_cache": "Actual Helmholtz reference states and63 direct Gibbs minima checked on pristine baseline,memoized only across adversarial variants;chemical/identity/coverage checks rerun.",
+  "registered_forgeries": [
+    {
+      "denied": true,
+      "errors": [
+        "partial_ln_phi"
+      ],
+      "forgery": "partial_fugacity_changed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "Z",
+        "volume",
+        "g_res_J_mol",
+        "h_res_J_mol",
+        "s_res_J_mol_K",
+        "partial_ln_phi",
+        "partial_ln_phi",
+        "root_Z",
+        "root_Z",
+        "root_Z"
+      ],
+      "forgery": "depletion_rounded_to_zero"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "all_roots_retained"
+      ],
+      "forgery": "physical_root_omitted"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "atom_balance"
+      ],
+      "forgery": "atom_balance_changed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "equilibrium_coverage"
+      ],
+      "forgery": "one_equilibrium_removed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "proof_limits"
+      ],
+      "forgery": "interactions_claimed_measured"
+    }
+  ],
+  "status": "PASS"
+}

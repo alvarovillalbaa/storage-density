@@ -1,0 +1,51 @@
+{
+  "audit": {
+    "affine_sign_checks": 220,
+    "deadline_regimes": 32,
+    "named_deadlines": 6,
+    "publication_cases": 6,
+    "scheduled_completion_events": 31,
+    "status": "PASS",
+    "study_sha256": "602dcb2eee3b452eb6e21c89849d3ac06259f60af3f47dcb6ca5bba07b16d6f6"
+  },
+  "evidence_level": "Published chamber-test pulse counts and nominal timing with a separately audited derivation.",
+  "files_sha256": {
+    "successors/cvut-cold-pulse-counts-v1/README.md": "49d46158adff5d6357b5f2a580ec5fdea68c0f93299dd912b24d7ea561ab7245",
+    "successors/cvut-cold-pulse-counts-v1/audit.py": "378158b6a7f4a626b0d9cf2f25414827c2aa9625226180ffc4a39a2dc9bf9859",
+    "successors/cvut-cold-pulse-counts-v1/freeze.json": "273038bc9a8f935964b1fb1b092b47bf7b84fab9823d6aebd2a9f7e88c816d76",
+    "successors/cvut-cold-pulse-counts-v1/protocol.json": "bd01bc909bfb5f22878421c8632856e5b87ea6534e1d966685dfa3b200448995",
+    "successors/cvut-cold-pulse-counts-v1/results/audit.json": "b13294b86abbc255e65e7fb56a668d5f7e0ddef621d2b46e3828c51c7b8dbacb",
+    "successors/cvut-cold-pulse-counts-v1/results/export-manifest.json": "c07672e0741826b545b2ab8b67b142761f5c784f4aef24f52540fea976deda3d",
+    "successors/cvut-cold-pulse-counts-v1/results/first-attempt.json": "72d23e5993645f3469d4fbc3a1e836ad374e47e3d2002c861ac3f721baa5fe99",
+    "successors/cvut-cold-pulse-counts-v1/results/study.json": "602dcb2eee3b452eb6e21c89849d3ac06259f60af3f47dcb6ca5bba07b16d6f6",
+    "successors/cvut-cold-pulse-counts-v1/source.json": "2b0f0d1aac84b1b55e4f1374f530e19dba1cf87fc2801e8483d948ded66a1248",
+    "successors/cvut-cold-pulse-counts-v1/study.py": "ddf5ddac527cbf04e96c3679ed945949babadf0e93e3456b6d49f16666e273e3"
+  },
+  "isolated_python": "Python 3.11.16",
+  "native_python": "Python 3.12.14",
+  "source_readback": {
+    "binary_cache_misses": [
+      "0002",
+      "0006",
+      "0007",
+      "00012"
+    ],
+    "binary_unicode_errors": [
+      "0001",
+      "00011"
+    ],
+    "in_app_browser_transport": "Browser access host unavailable",
+    "local_transport": "DNS resolution failed for Zenodo and Mendeley",
+    "publication_views": [
+      "Springer HTML",
+      "Springer PDF"
+    ],
+    "raw_status": "PENDING",
+    "raw_workbooks_admitted": 0,
+    "required_raw_workbooks": 6,
+    "separate_nfm_1C_archive": "https://data.mendeley.com/datasets/4mztcdc4gt/1",
+    "workbook_role_source": "Zenodo plain-text README"
+  },
+  "status": "PASS",
+  "study": "en02/cvut-cold-pulse-counts/1.0.0"
+}

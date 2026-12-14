@@ -1,0 +1,60 @@
+{
+  "study": "en02/stanford-power-floor/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "06a1e072cefa4a634e9f874c1a3ef857260fd8018dc2c779ba40f1a4a2a33be3",
+  "source": {
+    "dataset": "https://doi.org/10.17632/kxsbr4x3j2.2",
+    "release": 2,
+    "license": "CC BY 4.0",
+    "workbooks": 72,
+    "physical_cells": 18,
+    "samples": 154170,
+    "frozen_source_files_verified": 6,
+    "source_freeze_sha256": "592d25e97e58d1dcc6621825fd5a6b8115013dcc23867c9edcd15164effafbdd",
+    "step5_extract_sha256": "b0ad245b934f36bfb2184ec32f4d59eebf410c0873b0a348b47ab9a1df64490d",
+    "voltage_only_predecessor_outcomes_sha256": "ca3620e209de1c765fa4b96184674210a2d1b6b5b9c538fae9dcd9735a809851"
+  },
+  "primary": {
+    "cutoff_V": 3.0,
+    "power_floor_W_per_kg": 300,
+    "voltage_offset_halfwidth_V": 0.025,
+    "positive_duration_specimen_count_bounds": {
+      "5": {"LFP": [2, 2], "NCA": [5, 5], "NMC": [6, 6]},
+      "25": {"LFP": [5, 6], "NCA": [6, 6], "NMC": [6, 6]}
+    },
+    "all_specimen_leads_by_temperature_at_300_W_per_kg": {"5": [], "25": []},
+    "certified_closed_intervals_W_per_kg": {
+      "5": {"NCA_over_LFP": [[0, 200]], "NMC_over_LFP": [[0, 225], [325, 700]]},
+      "25": {"NCA_over_LFP": [[0, 225], [325, 700]], "NMC_over_LFP": [[0, 225], [325, 700]]}
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "independent_decimal_cases": 6264,
+    "directed_interval_checks": 336,
+    "max_decimal_duration_error_s": 8.897908530164623e-12,
+    "max_decimal_energy_error_Wh_per_kg": 9.38940717721008e-13,
+    "nominal_voltage_only_comparator_rows": 72,
+    "max_nominal_voltage_only_duration_error_s": 0.0,
+    "max_nominal_voltage_only_energy_error_Wh_per_kg": 1.3358203432289884e-12,
+    "gitless_read_only_replay_python": "3.11.16",
+    "gitless_read_only_independent_audit_python": "3.12.14",
+    "isolated_files": 15,
+    "isolated_logical_bytes": 3410668,
+    "isolated_sha256_manifest_sha256": "a7ca8134bc9f5a330192368f8f7d09b97808d653cdaa1d3b2fc0e8b4b43c4779",
+    "byte_identical_replay": true,
+    "denial_probes": ["socket creation", "DNS", "original checkout file read", "file write", "directory creation"],
+    "rejected_tamper_controls": ["wrong freeze digest", "changed raw extract", "changed exclusive marker", "missing interval lead"],
+    "new_unit_tests_per_python": 5,
+    "native_unit_tests": 25,
+    "native_synthetic_replay_outcomes": 824,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/stanford-power-floor-v1/freeze.json": "06a1e072cefa4a634e9f874c1a3ef857260fd8018dc2c779ba40f1a4a2a33be3",
+    "successors/stanford-power-floor-v1/results/first-attempt.json": "eff35e0bbaa2838b3d409e77b136cb446f3dd56b4e405915382adf0f4c0b2a0e",
+    "successors/stanford-power-floor-v1/results/study.json": "4782d118749f7b52189e826c35cfd529d918b6698b9dcaf8fa96d0c126385db4",
+    "docs/results/2026/11-26/stanford-power-floor-findings.md": "497eeabeaf5621aae98d522070bac94ebd86e12f834a5b18bc3e734a3c4787c2"
+  },
+  "scope": "Retrospective comparison of three commercial models over their six specimens and two original galvanostatic rates per chamber setting. Energy integrates full terminal output until the first voltage or power touch. Calibrated metrology, cell mass measurements, constant-power response, independent lots and installed pack performance remain open."
+}

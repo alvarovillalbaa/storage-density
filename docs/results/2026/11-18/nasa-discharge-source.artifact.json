@@ -1,0 +1,39 @@
+{
+  "artifact_id": "en02-nasa-source-package-v1.0.1",
+  "artifact_type": "ReleasedBatteryHistoryArchive",
+  "evidence_class": "measured",
+  "limitations": [
+    "Only source-labeledB0025/B0026 histories in the acquired NASA package. B0027/B0028 remain unparsed. No new laboratory experiment,authenticated serial/lot identity or complete pre-release cell history is established.",
+    "Exact source-decimal/binary interpretation and sample-linear V/I quadrature do not establish real pulse waveforms,physical integration accuracy or source Capacity reduction semantics. Source date vectors retain unknown timezone.",
+    "All source discharges,invalid records,chronology issues and complete-trace duplicates are retained. Quality inspection exposes both designated cell roles;there is no untouched confirmatory holdout.",
+    "Source README calls load fields Current_charge/Voltage_charge;raw files use Current_load/Voltage_load. Explicit measured-negative/load-positive sign mappings are authored and raw fields are preserved.",
+    "The shared MAT tree parser and source metadata remain trusted. Native-array numeric decoding and independent Decimal Simpson controls do not constitute an independent full MATLAB reader or formal proof.",
+    "No model/parameter fit,chemistry ranking,pack/device performance,thermal/lifetime validation,calibrated uncertainty or hardware/operating authority. Earlier voltage duplicate,chemical discrepancies and all prior failed findings remain unchanged.",
+    "NASA portal does not specify a redistribution license. Local primary-source research copy only;no redistribution right,endorsement or general license for original code inferred.",
+    "Storage Guard fails. No installation,dependency change,current copied source export,fresh-install proof,publication,infrastructure or recovered-laptop merge. Raw source transfer cap16MiB and temporary-plus-retained cap32MiB remain unchanged.",
+    "Released source measurements;not new local experiments or verified physical accuracy. Archive includes four MAT files;only B0025/B0026 are decoded here. No redistribution license inferred."
+  ],
+  "payload_path": "successors/nasa-discharge-intake-v1.0.1/source/selected-package.zip",
+  "payload_schema": "NASA/PCoE/MAT5-archive",
+  "payload_sha256": "7fa159be0c4e78d97233ef777587f46270d1389b5d8a21d33c6e7573a8c8e3b8",
+  "producer_version": "1.0.1",
+  "project_id": "EN-02",
+  "provenance": {
+    "created_at": "2026-11-18T07:59:24.222840+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:63eefb512e8ef73a3647d16e18d903058f85fc163417f4c7b2b041c680f0aa06",
+    "source_refs": [
+      "https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/",
+      "urn:sha256:e9e1520209e36a007961a119950078ca01fe82fc59c5157f0beeb03acda78705"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "charge": "Ah",
+    "current": "A",
+    "temperature": "degC",
+    "terminal_energy": "Wh",
+    "time": "s",
+    "voltage": "V"
+  }
+}

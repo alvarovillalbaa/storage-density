@@ -1,0 +1,86 @@
+{
+  "study": "yuan-gitt-campaign-transfer-v1",
+  "status": "PASS",
+  "freeze_sha256": "d482a53f48ad18bfcab2479531d686e1aa7ed3f9804577340dc001c0ac9c7366",
+  "source": {
+    "record": "https://zenodo.org/records/17201475",
+    "doi": "10.5281/zenodo.17201475",
+    "license": "CC BY 4.0",
+    "parent_receipt_sha256": "113eba93afd52d411fa2ca107eccb908cae2b60fb29bc943202265122d1a7a94",
+    "archive_sha256": "b4fa11eed6469c7e0bde046bcacd88495854fceb333705eb254a65ecf1061500",
+    "pair_policy": "channel label and type filename suffix"
+  },
+  "primary": {
+    "matched_knots": 192,
+    "campaign_differences_above_10mV": 42,
+    "within_long_relaxation_above_10mV": 12,
+    "campaign_domination_count": 125,
+    "origin_shift_comparisons_above_10mV": 2,
+    "type_1454_exact_minimax_mV": {
+      "charge": "16075636093900055811/1003023652111110590",
+      "discharge": "37119291143022037319/2694711167555556260"
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 4,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "literal_audit": {
+      "exact_minimizers_verified": 10,
+      "matched_throughput_knots": 192,
+      "offset_intervals_checked": 258,
+      "raw_pulse_knots": 400,
+      "source_rows": 3938544,
+      "status": "PASS",
+      "study_sha256": "50e1045120d872495d874ee786d30e1710128233a4549dd958bf4d7a21e29293",
+      "uniformly_supported_shift_knots": 168
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 25,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 50511263,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "invented pulse capacity",
+        "feasible but suboptimal alignment"
+      ]
+    },
+    "native_unit_tests": 25,
+    "native_exact_replay_rows": {
+      "pilot": 8,
+      "main": 816
+    },
+    "native_decimal_replay_and_fnd01_python": "3.14.7",
+    "native_fnd01_envelopes": 31,
+    "native_maximum_normalized_residual": 4.092728e-13,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/yuan-gitt-campaign-transfer-v1/freeze.json": "d482a53f48ad18bfcab2479531d686e1aa7ed3f9804577340dc001c0ac9c7366",
+    "successors/yuan-gitt-campaign-transfer-v1/results/first-attempt.json": "e9f10ce3a6636b4dcdd43d74eef6c1af4ced353be18cd837ad89d882d38139a6",
+    "successors/yuan-gitt-campaign-transfer-v1/results/study.json": "50e1045120d872495d874ee786d30e1710128233a4549dd958bf4d7a21e29293",
+    "successors/yuan-gitt-campaign-transfer-v1/results/audit.json": "f56cf83170cd88d4c2668e5f6232964609a367a676fdc31b82274f09939a7987",
+    "successors/yuan-gitt-campaign-transfer-v1/results/export-manifest.json": "3a31633f50d7cf1920a6ee2f7b4c131b6488d65e5c29e8af97affa8af14c73ba",
+    "docs/results/2026/11-27/yuan-gitt-campaign-transfer-findings.md": "3d96d9c2f265ce996105ad280be7acd726010546b5d6f7bef05838f9196cdd40"
+  },
+  "evidence_boundary": "Retrospective interpolation and bounded charge-origin sensitivity on the same published archive. Starting SOC, raw instrument uncertainty, specimen identity and controlled history remain unknown. Isolated replay used same-volume hard links."
+}

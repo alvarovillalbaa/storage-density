@@ -1,0 +1,63 @@
+{
+  "study": "en02/stanford-electrothermal-frontier/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "53eb7d093b2401e006524f735e280a40d1e9d8a802ffe69b5cdae53a42bcc99d",
+  "source": {
+    "dataset": "https://doi.org/10.17632/kxsbr4x3j2.2",
+    "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7941039/",
+    "license": "CC BY 4.0",
+    "prefix_receipt_sha256": "6a69af76b02c7772860d0f1fd062f926e1891344d8da32c581ab1432c525156a",
+    "trace_extract_sha256": "b0ad245b934f36bfb2184ec32f4d59eebf410c0873b0a348b47ab9a1df64490d",
+    "traces": 72,
+    "specimens": 18,
+    "samples": 154170,
+    "chamber_C": [5, 25],
+    "rate_labels": [1, 3]
+  },
+  "primary": {
+    "dwell_s": 60,
+    "cutoff_V": 3,
+    "applicability": "One common fixed rate for all six LG INR21700-M50 specimens at 5 C under the adverse matching voltage and surface-error corner.",
+    "cold_LG_max_W_per_kg_at_5_K_rounded": 259.089402,
+    "cold_LG_min_rise_K_at_300_W_per_kg_rounded": 5.224372,
+    "cold_LG_min_rise_K_inclusive": true,
+    "different_common_and_individual_frontiers": 28,
+    "cohort_duration_sensing_panels": 90
+  },
+  "audit_correction": {
+    "study": "en02/stanford-electrothermal-frontier-audit/1.0.1",
+    "freeze_sha256": "b87d3635451dc76e1892f856a88519b37706870c7b4fef39763a6b1404c8035f",
+    "difference": "Pass exact rational dwell values to the independent audit to match the clipped timestamp representation.",
+    "original_refusal_retained": true,
+    "original_frozen_primary_capture_preserved": true
+  },
+  "checks": {
+    "exact_independent_trace_duration_sensing_checks": 1080,
+    "independent_cohort_duration_sensing_checks": 90,
+    "inherited_dwell_count_enclosures_reproduced": 810,
+    "focused_tests_per_runtime": 3,
+    "native_unit_tests": 25,
+    "native_exact_replay": {"pilot": 8, "main": 816},
+    "gitless": {
+      "primary_replay_python": "3.11.16",
+      "corrected_audit_replay_python": "3.12.14",
+      "files": 44,
+      "bytes": 4388448,
+      "manifest_sha256": "26682aad7e398a11a7594548fba0f307e0184552bb89d980ce4f7f6f7b033379",
+      "denial_probes": ["socket creation", "DNS", "original checkout reads", "file writes", "directory creation"],
+      "tamper_refusals": ["wrong method pin", "changed trace extract", "changed primary result", "changed corrected audit result"]
+    }
+  },
+  "files_sha256": {
+    "successors/stanford-electrothermal-frontier-v1/freeze.json": "53eb7d093b2401e006524f735e280a40d1e9d8a802ffe69b5cdae53a42bcc99d",
+    "successors/stanford-electrothermal-frontier-v1/results/first-attempt.json": "fd73f98eaa6828a7e306d96dad6157639304eda063b09543354b14e1c732fe32",
+    "successors/stanford-electrothermal-frontier-v1/results/study.json": "0e586dfd12b1061ccf202ddbe80a453f856f046bfd15f2e53c3e6635ac004927",
+    "successors/stanford-electrothermal-frontier-v1/results/export-manifest.json": "26682aad7e398a11a7594548fba0f307e0184552bb89d980ce4f7f6f7b033379",
+    "successors/stanford-electrothermal-frontier-v1/audit-v1.0.1/first-refusal.json": "7addeb8f01a2be6fdb4ff05fb95a8b1e48e71f1038082352e419ad8403b3a91a",
+    "successors/stanford-electrothermal-frontier-v1/audit-v1.0.1/freeze.json": "b87d3635451dc76e1892f856a88519b37706870c7b4fef39763a6b1404c8035f",
+    "successors/stanford-electrothermal-frontier-v1/audit-v1.0.1/results/first-attempt.json": "fa11f7f01b9cc01d90aa31cf305832b5a9433394a8abe72b899fca6d2a50a0c7",
+    "successors/stanford-electrothermal-frontier-v1/audit-v1.0.1/results/audit.json": "8d19793647fa67543a04ee783e2602a76c6aaaed6883518f533c52c5e70917a6",
+    "docs/results/2026/11-27/stanford-electrothermal-frontier-findings.md": "f893bd882455aed74786d79ace250e3e678b0de9ea55d3c94b0b9513f85a45e9"
+  },
+  "remaining_evidence": "Independent specimens and validated measurement uncertainty, intermediate-rate retrieval, cell-core temperature and dynamic pack service. The local version-2 Mendeley acquisition attempt reported DNS failure."
+}

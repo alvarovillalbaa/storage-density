@@ -1,0 +1,136 @@
+{
+  "study": "yuan-gitt-terminal-work-v1",
+  "status": "PASS",
+  "freeze_sha256": "8e1fe5bea06ea645dffe79810fc1a45e84b9099f4d2091f0db7c2e4cb9e75529",
+  "source": {
+    "dataset": "https://zenodo.org/records/17201475",
+    "dataset_doi": "10.5281/zenodo.17201475",
+    "license": "CC BY 4.0",
+    "archive_sha256": "b4fa11eed6469c7e0bde046bcacd88495854fceb333705eb254a65ecf1061500",
+    "parent_receipt": "docs/results/2026/11-27/yuan-gitt-campaign-transfer-verification.json",
+    "parent_receipt_sha256": "58fff95bdd042aa8a1e09ff3c6d44b650a6f3de4809966a25e5acc4758294d48",
+    "parent_study_sha256": "50e1045120d872495d874ee786d30e1710128233a4549dd958bf4d7a21e29293"
+  },
+  "primary": {
+    "equal_charge_windows": 40,
+    "ratios_below_one": 40,
+    "cells": {
+      "2032g": {
+        "common_mAh": "3474960288888889/50000000000000",
+        "full_common_charge_ratio_delta_long_minus_short": "25773806923620450029024926186685296052497892498307780862990423/27525234220156777733355970739135981998880444192318285016966582092",
+        "depths_with_negative_ratio_delta": []
+      },
+      "2016griafus": {
+        "common_mAh": "116865923611110789/5000000000000000",
+        "full_common_charge_ratio_delta_long_minus_short": "111347196669187521792735862161185905128968105933005619/99760326698502102238861968465890819748689072591424188388",
+        "depths_with_negative_ratio_delta": [
+          "1/4"
+        ]
+      },
+      "2430": {
+        "common_mAh": "5961453177777779/100000000000000",
+        "full_common_charge_ratio_delta_long_minus_short": "10378920952769328908639065082698923825658804688076738134403640199/15262577904017779061840505159825470594424442327592456681506942167095",
+        "depths_with_negative_ratio_delta": [
+          "1/2",
+          "1/4",
+          "3/4"
+        ]
+      },
+      "1454": {
+        "common_mAh": "8430439733333331/100000000000000",
+        "full_common_charge_ratio_delta_long_minus_short": "18555796863656307800133940247820945649356687387723497919992736535/5813419077419443387668697296861299126583162695162678586180053533282",
+        "depths_with_negative_ratio_delta": []
+      },
+      "2032h": {
+        "common_mAh": "16651475256944443/250000000000000",
+        "full_common_charge_ratio_delta_long_minus_short": "27165781569000281410017485231161113835382845582740666205919527003/17094013669544788820801030072171398752261161480993792325878000000000",
+        "depths_with_negative_ratio_delta": []
+      }
+    },
+    "long_2016griafus": {
+      "whole_branch_work_ratio": "91398458750000012/90950999194444437",
+      "total_logged_charge_mAh": "116865923611110789/5000000000000000",
+      "total_logged_discharge_mAh": "11893783569444409/500000000000000",
+      "equal_charge_terminal_work": {
+        "charge_mWh": "90950999194444437/1000000000000000",
+        "charge_start_rows": null,
+        "discharge_mWh": "625345883508135072186419753/6941111111100000000000000",
+        "discharge_stop_rows": [
+          546112,
+          546113
+        ],
+        "matched_mAh": "116865923611110789/5000000000000000",
+        "mean_voltage_gap_mV": "297755378303517943293209885000/8111793608860449329409876579",
+        "terminal_work_ratio": "6253458835081350721864197530/6313009910742054310522839507"
+      }
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 4,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "literal_work_audit": {
+      "archival_records_checked": 3938544,
+      "maximum_trapezoid_error": {
+        "absolute_mWh": "23458697894422343/500000000000000000000",
+        "logged_mWh": "29642768888889/2500000000000",
+        "member": "additional_cells_30minrest/15_20C_1h30min_20260507_1454.csv",
+        "pulse_end_row": 214076,
+        "trapezoid_mWh": "5928577236475694422343/500000000000000000000"
+      },
+      "partial_or_exact_cut_rows": 78,
+      "pulse_samples_integrated": 1411624,
+      "pulses_checked": 400,
+      "status": "PASS",
+      "study_sha256": "a8efe5722a80516ddd90de99ee22442d7c382b339b4303eb217ddec53034fc3d"
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 38,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 50615079,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "invented equal-charge work"
+      ]
+    },
+    "native_unit_tests": 25,
+    "native_replay": {
+      "pilot": 8,
+      "main": 816,
+      "status": "PASS"
+    },
+    "native_main_rows_independently_accounted": 816,
+    "native_maximum_normalized_residual": 4.092728e-13,
+    "native_fnd01_envelopes": 31,
+    "native_contract_payload_tamper_rejected": true,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/yuan-gitt-terminal-work-v1/freeze.json": "8e1fe5bea06ea645dffe79810fc1a45e84b9099f4d2091f0db7c2e4cb9e75529",
+    "successors/yuan-gitt-terminal-work-v1/results/first-attempt.json": "3157da7112cee387513c1478a144bd80582d618004d391860b53ddd86aa7f502",
+    "successors/yuan-gitt-terminal-work-v1/results/study.json": "a8efe5722a80516ddd90de99ee22442d7c382b339b4303eb217ddec53034fc3d",
+    "successors/yuan-gitt-terminal-work-v1/results/audit.json": "7e6d91def64ce9c434f89d675eb11883c057548a69a84c2c5b61985519a027bc",
+    "successors/yuan-gitt-terminal-work-v1/results/export-manifest.json": "d394552bc9903f5479f6478f3af9b08dd4d5e4faa1edce695f8fd0c6096fc51a",
+    "docs/results/2026/11-27/yuan-gitt-terminal-work-findings.md": "6aec4e2c1fbd1b8eeeb9b8583687940b8c4f17acf5eed4e347016c94a1791624"
+  },
+  "evidence_boundary": "Retrospective matched passed charge about the measured polarity switch on ten archived runs. Terminal work uses published cumulative pulse energy and partial interpolation. Independent quadrature shares the same capacity channel. Actual matched internal state, sensor uncertainty, lot and causal rest duration remain unresolved."
+}

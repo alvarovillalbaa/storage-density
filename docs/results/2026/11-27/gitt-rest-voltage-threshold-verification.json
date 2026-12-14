@@ -1,0 +1,55 @@
+{
+  "study": "en02/gitt-rest-voltage-threshold/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "7fba0ad906f7ae581c7558be9d4070fa6442281a22d6de48ee4d8efb10fae0e5",
+  "predecessor": {
+    "path": "docs/results/2026/11-27/gitt-rest-voltage-alignment-verification.json",
+    "sha256": "e0fd9354ad78f12ae18599064d6eb06d8ea9d897525dda682296d51ed49ad5cf",
+    "source_doi": "10.17632/98thdkgp8z.1"
+  },
+  "primary": {
+    "full_landmarks": 380,
+    "preterminal_control_landmarks": 370,
+    "reserved_terminal_pulse": 38,
+    "delays_s": [60, 180],
+    "finite_model_droop_cap_mV_per_mAh": 64,
+    "exact_threshold_halfwidth_mV_all_four_arms": "5319877059831375/562949953421312",
+    "rounded_threshold_halfwidth_mV": 9.45,
+    "terminal_addback_threshold_increase_mV": 0,
+    "maximum_initial_charge_span_mAh_at_threshold_rounded": {
+      "finite_full": 25.790063,
+      "finite_preterminal": 25.799660
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 4,
+    "focused_runtimes": ["3.11.16", "3.12.14"],
+    "staged_files_sha256_verified": 91,
+    "staged_logical_bytes": 7000052,
+    "staged_accepted_payload_bytes_duplicated": 0,
+    "byte_identical_gitless_replay_python": "3.11.16",
+    "independent_read_only_audit_python": "3.12.14",
+    "denial_probes": 5,
+    "tamper_refusals": 4,
+    "independently_parsed_current_rows": 176320,
+    "lower_cycle_edges": 172,
+    "upper_potential_edges": 689460,
+    "tight_offset_paths": 100,
+    "finite_voltage_witness_values": 1500,
+    "native_full_verifier_python": "3.14.7",
+    "native_unit_tests": 25,
+    "native_exact_replay_rows": {"pilot": 8, "main": 816},
+    "native_fnd01_envelopes": 31,
+    "fresh_installation": false
+  },
+  "files_sha256": {
+    "successors/gitt-rest-voltage-threshold-v1/freeze.json": "7fba0ad906f7ae581c7558be9d4070fa6442281a22d6de48ee4d8efb10fae0e5",
+    "successors/gitt-rest-voltage-threshold-v1/results/first-attempt.json": "b2d9bcae690cbdb27e7f0651c6cb71557689325dc4ae475b6e3aabf802042fa0",
+    "successors/gitt-rest-voltage-threshold-v1/results/study.json": "52800fe64312a76bf51aaccb42beef5397a32c5c17d07cf3ff1a7fca76a79dd9",
+    "successors/gitt-rest-voltage-threshold-v1/results/audit.json": "c2ff2688f6106b27c518ccb993f55713c0b5ca18df274b31091a9cd818b278c2",
+    "successors/gitt-rest-voltage-threshold-v1/results/export-manifest.json": "c51d4f861d30d4c8de4b85f7dd94eda65450f0bdf21086ee8848dc1c083b868b",
+    "docs/results/2026/11-27/gitt-rest-voltage-threshold-findings.md": "a710fecbb3fa35fbdb74411b64c347424febf02b5f2ade673b53e06ae2ad0618"
+  },
+  "evidence_boundary": "Exact conditional model compatibility on five discharge files from one archived cell. The pulse-38 subset is a same-archive control. Voltage uncertainty, equilibrium OCV, absolute SOC and transfer to other cells remain unvalidated."
+}

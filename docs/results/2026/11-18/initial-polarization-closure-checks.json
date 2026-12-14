@@ -1,0 +1,48 @@
+{
+  "AST_files": 4,
+  "CSV_cells": 6720,
+  "CSV_rows": 336,
+  "current_goal_turn_classification": "PROGRESS",
+  "explicit_prior_navigation_edits": [
+    "README.md",
+    "research-workspace.json",
+    "storage-density/README.md"
+  ],
+  "git_diff_checks": 24,
+  "goal_status": "active",
+  "head_tree_branch_comparisons": 24,
+  "local_frozen_files_verified": 10,
+  "local_link_targets_before_final_receipt": 167,
+  "matched_cell_cutoff_improvements": 2,
+  "matched_cell_cutoff_worsenings": 10,
+  "new_owner_files_before_final_receipts": 29,
+  "oracle_macro_RMSE_above_50mV_in_all_four_exposed_cells": true,
+  "owner_non_navigation_bytes_and_mtime_unchanged": 741,
+  "owner_prior_files": 742,
+  "prior_raw_bindings": 2606,
+  "prior_raw_bindings_unchanged": 2603,
+  "recorded_at": "2026-11-18T10:54:42.060878+00:00",
+  "registry_exact_old_EN02_entry_retained": true,
+  "registry_other_content_unchanged": true,
+  "root_unit_command": {
+    "argv": [
+      "python3",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests/unit",
+      "-p",
+      "test_workspace.py"
+    ],
+    "returncode": 0,
+    "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 1.085s\n\nOK\n",
+    "stdout": ""
+  },
+  "root_unit_tests": 18,
+  "schema_version": "initial-polarization-closure-checks/1.0.0",
+  "source_files_verified": 85,
+  "status": "PASS",
+  "strict_JSON_files_before_final_receipts": 24
+}

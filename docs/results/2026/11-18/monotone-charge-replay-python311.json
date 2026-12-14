@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "successors/monotone-charge-v1/study.py",
+        "fit-replay",
+        "--freeze-sha256",
+        "f4a87dc2d749f224bef0c4a8568b42a1e618abf179ffe91da09b8bc89f31236b",
+        "--fit-sha256",
+        "7187afac8c7eba91dec4950a6ff991476540a19ca5d1045e81b847d01f0f381d",
+        "--fit-audit-sha256",
+        "c3666de6ae8b42d66cf51c01b64eaa5fa32daa9d8073ed8e3d24f6570c779300",
+        "--evaluation-sha256",
+        "2d2d34d21c1f7df2a335f0d7a8846062ce4b812c1dbcc86cb6c4248c34ff7119",
+        "--evaluation-audit-sha256",
+        "338e687737e1715a81a5e63a582c96886dcf7145762e33a59491534027d94f7b"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 0.5023657499987166,
+      "stdout": "{\"action\": \"fit\", \"status\": \"FITTED_EXPLORATORY\", \"sha256\": \"7187afac8c7eba91dec4950a6ff991476540a19ca5d1045e81b847d01f0f381d\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "successors/monotone-charge-v1/study.py",
+        "fit-audit-replay",
+        "--freeze-sha256",
+        "f4a87dc2d749f224bef0c4a8568b42a1e618abf179ffe91da09b8bc89f31236b",
+        "--fit-sha256",
+        "7187afac8c7eba91dec4950a6ff991476540a19ca5d1045e81b847d01f0f381d",
+        "--fit-audit-sha256",
+        "c3666de6ae8b42d66cf51c01b64eaa5fa32daa9d8073ed8e3d24f6570c779300",
+        "--evaluation-sha256",
+        "2d2d34d21c1f7df2a335f0d7a8846062ce4b812c1dbcc86cb6c4248c34ff7119",
+        "--evaluation-audit-sha256",
+        "338e687737e1715a81a5e63a582c96886dcf7145762e33a59491534027d94f7b"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 1.9449041249972652,
+      "stdout": "{\"action\": \"fit-audit\", \"status\": \"PASS\", \"sha256\": \"c3666de6ae8b42d66cf51c01b64eaa5fa32daa9d8073ed8e3d24f6570c779300\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "successors/monotone-charge-v1/study.py",
+        "evaluate-replay",
+        "--freeze-sha256",
+        "f4a87dc2d749f224bef0c4a8568b42a1e618abf179ffe91da09b8bc89f31236b",
+        "--fit-sha256",
+        "7187afac8c7eba91dec4950a6ff991476540a19ca5d1045e81b847d01f0f381d",
+        "--fit-audit-sha256",
+        "c3666de6ae8b42d66cf51c01b64eaa5fa32daa9d8073ed8e3d24f6570c779300",
+        "--evaluation-sha256",
+        "2d2d34d21c1f7df2a335f0d7a8846062ce4b812c1dbcc86cb6c4248c34ff7119",
+        "--evaluation-audit-sha256",
+        "338e687737e1715a81a5e63a582c96886dcf7145762e33a59491534027d94f7b"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 1.2078489170016837,
+      "stdout": "{\"cell_scored\": \"B0025\", \"cases_retained\": 1}\n{\"cell_scored\": \"B0026\", \"cases_retained\": 2}\n{\"cell_scored\": \"B0027\", \"cases_retained\": 3}\n{\"cell_scored\": \"B0028\", \"cases_retained\": 4}\n{\"action\": \"evaluate\", \"status\": \"PASS\", \"sha256\": \"2d2d34d21c1f7df2a335f0d7a8846062ce4b812c1dbcc86cb6c4248c34ff7119\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "successors/monotone-charge-v1/study.py",
+        "evaluation-audit-replay",
+        "--freeze-sha256",
+        "f4a87dc2d749f224bef0c4a8568b42a1e618abf179ffe91da09b8bc89f31236b",
+        "--fit-sha256",
+        "7187afac8c7eba91dec4950a6ff991476540a19ca5d1045e81b847d01f0f381d",
+        "--fit-audit-sha256",
+        "c3666de6ae8b42d66cf51c01b64eaa5fa32daa9d8073ed8e3d24f6570c779300",
+        "--evaluation-sha256",
+        "2d2d34d21c1f7df2a335f0d7a8846062ce4b812c1dbcc86cb6c4248c34ff7119",
+        "--evaluation-audit-sha256",
+        "338e687737e1715a81a5e63a582c96886dcf7145762e33a59491534027d94f7b"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 10.506401582999388,
+      "stdout": "{\"cell_audited\": \"B0025\", \"prediction_comparisons\": 65352, \"metric_comparisons\": 970}\n{\"cell_audited\": \"B0026\", \"prediction_comparisons\": 130704, \"metric_comparisons\": 1940}\n{\"cell_audited\": \"B0027\", \"prediction_comparisons\": 196056, \"metric_comparisons\": 2910}\n{\"cell_audited\": \"B0028\", \"prediction_comparisons\": 261408, \"metric_comparisons\": 3880}\n{\"action\": \"evaluation-audit\", \"status\": \"PASS\", \"sha256\": \"338e687737e1715a81a5e63a582c96886dcf7145762e33a59491534027d94f7b\"}\n",
+      "stderr": ""
+    }
+  ]
+}

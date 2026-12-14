@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "study": "en02/stanford-thermal-anchor/1.0.0",
+  "scope": "Retrospective, matched 3C cell-surface forecasting with one early reading and an exact exclusion range for a passive state with constant signed source. No new specimens or identified heating mechanism.",
+  "parent": {
+    "receipt_path": "docs/results/2026/11-26/stanford-thermal-scaling-verification.json",
+    "receipt_sha256": "2cdf4c9b1f1406664e53571433cd3933dddf627dc2a2a8ca089f9f8039a293d1",
+    "result_sha256": "c5da61113fa5106c279e9745a7bdd2b9ce15a493ff371a9fe2b67972b15cdfdb",
+    "source_doi": "10.17632/kxsbr4x3j2.2"
+  },
+  "primary": {
+    "anchor_s": 60,
+    "target_s": 240,
+    "held_rate_traces": 36,
+    "criterion_met": false,
+    "pooled_inherited_quadratic_MAE_K_rounded": 5.186,
+    "pooled_anchor_persistence_MAE_K_rounded": 7.340,
+    "pooled_anchored_MAE_K_rounded": 0.933,
+    "NMC_5C_quadratic_to_anchored_MAE_K_rounded": [16.423, 0.300],
+    "LFP_5C_quadratic_to_anchored_MAE_K_rounded": [0.270, 0.603],
+    "nominal_LFP_exclusions": 12,
+    "all_exclusions_with_independent_error_0_25_K": 0
+  },
+  "secondary": {
+    "anchor_s": 120,
+    "target_s": 240,
+    "pooled_anchored_MAE_K_rounded": 0.907,
+    "groups_beating_persistence_and_inherited_quadratic": 6
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "frozen_files": 6,
+    "independent_exact_raw_readings": 180,
+    "forecast_rows": 144,
+    "forecasts_verified": 576,
+    "independent_corner_bounds": 324,
+    "summary_groups": 28,
+    "max_forecast_difference_K": 5.000089231543825e-10,
+    "parent_audit_refit_pairs": 36,
+    "parent_audit_predictions": 1080,
+    "gitless_replay": {
+      "python": "3.11.16",
+      "files": 13,
+      "bytes": 3340525,
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical": true,
+      "independent_audit_replayed": true,
+      "refused_wrong_pin_duplicate_freeze_duplicate_capture_changed_protocol_and_changed_parent": 5
+    },
+    "successor_unit_tests_per_interpreter": 3,
+    "owner_unit_tests": 25,
+    "owner_native_pilot_rows_replayed": 8,
+    "owner_native_main_rows_replayed": 816,
+    "owner_git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/stanford-thermal-anchor-v1/freeze.json": "d389fbb4abd6ed317d4feb501e00fa333ad59205041fa0ffd52a07276532a1ab",
+    "successors/stanford-thermal-anchor-v1/results/first-attempt.json": "1cf14e0d413b311dd4b240233ad3da1602804301066257b1513247e238e03654",
+    "successors/stanford-thermal-anchor-v1/results/study.json": "f0578b998cd111eac549b4970ebf55b1f4960a6448e611f65a984d21308ef7db",
+    "docs/results/2026/11-26/stanford-thermal-anchor-findings.md": "8ac3bbd736a07c3472f461b705e97259b443518aea179e3b2d2f2365b3f46186"
+  }
+}

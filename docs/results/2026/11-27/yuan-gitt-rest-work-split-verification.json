@@ -1,0 +1,126 @@
+{
+  "study": "en02/yuan-gitt-rest-work-split/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "6153c25e2d4faaa2b36e32c3d3b2b9393a770dd4f59832c124817722b2d930f0",
+  "source": {
+    "dataset": "https://zenodo.org/records/17201475",
+    "dataset_doi": "10.5281/zenodo.17201475",
+    "license": "CC BY 4.0",
+    "archive_sha256": "b4fa11eed6469c7e0bde046bcacd88495854fceb333705eb254a65ecf1061500"
+  },
+  "accepted_parent_receipts": {
+    "work_depth": {
+      "path": "docs/results/2026/11-27/yuan-gitt-work-depth-verification.json",
+      "sha256": "f6fc9b2b5dab4181bf1b73b60704f1783b768f72c0c31515e2878504609d7f2b"
+    },
+    "terminal": {
+      "path": "docs/results/2026/11-27/yuan-gitt-terminal-work-verification.json",
+      "sha256": "771a6d3c9a49da1c11a6d0301fe3ac2a2ece5c27549ffdaf2c3745a52d49db86"
+    },
+    "campaign_transfer": {
+      "path": "docs/results/2026/11-27/yuan-gitt-campaign-transfer-verification.json",
+      "sha256": "58fff95bdd042aa8a1e09ff3c6d44b650a6f3de4809966a25e5acc4758294d48"
+    }
+  },
+  "primary": {
+    "paired_depth_comparisons": 20,
+    "residual_contrast_sign_reversals": 15,
+    "reference_contrast_sign_reversals": 10,
+    "full_depth_reallocation_exceeds_terminal_contrast_types": 4,
+    "continuous_long_rest_reference_gap_reduction_mV": [
+      "21/10",
+      "679735619577778227/69499205777777780"
+    ],
+    "strictly_positive_native_reference_contrast_all_depths_types": [
+      "2032g",
+      "2016griafus",
+      "2430"
+    ],
+    "full_depth_by_type": {
+      "2032g": {
+        "terminal_contrast_mV": "2355633390220814612109759032217551746827814937000/659971512829239428054623297453615858240903554437",
+        "shared_rest_residual_mV": "27789776773095222812776052999972536045242923242791/13199430256584788561092465949072317164818071088740",
+        "native_rest_residual_mV": "-5065349603831548744851848074385579836911647367300/659971512829239428054623297453615858240903554437",
+        "amount_reallocated_mV": "679735619577778227/69499205777777780"
+      },
+      "2016griafus": {
+        "terminal_contrast_mV": "12355745694562653448812173397706104275000/2815693692674659101274177109274065569269",
+        "shared_rest_residual_mV": "148560497732914542776714828881555923682091/28156936926746591012741771092740655692690",
+        "native_rest_residual_mV": "-22477351077235975606854463047742836169013/5631387385349318202548354218548131138538",
+        "amount_reallocated_mV": "5415333675833349818/584329618055553945"
+      },
+      "2430": {
+        "terminal_contrast_mV": "436159982036521509069908956175213993411118552811000/172495751671189750247684853866027160714553821399177",
+        "shared_rest_residual_mV": "290672549721308213337974324307176137469581594507679/862478758355948751238424269330135803572769106995885",
+        "native_rest_residual_mV": "-1439612778180489858298837446959141934918259469164307/172495751671189750247684853866027160714553821399177",
+        "amount_reallocated_mV": "23528248308080798/2709751444444445"
+      },
+      "1454": {
+        "terminal_contrast_mV": "281568794851151127977767748146418511158104650967750/23124953737137583577741439894652217339539679797287",
+        "shared_rest_residual_mV": "-66208375964717942674401989693208444787016762573/647757807762957523186034730942639141163576464910",
+        "native_rest_residual_mV": "-314978606696337679206719225281995090280794921023905/46249907474275167155482879789304434679079359594574",
+        "amount_reallocated_mV": "282763282266665866/42152198666666655"
+      },
+      "2032h": {
+        "terminal_contrast_mV": "2115199418034307858973868058781960288012730472997/340074491778437701528941570076317700683967400000",
+        "shared_rest_residual_mV": "2143345806629692331458183723097800482882741662997/340074491778437701528941570076317700683967400000",
+        "native_rest_residual_mV": "-1106311752801109810121869794756409653920848147003/340074491778437701528941570076317700683967400000",
+        "amount_reallocated_mV": "3182337620291660659/333029505138888860"
+      }
+    }
+  },
+  "checks": {
+    "native_unit_tests": 25,
+    "native_pilot_and_main_replay_cases": [
+      8,
+      816
+    ],
+    "focused_tests_per_isolated_runtime": 3,
+    "independent_audit": {
+      "inherited_terminal_windows_checked": 40,
+      "matched_depths_checked": 20,
+      "pulse_reference_pairs_checked": 400,
+      "raw_source_records_checked": 3938544,
+      "reference_intervals_checked": 377,
+      "status": "PASS",
+      "study_sha256": "8eef8db28cc4f85cfbed49b9493e19850af48085df7c5954268f50d55c5bd45a",
+      "zero_current_landmarks_checked": 600
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 64,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 50777609,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "changed first attempt",
+        "changed Yuan and Stein archive",
+        "altered work component"
+      ]
+    }
+  },
+  "evidence_boundary": "Retrospective finite-rest reference integrals and exact splits of logged terminal work at the inherited matched charge windows. Equilibrium, comparable state of charge, irreversible heat and causal rest-duration effects remain unverified.",
+  "files_sha256": {
+    "successors/yuan-gitt-rest-work-split-v1/freeze.json": "6153c25e2d4faaa2b36e32c3d3b2b9393a770dd4f59832c124817722b2d930f0",
+    "successors/yuan-gitt-rest-work-split-v1/results/first-attempt.json": "c36ff865967a5b14ccf3b217df010cf405918be463e786093d08f6b34d5a3ed4",
+    "successors/yuan-gitt-rest-work-split-v1/results/study.json": "8eef8db28cc4f85cfbed49b9493e19850af48085df7c5954268f50d55c5bd45a",
+    "successors/yuan-gitt-rest-work-split-v1/results/audit.json": "009deac4c4adcdab13aa84f9bb717166d637836386baa9b3c9dbe11a8c71ef92",
+    "successors/yuan-gitt-rest-work-split-v1/results/export-manifest.json": "7f4f77983daa0230d0886b36721ae1626422530bc04baf6e75c40c810e13f63c",
+    "docs/results/2026/11-27/yuan-gitt-rest-work-split-findings.md": "03e069e29d3047e1e5a9873f42688379a95aa1a7fca51f682bc723e84c5a2b61"
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "checks": {
+    "isolated_complete": {
+      "byte_identical_replay": true,
+      "denial_probes_per_execution": 5,
+      "focused_tests_per_runtime": 4,
+      "fresh_installation": false,
+      "gitless": true,
+      "independent_audit": {
+        "alignment_covers": 16,
+        "continuous_boxes": 3720,
+        "freeze_sha256": "b0334e2efee34a95245fa916c6a98b669e6f361f11a93d9fc1fefeae915aa728",
+        "pulse_source_rows": 497581,
+        "pulses": 20,
+        "static_source_rows": 106363,
+        "status": "PASS",
+        "study_sha256": "bc55e7cacdfcdb8036b87ee5b0334124c36dbfc71480bf3a22aeb0c2749fed5f"
+      },
+      "logical_bytes": 4292858,
+      "payload_bytes_copied": 0,
+      "runtimes": {
+        "3.11": "Python 3.11.16",
+        "3.12": "Python 3.12.14"
+      },
+      "source_and_staged_hashes_checked": true,
+      "status": "PASS",
+      "temporary_tree_removed": true,
+      "wrong_pin_controls": [
+        "freeze",
+        "capture"
+      ]
+    },
+    "native_replay": {
+      "existing_read_only_validator_dependencies": true,
+      "fnd01_envelopes": 31,
+      "independent_Decimal_main_rows": 816,
+      "main_slots": 816,
+      "maximum_normalized_Decimal_residual": 4.092728e-13,
+      "owner_unit_tests": 25,
+      "payload_count_arm_tamper_checks": "PASS",
+      "pilot_slots": 8,
+      "report_artifacts_exact": true,
+      "runtime": "Python 3.12.14"
+    },
+    "stage_files": 74
+  },
+  "date": "2026-11-28",
+  "files_sha256": {
+    "docs/results/2026/11-28/hakadi-pulse-transfer-findings.md": "ac9fa433f558ccb6bfa04431cf99569df4be9825c50f98efb275cab509b0892e",
+    "successors/hakadi-pulse-transfer-v1/README.md": "10e1a633d5156ee3336dc27a49edd4dc09c590d11de0ca41bf4875d849cc2d17",
+    "successors/hakadi-pulse-transfer-v1/acquisition-plan.json": "d8c619bb73546a2db2b9d6617e11b8555a1e78197e88d887e5bce8ea7fd7b887",
+    "successors/hakadi-pulse-transfer-v1/audit_pulse.py": "793e78f9f87fa935400f63bc3e7bf8cc4a478717ac7bcddc558267d0360acaae",
+    "successors/hakadi-pulse-transfer-v1/cell-1-hppc.csv.gz": "1cdf147ae76cd4aaac2a7403b3b4f8b3fc37d49ae619b7dffb20cf9226c5fc80",
+    "successors/hakadi-pulse-transfer-v1/cell-2-hppc.csv.gz": "6c04d19547b36fad96a0e4d68f31fabaa5ed4468d0199d582b19b4ef127079ac",
+    "successors/hakadi-pulse-transfer-v1/enclosure.py": "7f3159e702c06e37891b80e4c974e9c2030ba04d120ea837672e2c8ad82e02d0",
+    "successors/hakadi-pulse-transfer-v1/freeze.json": "b0334e2efee34a95245fa916c6a98b669e6f361f11a93d9fc1fefeae915aa728",
+    "successors/hakadi-pulse-transfer-v1/protocol.json": "40fd03106a48b8b7161baf5102f377581fcf9f2143f60feb8d234178e2f181c8",
+    "successors/hakadi-pulse-transfer-v1/pulse.py": "1d9785f3ad45cd69214fcbc9154c84210d48144d04862c075c9f3def71e6307d",
+    "successors/hakadi-pulse-transfer-v1/results/export-manifest.json": "88e5a539335edb9566e7578b028fd860e99c048903a852126ff2f33d875f2c34",
+    "successors/hakadi-pulse-transfer-v1/results/first-attempt.json": "7b649ba9032bbe59ea4e4afbc1138ecca7c48de200ffc2869326311e265d6771",
+    "successors/hakadi-pulse-transfer-v1/results/study.json": "bc55e7cacdfcdb8036b87ee5b0334124c36dbfc71480bf3a22aeb0c2749fed5f",
+    "successors/hakadi-pulse-transfer-v1/run_pulse.py": "57d3939d3f8fa1a37bff7e302d44b0ab0406fbcff4b10fc99d6c30e2324a0234",
+    "successors/hakadi-pulse-transfer-v1/tests/test_pulse.py": "93b37b872e5d6118170b0bd45847564531b16a2b5a9cf6c3de5f5b1d02dacc9a"
+  },
+  "parent_receipt": {
+    "path": "docs/results/2026/11-28/hakadi-initial-charge-verification.json",
+    "sha256": "f5956f5e94be251e88773173664b252894aa951907c54cb8ba7ca6a268bba832"
+  },
+  "primary": {
+    "alignment_radius_Ah": "1/20",
+    "comparison_residual_V": "1/40",
+    "eight_anchors_Ah": [
+      "3/20",
+      "3/10",
+      "9/20",
+      "3/5",
+      "3/4",
+      "9/10",
+      "21/20",
+      "6/5"
+    ],
+    "enclosures_meeting_target_width": 16,
+    "per_cell": {
+      "1": {
+        "idle_zero:early": {
+          "independent": {
+            "attaining_shifts_Ah": [
+              "195/16384",
+              "-2043/40960"
+            ],
+            "bias_V": "-11928920650986389221894801303864998942670754569265084983953727/113669035043335594573541970068251808528961895794387986750400000",
+            "continuous_boxes": 381,
+            "fit_outcome_at_25_mV": "excluded",
+            "minimum_maximum_residual_V": [
+              "874267316944655960448208996919264260714480627441023/20294745308603267953890162992003147031095664294550000",
+              "498473683669658923192965196655838711172396324913255025974575357/11480572539376895051927738976893432661425151475233186661790400000"
+            ]
+          },
+          "shared": {
+            "attaining_shifts_Ah": [
+              "-53/5120"
+            ],
+            "bias_V": "-633795279360625981110731361956827093667308378757531366486738141/16204454229252913419804467621469718259821131077267563437633200000",
+            "continuous_boxes": 75,
+            "fit_outcome_at_25_mV": "excluded",
+            "minimum_maximum_residual_V": [
+              "37846327130824031256647403064760751509219/659287300130426515791639043063872878828750",
+              "938237298324367708058278631103786262886986708120297640244225871/16204454229252913419804467621469718259821131077267563437633200000"
+            ]
+          }
+        },
+        "idle_zero:end": {
+          "independent": {
+            "attaining_shifts_Ah": [
+              "487/40960",
+              "-2037/40960"
+            ],
+            "bias_V": "-227748727647815008836171009408315047812875594287622584841328009273/1922003521710094625323511935328022867777536347037768904559200000000",
+            "continuous_boxes": 323,
+            "fit_outcome_at_25_mV": "excluded",
+            "minimum_maximum_residual_V": [
+              "1543695130834358268118744787702110686431048091/35221315724343188815698577007673786865960000000",
+              "85189507591209767540326233606272980451034319695613058406261769273/1922003521710094625323511935328022867777536347037768904559200000000"
+            ]
+          },
+          "shared": {
+            "attaining_shifts_Ah": [
+              "-83/10240"
+            ],
+            "bias_V": "-6881763697510767362789057189206383188778023094245324406536581/126371980930176320992053740580661235095818978151182020891250000",
+            "continuous_boxes": 71,
+            "fit_outcome_at_25_mV": "excluded",
+            "minimum_maximum_residual_V": [
+              "165127315645193184630590913004612568470966200406686949523/2799685326450909974941470593509442821716147260539339000000",
+              "3757711473063828240830038981830101351466329223956776789933603/63185990465088160496026870290330617547909489075591010445625000"
+            ]
+          }
+        },
+        "recorded:early": {
+          "independent": {
+            "attaining_shifts_Ah": [
+              "487/40960",
+              "-1019/20480"
+            ],
+            "bias_V": "-845655940884631830856968710540058580444110737941467719759/8141204890210362087368213476420676942959274031009298784000",
+            "continuous_boxes": 387,
+            "fit_outcome_at_25_mV": "excluded",
+            "minimum_maximum_residual_V": [
+              "166734539640629770739997004676883109080413733709/3875386477281677195167196485562336025377033872000",
+              "1769970897507566454179574139107235389085485220608615096417/40706024451051810436841067382103384714796370155046493920000"
+            ]
+          },
+          "shared": {
+            "attaining_shifts_Ah": [
+              "-53/5120"
+            ],
+            "bias_V": "-3928794020684598010317415255613362420299638037746425008535603/101797907367264257181793175145850546242058403772927728700000000",
+            "continuous_boxes": 78,
+            "fit_outcome_at_25_mV": "excluded",
+            "minimum_maximum_residual_V": [
+              "103674419477761786660190978321358809954951394887/1816198883189928078944054276841091031068039900000",
+              "5860289331092172777724707620736152246929018946966166062778103/101797907367264257181793175145850546242058403772927728700000000"
+            ]
+          }
+        },
+        "recorded:end": {
+          "independent": {
+            "attaining_shifts_Ah": [
+              "487/40960",
+              "-2037/40960"
+            ],
+            "bias_V": "-9698673455260686138772929337273401002816586785941687112939125009/82037957133576027577694494749382048006203167888580631721040000000",
+            "continuous_boxes": 324,
+            "fit_outcome_at_25_mV": "excluded",
+            "minimum_maximum_residual_V": [
+              "65758911030900938848794601666168727695831503/1503371225361182879345887079107432176652000000",
+              "3629111249408483015281580784302474421044426781833628677859637009/82037957133576027577694494749382048006203167888580631721040000000"
+            ]
+          },
+          "shared": {
+            "attaining_shifts_Ah": [
+              "-83/10240"
+            ],
+            "bias_V": "-154891929434532139801692349595372851987526484552730028617949/2872691198895443088322404046711747797311179548766902402000000",
+            "continuous_boxes": 72,
+            "fit_outcome_at_25_mV": "excluded",
+            "minimum_maximum_residual_V": [
+              "7431227835348773787276167058763496953315883469/126758927125117583846762577443781851405348000000",
+              "169830588158389608667964224449440820545543163344492384850949/2872691198895443088322404046711747797311179548766902402000000"
+            ]
+          }
+        }
+      },
+      "2": {
+        "idle_zero:early": {
+          "independent": {
+            "attaining_shifts_Ah": [
+              "559/40960",
+              "-1023/20480"
+            ],
+            "bias_V": "-31680354370091899303573111751486925033475376346167062143837/254226405970780948642739625323627192075666558065299136000000",
+            "continuous_boxes": 333,
+            "fit_outcome_at_25_mV": "attained",
+            "minimum_maximum_residual_V": [
+              "344874355925957346272461726680232711946019793663/18133030252109357028819564387936040755464812800000",
+              "4948314417435856345998878847629995415151900063217033792803/254226405970780948642739625323627192075666558065299136000000"
+            ]
+          },
+          "shared": {
+            "attaining_shifts_Ah": [
+              "969/20480"
+            ],
+            "bias_V": "-1231973668606802722570774609196831987915285409285217280155201/23129310815622182348762490869044942327791577334493649770000000",
+            "continuous_boxes": 125,
+            "fit_outcome_at_25_mV": "excluded",
+            "minimum_maximum_residual_V": [
+              "156369109289860876349293891924518924478955269003151/5404866811302909892097486536865446009153407071700000",
+              "680702373950838796581614673485509255738450128838148631802691/23129310815622182348762490869044942327791577334493649770000000"
+            ]
+          }
+        },
+        "idle_zero:end": {
+          "independent": {
+            "attaining_shifts_Ah": [
+              "559/40960",
+              "-1023/20480"
+            ],
+            "bias_V": "-271658299229187824225241400795134742051181079828412612137749/1933212962675610470513280458249934848846255555656029192000000",
+            "continuous_boxes": 380,
+            "fit_outcome_at_25_mV": "attained",
+            "minimum_maximum_residual_V": [
+              "356860533049026876675945403370070257427870578333/15386689836753088337197875187152035411808906600000",
+              "45766971147751316279230751722809616267511678053132096505069/1933212962675610470513280458249934848846255555656029192000000"
+            ]
+          },
+          "shared": {
+            "attaining_shifts_Ah": [
+              "969/20480"
+            ],
+            "bias_V": "-1440243382881602039919478290280823363117352383410754741877167/20244685873485706302954556010018851341769806638447949930000000",
+            "continuous_boxes": 129,
+            "fit_outcome_at_25_mV": "excluded",
+            "minimum_maximum_residual_V": [
+              "408219288742624045936887847426055963237143/13002300116951879827105033386621741369300000",
+              "645714103002792980243843495570183659507290178946189411734117/20244685873485706302954556010018851341769806638447949930000000"
+            ]
+          }
+        },
+        "recorded:early": {
+          "independent": {
+            "attaining_shifts_Ah": [
+              "369/20480",
+              "-1023/20480"
+            ],
+            "bias_V": "-396987931969138143976272559883969617384066556023877724822217/2916677449102986126216120621417934687220963623241141640000000",
+            "continuous_boxes": 356,
+            "fit_outcome_at_25_mV": "attained",
+            "minimum_maximum_residual_V": [
+              "79034755199104115409260302537286502162812403621833/3275132938930273514823724689832368964799511432000000",
+              "71840939148210426637349092445917979401297435223684758835383/2916677449102986126216120621417934687220963623241141640000000"
+            ]
+          },
+          "shared": {
+            "attaining_shifts_Ah": [
+              "969/20480"
+            ],
+            "bias_V": "-5925345064844872859478411927494632546672038451409679720915523/101220856363110623474640998502786958817426993849626235088000000",
+            "continuous_boxes": 129,
+            "fit_outcome_at_25_mV": "excluded",
+            "minimum_maximum_residual_V": [
+              "1120230300046279706642548266260471501033488543229/32797143293797805284425347066720382565492245600000",
+              "3507109164396978023131631449612727700102917422104095319473309/101220856363110623474640998502786958817426993849626235088000000"
+            ]
+          }
+        },
+        "recorded:end": {
+          "independent": {
+            "attaining_shifts_Ah": [
+              "559/40960",
+              "-1023/20480"
+            ],
+            "bias_V": "-73694315172951762115824683093842507402417866955252474263205643/499058952935432100497560629237006676081365928059542446872000000",
+            "continuous_boxes": 422,
+            "fit_outcome_at_25_mV": "excluded",
+            "minimum_maximum_residual_V": [
+              "1398106569004910271972654943340971102363073745007/46186909223669294603105089375007475216122342100000",
+              "3070845896646358818440045780512252964526797245366902249859423/99811790587086420099512125847401335216273185611908489374400000"
+            ]
+          },
+          "shared": {
+            "attaining_shifts_Ah": [
+              "969/20480"
+            ],
+            "bias_V": "-172219946131414691461684193516894033303099605950461396577587/2198516852646928630965282778271673641144105022338423280000000",
+            "continuous_boxes": 135,
+            "fit_outcome_at_25_mV": "excluded",
+            "minimum_maximum_residual_V": [
+              "36337421197905409070459006478804583890817/941342536635104083151883436903395835200000",
+              "85957793149263129016104577279542457112061874963409917413037/2198516852646928630965282778271673641144105022338423280000000"
+            ]
+          }
+        }
+      }
+    },
+    "target_width_V": "1/2000"
+  },
+  "scope": "Literal published Hakadi HPPC and static records from the same two named specimens. Rescaling the measured terminal ratio and moving the charge origin are modeled comparisons. Evidence covers the registered eight charge anchors at room temperature, with independent instrumentation, physics and pack validation open.",
+  "source": {
+    "acquisition_temporary_files_removed": 250,
+    "commit": "a13c42d6191927a813bdb9e4ea525579c1c8a130",
+    "directory": "Measurement_Data/HPPC_Test",
+    "license": "CC0-1.0",
+    "method": "Verified complete connector bodies against Git blob identities and SHA-256.",
+    "pulse_bodies": [
+      {
+        "archived_gzip_sha256": "1cdf147ae76cd4aaac2a7403b3b4f8b3fc37d49ae619b7dffb20cf9226c5fc80",
+        "bytes": 7012579,
+        "cell": 1,
+        "git_blob_sha1": "c66a48d7b535f22b9b7ff1e3b51f096e03a0851d",
+        "name": "hppc_test_hakadi1500mah_1-2.csv",
+        "sha256": "8965d3884f59e0736776146afa08a7ee90187d5d58f37728cf8586017fd67238"
+      },
+      {
+        "archived_gzip_sha256": "6c04d19547b36fad96a0e4d68f31fabaa5ed4468d0199d582b19b4ef127079ac",
+        "bytes": 6868839,
+        "cell": 2,
+        "git_blob_sha1": "176cb9af8a66f645327c6e3aebfd3055bd07b391",
+        "name": "hppc_test_hakadi1500mah_2-2.csv",
+        "sha256": "962789d2da3f6f4ff979448409059db3e806031656b922a9115bc23e8c912314"
+      }
+    ],
+    "repo": "MaxMax-embedded/hakadi_soidum_ion_18650"
+  },
+  "status": "PASS",
+  "study": "en02/hakadi-pulse-transfer/1.0.0"
+}

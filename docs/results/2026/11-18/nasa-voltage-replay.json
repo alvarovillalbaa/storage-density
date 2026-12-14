@@ -1,0 +1,65 @@
+{
+  "checks": [
+    {
+      "action": "fit-replay",
+      "exit_code": 0,
+      "runtime": "Python 3.12.14",
+      "stderr": "",
+      "stdout": "PASS exact fit 80e2bb56e3676e41552c117c557f623f3e7be0c682e9111b29900afcc2bf48b1\n"
+    },
+    {
+      "action": "fit-audit-replay",
+      "exit_code": 0,
+      "runtime": "Python 3.12.14",
+      "stderr": "",
+      "stdout": "PASS exact fit-audit 91ba2c21b1c697548f57ab930a75b11751d980f1214c5628514cc6867d537306\n"
+    },
+    {
+      "action": "evaluate-replay",
+      "exit_code": 0,
+      "runtime": "Python 3.12.14",
+      "stderr": "",
+      "stdout": "PASS exact evaluate addef2df6ae816f5fb21ea69e6ed3947e39394ef63bbac49df9bc8372f297b17\n"
+    },
+    {
+      "action": "evaluation-audit-replay",
+      "exit_code": 0,
+      "runtime": "Python 3.12.14",
+      "stderr": "",
+      "stdout": "PASS exact evaluation-audit 8c88930c0b0d21b97e4225a71d8cdefc2ced84a3f26eef92c67c8e188769ee1d\n"
+    },
+    {
+      "action": "fit-replay",
+      "exit_code": 0,
+      "runtime": "Python 3.11.16",
+      "stderr": "",
+      "stdout": "PASS exact fit 80e2bb56e3676e41552c117c557f623f3e7be0c682e9111b29900afcc2bf48b1\n"
+    },
+    {
+      "action": "fit-audit-replay",
+      "exit_code": 0,
+      "runtime": "Python 3.11.16",
+      "stderr": "",
+      "stdout": "PASS exact fit-audit 91ba2c21b1c697548f57ab930a75b11751d980f1214c5628514cc6867d537306\n"
+    },
+    {
+      "action": "evaluate-replay",
+      "exit_code": 0,
+      "runtime": "Python 3.11.16",
+      "stderr": "",
+      "stdout": "PASS exact evaluate addef2df6ae816f5fb21ea69e6ed3947e39394ef63bbac49df9bc8372f297b17\n"
+    },
+    {
+      "action": "evaluation-audit-replay",
+      "exit_code": 0,
+      "runtime": "Python 3.11.16",
+      "stderr": "",
+      "stdout": "PASS exact evaluation-audit 8c88930c0b0d21b97e4225a71d8cdefc2ced84a3f26eef92c67c8e188769ee1d\n"
+    }
+  ],
+  "exact_replays": 8,
+  "frozen_stage_files_preserved_hash_bytes_string_ns": 24,
+  "new_dependencies_or_environments": 0,
+  "source_export_or_fresh_install": false,
+  "status": "PASS"
+}

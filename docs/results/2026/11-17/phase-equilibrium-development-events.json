@@ -1,0 +1,13 @@
+{
+  "before_seal": true,
+  "registered_source_EOS_evaluated": false,
+  "events": [
+    {
+      "attempt": 1,
+      "runtime": "existing3.12",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.523s\n\nOK\n"
+    }
+  ]
+}

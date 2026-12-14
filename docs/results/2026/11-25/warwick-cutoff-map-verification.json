@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "version": "en02/warwick-cutoff-map/1.0.0",
+  "source": {
+    "doi": "10.5281/zenodo.4864437",
+    "version": "v1.0",
+    "archive_sha256": "3848d0eb1d70e4fc86cc77c272433053760b0bdfe25825ef652135edc43275b8",
+    "bytes": 23155564,
+    "publisher_md5": "f9306803d4a2e2a5e27ad9b43596fa12",
+    "parent_receipt_sha256": "fd46173c731cffc11129d35e03aace4e069552ec6c52713ec7976b49b06294af"
+  },
+  "files_sha256": {
+    "successors/warwick-cutoff-map-v1/freeze.json": "1a884fb36042870537f713d43b324f1926d2236924a9c9910cef7e6d617be0ff",
+    "successors/warwick-cutoff-map-v1/results/first-attempt.json": "0f0290b84a17942507d4a12e2ec1347d73622cb7cc375042ef9654e6c3d87baf",
+    "successors/warwick-cutoff-map-v1/results/study.json": "39e0f85735034f268e29af9c911d8180f64947bd1b1f5dc1915f0bc77bd48566",
+    "docs/results/2026/11-25/warwick-cutoff-map-findings.md": "4d6ab07489ac0ce7196aa2b1477f41ef0ca41c641e118d39c2a725940b4351c2"
+  },
+  "primary_criterion_met": true,
+  "common_widths_mV": {
+    "0_C": {
+      "nominal": {"negative": 26, "positive": 286},
+      "shared_offset": {"negative": 1, "positive": 261},
+      "independent_offsets": {"negative": 0, "positive": 0, "both_signs_in_every_pair": 213},
+      "independent_offsets_and_repeats": {"negative": 0, "positive": 0, "both_signs_in_every_pair": 291}
+    },
+    "10_C": {
+      "nominal": {"negative": 135, "positive": 267},
+      "shared_offset": {"negative": 110, "positive": 242},
+      "independent_offsets": {"negative": 0, "positive": 0, "both_signs_in_every_pair": 427},
+      "independent_offsets_and_repeats": {"negative": 0, "positive": 0, "both_signs_in_every_pair": 500}
+    }
+  },
+  "checks": {
+    "publisher_members": 24,
+    "discharge_repeats": 47,
+    "original_sample_rows": 124305,
+    "exact_legacy_anchor_pairs": 96,
+    "independent_simpson_energies": 25897,
+    "endpoint_energy_tape_sha256": "94fa8bb4926c4b8b6ae67153787629029c92c6c50807f39e3bbc396084afb27b",
+    "independent_pair_bin_classifications": 64000,
+    "capture_python": "3.12.14",
+    "replay_python": "3.11.16",
+    "same_checkout_byte_identical_replay": true,
+    "socket_creation_and_dns_probes_denied": 2,
+    "wrong_pin_duplicate_capture_and_same_length_altered_archive_refused": true,
+    "successor_unit_tests_per_python": 5,
+    "owner_unit_tests": 25,
+    "owner_pilot_rows_replayed": 8,
+    "owner_main_rows_replayed": 816,
+    "workspace_unit_tests": 18,
+    "owner_git_diff_check": "PASS"
+  },
+  "scope": "Continuous sign certificates obtained by interval enclosure on 1 mV bins for retrospective discharge curves. ±25 mV is modeled. Reused specimens and independently chosen offsets or repeats do not quantify calibration correlation, cell population variation or pack behavior."
+}

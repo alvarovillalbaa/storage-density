@@ -1,0 +1,48 @@
+{
+  "byte_identical_replay": true,
+  "denial_probes_per_process": 5,
+  "files_sha256": {
+    "docs/results/2026/11-27/stanford-intermediate-rate-verification.json": "4079ebe9e2953b8756b3cd6b9601e8365b3a4f6a50cc419f8608fa20cec3b39f",
+    "successors/stanford-discharge-energy-v1/step5.csv.gz": "b0ad245b934f36bfb2184ec32f4d59eebf410c0873b0a348b47ab9a1df64490d",
+    "successors/stanford-intermediate-rate-v1/results/export-manifest.json": "284a333e65939ef68753653ae334e8b0b27077437fc7db0814b73ae677b282c9",
+    "successors/stanford-intermediate-rate-v1/step5-2c.csv.gz": "1d5fa334dc31a709351b1da0543375b595df625bfe46296011fcb94dcd6a331f",
+    "successors/stanford-thermal-minimax-v1/README.md": "60ab76f9f2fcce322b8a531a4448234a919287017e18b21fb3807c199a9a5b50",
+    "successors/stanford-thermal-minimax-v1/audit_minimax.py": "91c1e2c8ea3cf384fd13f6d3dce60884b2ff370a4181c18f53ffc2aeac070bb5",
+    "successors/stanford-thermal-minimax-v1/freeze.json": "9b869b5c13bf76933e64d5d3fa6a97ca2721049de8bdec4e5f1bd33f4e16e7bc",
+    "successors/stanford-thermal-minimax-v1/protocol.json": "61f6ec80b308a9de6d8cc6546ceb45152efc3ee1733dadefec7d4a96c20eb363",
+    "successors/stanford-thermal-minimax-v1/results/first-attempt.json": "8e0c7d4f53f654781614daf5a785bf8e51b6f792cc4bc416c222c4274987148a",
+    "successors/stanford-thermal-minimax-v1/results/study.json": "6f4d3f8ca8a07277ce1f841333d8beb888e3b11ae918f94198cdb1731f02fe09",
+    "successors/stanford-thermal-minimax-v1/run_minimax.py": "b8087be5a69ce9fb288f0175770f21569f2a67efe0c64514e3c87442ce9e2737",
+    "tools/verify_hakadi_alignment_export.py": "8e3cef24d35f82cbbb90fe7f797673a2dc20e8da007f8217fa0cab8676238707",
+    "tools/verify_stanford_minimax_export.py": "d7692e1eeb90bb7c2c8fc5a3e0e9642bef9012f1051bc7813c8fe2483e6cb6f0",
+    "tools/verify_yuan_prefix_export.py": "d33ecbe67b31380f441811392ad904c2e2a9e12459d81a2633580e7c898ed29d"
+  },
+  "freeze_sha256": "9b869b5c13bf76933e64d5d3fa6a97ca2721049de8bdec4e5f1bd33f4e16e7bc",
+  "gitless": true,
+  "independent_audit": {
+    "checks": {
+      "global_minimum_enclosures": 108,
+      "temperature_grid_values": 972
+    },
+    "counts": {
+      "archive_rows": 211941,
+      "bounded": 108
+    },
+    "status": "PASS",
+    "study_sha256": "6f4d3f8ca8a07277ce1f841333d8beb888e3b11ae918f94198cdb1731f02fe09"
+  },
+  "logical_source_bytes": 4581390,
+  "payload_bytes_copied": 0,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 14,
+  "status": "PASS",
+  "study_sha256": "6f4d3f8ca8a07277ce1f841333d8beb888e3b11ae918f94198cdb1731f02fe09",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "study",
+    "replay": "freeze"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "canonical_outputs_modified": false,
+  "denials": 6,
+  "pristine_baseline_checks": 11563,
+  "reference_cache": "Pristine independent minimizers and all-volume grid states evaluated,then memoized for variants.Exact balances,properties,Hessian finite differences,TPD,coverage and honesty rerun.",
+  "registered_forgeries": [
+    {
+      "denied": true,
+      "errors": [
+        "proof_limits"
+      ],
+      "forgery": "false_global_certificate"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "exact_species_conservation",
+        "exact_total_amount",
+        "exact_phase_fractions",
+        "exact_source_mass",
+        "exact_atoms",
+        "independent_liquid_amount",
+        "G_mix",
+        "chemical_potential_route",
+        "chemical_potential_stationarity",
+        "chemical_potential_route",
+        "chemical_potential_stationarity",
+        "chemical_potential_route"
+      ],
+      "forgery": "component_amount_forged"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "G_mix",
+        "minimized_G_mix"
+      ],
+      "forgery": "Gibbs_value_forged"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "diagnostic_grid_coverage"
+      ],
+      "forgery": "diagnostic_composition_omitted"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "physical_root_coverage"
+      ],
+      "forgery": "physical_endpoint_root_omitted"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "case_coverage"
+      ],
+      "forgery": "exposed_case_omitted"
+    }
+  ],
+  "status": "PASS"
+}

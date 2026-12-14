@@ -1,0 +1,8 @@
+SOC_nominal_percent,battery,charge_minus_discharge_24h_V_exact,charge_trace_id,discharge_trace_id,charge_minus_discharge_24h_mV_exact
+20,BATT_001,13/10000,apr_charge:SOC:20,apr_discharge:SOC:20,13/10
+40,BATT_001,6/625,apr_charge:SOC:40,apr_discharge:SOC:40,48/5
+50,BATT_001,7/1000,apr_charge:SOC:50,apr_discharge:SOC:50,7
+60,BATT_001,91/10000,apr_charge:SOC:60,apr_discharge:SOC:60,91/10
+80,BATT_001,21/10000,apr_charge:SOC:80,apr_discharge:SOC:80,21/10
+50,BATT_002,1/125,bse_charge:SOC:50,bse_discharge:SOC:50,8
+60,BATT_002,1/125,bse_charge:SOC:60,bse_discharge:SOC:60,8

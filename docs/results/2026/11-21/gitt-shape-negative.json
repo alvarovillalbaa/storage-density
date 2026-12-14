@@ -1,0 +1,150 @@
+{
+  "audit_sha256": "1a45491121d379a3399fdaba2afd8d353243ccb2eef7fa2fb09b427c91a8c739",
+  "checker_sha256": "1f40dafd68fefd642c3858da82c6ffcfb9effdfbb3c395bb797e5f73a21028d3",
+  "checks": [
+    {
+      "case": "missing-source-trace",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "gitt_shape_certificate_refused",
+          "message": "complete source/shape cohort"
+        }
+      ]
+    },
+    {
+      "case": "source-rest-current-forgery",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "gitt_shape_certificate_refused",
+          "message": "complete source/shape cohort"
+        }
+      ]
+    },
+    {
+      "case": "missing-shape",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "gitt_shape_certificate_refused",
+          "message": "complete source/shape cohort"
+        }
+      ]
+    },
+    {
+      "case": "foreign-source-run",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "gitt_shape_certificate_refused",
+          "message": "complete shape identity"
+        }
+      ]
+    },
+    {
+      "case": "wrong-orientation",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "gitt_shape_certificate_refused",
+          "message": "complete shape identity"
+        }
+      ]
+    },
+    {
+      "case": "negative-shape-error",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "gitt_shape_certificate_refused",
+          "message": "shape domains/claims"
+        }
+      ]
+    },
+    {
+      "case": "missing-hull-start",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "gitt_shape_certificate_refused",
+          "message": "source knot identity"
+        }
+      ]
+    },
+    {
+      "case": "sample-denominator",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "gitt_shape_certificate_refused",
+          "message": "shape domains/claims"
+        }
+      ]
+    },
+    {
+      "case": "invalid-dual-target",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "gitt_shape_certificate_refused",
+          "message": "dual target"
+        }
+      ]
+    },
+    {
+      "case": "shape-promoted-spectrum",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "gitt_shape_certificate_refused",
+          "message": "shape domains/claims"
+        }
+      ]
+    },
+    {
+      "case": "global-spectrum-admission",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "gitt_shape_certificate_refused",
+          "message": "complete report/source/role/count/limit readback"
+        }
+      ]
+    },
+    {
+      "case": "physical-budget-calibration",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "gitt_shape_certificate_refused",
+          "message": "complete report/source/role/count/limit readback"
+        }
+      ]
+    },
+    {
+      "case": "whole-matrix-denominator",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "gitt_shape_certificate_refused",
+          "message": "complete report/source/role/count/limit readback"
+        }
+      ]
+    },
+    {
+      "case": "candidate-refutation-mask-forgery",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "gitt_shape_certificate_refused",
+          "message": "exact candidate mask/source clock:91"
+        }
+      ]
+    }
+  ],
+  "complete_record_refusals": 14,
+  "positive_complete_audit": true,
+  "status": "PASS",
+  "study_sha256": "528bb47139f52624659ebd74e8c4f3b5b5dcbdb4c6e3e64f559e12b694364181"
+}

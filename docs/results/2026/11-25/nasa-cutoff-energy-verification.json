@@ -1,0 +1,40 @@
+{
+  "conditional_archived_current": true,
+  "counts": {
+    "cells": 8,
+    "discharges": 400,
+    "model_cutoff_roles": 4800,
+    "recorded_samples": 163428
+  },
+  "files_sha256": {
+    "storage-density/docs/results/2026/11-25/nasa-cutoff-energy-development.json": "ca7e1437ed3ba9bf27f3ec025183fbbb398dfebc9f968fb903c2aaf5359cc958",
+    "storage-density/docs/results/2026/11-25/nasa-cutoff-energy-findings.md": "b530bd864e6d736fc983d133081f3ea1c904b70c59da0973e407fad85514800f",
+    "storage-density/docs/results/2026/11-25/nasa-cutoff-energy-first.json": "6dee816a2d5ba124353c4c29fa4b05cb518fcaddd5e868782d12912e40b8aefb",
+    "storage-density/docs/results/2026/11-25/nasa-cutoff-energy-native.json": "6fd05e58a4da6b721b99d5ae9a41f6e2dc0a2a1f3b9044c2302b337f5f2a07d7",
+    "storage-density/docs/results/2026/11-25/nasa-cutoff-energy-python311.json": "4b6591b6628814e5354f4771a41bdbc8fe454e6c338958c689b861c22ab609cb",
+    "storage-density/docs/results/2026/11-25/nasa-cutoff-energy-python312.json": "b2253ca6a042c3af63d877408431d1360729251b076a0665226cd27d94bacf87",
+    "storage-density/docs/results/2026/11-25/nasa-cutoff-energy-workspace.json": "c7d9031c1ca62cf45999d3bb79100e91c93af37e44a9fd9f98b6bdfeec70f9fb",
+    "storage-density/successors/nasa-cutoff-energy-v1/README.md": "2d5551f536f57f6b9119868f75e140fff78618c416a4224a3fd65fb76c3d6cb6",
+    "storage-density/successors/nasa-cutoff-energy-v1/cutoff_audit.py": "e26b9e1b1ed1b02a2c5216fc2bef025b211e9e053a265e6f0d0a9acc4cb0ef10",
+    "storage-density/successors/nasa-cutoff-energy-v1/freeze.json": "7dc460f317f3723f789f573f3475a39652ca746df4a1f0069d37a43da656eb63",
+    "storage-density/successors/nasa-cutoff-energy-v1/metrics.py": "3aaf571d20385a249905ceb8852b870e5922c1592dade41121d436c34123d5da",
+    "storage-density/successors/nasa-cutoff-energy-v1/protocol.json": "4d7b494b7bab5f0988a922893e99af579f78fe00dd9734e84422cf98db0832ec",
+    "storage-density/successors/nasa-cutoff-energy-v1/records.py": "49f87228dc4461c4e45b8b8e98d497fa22d4aa1b620d33221425bcdcd196cd7d",
+    "storage-density/successors/nasa-cutoff-energy-v1/results/audit.json": "bf708c4c091b897070e2999c96e53d91c69095aaabe3a4ec003074c5a777171a",
+    "storage-density/successors/nasa-cutoff-energy-v1/results/first-attempt.json": "5bfad2dfb6fe9504e2188855dad49818bef9cb8c15b8f3b505180cfae38714c8",
+    "storage-density/successors/nasa-cutoff-energy-v1/results/study.json": "9b12440d4bf27f6fb4168f7bb409746ec54a02d619433a4c7c0cb2adbbde1d36",
+    "storage-density/successors/nasa-cutoff-energy-v1/run.py": "03b054f93abc4a498f7d3e7b9918dcfdb66f6c9253b2bf11b556a482060450f2",
+    "storage-density/successors/nasa-cutoff-energy-v1/tests/test_cutoff.py": "330537400bcd400912aab61d212b1a919d4e2b8cc9e5aae41e3b27afa29fb374"
+  },
+  "freeze_sha256": "7dc460f317f3723f789f573f3475a39652ca746df4a1f0069d37a43da656eb63",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 3178,
+  "scientific_sha256": {
+    "audit": "bf708c4c091b897070e2999c96e53d91c69095aaabe3a4ec003074c5a777171a",
+    "study": "9b12440d4bf27f6fb4168f7bb409746ec54a02d619433a4c7c0cb2adbbde1d36"
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,60 @@
+{
+  "study": "en02/warwick-surface-alarm/1.0.0",
+  "status": "PASS",
+  "source": {
+    "doi": "10.1016/j.est.2022.105260",
+    "figure": "17(a–c)",
+    "parent_receipt_sha256": "3636a598a5c7adee75d47bd84266c0dfa6f0d6cd0ef3e3815a5510b4314ca457",
+    "instrumented_cells": 3,
+    "compared_cell_cycle_windows": 42,
+    "jointly_legible_display_columns": 2392
+  },
+  "primary": {
+    "core_reference_C": 31,
+    "added_error_K_per_channel": 0.25,
+    "hot_columns": 252,
+    "cool_columns": 1754,
+    "unresolved_core_columns": 386,
+    "equal_surface_threshold": {"hot_guaranteed": 8, "hot_possible": 240, "cool_possible": 0},
+    "highest_complete_detection_threshold_C": "15417/572",
+    "complete_detection_possible_cool_alarms": 89,
+    "complete_detection_guaranteed_cool_alarms": 0,
+    "cool_silence_best_hot_detection_interval_C_open_closed": ["691/24", "1269/44"],
+    "cool_silence_max_guaranteed_hot_alarms": 184,
+    "guaranteed_two_class_separation": false,
+    "minimum_definitely_wrong_columns": 0,
+    "cell_specific_complete_detection_possible_cool_alarms": [6, 3, 25]
+  },
+  "checks": {
+    "focused_unit_tests_per_runtime": 4,
+    "focused_runtimes": ["3.11.16", "3.12.14"],
+    "independent_cohort_arms": 16,
+    "independent_right_closed_steps": 1828,
+    "gitless_export": {
+      "files": 19,
+      "logical_bytes": 756657,
+      "replay_python": "3.11.16",
+      "audit_python": "3.12.14",
+      "byte_identical_replay": true,
+      "isolation_probes_refused": 5,
+      "tamper_cases_refused": 4
+    },
+    "native_unit_tests": 25,
+    "native_exact_study_replay_python": ["3.12.14", "3.14.7"],
+    "native_exact_study_rows": {"pilot": 8, "main": 816},
+    "native_full_verifier_python": "3.14.7",
+    "native_fnd01_envelopes": 31,
+    "native_maximum_normalized_decimal_residual": 4.092728e-13,
+    "native_runtime_observation": "Python 3.12.14 lacked the existing FND-01 validation packages. Python 3.11.8 differed at the retained pilot bytes. The exact study replays passed directly in 3.12.14. The complete verifier passed in 3.14.7 using a read-only path to the installed validator packages and the matching rpds extension.",
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/warwick-core-surface-v1/surface-alarm-v1/freeze.json": "9552f491798855479b5ab31dc4075d55ef69ad9fdd551103cbca9bdb7f554935",
+    "successors/warwick-core-surface-v1/surface-alarm-v1/results/first-attempt.json": "581baadfdb02901da7ae18932d0c4bff9b1ad7100937dd8a3bf225d25968cc8d",
+    "successors/warwick-core-surface-v1/surface-alarm-v1/results/study.json": "e47824280469a227af46945ee767793e8636eb7321b4216185bdadcd2f04603a",
+    "successors/warwick-core-surface-v1/surface-alarm-v1/results/audit.json": "e4eab57c1d4564de2bc8dbd2cbfffd860a83a83c9e579b7a4905ae7189ced51b",
+    "successors/warwick-core-surface-v1/surface-alarm-v1/results/export-manifest.json": "12873a64168d72225dbc7ca60e542c90e049b66f28eba764199431b516338957",
+    "docs/results/2026/11-27/warwick-surface-alarm-findings.md": "c98c2eeddc0198bfcc9d46fc21bf3ed4543fb68caa98c9bb5e179b2d3d4eb75c"
+  },
+  "scope": "Exact static threshold sensitivity on published raster columns and the declared marginal channel envelopes. Raw sensor precision, actual alarm chronology, population inference and transfer to discharge or installed packs remain open."
+}

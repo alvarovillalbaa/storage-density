@@ -1,0 +1,72 @@
+{
+  "canonical_outputs_modified": false,
+  "denials": 9,
+  "forgeries": [
+    {
+      "denied": true,
+      "errors": [
+        "partition_refused:incomplete or mixed-axis partition"
+      ],
+      "forgery": "partition_leaf_erased"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "leaf_bound_recalculation"
+      ],
+      "forgery": "accepted_lower_bound_forged"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "registered_domain_and_tolerance"
+      ],
+      "forgery": "compact_domain_shrunk"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "registered_domain_and_tolerance"
+      ],
+      "forgery": "tolerance_widened"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "analytic_tail_recalculation"
+      ],
+      "forgery": "tail_bound_forged"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "TypeError:argument should be a string or a Rational instance"
+      ],
+      "forgery": "unresolved_cell_certified"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "no_physical_or_exact_promotion"
+      ],
+      "forgery": "empirical_validation_claimed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "no_physical_or_exact_promotion"
+      ],
+      "forgery": "exact_coexistence_claimed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "no_global_gap_when_indeterminate"
+      ],
+      "forgery": "candidate_gap_bound_forged"
+    }
+  ],
+  "pristine_case_checks": 12288,
+  "scope": "Full first-case interval readback per mutation;complete six-case baseline is the frozen audit.",
+  "status": "PASS"
+}

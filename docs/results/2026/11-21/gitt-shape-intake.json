@@ -1,0 +1,59 @@
+{
+  "distinct_hex_parsers_agree": true,
+  "no_shape_or_quartet_matrix_computed": true,
+  "runs": 190,
+  "source_rows": 176320,
+  "source_traces": [
+    {
+      "integer_voltage_scale_per_V": 1407374883553280000,
+      "maximum_absolute_recorded_rest_current_A": "0",
+      "nonrest_samples": 3360,
+      "nonzero_recorded_rest_current_samples": 0,
+      "rest_label_minutes": 4,
+      "rest_runs": 38,
+      "rest_samples": 9120,
+      "source_rows": 12480
+    },
+    {
+      "integer_voltage_scale_per_V": 1407374883553280000,
+      "maximum_absolute_recorded_rest_current_A": "0",
+      "nonrest_samples": 3364,
+      "nonzero_recorded_rest_current_samples": 0,
+      "rest_label_minutes": 8,
+      "rest_runs": 38,
+      "rest_samples": 18239,
+      "source_rows": 21603
+    },
+    {
+      "integer_voltage_scale_per_V": 1407374883553280000,
+      "maximum_absolute_recorded_rest_current_A": "0",
+      "nonrest_samples": 3335,
+      "nonzero_recorded_rest_current_samples": 0,
+      "rest_label_minutes": 10,
+      "rest_runs": 38,
+      "rest_samples": 22800,
+      "source_rows": 26135
+    },
+    {
+      "integer_voltage_scale_per_V": 1407374883553280000,
+      "maximum_absolute_recorded_rest_current_A": "0",
+      "nonrest_samples": 3326,
+      "nonzero_recorded_rest_current_samples": 0,
+      "rest_label_minutes": 16,
+      "rest_runs": 38,
+      "rest_samples": 36479,
+      "source_rows": 39805
+    },
+    {
+      "integer_voltage_scale_per_V": 1407374883553280000,
+      "maximum_absolute_recorded_rest_current_A": "0",
+      "nonrest_samples": 3339,
+      "nonzero_recorded_rest_current_samples": 0,
+      "rest_label_minutes": 32,
+      "rest_runs": 38,
+      "rest_samples": 72958,
+      "source_rows": 76297
+    }
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,37 @@
+{
+  "artifact_id": "en02-phase-witness-v1",
+  "artifact_type": "ConstructiveModelPhaseInstabilityWitnesses",
+  "evidence_class": "derived",
+  "limitations": [
+    "3/5MPa are explicitly new authored calculation anchors,not an empirical/operating envelope.",
+    "Feasible negative finite splits are model counterexamples,not optimized phase equilibria.",
+    "No witness in the finite registered trial set does not certify stability;prior63 stationary candidates remain conditional.",
+    "Authored interactions and uncalibrated PR liquid/mixture model,no kinetics,device or hardware authority.",
+    "FND checks envelope/raw payload integrity,not physics or source authenticity."
+  ],
+  "payload_path": "successors/phase-witness-v1/results/study.json",
+  "payload_schema": "en02/phase-witness/1.0.0",
+  "payload_sha256": "04ed8c61d80702312242b716b2b1f605f3a063f2e356cf5269c0fa1e42711d52",
+  "producer_version": "1.0.0",
+  "project_id": "EN-02",
+  "provenance": {
+    "created_at": "2026-11-17T20:55:43.690374+00:00",
+    "parent_artifact_ids": [
+      "en02-reactive-mixture-v1"
+    ],
+    "producer_revision": "sha256:0a1b5d7a8b290d1c378ee2b4cec00da2645aaf73b6b40327ee3889e7a1c49e6b",
+    "source_refs": [
+      "urn:sha256:c61399ea235dbefc114d2f4832812c5e7ceb2c50a89e73b35f54cbb1cb21c32d",
+      "urn:sha256:9e4e18325b8c2f9b742843c8b0f6d73c50830cd6f54464d6879c8cd6ca52bcd0"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "G_change_per_RT_per_mol_feed": "dimensionless",
+    "TPD_over_RT": "dimensionless",
+    "composition": "dimensionless",
+    "molar_phase_fraction": "dimensionless",
+    "pressure": "Pa",
+    "temperature": "K"
+  }
+}

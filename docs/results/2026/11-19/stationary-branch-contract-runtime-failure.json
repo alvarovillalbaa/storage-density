@@ -1,0 +1,11 @@
+{
+  "status": "ENVIRONMENT_UNAVAILABLE",
+  "command": ["/opt/homebrew/bin/python3.11", "-B", "storage-density/tools/check_stationary_branch.py", "contracts"],
+  "exit_code": 1,
+  "error": "ModuleNotFoundError: No module named 'jsonschema'",
+  "failure_location": "research-contracts/src/research_contracts/validator.py:19",
+  "scientific_report_or_frozen_code_changed": false,
+  "artifact_files_created_before_failure": 0,
+  "installation_attempted": false,
+  "resolution": "Use the existing Python3.12 environment already used for FND checks; no dependencies installed or environment modified."
+}

@@ -1,0 +1,13 @@
+{
+  "CSV_cells_matched": 3192,
+  "CSV_rows": 168,
+  "exact_rational_predicates": 418,
+  "outward_findings_rows": [
+    "| B0025 | 80 | 28 | 16,338 | <=0.139490 | [1.666902, 2.845988] | [1.274694, 2.398123] |",
+    "| B0026 | 80 | 28 | 16,338 | <=0.142801 | [1.742800, 3.003764] | [1.189799, 2.355196] |"
+  ],
+  "physical_error_or_capacity_algorithm_proven": false,
+  "selected_histories_decoded": 2,
+  "source_archive_histories_retained": 4,
+  "status": "PASS"
+}

@@ -1,0 +1,34 @@
+{
+  "artifact_id": "en02-phase-equilibrium-v1.0.1",
+  "artifact_type": "NonreactingTwoPhaseStationaryCandidates",
+  "evidence_class": "derived",
+  "limitations": [
+    "Nonreacting stationary candidates with local positive curvature and finite grid;no global or unique equilibrium certificate.",
+    "Original v1 seven seed failures preserved,successor changes initialization only;reused inputs are not independent confirmation.",
+    "Authored PR interactions and pressure domain,no empirical mixture calibration or operating authority.",
+    "FND verifies envelope/payload integrity,not physics."
+  ],
+  "payload_path": "successors/phase-equilibrium-v1.0.1/results/study.json",
+  "payload_schema": "en02/phase-equilibrium/1.0.1",
+  "payload_sha256": "713fc4a04bdf25b0531bb665ce082349e180772a46d371951456d494831ba37c",
+  "producer_version": "1.0.1",
+  "project_id": "EN-02",
+  "provenance": {
+    "created_at": "2026-11-17T21:19:18.024034+00:00",
+    "parent_artifact_ids": [
+      "en02-phase-witness-v1"
+    ],
+    "producer_revision": "sha256:428d84f329308c7f6e3e93cab24038ee69b84622d91e783f9d16711ddbd1fbac",
+    "source_refs": [
+      "urn:sha256:fb75282e187177501ffe7920ec72e00e6bda9177de2717d7323357b4eba09807",
+      "urn:sha256:03b779908fcd3caeed8b6d1ad5fc84bcbc0514840ea0c11479865d19fee9c12a"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "G_per_RT_per_mol_feed": "dimensionless",
+    "chemical_potential_per_RT": "dimensionless",
+    "composition": "dimensionless",
+    "phase_fraction": "dimensionless"
+  }
+}

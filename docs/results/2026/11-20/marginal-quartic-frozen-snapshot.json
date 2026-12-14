@@ -1,0 +1,60 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 1272,
+      "mtime_ns": "1795134830946584541",
+      "sha256": "06a23eaee247a0ec9085d85f7fcbdae0322cf5c44872fd8047d7230edc027fda"
+    },
+    "audit.py": {
+      "bytes": 1632,
+      "mtime_ns": "1795134721808042795",
+      "sha256": "99a3300b2f4f1408b04a9e4e05b23fd62c280eb5e144e1a7f1df42b77b496fe3"
+    },
+    "freeze.json": {
+      "bytes": 1106,
+      "mtime_ns": "1795134867689730630",
+      "sha256": "e6811d4c520ad6a04d22c5f028691ae6062bbc08595ff1fcba278b3c482e46c9"
+    },
+    "protocol.json": {
+      "bytes": 4245,
+      "mtime_ns": "1795134830906938827",
+      "sha256": "6a6f68997e0a34193cc92ba5b44e4d80818f161f4f9421da6034903498abe9ee"
+    },
+    "quartic_audit.py": {
+      "bytes": 5683,
+      "mtime_ns": "1795134721788802881",
+      "sha256": "8bd75a9f29330aa94e62a6dfdba532f8b0bc7c4060fcea810b091198bc45a04f"
+    },
+    "quartic_model.py": {
+      "bytes": 3508,
+      "mtime_ns": "1795134655125622699",
+      "sha256": "3334d05df696b12ee5b3ed8134fd06039601f6aacdd90d9102fe4753b52f1c6a"
+    },
+    "quartic_records.py": {
+      "bytes": 2129,
+      "mtime_ns": "1795134655108084929",
+      "sha256": "8921f875008abae105f6e30475c012a9ddd232ab82c2698d20b9e4079ceff2a4"
+    },
+    "reference.md": {
+      "bytes": 4833,
+      "mtime_ns": "1795134830928562641",
+      "sha256": "66260531f28a6648cec4ce0c7f10b21664b9f92bb7325c9dd8f07945ba910608"
+    },
+    "source-binding.json": {
+      "bytes": 197404,
+      "mtime_ns": "1795134867687456218",
+      "sha256": "71db25d832bef129bd8216411000194b2fd2017ea15230deaf608c87ef1f8509"
+    },
+    "study.py": {
+      "bytes": 2244,
+      "mtime_ns": "1795134655142686547",
+      "sha256": "b11083d0bdace99ad76c24a6fc91269d0afb362d5a1278b20dc03bcd9786b117"
+    },
+    "tests/unit/test_quartic.py": {
+      "bytes": 3371,
+      "mtime_ns": "1795134831003018392",
+      "sha256": "603d702c081ddaa4be84142bb90026638d04987f0b21df0b3df13c23a2dad0d0"
+    }
+  },
+  "freeze_sha256": "e6811d4c520ad6a04d22c5f028691ae6062bbc08595ff1fcba278b3c482e46c9"
+}

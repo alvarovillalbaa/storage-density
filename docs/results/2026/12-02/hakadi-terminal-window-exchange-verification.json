@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "artifact": "en02/hakadi-terminal-window-exchange/1.0.0",
+  "artifact_sha256": "59a8d07863a07af7f6854b1cf95db097a262355f18f9c1d1917f08402018aa28",
+  "freeze_sha256": "9ce9a77c121fb8542af9352cba79d691ea274cb7e727a93d0199fd5d554e5f82",
+  "manifest_sha256": "8f43d02f6ee8afde40b55a62b645ff7292826ad056ee9c29da3f2ec9779d0153",
+  "predecessor_receipt_sha256": "e54d08e1876c55ea97dc9a1d023b19c2952eb7e74555c50423069c818e0b2719",
+  "replay": {
+    "runtime": "Python 3.11.16",
+    "action": "replay",
+    "artifact_sha256": "59a8d07863a07af7f6854b1cf95db097a262355f18f9c1d1917f08402018aa28",
+    "source_rows": 106363,
+    "status": "PASS",
+    "windows_checked": 1404
+  },
+  "independent_audit": {
+    "runtime": "Python 3.12.14",
+    "action": "audit",
+    "artifact_sha256": "59a8d07863a07af7f6854b1cf95db097a262355f18f9c1d1917f08402018aa28",
+    "source_rows": 106363,
+    "status": "PASS",
+    "windows_checked": 1404
+  },
+  "wrong_artifact_sha256_refused": true,
+  "fnd01": {
+    "schema": "PASS",
+    "payload_readback": "PASS",
+    "altered_payload_sha256_refused": true
+  },
+  "owner_unit_tests": 25,
+  "scope": "Local terminal-window interchange. Inherited source and extraction checked by their pinned receipt."
+}

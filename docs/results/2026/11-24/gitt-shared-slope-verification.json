@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "paired_window_roles": 380,
+    "pulses": 190,
+    "role_statuses": {
+      "ACTIVE_WINDOW_UNAVAILABLE": 10,
+      "EVALUATED": 360,
+      "MISSING_ONSET": 10
+    },
+    "screen_decisions": 1800,
+    "source_rows": 176320,
+    "traces": 5
+  },
+  "diffusion_coefficient_identified": false,
+  "files_sha256": {
+    "storage-density/docs/results/2026/11-24/gitt-shared-slope-development.json": "ecc048a8153865e43aa6b8c9a57804d0e5f8c9ace35165525d1b9d7bbac66ee3",
+    "storage-density/docs/results/2026/11-24/gitt-shared-slope-findings.md": "0c4c66780445e7705de7ba4dd9b658506dcde4dafc815060b387bf536aeb51e7",
+    "storage-density/docs/results/2026/11-24/gitt-shared-slope-first.json": "33b9fe43cd87a1f82257bdbedc6a3598beefca05a178b138856b2105f5e5be48",
+    "storage-density/docs/results/2026/11-24/gitt-shared-slope-native.json": "825436d1c27ee5d64c4ff571b22844492e93399ce7daba9e731c8d8522916209",
+    "storage-density/docs/results/2026/11-24/gitt-shared-slope-python311.json": "3a754f7bfb5a98a280388a69a0b90727ded51a70c5bdda81acac2fc0a55f2b45",
+    "storage-density/docs/results/2026/11-24/gitt-shared-slope-python312.json": "21f41e1451b145f13a226b9818f4d10a17f822d7a25a5434dca23cda840c40d8",
+    "storage-density/docs/results/2026/11-24/gitt-shared-slope-workspace.json": "6b3c06d1533482733ab79b355193bd455d28e2093170860ac00ce65a60a8c558",
+    "storage-density/successors/gitt-shared-slope-v1/README.md": "c519969e2fa7ffd12ea22024fa71437566c414b6b08aefba169a8045ebe0949b",
+    "storage-density/successors/gitt-shared-slope-v1/audit.py": "97fd8a9ddfe21e1a82373e1d542ee5344084ac287659a7fe50b23e0a203aa173",
+    "storage-density/successors/gitt-shared-slope-v1/data.py": "5b88bc7305270aa638fbb89f8246ac93ba8be74b4569fbcdb2d67cdbaee2000e",
+    "storage-density/successors/gitt-shared-slope-v1/freeze.json": "08933bd14185b4227b12cf4b2b906c46f532e9eab0ccb4b70db6a312678e1a14",
+    "storage-density/successors/gitt-shared-slope-v1/kernel.py": "163eef329c7b246be203d10b3a88ae6191b69f880822049fde21b0829e6abcff",
+    "storage-density/successors/gitt-shared-slope-v1/protocol.json": "ddd133ad4ac47c19322cf191095101802438d76f5807953df720126ab5dfbcb8",
+    "storage-density/successors/gitt-shared-slope-v1/reference.md": "234075193408c1a3109d719b2c9c0d2b2bedc6c5873f5c2fea2572c3b51bae67",
+    "storage-density/successors/gitt-shared-slope-v1/results/audit.json": "754fce37e0dff4071b4c9e2c62d994598b98aefc06863ad054d34047fedf863a",
+    "storage-density/successors/gitt-shared-slope-v1/results/first-attempt.json": "cfa890ba5c9d2de669f822b4a3debac143b622859dc2f6775a995938d1b17489",
+    "storage-density/successors/gitt-shared-slope-v1/results/study.json": "794ac3c30121245272acda1e33783b49d4db0f2c82b5fcbbfa84c20da8bca1cd",
+    "storage-density/successors/gitt-shared-slope-v1/run.py": "77aaa10aa679d0bcd66ef80c6edacb3e8a43adecfec1673676f5796cd4c3914e",
+    "storage-density/successors/gitt-shared-slope-v1/tests/test_certificates.py": "574cfd1cbb5e7f2e32b346dc01109192ea28eeeb1e593ef9e49e63de22d7e87b"
+  },
+  "freeze_sha256": "08933bd14185b4227b12cf4b2b906c46f532e9eab0ccb4b70db6a312678e1a14",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 3014,
+  "scientific_sha256": {
+    "audit": "754fce37e0dff4071b4c9e2c62d994598b98aefc06863ad054d34047fedf863a",
+    "study": "794ac3c30121245272acda1e33783b49d4db0f2c82b5fcbbfa84c20da8bca1cd"
+  },
+  "status": "PASS"
+}

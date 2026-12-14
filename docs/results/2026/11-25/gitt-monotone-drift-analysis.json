@@ -1,0 +1,126 @@
+{
+  "by_residual_budget_V": {
+    "1/1000": {
+      "common": {
+        "exclusions": 0,
+        "fits": 25,
+        "peak_rate_times_20s_mV": [
+          "49/50",
+          "291/50"
+        ]
+      },
+      "one": {
+        "exclusions": 0,
+        "fits": 25,
+        "peak_rate_times_20s_mV": [
+          "129/100",
+          "36/5"
+        ]
+      },
+      "source_resolved_by_shape": 0,
+      "source_resolved_in_common_family": 0,
+      "source_without_fit": 0,
+      "universal_exclusions": 0,
+      "zero": {
+        "exclusions": 0,
+        "fits": 25,
+        "peak_rate_times_20s_mV": [
+          "49/50",
+          "291/50"
+        ]
+      }
+    },
+    "1/200": {
+      "common": {
+        "exclusions": 0,
+        "fits": 4,
+        "peak_rate_times_20s_mV": [
+          "221/100",
+          "343/25"
+        ]
+      },
+      "one": {
+        "exclusions": 0,
+        "fits": 4,
+        "peak_rate_times_20s_mV": [
+          "647/100",
+          "777/50"
+        ]
+      },
+      "source_resolved_by_shape": 0,
+      "source_resolved_in_common_family": 0,
+      "source_without_fit": 0,
+      "universal_exclusions": 0,
+      "zero": {
+        "exclusions": 0,
+        "fits": 4,
+        "peak_rate_times_20s_mV": [
+          "221/100",
+          "343/25"
+        ]
+      }
+    },
+    "1/2000": {
+      "common": {
+        "exclusions": 0,
+        "fits": 39,
+        "peak_rate_times_20s_mV": [
+          "7/10",
+          "331/50"
+        ]
+      },
+      "one": {
+        "exclusions": 0,
+        "fits": 39,
+        "peak_rate_times_20s_mV": [
+          "21/20",
+          "701/100"
+        ]
+      },
+      "source_resolved_by_shape": 11,
+      "source_resolved_in_common_family": 11,
+      "source_without_fit": 11,
+      "universal_exclusions": 0,
+      "zero": {
+        "exclusions": 0,
+        "fits": 39,
+        "peak_rate_times_20s_mV": [
+          "7/10",
+          "331/50"
+        ]
+      }
+    },
+    "1/500": {
+      "common": {
+        "exclusions": 0,
+        "fits": 5,
+        "peak_rate_times_20s_mV": [
+          "247/20",
+          "659/25"
+        ]
+      },
+      "one": {
+        "exclusions": 0,
+        "fits": 5,
+        "peak_rate_times_20s_mV": [
+          "899/50",
+          "697/25"
+        ]
+      },
+      "source_resolved_by_shape": 0,
+      "source_resolved_in_common_family": 0,
+      "source_without_fit": 0,
+      "universal_exclusions": 0,
+      "zero": {
+        "exclusions": 0,
+        "fits": 5,
+        "peak_rate_times_20s_mV": [
+          "247/20",
+          "659/25"
+        ]
+      }
+    }
+  },
+  "status": "PASS",
+  "study_sha256": "eb6ef2065885cb165fa1e97c00dad5a4d1676f6083957337432af4d035070ec8"
+}

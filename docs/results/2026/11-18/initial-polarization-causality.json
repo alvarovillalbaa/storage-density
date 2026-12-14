@@ -1,0 +1,11 @@
+{
+  "schema_version": "initial-polarization-causality/1.0.0",
+  "status": "PASS",
+  "source_records": 112,
+  "cutoff_conditioning_checks": 336,
+  "current_V0_only_path_checks": 336,
+  "bit_exact_suffix_forecast_checks": 336,
+  "oracle_future_label_dependence_checks": 336,
+  "perturbation": "Add0.75V to all observed voltages after each cutoff,keep prefix/current/V0 unchanged. No file bytes modified.",
+  "scope": "Algorithmic information boundary on exposed records with known full current; not new cell validation or unknown-load forecasting."
+}

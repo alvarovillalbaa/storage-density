@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "parent_artifact_validated": "en02-oxygen-observation-v1",
+  "new_artifacts": [
+    {
+      "path": "docs/results/2026/11-18/oxygen-metrology-study.artifact.json",
+      "sha256": "e683214d05dcc44810e942393b4ecbb96bb0f3239919c4677b4724908aabc6d3",
+      "payload_sha256": "0e1698e87fe4b5ed749513159e3dcbe1308831f61ea80ab468e5c42d554a117f"
+    },
+    {
+      "path": "docs/results/2026/11-18/oxygen-metrology-independent.artifact.json",
+      "sha256": "d10e8c42ab6911b7dcf71efd5b41b9ca614b77916d28414948158facfcd63bb8",
+      "payload_sha256": "1880223d88289666ed738543a24be770bb7c30f60875e55eb4e09b4d8bbe2c12"
+    },
+    {
+      "path": "docs/results/2026/11-18/oxygen-metrology-freeze.artifact.json",
+      "sha256": "497c3cca6152e67c919eb9df558b4c30c9eafebc2a956327a3b11c0dfd40c82a",
+      "payload_sha256": "594fa46ecae633b9288edf4e555d8f7156aad6a4a2b8c26eba7ad74594bf5d51"
+    },
+    {
+      "path": "docs/results/2026/11-18/oxygen-metrology-source.artifact.json",
+      "sha256": "866936785f41df8884d6884c72d1f496c46272dc3ba24c86084682c5d13e2343",
+      "payload_sha256": "0a81ee3bee3eadc8b080c2810535a8c8abe4fdac171ce54454a5ae825497665a"
+    },
+    {
+      "path": "docs/results/2026/11-18/oxygen-metrology-analysis.artifact.json",
+      "sha256": "062ad110b4fd924e61d1b6a2b57ad7e579200d53a264b47f2721313a11cbd21b",
+      "payload_sha256": "f9461feaa7b439388e86a82d4ce028e33b97d4b83e3616de4ba93afb65424e6a"
+    },
+    {
+      "path": "docs/results/2026/11-18/oxygen-metrology-table.artifact.json",
+      "sha256": "02e4b944be60c186f6e64c0a9b7cb45f03afc230778586d66b7c0dc12d9658bc",
+      "payload_sha256": "e6b81094a0cf2c7f883ba134f7c08ac6126c3aeb4472b476cfda4803d9dfe088"
+    }
+  ],
+  "tamper_rejections": [
+    {
+      "case": "hash",
+      "rejected": true,
+      "codes": [
+        "payload.digest"
+      ]
+    },
+    {
+      "case": "escape",
+      "rejected": true,
+      "codes": [
+        "path.unauthorized"
+      ]
+    },
+    {
+      "case": "version",
+      "rejected": true,
+      "codes": [
+        "schema.const"
+      ]
+    }
+  ],
+  "no_install": true
+}

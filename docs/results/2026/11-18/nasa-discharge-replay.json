@@ -1,0 +1,37 @@
+{
+  "checks": [
+    {
+      "action": "replay",
+      "exit_code": 0,
+      "runtime": "Python 3.12.14",
+      "stderr": "",
+      "stdout": "PASS exact replay 691bb7ead8830452c3d41522c8d6bee7e1676fefd3dabe35e794b47f3a2bc565\n"
+    },
+    {
+      "action": "audit-replay",
+      "exit_code": 0,
+      "runtime": "Python 3.12.14",
+      "stderr": "",
+      "stdout": "PASS exact audit-replay b239c47cafd4f8509c5bd0561059f7a587a655a535c7ac96074521abbe0dd228\n"
+    },
+    {
+      "action": "replay",
+      "exit_code": 0,
+      "runtime": "Python 3.11.16",
+      "stderr": "",
+      "stdout": "PASS exact replay 691bb7ead8830452c3d41522c8d6bee7e1676fefd3dabe35e794b47f3a2bc565\n"
+    },
+    {
+      "action": "audit-replay",
+      "exit_code": 0,
+      "runtime": "Python 3.11.16",
+      "stderr": "",
+      "stdout": "PASS exact audit-replay b239c47cafd4f8509c5bd0561059f7a587a655a535c7ac96074521abbe0dd228\n"
+    }
+  ],
+  "current_source_export_or_fresh_install": false,
+  "exact_replays": 4,
+  "new_dependencies_or_environments": 0,
+  "stage_files_preserved_hash_bytes_string_ns": 24,
+  "status": "PASS"
+}

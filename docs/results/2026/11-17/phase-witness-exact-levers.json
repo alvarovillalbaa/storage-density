@@ -1,0 +1,10 @@
+{
+  "control_authority": "none",
+  "empirical_validation": false,
+  "exact_rational_predicates": 840,
+  "finite_attempts": 105,
+  "global_stability_certified": false,
+  "primary_sha256": "04ed8c61d80702312242b716b2b1f605f3a063f2e356cf5269c0fa1e42711d52",
+  "scope": "Every recorded finite attempt has exact feasible molar phase weights,normalized nonnegative compositions,all3 species,H/O atoms and source molar mass conservation.No global minimum or empirical assertion.",
+  "status": "PASS"
+}

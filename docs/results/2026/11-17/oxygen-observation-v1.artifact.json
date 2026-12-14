@@ -1,0 +1,37 @@
+{
+  "artifact_id": "en02-oxygen-observation-v1",
+  "artifact_type": "PublishedOxygenMeanReferenceDiagnostics",
+  "evidence_class": "derived",
+  "limitations": [
+    "Published means retain source experimental content but no raw replicates,individual counts or measured vapor composition are available.",
+    "Nominal PR liquid infinite-dilution references and source reduced means have unresolved vapor-reduction,finite-concentration and temperature-scale mismatches;the signed difference is not established physical model error.",
+    "Two source mean rows,not14 independent measurements;source-family overlap prevents independent IAPWS-reference holdout claims.",
+    "Instrument-corner scenarios omit other errors,rounding and unknown correlations;their extrema and the source5.8% error are not confidence or continuous-domain bounds.",
+    "No fitted interaction,finite-phase validation,storage-energy advantage,reactive kinetics,device qualification or operating authority follows.",
+    "Earlier Henry negatives,phase candidates and seed failures remain immutable.No new environment,source-export or fresh-install claim under failed Storage Guard.",
+    "FND validates raw payload integrity only."
+  ],
+  "payload_path": "successors/oxygen-observation-v1/results/study.json",
+  "payload_schema": "en02/oxygen-observation/1.0.0",
+  "payload_sha256": "11a99258575dc40d6fbe4a354f08d27e212b4578c5788fa1d5a0ff6dd4a55d13",
+  "producer_version": "1.0.0",
+  "project_id": "EN-02",
+  "provenance": {
+    "created_at": "2026-11-17T22:58:33.797226+00:00",
+    "parent_artifact_ids": [
+      "en02-henry-comparison-v1"
+    ],
+    "producer_revision": "sha256:01083e96a47401fddcc86bef190abcad172cbebb257f8a3eb378c7c148ae60fc",
+    "source_refs": [
+      "urn:sha256:fb6d182ecced30bb8faedd87abed3f6bebbe1d2743b073617c0b2a72c5a52a2a",
+      "urn:sha256:5037d49b6825cf8a1dd7ed4c89898ba09f57dc64e61ac73ae1b593614baff3f6"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "Henry_constant": "Pa",
+    "pressure": "Pa",
+    "relative_difference": "dimensionless",
+    "temperature": "K"
+  }
+}

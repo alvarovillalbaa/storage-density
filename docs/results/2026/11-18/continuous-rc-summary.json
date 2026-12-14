@@ -1,0 +1,55 @@
+{
+  "oneRC": {
+    "continuous_minus_parent_Wh": {
+      "max": "-9.6035938668137533E-7",
+      "min": "-0.000023780736799317026"
+    },
+    "maximum_RC_port_over_resistor_fraction_minus_one": "0.008257437169404723833457037",
+    "maximum_absolute_record_balance_Wh": "7.7065090420269655E-16",
+    "maximum_absolute_relative_energy_change": "0.000003725935970797463564355399155",
+    "maximum_parent_node_voltage_difference_V": "8.8817841970012523E-16",
+    "ohmic_Wh": {
+      "max": "0.51934291673988564",
+      "min": "0.23293316751415558"
+    },
+    "rc_port_Wh": {
+      "max": "0.20660019513362404",
+      "min": "0.093952522720418652"
+    },
+    "rc_resistor_Wh": {
+      "max": "0.2066001922294407",
+      "min": "0.093183069379762978"
+    },
+    "records": 112,
+    "storage_change_Wh": {
+      "max": "0.00077216153546235983",
+      "min": "1.9827349830991568E-12"
+    }
+  },
+  "rint": {
+    "continuous_minus_parent_Wh": {
+      "max": "0.0000018276747351109179",
+      "min": "-4.9517768729856471E-7"
+    },
+    "maximum_absolute_record_balance_Wh": "8.3266726846886741E-16",
+    "maximum_absolute_relative_energy_change": "2.865868446705508401262083719E-7",
+    "maximum_parent_node_voltage_difference_V": "8.8817841970012523E-16",
+    "ohmic_Wh": {
+      "max": "0.55262530975661484",
+      "min": "0.24786082509443724"
+    },
+    "rc_port_Wh": {
+      "max": "0",
+      "min": "0"
+    },
+    "rc_resistor_Wh": {
+      "max": "0",
+      "min": "0"
+    },
+    "records": 112,
+    "storage_change_Wh": {
+      "max": "0",
+      "min": "0"
+    }
+  }
+}

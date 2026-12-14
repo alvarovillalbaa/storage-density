@@ -1,0 +1,12 @@
+{
+  "checked_groups": 12,
+  "checked_rows": 216,
+  "counts": {
+    "at_start": 19,
+    "bracketed": 197,
+    "samples": 154170,
+    "workbooks": 72
+  },
+  "max_energy_difference_wh": 7.105427357601002e-14,
+  "max_time_difference_s": 4.547473508864641e-13
+}

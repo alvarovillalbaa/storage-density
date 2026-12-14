@@ -1,0 +1,88 @@
+{
+  "artifacts_sha256": {
+    "successors/measured-voltage-intake-v1/README.md": "4c55d23f017b6c0e05d2526df1aa57434c025171df8cdc612114aa5490c48da5",
+    "successors/measured-voltage-intake-v1/acquisition.json": "b8b64e23f09b9e8fb7da0febbfbbae2c332a6b7493b724b607a6b7634e7aa9c3",
+    "successors/measured-voltage-intake-v1/protocol-initial.json": "a3905d864378497c1629afbb7b1f58091e5ac462d18aacd6f83b392afce77363",
+    "successors/measured-voltage-intake-v1/protocol.json": "5cb7dfd355636a7a72de4f62b394205ae7d5a62548f376a3753959ebd525a802",
+    "successors/measured-voltage-intake-v1/results/cross-cell-duplicate-audit.json": "5e7ce8896814aedec7ffbaefd8f3b187079d4404cca64cae007880384d3c1953",
+    "successors/measured-voltage-intake-v1/results/initial-chronology-only-audit.json": "75772e88e87bb1807c2a6d4ff92a785cc06a5de6d70dc3b77628f8cce42feb3f",
+    "successors/measured-voltage-intake-v1/results/intake-audit.json": "ce4a2d4e2b01282357c031690b4a16f84174433d033dfc4bc6befc303cadfcdb",
+    "successors/measured-voltage-intake-v1/source/SOURCE-LICENSE.txt": "39a6c6bae7fa41b0391153c681381c22799350eec6816621b5256f434545edd3",
+    "successors/measured-voltage-intake-v1/source/SOURCE-README.md": "df4ffbf17177a72d98e2acd6ee9b1d2f6811a17f40d157a7501d0bf156ab1750",
+    "successors/measured-voltage-intake-v1/source/charge_discharge_voltage_curves__dchg_apreh171000701957.csv": "da720079824b33f1bceb7b18399f3a9396c6d2ee0124aa3cb8892b00e71f3e50",
+    "successors/measured-voltage-intake-v1/source/charge_discharge_voltage_curves__dchg_apreh171000707901.csv": "ce5d8daef7738fcd81fe83f34a243aeaff217e114bf2cf7725207870d585b8f7",
+    "successors/measured-voltage-intake-v1/src/measured_voltage_intake_v1.py": "e14193ac9424adb0e3786e4fdc43566ef3a453cf30bcd17d0a8bd97b034aaf6e",
+    "successors/measured-voltage-intake-v1/tests/test_intake.py": "3ae985217bdb28869ea21b9ea810441dcd4c234b724724273c791cc63f3c6cbd"
+  },
+  "checks": [
+    {
+      "command": "PYTHONPATH=successors/measured-voltage-intake-v1/src python3.12 -m unittest discover -s successors/measured-voltage-intake-v1/tests",
+      "exit_code": 0,
+      "stderr": ".........\n----------------------------------------------------------------------\nRan 9 tests in 0.242s\n\nOK\n",
+      "stdout": "",
+      "tests": 9
+    },
+    {
+      "command": "PYTHONPATH=successors/measured-voltage-intake-v1/src python3.12 -m measured_voltage_intake_v1 successors/measured-voltage-intake-v1",
+      "exit_code": 1,
+      "expected_exit_code": 1,
+      "reserved_validation_partition_contaminated": true,
+      "retained_audit_exact_replay": true,
+      "status": "evidence_limited"
+    },
+    {
+      "check": "scripts.study.check_freeze()",
+      "original_discovered_frozen_files": 23,
+      "result": "PASS"
+    },
+    {
+      "check": "Prior chemistry successor SHA256 bindings",
+      "files": 5,
+      "result": "PASS"
+    },
+    {
+      "authored_files_checked": 10,
+      "check": "Authored file whitespace and local links",
+      "links_checked": 12,
+      "result": "PASS"
+    }
+  ],
+  "dataset_doi": "10.21227/cm0f-jg66",
+  "duplicate_clusters": [
+    {
+      "cross_cell": true,
+      "cross_partition": true,
+      "members": [
+        {
+          "cell_id": "APREH171000701957",
+          "partition": "development",
+          "run": 1,
+          "samples": 3764
+        },
+        {
+          "cell_id": "APREH171000707901",
+          "partition": "reserved_validation",
+          "run": 1,
+          "samples": 3764
+        }
+      ],
+      "numeric_trace_sha256": "7137394b5945462ed99f625786c2d4bdddf3d5249465bb94b4eb39c129e39f2f"
+    }
+  ],
+  "evidence_limits": [
+    "Only voltage/time channels acquired; no measured current or cell-temperature channel.",
+    "Two source-labeled cells do not establish two independent specimens because of shared complete first-run trace.",
+    "Reserved partition was quality-audited and visible; no blind or confirmatory holdout.",
+    "No fitting, Ah/Wh calculation, Rint or thermal calibration, lifetime, chemistry ranking or hardware qualification.",
+    "Initial protocol/chronology-only result and acquisition-route failures retained.",
+    "No installs, large downloads, commits, pushes or PRs."
+  ],
+  "license": "CC-BY-4.0",
+  "recorded_at_utc": "2026-11-16T19:06:38.416408+00:00",
+  "recorded_voltage_time_pairs": 101719,
+  "schema_version": "measured-voltage-intake/1.0.0",
+  "scope": "Measured voltage/time intake only; retained cross-cell duplicate denies reserved-validation independence",
+  "source_byte_count": 2503810,
+  "source_labeled_cell_count": 2,
+  "source_revision": "ec8f3f3bc0898bb440432cb11a434250d6bcbb0c"
+}

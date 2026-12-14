@@ -1,0 +1,34 @@
+{
+  "artifact_id": "EN-02:rc-excitation:1.0.0:analysis",
+  "artifact_type": "RCExcitationAnalysis",
+  "evidence_class": "derived",
+  "limitations": [
+    "Same112exposed input histories;no new cells,measurements or untouched confirmation. Observed voltage labels are excluded from new projection.",
+    "Tau100s and inherited charge family remain fixed. Input sensitivity is conditional on hypothetical shared within-cell coefficients and free signed initial-state cards.",
+    "Signed nonnegative-card witnesses are model-to-model RMS comparisons,not measured parameter confidence or physical resistance/state identification.",
+    "Unconstrained compensation crossing nonnegative coefficient boundaries is denied as an admitted witness;no constrained optimum follows.",
+    "Numerical audit shares source decoding,written definitions and frozen parameter packet;no formal accumulated-error enclosure or physical validity.",
+    "FND checks schema/semantics and raw-byte integrity only. No pack/thermal/lifetime qualification,source export,fresh installation,publication or operating authority."
+  ],
+  "payload_path": "docs/results/2026/11-18/rc-excitation-analysis.json",
+  "payload_schema": "en02/rc-excitation-analysis/1.0.0",
+  "payload_sha256": "82a7950dcddf3936bbd046a69584018d597f6b94530a48921e4565a01d55a056",
+  "producer_version": "en02/rc-excitation/1.0.0",
+  "project_id": "EN-02",
+  "provenance": {
+    "created_at": "2026-11-18T22:14:38.201938+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:47c57e7381d33a6e54b00dc7c08c7b1b7c858a24a7a28c7bd092f4af73275fed",
+    "source_refs": [
+      "urn:sha256:e8957164ccf8072b76d88b05958283fc0bf5cce3a4ac43c3679bbac32ab75d09"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "charge": "Ah",
+    "resistance": "ohm",
+    "sensitivity": "V/ohm",
+    "time": "s",
+    "voltage": "V"
+  }
+}

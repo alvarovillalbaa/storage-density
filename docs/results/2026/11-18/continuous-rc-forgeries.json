@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "probes": [
+    {
+      "probe": "terminal_transfer",
+      "rejected": true,
+      "reason": "independent energy/state mismatch:('B0025', 4, 'rint', 'terminal_Wh', Decimal('0.009999999999999968639323551165'))"
+    },
+    {
+      "probe": "RC_resistor_transfer",
+      "rejected": true,
+      "reason": "independent energy/state mismatch:('B0025', 4, 'rint', 'rc_resistor_Wh', Decimal('0.01000000000000000000000000000'))"
+    },
+    {
+      "probe": "duplicate_record_model",
+      "rejected": true,
+      "reason": "record-model denominator/identity differs"
+    },
+    {
+      "probe": "source_record_fingerprint",
+      "rejected": true,
+      "reason": "source record binding differs"
+    }
+  ],
+  "method": "Structured in-memory replacements of one result reader and its external payload digest; real freeze,source closure,source decoding and independent numeric audit remain active. No result files modified.",
+  "scope": "These four fields/denominator only; not an exhaustive schema,authenticity or every-diagnostic audit.",
+  "first_result_sha256_unchanged": "3c517fc377ff62e9923cc16be68b088f1ad931012061e4c1e04518c4be13a728"
+}

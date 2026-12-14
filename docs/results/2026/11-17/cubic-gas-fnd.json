@@ -1,0 +1,15 @@
+{
+  "artifact_sha256": "537d28c61477ceca6b855f9297f9bef812118ad2c6d645d7d4ee2a9120dab7e2",
+  "base3_11_FND_executed": false,
+  "envelopes": 1,
+  "new_environments": 0,
+  "runtime": "existing Python3.12.14",
+  "scientific_domain_proof": false,
+  "status": "PASS",
+  "tamper_rejections": [
+    "schema_version",
+    "payload_digest",
+    "payload_bytes"
+  ],
+  "temporary_payload_deleted": true
+}

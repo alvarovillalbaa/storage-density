@@ -1,0 +1,14 @@
+{
+  "status": "FAIL",
+  "phase": "First outer FND-01 metadata construction before any envelope write",
+  "errors": [
+    {"code": "version.mutable", "path": "/payload_schema"},
+    {"code": "version.mutable", "path": "/producer_version"}
+  ],
+  "cause": "The legacy FND-01 token matcher interprets the physical word current in the explicit matched-current-design/1.0.0 release name as a mutable alias.",
+  "correction": "Use the exact immutable source-freeze SHA as producer_version and an immutable pulse-profile schema identifier. Keep the human version inside unchanged scientific payloads. Do not change the FND validator or disable its checks.",
+  "scientific_freeze_sha256": "c567104bcdf23636aecc78d4c01ca3834ff42a9b03b2f9895f21a4fac40d0ffd",
+  "source_or_scientific_outcomes_changed": false,
+  "FND_envelope_written_before_refusal": false,
+  "prior_negative_control_receipt_retained": "input-design-negative-reports-before-fnd-binding.json"
+}

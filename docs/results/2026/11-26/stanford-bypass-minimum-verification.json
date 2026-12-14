@@ -1,0 +1,52 @@
+{
+  "study": "en02/stanford-bypass-minimum/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset_doi": "10.17632/kxsbr4x3j2.2",
+    "raw_projection_sha256": "b0ad245b934f36bfb2184ec32f4d59eebf410c0873b0a348b47ab9a1df64490d",
+    "upper_receipt_sha256": "7544aaaaba2d549c41e038a29f515ad256b9a5a6496e1ccad59981585680b017",
+    "raw_samples": 154170,
+    "cell_traces": 72,
+    "reconstructed_strings": 12
+  },
+  "primary": {
+    "bias_halfwidth_V": 0.025,
+    "drop_per_bypassed_cell_V": 0.10,
+    "mean_sharp_lower_Wh_rounded": {"12": 2.508404, "15": 1.078193, "18": 0},
+    "mean_prior_lower_Wh_rounded": {"12": 2.508056, "15": 1.078193, "18": 0},
+    "mean_improvement_mWh_rounded": {"12": 0.347, "15": 0, "18": 0},
+    "positive_margin_strings": {"12": 10, "15": 3, "18": 0},
+    "LFP_25C_1C_at_12V": {"infimum_Wh_rounded": 2.409517, "attained": false, "supremum_Wh_rounded": 25.012028},
+    "LFP_25C_3C_at_12V": {"minimum_Wh_rounded": 0.000821, "attained": true}
+  },
+  "all_arms": {"count": 288, "positive_margin": 112, "attainable_zero": 176, "prior_lower_sharp": 282,
+    "lower_bounds_tightened": 6, "unattained_infima": 6, "zero_error_lower_and_upper_match": true},
+  "checks": {
+    "first_capture_python": "3.12.14",
+    "independent_raw_audit": {"status": "PASS", "audited_arms": 288, "computed_positive_arms": 112,
+      "pinned_attained_zero_arms": 176, "first_cut_strata": 7940},
+    "monotonicity_comparisons": 552,
+    "owner_unit_tests": 25,
+    "focused_method_tests_per_interpreter": 5,
+    "git_diff_check": "PASS",
+    "separate_gitless_source_tree": {
+      "python": "3.11.16",
+      "read_only_hardlinked_source_files": 97,
+      "logical_source_bytes": 10989692,
+      "source_manifest_sha256": "300ba7f729ff73ed8f273f6cde26b08a5dabc9a47c038cee1530eca7d26c8024",
+      "source_hash_readback": "PASS",
+      "exact_replay": "PASS",
+      "independent_audit": "PASS",
+      "runtime_guards": ["socket creation denied", "DNS lookup denied", "file writes denied", "original workspace path denied"],
+      "negative_cases_rejected": ["wrong pin", "changed lower-work method", "changed raw projection", "changed attempt marker", "inflated saved lower value"],
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/stanford-bypass-minimum-v1/freeze.json": "b07f17826cf88686fa6795f3dba07e8a5d88a44a9a368e7ba8ccc35dc045f767",
+    "successors/stanford-bypass-minimum-v1/results/first-attempt.json": "afc699feb5c66c943360d236498a22c82883ff8910f630344ceacd5e5721aed3",
+    "successors/stanford-bypass-minimum-v1/results/study.json": "90b087b4fa755024959a36b1e9ec4593d94b02cd43e5413e8da66bc40fd4248f",
+    "docs/results/2026/11-26/stanford-bypass-minimum-findings.md": "cf662f696af8c0ddbf46a853841789c268ac73e500e5a7b57af2cd5d1926cb11"
+  },
+  "scope": "Sharp work infima for reconstructed individual-cell trajectories and instantaneous permanent bypass. Finite switching, fixed-power conversion, bias distributions and measured connected-pack validation remain open."
+}

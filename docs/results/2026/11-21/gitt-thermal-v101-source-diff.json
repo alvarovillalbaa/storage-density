@@ -1,0 +1,8 @@
+{
+  "decoder_change": "MAX_MEMO1000000to2000000only",
+  "kernel_byte_identical": true,
+  "old_frozen_files_preserved": 19,
+  "original_first_refusal_preserved": true,
+  "status": "PASS",
+  "study_audit_source_location_changes_only": true
+}
