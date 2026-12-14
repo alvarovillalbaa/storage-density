@@ -1,0 +1,10 @@
+{
+  "study": "en02/hakadi-cutoff-persistence/1.0.0",
+  "one_sided_receipt_sha256": "c8baa73b53f3740736d9b2d7772a7bb7fa9ec5cb1bd92ca42941423ebf70ab94",
+  "maximum_persistence_equivalent_s": "2",
+  "report_equivalent_ms": [0, 1, 5, 10, 25, 50, 100, 200, 500, 1000, 2000],
+  "stock_bisection_steps": 22,
+  "clock": "Shared extracted charge divided by the predecessor reference current. Reported seconds are equivalent seconds on this clock.",
+  "primary": "At each inherited critical cutoff determine every change of first qualifying interval and compare equality against the left voltage limit over the entire persistence interval. Determine the first attainment or infimum of the inherited stock target in the energy calculation.",
+  "scope": "Energy-only sensitivity on the archived cell trajectories, at the same conversion and old boundary factor. Power delivery and physical protection require separate evidence."
+}

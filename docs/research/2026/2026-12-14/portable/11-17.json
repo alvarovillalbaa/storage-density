@@ -1,0 +1,463 @@
+[
+  {
+    "source": "docs/results/2026/11-17/check_phase_witness.py",
+    "original_sha256": "d8d22d8c2cfb3367b13e4ee6dd9941492cf70d594b32b7722c1e43d6616f8790",
+    "content": [
+      "\"\"\"Registered adversarial checks and exact dual-runtime replay receipts.\"\"\"",
+      "import argparse",
+      "from copy import deepcopy",
+      "from fractions import Fraction as F",
+      "from pathlib import Path",
+      "import subprocess",
+      "import sys",
+      "OWNER=Path(__file__).resolve().parents[4];STAGE=OWNER/'successors/phase-witness-v1';sys.path.insert(0,str(STAGE))",
+      "import study",
+      "import audit",
+      "import reference",
+      "FREEZE='c61399ea235dbefc114d2f4832812c5e7ceb2c50a89e73b35f54cbb1cb21c32d'",
+      "STUDY='04ed8c61d80702312242b716b2b1f605f3a063f2e356cf5269c0fa1e42711d52'",
+      "def snapshot():return {str(p.relative_to(STAGE)):{'sha256':study.sha(p.read_bytes()),'bytes':p.stat().st_size,'mtime_ns':str(p.stat().st_mtime_ns)} for p in sorted(STAGE.rglob('*')) if p.is_file() and '__pycache__' not in p.parts}",
+      "def forgeries():",
+      "    card,p,prior=study.checked(FREEZE);raw=(STAGE/'results/study.json').read_bytes();assert study.sha(raw)==STUDY;report=study.load(raw);original=reference.state;cache={}",
+      "    def state(T,P,q,card,kij):",
+      "        key=(T,P,tuple(q),study.encoded(kij))",
+      "        if key not in cache:cache[key]=original(T,P,q,card,kij)",
+      "        return deepcopy(cache[key])",
+      "    reference.state=state;baseline=audit.check(report,card,p,prior);assert baseline['status']=='PASS';records=[]",
+      "    for name in p['forgeries']:",
+      "        bad=deepcopy(report)",
+      "        if name=='physical_root_omitted':next(v['point'] for v in bad['states'].values() if len(v['point']['roots'])>1)['roots'].pop()",
+      "        elif name=='same_composition_root_changed':",
+      "            point=next(v['point'] for v in bad['states'].values() if sum(r['mechanically_stable'] for r in v['point']['roots'])>1);point['selected_index']=next(i for i,r in enumerate(point['roots']) if r['mechanically_stable'] and i!=point['selected_index'])",
+      "        elif name=='split_delta_or_witness_forged':",
+      "            row=next((r for r in bad['screens'] if r.get('finite_attempts')),None)",
+      "            if row:row['finite_attempts'][0]['delta_G_over_RT_per_mol_feed']='1'",
+      "            else:bad['screens'][0]['status']='LOWER_G_SPLIT_WITNESS'",
+      "        elif name=='lever_weight_or_schedule_changed':",
+      "            row=next((r for r in bad['screens'] if r.get('finite_attempts')),None)",
+      "            if row:row['finite_attempts'][0]['beta_exact']=str(F(row['finite_attempts'][0]['beta_exact'])+F(1,10000))",
+      "            else:bad['screens'][0]['finite_attempts']=[{'fraction_of_max':'forged'}]",
+      "        elif name=='global_stability_claimed':bad['global_stability_certified']=True",
+      "        elif name=='one_prior_screen_removed':bad['screens'].remove(next(r for r in bad['screens'] if r['case']['source']=='exposed_prior_stationary_candidate'))",
+      "        else:raise ValueError(name)",
+      "        out=audit.check(bad,card,p,prior);assert out['status']=='FAIL',name",
+      "        records.append({'forgery':name,'denied':True,'errors':out['errors'][:12]});print(name,'DENIED',flush=True)",
+      "    return {'status':'PASS','registered_forgeries':records,'denials':len(records),'pristine_baseline_checks':baseline['checks'],'reference_cache':'Every actual all-root Helmholtz state checked on pristine baseline,memoized only for adversarial variants.TPD,finite-G,exact lever,coverage and honesty checks rerun.','canonical_outputs_modified':False}",
+      "def replay(audit_sha):",
+      "    before=snapshot();records=[]",
+      "    for version,py in (('3.12','{python312}'),('3.11','{bin}/python3.11')):",
+      "        for action in ('replay','audit-replay'):",
+      "            args=[py,'-B',str(STAGE/'study.py'),action,'--freeze-sha256',FREEZE,'--study-sha256',STUDY]",
+      "            if action=='audit-replay':args+=['--audit-sha256',audit_sha]",
+      "            out=subprocess.run(args,text=True,capture_output=True,check=True);records.append({'runtime':version,'action':action,'exit_code':out.returncode,'stdout':out.stdout.strip()});print(version,action,'EXACT BYTES',flush=True)",
+      "    assert snapshot()==before",
+      "    return {'status':'PASS','checks':records,'stage_files_preserved_hash_bytes_and_string_ns':before,'new_dependencies_or_environments':0,'source_export_or_fresh_install':False}",
+      "if __name__=='__main__':",
+      "    p=argparse.ArgumentParser();p.add_argument('action',choices=('forgeries','replay'));p.add_argument('--audit-sha256');a=p.parse_args();out=forgeries() if a.action=='forgeries' else replay(a.audit_sha256)",
+      "    study.exclusive(Path(__file__).parent/('phase-witness-'+a.action+'.json'),out)"
+    ]
+  },
+  {
+    "source": "docs/results/2026/11-17/check_reactive_mixture.py",
+    "original_sha256": "f119ce882febe200dc0d4ae8c2f64b360ffb3dbd5b1e6994b3501aa6cf8a8c2f",
+    "content": [
+      "\"\"\"Registered adversarial checks and exact read-only dual-runtime replay.\"\"\"",
+      "import argparse",
+      "from copy import deepcopy",
+      "from pathlib import Path",
+      "import subprocess",
+      "import sys",
+      "OWNER=Path(__file__).resolve().parents[4];STAGE=OWNER/'successors/reactive-mixture-v1';sys.path.insert(0,str(STAGE))",
+      "import study",
+      "import audit",
+      "import helmholtz",
+      "FREEZE='40bc7332ab88a8a8b072f1036a8d32f3853559bd6c05faed82c9d89452e7516e'",
+      "STUDY='ae1f3ba05c7319777b000710f742dd869fb75a940652af938ac1c2c8ed2efc3c'",
+      "def snapshot():return {str(p.relative_to(STAGE)):{'sha256':study.sha(p.read_bytes()),'bytes':p.stat().st_size,'mtime_ns':str(p.stat().st_mtime_ns)} for p in sorted(STAGE.rglob('*')) if p.is_file() and '__pycache__' not in p.parts}",
+      "def forgeries():",
+      "    card,shomate,protocol=study.checked(FREEZE);raw=(STAGE/'results/study.json').read_bytes();assert study.sha(raw)==STUDY;report=study.load(raw)",
+      "    state0,eq0=helmholtz.state,helmholtz.equilibrium;states={};equilibria={}",
+      "    def state(T,P,n,card,kij,derivatives=True):",
+      "        key=(str(T),str(P),tuple(map(str,n)),study.encoded(kij),derivatives)",
+      "        if key not in states:states[key]=state0(T,P,n,card,kij,derivatives)",
+      "        return deepcopy(states[key])",
+      "    def eq(T,P,card,kij,standard):",
+      "        key=(str(T),str(P),study.encoded(kij))",
+      "        if key not in equilibria:equilibria[key]=eq0(T,P,card,kij,standard)",
+      "        return deepcopy(equilibria[key])",
+      "    helmholtz.state=state;helmholtz.equilibrium=eq",
+      "    # Gibbs-minimum iterations use the same state cache;clear redundant volume",
+      "    # samples after pristine baseline so adversarial checks keep bounded evidence.",
+      "    baseline=audit.check(report,card,shomate,protocol,study.variants(protocol));assert baseline['status']=='PASS';states={key:value for key,value in states.items() if key[-1]};records=[]",
+      "    for name in protocol['forgeries']:",
+      "        bad=deepcopy(report)",
+      "        if name=='partial_fugacity_changed':bad['fixed_states'][0]['point']['eos']['ln_phi'][0]='1'",
+      "        elif name=='depletion_rounded_to_zero':bad['equilibria'][0]['result']['unreacted_fraction']='0'",
+      "        elif name=='physical_root_omitted':bad['fixed_states'][0]['point']['eos']['roots'].pop()",
+      "        elif name=='atom_balance_changed':bad['fixed_states'][0]['point']['atoms']['H_mol_atoms']='5'",
+      "        elif name=='one_equilibrium_removed':bad['equilibria'].pop()",
+      "        elif name=='interactions_claimed_measured':bad['interaction_evidence']='measured'",
+      "        else:raise ValueError(name)",
+      "        out=audit.check(bad,card,shomate,protocol,study.variants(protocol));assert out['status']=='FAIL',name",
+      "        records.append({'forgery':name,'denied':True,'errors':out['errors'][:10]});print(name,'DENIED',flush=True)",
+      "    return {'status':'PASS','registered_forgeries':records,'denials':len(records),'pristine_baseline_checks':baseline['checks'],'reference_cache':'Actual Helmholtz reference states and63 direct Gibbs minima checked on pristine baseline,memoized only across adversarial variants;chemical/identity/coverage checks rerun.','canonical_outputs_modified':False}",
+      "def replay(audit_sha):",
+      "    before=snapshot();records=[]",
+      "    for version,py in (('3.12','{python312}'),('3.11','{bin}/python3.11')):",
+      "        for action in ('replay','audit-replay'):",
+      "            args=[py,'-B',str(STAGE/'study.py'),action,'--freeze-sha256',FREEZE,'--study-sha256',STUDY]",
+      "            if action=='audit-replay':args+=['--audit-sha256',audit_sha]",
+      "            out=subprocess.run(args,text=True,capture_output=True,check=True);records.append({'runtime':version,'action':action,'exit_code':out.returncode,'stdout':out.stdout.strip()});print(version,action,'EXACT BYTES',flush=True)",
+      "    assert snapshot()==before",
+      "    return {'status':'PASS','checks':records,'stage_files_preserved_hash_bytes_and_string_ns':before,'new_environments_or_dependencies':0,'source_export_or_fresh_install':False}",
+      "if __name__=='__main__':",
+      "    p=argparse.ArgumentParser();p.add_argument('action',choices=('forgeries','replay'));p.add_argument('--audit-sha256');a=p.parse_args();out=forgeries() if a.action=='forgeries' else replay(a.audit_sha256)",
+      "    study.exclusive(Path(__file__).parent/('reactive-mixture-'+a.action+'.json'),out)"
+    ]
+  },
+  {
+    "source": "docs/results/2026/11-17/phase-equilibrium-native-checks.json",
+    "original_sha256": "3b51c29ff1ccfb0e183e4c05adfbedde9da87322e4f41a0d679e8f31125c124d",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "existing-python3.12",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "exit_code": 1,
+          "seconds": 0.07,
+          "stderr": "Traceback (most recent call last):\n  File \"{workspace}/storage-density/scripts/verify.py\", line 13, in <module>\n    from research_contracts import validate, validate_bundle, verify_payloads\nModuleNotFoundError: No module named 'research_contracts'\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "existing-python3.12",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/phase-equilibrium-v1/tests/unit"
+          ],
+          "exit_code": 0,
+          "seconds": 0.625,
+          "stderr": ".........\n----------------------------------------------------------------------\nRan 9 tests in 0.568s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "new_environments_or_dependencies": 0,
+      "runtime": "existing Python3.12,read-only dependencies",
+      "source_export": "Deferred under failing Storage Guard;no fresh-install acceptance.",
+      "status": "FAIL"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/water-nonideality-fnd-checks.json",
+    "original_sha256": "b8afc499a39d8f0590f91b7d1ef6e1d54568b3e0689227d17649e892c2ef5211",
+    "content": {
+      "base_python3_11_optional_FND_not_run": "Known prior missing jsonschema remains an explicit environment limitation; standard-library water model and exact replays passed on3.11.",
+      "commands": [
+        {
+          "argv": [
+            "{python312}",
+            "-B",
+            "{workspace}/storage-density/docs/results/2026/11-17/water-nonideality-artifact-check.py",
+            "create",
+            "--root",
+            "{workspace}/storage-density/successors/water-nonideality-v1"
+          ],
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "{\"artifact_bytes\": 1580, \"artifact_sha256\": \"0da4b4892a06f4b4d4fdcb1aa310917e4230134ba62ca758f24aea03bfd7b2ae\", \"domain_physics_validated_by_FND\": false, \"envelopes\": 1, \"exact_artifact_bytes_replayed\": false, \"jsonschema\": \"4.24.0\", \"mode\": \"create\", \"payload_sha256\": \"690c82630c4db05e8de00f1481df31e3301230f05cbeb84211d64a9760af0071\", \"python\": \"3.12.14\", \"referencing\": \"0.30.2\", \"status\": \"PASS_ENVELOPE_ONLY\", \"tamper_denials\": [{\"codes\": [\"payload.digest\"], \"field\": \"payload_sha256\"}, {\"codes\": [\"path.unauthorized\"], \"field\": \"payload_path\"}, {\"codes\": [\"schema.enum\"], \"field\": \"evidence_class\"}]}\n"
+        },
+        {
+          "argv": [
+            "{python312}",
+            "-B",
+            "{workspace}/storage-density/docs/results/2026/11-17/water-nonideality-artifact-check.py",
+            "verify",
+            "--root",
+            "{workspace}/storage-density/successors/water-nonideality-v1"
+          ],
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "{\"artifact_bytes\": 1580, \"artifact_sha256\": \"0da4b4892a06f4b4d4fdcb1aa310917e4230134ba62ca758f24aea03bfd7b2ae\", \"domain_physics_validated_by_FND\": false, \"envelopes\": 1, \"exact_artifact_bytes_replayed\": true, \"jsonschema\": \"4.24.0\", \"mode\": \"verify\", \"payload_sha256\": \"690c82630c4db05e8de00f1481df31e3301230f05cbeb84211d64a9760af0071\", \"python\": \"3.12.14\", \"referencing\": \"0.30.2\", \"status\": \"PASS_ENVELOPE_ONLY\", \"tamper_denials\": [{\"codes\": [\"payload.digest\"], \"field\": \"payload_sha256\"}, {\"codes\": [\"path.unauthorized\"], \"field\": \"payload_path\"}, {\"codes\": [\"schema.enum\"], \"field\": \"evidence_class\"}]}\n"
+        }
+      ],
+      "dependency_installation": false,
+      "domain_physics_validated_by_FND": false,
+      "fresh_installation": false,
+      "helper_sha256": "7b9ebf172b75b0789bc42880778acd5054c55808e263a66fa2623d4ed34bb605",
+      "recorded_at": "2026-11-17T08:22:24.679559+00:00",
+      "schema": "en02-water-nonideality-fnd-envelope-v1",
+      "status": "PASS_ENVELOPE_ONLY"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/water-nonideality-independent-development.json",
+    "original_sha256": "9c69390cd5716711998f9288602fab146f5f0701c59736f1869d4fc5eb71ea39",
+    "content": {
+      "schema_id": "en02/water-nonideality-independent-development/1.0.0",
+      "created_at_utc": "2026-11-17T08:19:16Z",
+      "classification": "Preseal official computational verification and authored software fixtures; not a registered study or empirical validation",
+      "source_file": "successors/water-nonideality-v1/independent_check.py",
+      "source_sha256": "2c890b7689d662e95476c32fbcb74015b86fb9e8f662f8609416e45bfdd7123b",
+      "source_bytes": 39261,
+      "registered_states_evaluated": 0,
+      "registered_freeze_and_results_absent_at_static_check": true,
+      "reference_call_guard": "During self_test every call to reference is recorded, and any of the nine registered temperature/pressure pairs is refused. The observed argument lists contain only the three official Table15 fixtures.",
+      "checks": [
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 {python312} -B successors/water-nonideality-v1/independent_check.py --self-test",
+          "runtime": "Python 3.12.14",
+          "working_directory": "storage-density",
+          "exit_code": 0,
+          "terminal_output": "{\"authored_checks\": 97, \"method\": \"exact_physical_Gibbs_Taylor_jets\", \"official_rounded_cell_checks\": 22, \"reference_arguments\": [{\"pressure_MPa\": \"0.0035\", \"temperature_K\": \"300\"}, {\"pressure_MPa\": \"0.0035\", \"temperature_K\": \"300\"}, {\"pressure_MPa\": \"0.0035\", \"temperature_K\": \"300\"}, {\"pressure_MPa\": \"0.0035\", \"temperature_K\": \"700\"}, {\"pressure_MPa\": \"30\", \"temperature_K\": \"700\"}, {\"pressure_MPa\": \"0.0035\", \"temperature_K\": \"300\"}, {\"pressure_MPa\": \"0.0035\", \"temperature_K\": \"700\"}, {\"pressure_MPa\": \"30\", \"temperature_K\": \"700\"}], \"registered_cases_solved\": 0, \"status\": \"PASS\"}\n"
+        },
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 {bin}/python3.11 -B successors/water-nonideality-v1/independent_check.py --self-test",
+          "runtime": "Python 3.11.16",
+          "working_directory": "storage-density",
+          "exit_code": 0,
+          "terminal_output": "{\"authored_checks\": 97, \"method\": \"exact_physical_Gibbs_Taylor_jets\", \"official_rounded_cell_checks\": 22, \"reference_arguments\": [{\"pressure_MPa\": \"0.0035\", \"temperature_K\": \"300\"}, {\"pressure_MPa\": \"0.0035\", \"temperature_K\": \"300\"}, {\"pressure_MPa\": \"0.0035\", \"temperature_K\": \"300\"}, {\"pressure_MPa\": \"0.0035\", \"temperature_K\": \"700\"}, {\"pressure_MPa\": \"30\", \"temperature_K\": \"700\"}, {\"pressure_MPa\": \"0.0035\", \"temperature_K\": \"300\"}, {\"pressure_MPa\": \"0.0035\", \"temperature_K\": \"700\"}, {\"pressure_MPa\": \"30\", \"temperature_K\": \"700\"}], \"registered_cases_solved\": 0, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "output_capture_note": "The tool combines stdout/stderr. The complete observed successful stream is retained; self-test prints this JSON to stdout. No separate stderr file was created.",
+      "both_terminal_outputs_identical": true,
+      "authored_validation_comparisons_per_runtime": 97,
+      "official_rounded_cells_per_runtime": 22,
+      "method": {
+        "differentiation": "Generic exact Fraction total-degree-two Taylor algebra applied to scalar physical Gibbs energy in T_K and p_Pa. Product, reciprocal and integer-power operations differentiate the expression without producer reduced-derivative sums or producer/parent imports.",
+        "transcendentals": "Only ideal logarithm and sound/saturation square roots use a fully specified private Decimal130 context. These numeric digits are not physical uncertainty.",
+        "properties": "Independently reconstruct g,h,u,s,cp,v,Z and total cv/sound from physical derivatives, then chain-transform gamma derivatives to reduced pi,tau coordinates for comparison.",
+        "tolerance": "Prospective abs(actual-reference)<=1e-55+1e-55*abs(reference). Numerical support only.",
+        "input_and_output_domains": "Input finite-decimal exponent bound200 matches primary. Output comparison parsing allows1000 because second pressure derivatives scale as p^-2. Stable Region2 phase branch and explicit1e-50MPa numerical boundary exclusion are independently reconstructed."
+      },
+      "source_transcription_review": {
+        "official_landing_url": "https://iapws.org/technical-guidance/release/IF97-Rev",
+        "inspected_offered_pdf_url": "https://iapws.org/technical-guidance/release/IF97-Rev.download",
+        "retained_official_pdf": "successors/water-nonideality-v1/sources/IF97-Rev.pdf",
+        "pdf_sha256": "c92f887e989cbf074af1fa982083dc54195d57691eab4fbc950ef6098d4cf1f4",
+        "coefficients_sha256": "0e5e2e4f9e1abc1ab3b2ad6f1124e2cd3e89f7e2416f524d6a748e7d999a01b2",
+        "benchmarks_sha256": "782399e9866c4492ad1db2faa3b4818b31a6148a196b6462ba62d9a35728bd35",
+        "independently_compared_records": {
+          "standard_ideal": 9,
+          "residual": 43,
+          "b23": 3,
+          "saturation": 10,
+          "official_property_cells": 18,
+          "official_saturation_cells": 3,
+          "official_b23_cells": 1
+        },
+        "basis": "Every transcribed exponent/sign/digit compared against the official release text and its PDF text extraction. Standard Table10 ideal coefficients retained; metastable footnote replacements excluded. IF97 ownR=.461526kJ/(kgK) retained.",
+        "visual_scope": "This reviewer received citation-only browser screenshots and claims no visual audit. Root performed a separate local rendered-page audit, recorded in source-contract.json.",
+        "rights": "IAPWS cover permits whole or partial publication with attribution to the International Association for the Properties of Water and Steam. No third-party implementation, dependency or coefficient guesses used.",
+        "bounded_access_failure": "The mail.iapws.org PDF request timed out once. The official landing page and its offered download opened normally; no denial bypass or repeated failed request."
+      },
+      "authored_scope": [
+        "Exact mixed quadratic, reciprocal and logarithm Taylor coefficients; phase/domain and thin-boundary refusals; exact100MPa constant boundary; malformed/nonfinite token rejection.",
+        "Hostile caller precision, rounding, exponent limits and Inexact trap cannot change official reference bytes.",
+        "Official-state metadata carriers are independently JSON-decoupled for eight forgeries: residualZ/totalZ confusion, heat capacity, coefficient identity, units, formation-reference label, boolean count, extra numeric leaf and missing derivative.",
+        "Authored descriptors test all-nine denominator, duplicate/missing slot and boolean count refusal. All-nine retained-failure test includes a JSON-safe invalid returned proposal; it makes no registered reference call, records the returned-output digest, and denies success."
+      ],
+      "official_primary_crosscheck": {
+        "receipt": "docs/results/2026/11-17/water-nonideality-official-peer-crosscheck.json",
+        "receipt_sha256": "871e4bb0943ddd749e77f2d60d7f5bc442cdeebdb5540a5ecdb96b609e6bb39f",
+        "primary_sha256": "906555abd9e4d0eaa7486861433e4bd2a685430749468f98db702bd2241c301e",
+        "independent_sha256": "2c890b7689d662e95476c32fbcb74015b86fb9e8f662f8609416e45bfdd7123b",
+        "comparisons_per_runtime": 162,
+        "runtimes": [
+          "3.12.14",
+          "3.11.16"
+        ],
+        "maximum_absolute_difference_summary": "4.24871926898e-66",
+        "scope": "Three official Table15 states only. No registered nine-state capture or evaluation."
+      },
+      "prefreeze_static_integration_finding": {
+        "finding": "Draft driver expected only three source keys while the primary also returned source_url.",
+        "evidence_status": "Observed by read-only source inspection; no actual failed model/capture execution was claimed.",
+        "resolution": "Driver owner aligned exact four-field source identity and authored mocks before freeze. Checker pins source_url along with dataset, coefficient and implementation identities."
+      },
+      "static_checks": {
+        "AST": "PASS",
+        "explicit_untracked_file_whitespace_and_final_newline": "PASS",
+        "git_diff_check": "PASS"
+      },
+      "limits": [
+        "No registered nine-state results, reaction/reference harmonization, molar conversion, hydrogen/oxygen nonideality, device performance, calibrated physical uncertainty or physical validation is established.",
+        "No original source/result/freeze, external service, environment, dependency or export was changed. Only the new independent checker and this bounded development receipt are owned by this agent."
+      ]
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/water-nonideality-replay-checks.json",
+    "original_sha256": "df4665c9cacc2809d34000a8aef71bb989a43c059622a1ddbe50a9dfefef5a28",
+    "content": {
+      "after_equal": true,
+      "before": {
+        "README.md": {
+          "bytes": 2729,
+          "mtime_ns": "1794903518363575828",
+          "sha256": "c6b9b149b7774455d63caa85baca554ac8a0bc7c5a9d217a9024e6df984559e5"
+        },
+        "benchmarks.json": {
+          "bytes": 1466,
+          "mtime_ns": "1794902780146973895",
+          "sha256": "782399e9866c4492ad1db2faa3b4818b31a6148a196b6462ba62d9a35728bd35"
+        },
+        "coefficients.json": {
+          "bytes": 3821,
+          "mtime_ns": "1794902780129977907",
+          "sha256": "0e5e2e4f9e1abc1ab3b2ad6f1124e2cd3e89f7e2416f524d6a748e7d999a01b2"
+        },
+        "freeze.json": {
+          "bytes": 1504,
+          "mtime_ns": "1794903653805435194",
+          "sha256": "a1cbebcddbfa04f59998a045ac0d78a5f0eafe536cf69488e5c0b637dba8c58b"
+        },
+        "independent_check.py": {
+          "bytes": 39261,
+          "mtime_ns": "1794903479873624959",
+          "sha256": "2c890b7689d662e95476c32fbcb74015b86fb9e8f662f8609416e45bfdd7123b"
+        },
+        "matrix.json": {
+          "bytes": 885,
+          "mtime_ns": "1794902960929874659",
+          "sha256": "5d6d4e686e8c1247977e3c75fe3048bd944c017bcab1b7abc4851056ee1ee239"
+        },
+        "protocol.json": {
+          "bytes": 3684,
+          "mtime_ns": "1794903170043533154",
+          "sha256": "1b951eb4f800ec4ff1d146f150ff55c3bd9054465120e18c87570c2e22f118e6"
+        },
+        "reference.md": {
+          "bytes": 3412,
+          "mtime_ns": "1794902961012246861",
+          "sha256": "a427f709ece2823ee8eb50f21ff23be7b43033b67a6bb3add22fde7d57a0b5ef"
+        },
+        "results/capture-claim.json": {
+          "bytes": 1759,
+          "mtime_ns": "1794903670660072076",
+          "sha256": "a06a81b29a16431a88653bc4340a052086f1dceb57c62d70d19361ebcc332037"
+        },
+        "results/independent-claim.json": {
+          "bytes": 484,
+          "mtime_ns": "1794903682574736993",
+          "sha256": "177f9d2c5ade478de5ac44f4bb9d86d113956dd9bcc8cee6321a4bac12cec6e5"
+        },
+        "results/independent.json": {
+          "bytes": 56089,
+          "mtime_ns": "1794903682666440427",
+          "sha256": "f2fd72b861a28a001934c407f5ffd6c62bcc7c3951c993e73662d893dacf1e01"
+        },
+        "results/study.json": {
+          "bytes": 39960,
+          "mtime_ns": "1794903670667539654",
+          "sha256": "690c82630c4db05e8de00f1481df31e3301230f05cbeb84211d64a9760af0071"
+        },
+        "source-contract.json": {
+          "bytes": 3589,
+          "mtime_ns": "1794902989570238040",
+          "sha256": "5fb0c9c125248a32bbc3a290398c0c49d46fc12603a5c6b4a2135c9cf38676a9"
+        },
+        "sources/IF97-Rev.pdf": {
+          "bytes": 406950,
+          "mtime_ns": "1794902960073021124",
+          "sha256": "c92f887e989cbf074af1fa982083dc54195d57691eab4fbc950ef6098d4cf1f4"
+        },
+        "study.py": {
+          "bytes": 27104,
+          "mtime_ns": "1794903445268613502",
+          "sha256": "b96ca4bfa4c6817bcebcaca841106c7ef2b2d4479265771b5cc871d2993e0ffc"
+        },
+        "tests/test_thermodynamics.py": {
+          "bytes": 8215,
+          "mtime_ns": "1794903161414445443",
+          "sha256": "28c44f0c46d83d2f15487cc27c9c70a6ebacf64c294eb857122bd1e3c3ae2dfc"
+        },
+        "thermodynamics.py": {
+          "bytes": 9049,
+          "mtime_ns": "1794903028448610240",
+          "sha256": "906555abd9e4d0eaa7486861433e4bd2a685430749468f98db702bd2241c301e"
+        }
+      },
+      "commands": [
+        {
+          "argv": [
+            "{python312}",
+            "-B",
+            "study.py",
+            "replay",
+            "--freeze-sha256",
+            "a1cbebcddbfa04f59998a045ac0d78a5f0eafe536cf69488e5c0b637dba8c58b"
+          ],
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "{\"bytes\": 39960, \"cases\": 9, \"exact_first_bytes_match\": true, \"failed\": 0, \"mode\": \"replay\", \"ok\": 9, \"sha256\": \"690c82630c4db05e8de00f1481df31e3301230f05cbeb84211d64a9760af0071\", \"status\": \"PASS\"}\n"
+        },
+        {
+          "argv": [
+            "{python312}",
+            "-B",
+            "independent_check.py",
+            "--check",
+            "--freeze-sha256",
+            "a1cbebcddbfa04f59998a045ac0d78a5f0eafe536cf69488e5c0b637dba8c58b",
+            "--study-sha256",
+            "690c82630c4db05e8de00f1481df31e3301230f05cbeb84211d64a9760af0071",
+            "--expected-report-sha256",
+            "f2fd72b861a28a001934c407f5ffd6c62bcc7c3951c993e73662d893dacf1e01",
+            "--source-root",
+            "../.."
+          ],
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "{\"bytes\": 56089, \"cases\": 9, \"comparisons\": 509, \"errors\": 0, \"references\": 9, \"sha256\": \"f2fd72b861a28a001934c407f5ffd6c62bcc7c3951c993e73662d893dacf1e01\", \"status\": \"PASS\"}\n"
+        },
+        {
+          "argv": [
+            "{bin}/python3.11",
+            "-B",
+            "study.py",
+            "replay",
+            "--freeze-sha256",
+            "a1cbebcddbfa04f59998a045ac0d78a5f0eafe536cf69488e5c0b637dba8c58b"
+          ],
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "{\"bytes\": 39960, \"cases\": 9, \"exact_first_bytes_match\": true, \"failed\": 0, \"mode\": \"replay\", \"ok\": 9, \"sha256\": \"690c82630c4db05e8de00f1481df31e3301230f05cbeb84211d64a9760af0071\", \"status\": \"PASS\"}\n"
+        },
+        {
+          "argv": [
+            "{bin}/python3.11",
+            "-B",
+            "independent_check.py",
+            "--check",
+            "--freeze-sha256",
+            "a1cbebcddbfa04f59998a045ac0d78a5f0eafe536cf69488e5c0b637dba8c58b",
+            "--study-sha256",
+            "690c82630c4db05e8de00f1481df31e3301230f05cbeb84211d64a9760af0071",
+            "--expected-report-sha256",
+            "f2fd72b861a28a001934c407f5ffd6c62bcc7c3951c993e73662d893dacf1e01",
+            "--source-root",
+            "../.."
+          ],
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "{\"bytes\": 56089, \"cases\": 9, \"comparisons\": 509, \"errors\": 0, \"references\": 9, \"sha256\": \"f2fd72b861a28a001934c407f5ffd6c62bcc7c3951c993e73662d893dacf1e01\", \"status\": \"PASS\"}\n"
+        }
+      ],
+      "first_independent_sha256": "f2fd72b861a28a001934c407f5ffd6c62bcc7c3951c993e73662d893dacf1e01",
+      "first_primary_sha256": "690c82630c4db05e8de00f1481df31e3301230f05cbeb84211d64a9760af0071",
+      "fresh_installation": false,
+      "immutable_files_checked": 17,
+      "network_required": false,
+      "physical_validation": false,
+      "recorded_at": "2026-11-17T08:21:52.482396+00:00",
+      "schema": "en02-water-nonideality-replay-checks-v1",
+      "status": "PASS"
+    }
+  }
+]

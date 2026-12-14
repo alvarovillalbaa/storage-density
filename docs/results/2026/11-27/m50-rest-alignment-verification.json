@@ -1,0 +1,194 @@
+{
+  "study": "en02/m50-rest-alignment/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "f8f0886bf7880d8a36bf0777906f66fb05ff500142f0561116ff5682efbd31f8",
+  "source": {
+    "dataset": "https://zenodo.org/records/4032561",
+    "doi": "10.5281/zenodo.4032561",
+    "physical_cell_labels": [
+      "02",
+      "03",
+      "04"
+    ],
+    "discharges": 12,
+    "rate_A": [
+      0.5,
+      2.5,
+      5,
+      7.5
+    ],
+    "gitt_receipt_sha256": "63afd709aadd015073036cc982481ebb4f22cb841c739a74b1d2775655018bde"
+  },
+  "primary": {
+    "gitt_tolerance_mV_exact": "5319877059831375/562949953421312",
+    "starting_span_cap_mAh_exact": "1393777390378341325/54043195528445952",
+    "finite_droop_mV_per_mAh": 64,
+    "minimum_voltage_halfwidth_mV_exact_brackets": {
+      "02": {
+        "common_origin": {
+          "finite_droop": [
+            "11/5",
+            "11/5"
+          ],
+          "order_relaxation": [
+            "11/5",
+            "11/5"
+          ]
+        },
+        "gitt_finite_span": {
+          "finite_droop": [
+            "0",
+            "0"
+          ],
+          "order_relaxation": [
+            "0",
+            "0"
+          ]
+        }
+      },
+      "03": {
+        "common_origin": {
+          "finite_droop": [
+            "29/5",
+            "29/5"
+          ],
+          "order_relaxation": [
+            "29/5",
+            "29/5"
+          ]
+        },
+        "gitt_finite_span": {
+          "finite_droop": [
+            "21/20",
+            "21/20"
+          ],
+          "order_relaxation": [
+            "0",
+            "0"
+          ]
+        }
+      },
+      "04": {
+        "common_origin": {
+          "finite_droop": [
+            "27/20",
+            "27/20"
+          ],
+          "order_relaxation": [
+            "27/20",
+            "27/20"
+          ]
+        },
+        "gitt_finite_span": {
+          "finite_droop": [
+            "0",
+            "0"
+          ],
+          "order_relaxation": [
+            "0",
+            "0"
+          ]
+        }
+      },
+      "pooled": {
+        "common_origin": {
+          "finite_droop": [
+            "369/20",
+            "369/20"
+          ],
+          "order_relaxation": [
+            "369/20",
+            "369/20"
+          ]
+        },
+        "gitt_finite_span": {
+          "finite_droop": [
+            "21/20",
+            "21/20"
+          ],
+          "order_relaxation": [
+            "0",
+            "0"
+          ]
+        }
+      }
+    },
+    "pooled_common_origin_comparison": "excluded_at_gitt_reference",
+    "pooled_bounded_span_comparison": "compatible_at_gitt_reference",
+    "pooled_minimum_starting_charge_span_mAh_at_1_05_mV_exact": "15802099801/1500000000"
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 4,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "independent_literal_source_rows": 18935,
+    "rest_landmarks": 24,
+    "exact_thresholds": 16,
+    "cycle_edges": 48,
+    "potential_edges": 14948,
+    "tight_paths": 768,
+    "voltage_witness_values": 192,
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 119,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 8953853,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "invented recorded voltage",
+        "false starting-charge span"
+      ]
+    },
+    "native_unit_tests": 25,
+    "native_exact_replay_rows": {
+      "pilot": 8,
+      "main": 816
+    },
+    "native_decimal_replay_and_fnd01_python": "3.14.7",
+    "native_fnd01_envelopes": 31,
+    "fresh_installation": false,
+    "git_diff_check": "PASS"
+  },
+  "external_protocol_sources": {
+    "che_xu": {
+      "doi": "10.1021/acsenergylett.4c03223",
+      "public_commit": "8855592131ab6c71e9aee0d030902b450d1f074f",
+      "matched_candidate": "YX07 and YX08, 35 C, recorded GITT discharge parts",
+      "raw_git_host_probe": "DNS resolution failure"
+    },
+    "yuan_stein": {
+      "doi": "10.5281/zenodo.17201475",
+      "archive": "varied_cell_types.zip",
+      "archive_bytes": 50062569,
+      "registered_listing": "Five named types in both 30 min and 3 h rest groups",
+      "binary_host_probes": "DNS resolution failure"
+    }
+  },
+  "files_sha256": {
+    "successors/m50-rest-alignment-v1/freeze.json": "f8f0886bf7880d8a36bf0777906f66fb05ff500142f0561116ff5682efbd31f8",
+    "successors/m50-rest-alignment-v1/results/first-attempt.json": "b58bfe91b1d8b2a56f63a5edab51acff6c6fa20c8507a1b3f8c66f16dfc8d9da",
+    "successors/m50-rest-alignment-v1/results/study.json": "2bbab94d5b9d733bfc1cd49a55ccd2902cd4934f987c954e49151f5fe3e6ec0f",
+    "successors/m50-rest-alignment-v1/results/audit.json": "eaa1ac9fcf4a328b4f7aa86f82f987048a29537d68033930f7404a30301ce0bd",
+    "successors/m50-rest-alignment-v1/results/export-manifest.json": "c9210cb7ca896728ca3a44149799952c71ff45c2a214d1ba24862ee57253397a",
+    "docs/results/2026/11-27/m50-rest-alignment-findings.md": "353f7aad552cf6c34bb9b1566ce57c649b1a161500b54a8cb6515111715ab5d3"
+  },
+  "evidence_boundary": "Different archived cells and a different discharge protocol. The rest curves are refitted. Retained starting-charge offsets measure compatibility under the registered model and do not establish measured SOC or a matched GITT replication."
+}

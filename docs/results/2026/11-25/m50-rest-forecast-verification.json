@@ -1,0 +1,35 @@
+{
+  "version": "en02/m50-rest-forecast/1.0.0",
+  "status": "PASS",
+  "artifacts_sha256": {
+    "successors/m50-rest-forecast-v1/freeze.json": "d1e16d835a9da6ac97dd2d3685cc956ef4571c3d6de54eeba7c186d28aad79b0",
+    "successors/m50-rest-forecast-v1/results/first-attempt.json": "408c9b44a04964e83d428685207d0aa9b34a6e602e0e6b1a562beb67bce3b04e",
+    "successors/m50-rest-forecast-v1/results/study.json": "de67fb89441ad2a8abb6b6ff1e0eef51b2fb249901dafb777f665fade9d8c36b"
+  },
+  "checks": {
+    "raw_cycler_samples": 3080,
+    "equal_clock_rows_collapsed": 3,
+    "whole_cell_folds": 3,
+    "admitted_post_discharge_rests": 12,
+    "forecast_horizons": 3,
+    "paired_forecasts": 252,
+    "independent_exact_prefix_and_reference_reconstructions": 108,
+    "independent_forecasts_and_errors": 252,
+    "independent_pooled_metric_rows": 21,
+    "independent_absolute_difference_limit_V": 1.1e-12,
+    "focused_unit_tests": 3,
+    "native_unit_tests": 25,
+    "target_future_change_test": "All seven forecasts unchanged in the seeded fold when the target's late values change",
+    "source_export_files": 21,
+    "byte_identical_replays": ["Python 3.11", "Python 3.12"],
+    "denied_python_socket_and_dns_probes_per_replay": 2,
+    "refusals": {
+      "wrong_freeze_pin": 2,
+      "repeat_exclusive_capture": 2,
+      "changed_parent_result": 1,
+      "changed_successor_result": 1,
+      "changed_publisher_body": 1
+    }
+  },
+  "scope": "Cell-terminal finite-time voltage after archived discharges. One campaign with three cells. Equilibrium voltage, stored-energy closure, new laboratories and new rate orders remain unverified."
+}

@@ -1,0 +1,13 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "e8a0be3dca25ea8a5cc8478a3bff46bafebec572c9f8da4a66cb20726e1ec10c",
+    "audit.py": "efc56fbe4323453922093626d49d6d06226cbb62178183778c67bac7df4c6f5f",
+    "experiment.py": "35ad581cf4d3e07d97b2c50a8b09d7b4f824217fe0b22e95c5d7a13e09f20dc0",
+    "protocol.json": "2e5a07130b9db19581038623c3559b898f4c8b95493402979037339ef53953e3",
+    "tests/test_windows.py": "1668accda3a9c388a29a5d19ee0eea13cb443e6c273317a2b280b218b0d6c32c",
+    "windows.py": "aed3e1ebb9a64e5ad21565130224835354b818d35461c74c4407364ff559bade"
+  },
+  "recorded_at": "2026-11-25T06:32:39.825215+00:00",
+  "version": "en02/nasa-cutoff-gain-window/1.0.0"
+}

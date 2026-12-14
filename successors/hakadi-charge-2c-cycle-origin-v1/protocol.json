@@ -1,0 +1,10 @@
+{
+  "study": "en02/hakadi-charge-2c-cycle-origin/1.0.0",
+  "progress_verification_sha256": "57c7b30cff63c2f6d3ed4a29cdac60e1e182516a7a8b2a4e72cc71cccbb96a56",
+  "phase_tags": {"preceding_charge": ["1","1"], "discharge": ["2","3"], "recharge": ["3","1"]},
+  "maximum_archive_gap_ms": 102,
+  "transition_current_sensitivity_bound_A": "4",
+  "question": "Can the preceding measured discharge or preceding charge-plus-discharge reconcile the cumulative series charge of any qualifying post-2C 83-string recharge pair?",
+  "method": "Read both complete commit-pinned CSVs. Translate each recharge coordinate to the first observed discharge sample, then to the first observed preceding-charge sample, using signed current integrals. Compute a continuous linear-interpolation and static-offset enclosure. Also discard linear interpolation across step or mode changes and replace the whole crossing interval by independently bounded current of either sign. Translate the existing paired recharge outer bounds and the exhibited robust witness. Measure the combined crossing duration and the additional duration it would take at the sensitivity current to hide the residual.",
+  "scope": "A chronology test on separately recorded cells under a common series-current origin and the inherited static current bias, extended to the earlier phases as a sensitivity. The 4 A bridge bound is a declared uncertainty magnitude, not a sensor calibration or operating point. Within-stage interpolation is retained. The test addresses net terminal charge, not SOC or retained or deliverable energy."
+}

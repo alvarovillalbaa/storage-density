@@ -1,0 +1,9 @@
+{
+  "study": "en02/hakadi-charge-voltage-sizing/1.0.0",
+  "ceiling_freeze_sha256": "42e843840f8511f30d253552d8ea6aee05bd1724048349a5a22fe677c8f34220",
+  "ceiling_study_sha256": "e452f4dff7f3a90c82edefbf72af1e64271fab280af6ec4d5b0c99ddb4ab4db1",
+  "parallel_string_counts": [80, 81, 82],
+  "primary": "Post-outcome follow-up to the exclusion of 79 strings. At the same TalTech power requirement, bracket the first non-excluded per-cell voltage on the 0.1 mV grid for 80, 81 and 82 strings. Keep the four observed recharge trajectories and their independent window timing. Verify that the largest tracked ceiling includes the full archive and quantify the 79-string AC deficit.",
+  "controls": "Use the same cubic enclosures and independently recompute them from literal quadrature for each new setting. Preserve the earlier fixed-voltage study. The upper endpoint of each voltage bracket requires archived windows reaching the per-string requirement in the two separate traces.",
+  "scope": "A necessary power screen as a function of voltage and parallel count. Current synchronization, availability along a stock trajectory and hardware qualification remain open."
+}

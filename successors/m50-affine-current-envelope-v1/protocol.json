@@ -1,0 +1,10 @@
+{
+  "study": "en02/m50-affine-current-envelope/1.0.0",
+  "parent_receipt_sha256": "63b1c0659fd5d362d3d83bef46a3e1a765465f52611d9314322107a76774094c",
+  "roster": "Use all four nominal discharge currents of each of the three archived Warwick LG M50 cells, with the inherited test-clock current integral and charge-linear terminal voltage. Preserve the three 7.5 A missing recharges. Compare common observed charge from either the first or last logged discharge sample, with no rescaling or extrapolation.",
+  "primary": "Find the exact smallest symmetric voltage residual for V(q,I)=E(q)-I*R(q) with independent E(q) and nonnegative R(q) allowed to vary across the matched charge window. Also compute the least uniform residual if R is required to be constant on the whole window, still allowing E to vary.",
+  "diagnostic_tolerances_V": ["1/200", "1/100"],
+  "continuum": "At both tolerances record the exact fraction of common charge requiring a larger variable-resistance residual. Use the complete continuum of the piecewise-linear interpolant. Retain the measured voltages and slope interval where the variable bound attains its maximum.",
+  "limits": "Compatibility of a terminal voltage law at nominal currents and matched passed charge. The experiment's rate and sequence are linked. The effective slope is not an identified ohmic resistance. Same three cells, no independent specimens, matched SOC, equilibrium voltage or quantified metrology.",
+  "audit": "Reread the archived CSV clock, current and voltage independently, recover all 12 exact charge totals, and check global upper and lower bounds through the pairwise resistance corridor. Recalculate the diagnostic coverage at both tolerances on every merged charge segment."
+}

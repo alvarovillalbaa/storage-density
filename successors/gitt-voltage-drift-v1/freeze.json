@@ -1,0 +1,21 @@
+{
+  "before_first_complete_matrix": true,
+  "files_sha256": {
+    "README.md": "728f7171c5e0e9f03697e2c0e1467ee271370ff121126bb9613b6cca9174a046",
+    "check_drift.py": "a88af20a629f0cd7f4862e67fe4247de8da402ab01a9552c1abe21a949c6a3c6",
+    "drift.py": "45203271b215d0db5704b7d1f5cadae9c68b4b9c0abee1bcaf7c212c62333351",
+    "protocol.json": "b23a922a6c80167dfe53186c23f7d3f9ef475d5b74f6aab09a39fad9e0a3cb05",
+    "run.py": "6327246a9ebdb2c233953cdbb67087e91282f1ed27f48bca1435b193a1da8a81",
+    "source.py": "3c38c028395538108c6d8bd0ef2578e09286e81aa60d816f1fc7111a2ce6ac7d",
+    "tests/test_drift.py": "2caa62d235ab0b91893f65030e3ad940821bce526ce3eee1c5ff920e747679be"
+  },
+  "recorded_at": "2026-11-24T23:31:56.569973+00:00",
+  "source_and_parent_exposed": true,
+  "source_files_sha256": {
+    "successors/gitt-history-v1/freeze.json": "7c0805576eb3b3a92b12dd043faef4cedba2fd7de4105c1824a20f8a3266d710",
+    "successors/gitt-history-v1/protocol.json": "292b86543acd251ffc36bbedcc89a6fb46f22f36d4a95971b8ea0c45814fcb94",
+    "successors/gitt-history-v1/results/audit.json": "0405d1386c0848d36e4dba833cc7f8ddbc22675cd0aa8a20618f9f8e38bcf58d",
+    "successors/gitt-history-v1/results/study.json": "9e02f7ba538bd4a7133e751a02df829147c6d37d7c3f28d4865c34f51721f96a"
+  },
+  "version": "en02/gitt-voltage-drift/1.0.0"
+}

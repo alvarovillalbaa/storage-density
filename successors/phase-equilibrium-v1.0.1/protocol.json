@@ -1,0 +1,38 @@
+{
+  "version": "en02/phase-equilibrium/1.0.1",
+  "question": "Do the21 exposed lower-G split cases admit a composition-varying two-phase stationary minimum that both fugacity/Rachford--Rice and independent fixed-P Helmholtz Gibbs minimization recover?",
+  "registration": "Corrective replay after v1 returned14 candidates and7 noninterior initial Wilson-K failures.All21 inputs and first v1 outputs are exposed,not new independent confirmation.Freeze changed seed expansion before any successor source-card solve;other algorithms,thresholds and diagnostics unchanged.",
+  "source_selection": "Every phase-witness-v1 screen with status LOWER_G_SPLIT_WITNESS;expected21 exposed inputs. No conditioning on new solver outcomes or omitted failures.",
+  "chemical_scope": "Nonreacting H2/O2/H2O species conservation at external fixed T/P. The bulk recipe extents are composition labels,not reaction equilibria. No adiabatic balance,additional species or kinetics.",
+  "primary": "Decimal90. Wilson initial K from source Tc/pc/acentric.If initial Rachford endpoints do not bracket,at most40 deterministic expansions:double K>1 when F(0)<=0;halve K<1 when F(1)>=0.Require initial K on both sides of1;no EOS-outcome seed supplied.Interior Rachford--Rice bisection240 steps to1e-60. Closed PR lnphi at smallest/largest mechanically stable physical roots. Damped Newton in3 logK variables;central Jacobian step1e-18;80 iterations and60 halvings. Residual target1e-40. Rational liquid amounts from(1-beta)*normalized x;exact species complement fixes vapor. Readback chemical-potential gap<=1e-35.",
+  "independent": "Decimal110. Minimize two-phase total Gibbs in3 liquid component amounts;vapor=z-liquid. Seed=(zH2/1000,zO2/1000,zH2O/2),no primary results supplied. Physical-volume polynomial isolation uses the frozen reference,not primary Z roots. New second-order extensive Helmholtz jets include ideal A. Fixed-P Hessian=A_nn-A_nV*A_Vn/A_VV. Cholesky Newton direction and Armijo coefficient0.0001;100 iterations and100 halvings;gradient target1e-40.",
+  "root_scope": "Dense/dilute are minimum/maximum-volume mechanically stable roots at each phase composition. Retain all roots and check final branch identity,mechanical stability,density contrast and same-composition minimum-G admission. No physical liquid/vapor calibration implied.",
+  "diagnostics": {
+    "simplex_denominator": 12,
+    "lattice_count": 91,
+    "extras": "Prior9 daughter compositions and each candidate's two exact endpoint compositions;deduplicate exact rational simplex tuples.",
+    "plane": "Common reduced chemical potentials from candidate liquid. For every trial physical root,record TPD=g_mix(y)/(RT)-sum y_i*mu_i/(RT). Minimum among mechanically stable roots is a finite diagnostic only. Negative values are retained as further instability evidence;no nonnegative grid can certify global stability.",
+    "negative_margin_over_RT": "1e-12",
+    "local_curvature": "Independent combined3x3 amount Hessian must admit positive Cholesky pivots at the returned stationary point. This is a numerical local test,not an interval proof."
+  },
+  "gates": {
+    "all21_attempts_retained_no_solver_failures": true,
+    "maximum_dimensionless_chemical_potential_gap": "1e-30",
+    "maximum_scaled_primary_reference_property_gap": "1e-24",
+    "maximum_amount_disagreement_mol_per_mol_feed": "1e-24",
+    "exact_serialized_species_atom_mass_conservation": true,
+    "G_no_higher_than_exposed_best_finite_witness_tolerance_over_RT": "1e-12",
+    "maximum_relative_Hessian_finite_difference_disagreement": "1e-18",
+    "Hessian_finite_difference_step_fraction_of_component_amount": "1e-15",
+    "minimum_composition_and_Z_phase_contrast": "1e-8",
+    "global_phase_stability_certified": false
+  },
+  "independence_limits": "Both routes share EOS parameters,quadratic mixing assumptions and frozen Helmholtz primitive. Independent equations,unknowns,seeds,root solvers and linear algebra reduce implementation coupling;they do not validate EOS accuracy.",
+  "proof_limits": [
+    "Stationarity,positive local curvature and a finite common-tangent grid do not certify a global or unique phase equilibrium.",
+    "No reaction/phase-coupled chemical equilibrium is computed.",
+    "Interactions and the earlier3/5MPa extension remain authored,not fitted measurements or an operating envelope.",
+    "No physical phase labels,device work,pack performance or safe-operation authority.",
+    "No new environments,dependencies,source-export or fresh-install acceptance."
+  ]
+}

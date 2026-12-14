@@ -1,0 +1,33 @@
+{
+  "certified_thresholds": {
+    "all_landmarks": {
+      "finite_droop": [
+        "5319877059831375/562949953421312",
+        "5319877059831375/562949953421312"
+      ],
+      "order_relaxation": [
+        "5319877059831375/562949953421312",
+        "5319877059831375/562949953421312"
+      ]
+    },
+    "preterminal_control": {
+      "finite_droop": [
+        "5319877059831375/562949953421312",
+        "5319877059831375/562949953421312"
+      ],
+      "order_relaxation": [
+        "5319877059831375/562949953421312",
+        "5319877059831375/562949953421312"
+      ]
+    }
+  },
+  "finite_voltage_witness_values": 1500,
+  "independently_parsed_current_rows": 176320,
+  "landmarks": 380,
+  "lower_cycle_edges": 172,
+  "status": "PASS",
+  "study_sha256": "52800fe64312a76bf51aaccb42beef5397a32c5c17d07cf3ff1a7fca76a79dd9",
+  "terminal_landmarks": 10,
+  "tight_offset_paths": 100,
+  "upper_potential_edges": 689460
+}

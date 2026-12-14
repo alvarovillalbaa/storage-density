@@ -1,0 +1,9 @@
+{
+  "version": "en02/new-cell-curl-transport/1.0.1",
+  "reason": "Frozen urllib transport and previous ordinary curl invocations failed DNS. Current normal curl -IL succeeds on the exact registered public object with unchanged ETag and length. Use the direct managed curl interface with offline terminal recording;do not alter the scientific registration or seek escalated network access.",
+  "before_new_source_range_GET": true,
+  "earlier_failures_preserved": true,
+  "changed": ["transport invocation and terminal receipt"],
+  "unchanged": ["registered cells and package", "If-Match identity", "range and source budgets", "all model coefficients", "all scientific code and thresholds", "previous source exposures"],
+  "first_local_source_decode_is_not_new_physical_confirmation": true
+}

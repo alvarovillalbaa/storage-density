@@ -1,0 +1,20 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "40db14a92b42f89656fd16fedef3c2307c5d08086cc3a0d74278facea02986a5",
+    "audit.py": "866adcc732ea74ee87272e3c83b07c2cb8c158bd7802d3037b5b24f54cc3b5da",
+    "candidates.json": "2290ed008cfe572eda58b8f835ed79fcc56c48a090de1ab4887f40aa62ad6323",
+    "development.md": "7d9575df87dc8f8638d20944681673500ef363d4169c9d16c0a12af0aad1ab6c",
+    "protocol.json": "740fd974da4d81af507263cc9a4a3d28f39288108170c09f533ce0a481d08b14",
+    "record.py": "b9b6f9f1feaafb0a2f8765c141408887ca0868a245aefc2f277e6eb9b3c105fe",
+    "reference.md": "5ffe9d48c511a576a4a79bf18f5e11bb401ad8238f174fb95afad75f76932624",
+    "run.py": "b0b389fd49aca19ed4118390b759bf98223b4397511fcfc2b59ce661f88ff2a9",
+    "source-binding.json": "5e50db26b726db10b60a80d5c03eeb049345fcd7ef408b4a26126c5db9018e45",
+    "study.py": "d80380c74b7e65a427b6283d124ba4d53e61c786fb44b4d1eacfc7a946a0d422",
+    "tests/unit/test_certificates.py": "eba5e06ad25058164a51143631397abdf081b49580f2b8a7960e619a537c7823"
+  },
+  "recorded_at": "2026-11-24T19:43:11.987593+00:00",
+  "source_outcomes_and_floating_pilot_already_exposed": true,
+  "version": "en02/off-half-global/1.0.0"
+}

@@ -1,0 +1,167 @@
+{
+  "analytic_controls": {
+    "constant_voltage_alignment_cases": 4,
+    "varying_current_inverse_check": 1
+  },
+  "date": "2026-11-28",
+  "files_sha256": {
+    "docs/results/2026/11-28/hakadi-initial-charge-findings.md": "ecda3a559992a9a13cdc72e5054f5667b233c82c87c5e2767cef94cdcb75c828",
+    "successors/hakadi-initial-charge-v1.1/README.md": "7e3929dfdb4bb3970af6789fb94fd969670470536c5415ad219471cdc884e8af",
+    "successors/hakadi-initial-charge-v1.1/freeze.json": "21db207905e3a4c7a47bfa27ee0bc6b4cb5289b34d6a459cf0b757ab87c182ec",
+    "successors/hakadi-initial-charge-v1.1/protocol.json": "245c3926b4511ae6e614fa56a7009a22c778a90487092b0186b1f0d848711405",
+    "successors/hakadi-initial-charge-v1.1/results/audit.json": "3dfa7289c48daa3118b5fb4803d07df3a87b09b9d5a06ba8297adab3e2064524",
+    "successors/hakadi-initial-charge-v1.1/results/export-manifest.json": "44362d157878a6b3b3a8c0187690f1e14045d4896fe674ec5a3b8dc367834ff4",
+    "successors/hakadi-initial-charge-v1.1/results/first-attempt.json": "adb9cf732d41af121e09dd086027c488d279ad9a92e00a16c548405e19fc3594",
+    "successors/hakadi-initial-charge-v1.1/results/study.json": "a24088152df99e98f04c3d70deab5a6e2727c4fea75d912bafd0c565228992c0",
+    "successors/hakadi-initial-charge-v1.1/run_uniform.py": "6ab2759dd31929c2a929205121d26eace8d39f5b05acaacdf9e42573fbabb3e7",
+    "successors/hakadi-initial-charge-v1/README.md": "14dbd159956c160c2d5a71634d6b526ae0b303889e9e05a6070fe184da9b7a46",
+    "successors/hakadi-initial-charge-v1/audit_alignment.py": "56509bd8fba66e54a917ce2673771ea4f798e7ed52e72be24f7431b8e6d958ee",
+    "successors/hakadi-initial-charge-v1/freeze.json": "8d9d0865433210c389fcc673efb980ad0ac0ab3ecc8dbe73fa1df35714d29725",
+    "successors/hakadi-initial-charge-v1/protocol.json": "95bb610acf3edbcd30a965d164db3caecdad1a89120ae9ed0eb7f9e54c79810b",
+    "successors/hakadi-initial-charge-v1/results/audit.json": "8287ced4cb2fbd3ed25e13f571a5906f7a4a11ca5212adc74b449131d26a74aa",
+    "successors/hakadi-initial-charge-v1/results/first-attempt.json": "3f27f2c3046de2a661df44bece4eafbbf817257b13409d4d8ddf98efe7b10cd0",
+    "successors/hakadi-initial-charge-v1/results/study.json": "26d1b6ed46ae49879748dad43e31487024c46ac3445b8317176b4efcfb320b6c",
+    "successors/hakadi-initial-charge-v1/run_alignment.py": "9588f90e893f6831d61c3444a12e43bafb85ef7c8a7f9953491d7a35838c68af",
+    "tools/verify_hakadi_alignment_export.py": "8e3cef24d35f82cbbb90fe7f797673a2dc20e8da007f8217fa0cab8676238707"
+  },
+  "independent_audits": [
+    {
+      "certified_lower_endpoints": 29,
+      "checked_alignment_limits": 40,
+      "failure_witnesses": 40,
+      "freeze_sha256": "8d9d0865433210c389fcc673efb980ad0ac0ab3ecc8dbe73fa1df35714d29725",
+      "source_samples": 106363,
+      "status": "PASS",
+      "study_sha256": "26d1b6ed46ae49879748dad43e31487024c46ac3445b8317176b4efcfb320b6c",
+      "top_endpoints": 30,
+      "verified_interval_roles": 345000
+    },
+    {
+      "effective_or_nominal_cutoff_roles_checked": 47004,
+      "freeze_sha256": "21db207905e3a4c7a47bfa27ee0bc6b4cb5289b34d6a459cf0b757ab87c182ec",
+      "source_samples": 106363,
+      "status": "PASS",
+      "study_sha256": "a24088152df99e98f04c3d70deab5a6e2727c4fea75d912bafd0c565228992c0",
+      "uniform_limits_checked": 4
+    }
+  ],
+  "joint_through_uAh": {
+    "independent": 9536,
+    "shared": 34392
+  },
+  "native_verification": {
+    "exact_native_export_outputs": 32,
+    "exact_python_3_12_replay": {
+      "main": 816,
+      "pilot": 8
+    },
+    "main_independent_decimal_rows": 816,
+    "owner_unit_tests": 25,
+    "retained_FND01_envelopes": 31,
+    "retained_FND01_linked_bundles": 24,
+    "runtime_note": "The combined native verifier under Python 3.11 refused byte equality with the historical pilot, and its native regeneration differed at results/envelope.json, as expected from the inherited runtime boundary. Python 3.12 reproduced the historical numerical and export outputs. The existing Python 3.11 validator checked the retained FND-01 records and linked bundles."
+  },
+  "replays": {
+    "denial_probes_per_execution": 5,
+    "exact_studies": [
+      "26d1b6ed46ae49879748dad43e31487024c46ac3445b8317176b4efcfb320b6c",
+      "a24088152df99e98f04c3d70deab5a6e2727c4fea75d912bafd0c565228992c0"
+    ],
+    "files": 55,
+    "gitless": true,
+    "manifest_sha256": "44362d157878a6b3b3a8c0187690f1e14045d4896fe674ec5a3b8dc367834ff4",
+    "runtimes": {
+      "audit": "Python 3.12.14",
+      "replay": "Python 3.11.16"
+    },
+    "temporary_tree_removed": true,
+    "wrong_pins_refused": [
+      {
+        "refused": "freeze",
+        "study_sha256": "26d1b6ed46ae49879748dad43e31487024c46ac3445b8317176b4efcfb320b6c"
+      },
+      {
+        "refused": "study",
+        "study_sha256": "26d1b6ed46ae49879748dad43e31487024c46ac3445b8317176b4efcfb320b6c"
+      },
+      {
+        "refused": "freeze",
+        "study_sha256": "a24088152df99e98f04c3d70deab5a6e2727c4fea75d912bafd0c565228992c0"
+      },
+      {
+        "refused": "study",
+        "study_sha256": "a24088152df99e98f04c3d70deab5a6e2727c4fea75d912bafd0c565228992c0"
+      }
+    ]
+  },
+  "scope": "Initial logged-charge offset allowance and adjacent-sample cutoff sensitivity across the paired 1C\u20132C Hakadi test traces.",
+  "scope_preservation": "Same recorded cutoff rectangles, directed work integration and trace cohort. The uniform allowance calculation was registered after examining the first alignment bounds.",
+  "source": {
+    "projection_sha256": "1e9ccc32b988a1c479cdd7c813b02f216af3c46ad02ada2189085ce5f0e1cf77",
+    "reported_experiments": "https://github.com/MaxMax-embedded/hakadi_soidum_ion_18650",
+    "source_roles": 4,
+    "source_samples": 106363,
+    "source_specimens": 2
+  },
+  "status": "PASS",
+  "three_volt_shared_charge_reach_bounds_uAh": {
+    "specimen_1": [
+      52412,
+      52413
+    ],
+    "specimen_2": [
+      39533,
+      39534
+    ]
+  },
+  "uniform_results": [
+    {
+      "cell": 1,
+      "effective_cutoffs_ticks": [
+        26597,
+        26597
+      ],
+      "failure_witness_uAh": 66020,
+      "guarantee_through_uAh": 66019,
+      "mode": "shared",
+      "nominal_cutoff_ticks": 26597,
+      "unshifted_minimum_loss_Wh": "11686859351333/45000000000000"
+    },
+    {
+      "cell": 1,
+      "effective_cutoffs_ticks": [
+        26184,
+        25684
+      ],
+      "failure_witness_uAh": 20474,
+      "guarantee_through_uAh": 20473,
+      "mode": "independent",
+      "nominal_cutoff_ticks": 25934,
+      "unshifted_minimum_loss_Wh": "14691071970617/180000000000000"
+    },
+    {
+      "cell": 2,
+      "effective_cutoffs_ticks": [
+        20261,
+        20261
+      ],
+      "failure_witness_uAh": 34393,
+      "guarantee_through_uAh": 34392,
+      "mode": "shared",
+      "nominal_cutoff_ticks": 20500,
+      "unshifted_minimum_loss_Wh": "293374295173963/2160000000000000"
+    },
+    {
+      "cell": 2,
+      "effective_cutoffs_ticks": [
+        26318,
+        25818
+      ],
+      "failure_witness_uAh": 9537,
+      "guarantee_through_uAh": 9536,
+      "mode": "independent",
+      "nominal_cutoff_ticks": 26068,
+      "unshifted_minimum_loss_Wh": "16423530919073/432000000000000"
+    }
+  ]
+}

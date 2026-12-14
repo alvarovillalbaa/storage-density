@@ -1,0 +1,16 @@
+{
+  "version": "en02/nasa-cutoff-throughput/1.0.0",
+  "question": "Does a nonnegative voltage drop proportional to discharged Ah improve first-cutoff timing beyond scaling the frozen monotone Rint drop?",
+  "registration": "The measured records and prior scalar outcomes are exposed. Freeze the additive feature, splits, timing metric, selection and exact search before evaluating this two-parameter family.",
+  "scalar_receipt_sha256": "57f8fd82c6a9e3213cf0f0fc2ae7ae1d23e3617d47b64c63b03167cc1b81ff1f",
+  "model": "monotone_rint",
+  "threshold_V": "2.7",
+  "half_window_s": 60,
+  "throughput_scale_V_per_Ah": 1,
+  "mixture_seed_divisions": 16,
+  "max_relaxation_depth": 5,
+  "fit": "Retain the four nominal 1 A training cells and the four nominal 2 A target cells, all at 4 C. At each voltage knot augment the existing modeled drop by a common nonnegative coefficient times incremental positive-discharge Ah. Clip measured current at zero at each knot; integrate with exact trapezoids from the recorded time origin. Interpolate the two drop features linearly between knots. Keep the exact binary64 interpretation of the measured anchor, inherited model vertices and 2.7 V threshold.",
+  "score": "Maximize measured first-crossing times predicted within 60 s, retaining all true crossings in the denominator. Require no predicted stop on a measured right-censored record. Preserve initially low and insufficient records as distinct dispositions. Fit only on nominal 1 A and score those parameters on nominal 2 A. Fit a separate retrospective 2 A optimum for the family ceiling. Reproduce the exact scalar counts at the zero-throughput boundary. Report measured-only, timed, paired-late-or-early and false stops for attained arms and the transfer.",
+  "search": "Represent the two nonnegative coefficients as an overall magnitude and a mixing weight from 0 to 1 after converting Ah to V with the declared scale. At each mixture sweep the allowed intervals in inverse magnitude. Try evenly spaced seed weights in ascending order, then bisect remaining mixture intervals from left to right. Bound each interval using relaxed extrema of the affine envelopes, retaining a certificate when its maximum overlap does not exceed the attained incumbent. Resolve any surviving interval at the registered depth by exact enumeration of envelope breakpoints, pairwise active-line intersections, and intervening open intervals. At equal attained counts retain the earlier candidate. Within a slice use the widest positive-width inverse-magnitude slab and smaller representative as the secondary preference. If a cohort optimum ties the inherited scalar maximum, use the inherited scalar gain as its representative.",
+  "limits": "This is a current-conditioned prediction of cutoff on finite observed support from previously used traces. The added term is an empirical throughput correction. Cell identity, discharge current and aging history vary together between cohorts. The comparison does not identify a battery mechanism, forecast unseen current, certify a cutoff for operation, or validate pack performance."
+}

@@ -1,0 +1,77 @@
+{
+  "ETag": "\"d97c40652800c2cce87ad16b0ff15dff-13\"",
+  "URL": "https://phm-datasets.s3.amazonaws.com/NASA/5.%20Battery%20Data%20Set.zip",
+  "documentation": [
+    {
+      "bytes": 2421,
+      "member": "README.txt",
+      "path": "source/SOURCE-README.txt",
+      "sha256": "57bbfaac92684314304e4b49b7055458c6a82c03f3634e7fee502427a576e079"
+    }
+  ],
+  "failures_retained": [
+    "Initial Python urllib source request failed with DNS resolution;curl HTTP range succeeded.",
+    "B0005/B0006 package excluded before payload acquisition for exceeding the frozen transfer cap."
+  ],
+  "license": "NASA portal license not specified;local public-source research copy only;no redistribution right inferred.",
+  "members": [
+    {
+      "CRC32": "0db2d4c2",
+      "compressed_bytes": 2819698,
+      "name": "B0028.mat",
+      "uncompressed_bytes": 2820196
+    },
+    {
+      "CRC32": "98ea0c36",
+      "compressed_bytes": 897,
+      "name": "README.txt",
+      "uncompressed_bytes": 2421
+    },
+    {
+      "CRC32": "b6fd72b7",
+      "compressed_bytes": 2753877,
+      "name": "B0025.mat",
+      "uncompressed_bytes": 2753821
+    },
+    {
+      "CRC32": "f6fa4a64",
+      "compressed_bytes": 2764937,
+      "name": "B0026.mat",
+      "uncompressed_bytes": 2764789
+    },
+    {
+      "CRC32": "149e7704",
+      "compressed_bytes": 2783536,
+      "name": "B0027.mat",
+      "uncompressed_bytes": 2783781
+    }
+  ],
+  "outer_full_archive_downloaded": false,
+  "outer_member_CRC32_verified": "c16d4cb5",
+  "outer_member_deflate_sha256": "bf555ed2569dbe0c245bd6d7aab4068387c4b30acce3044e583f26c8cafa022e",
+  "outer_total_bytes": 209708670,
+  "range_requests": [
+    {
+      "bytes": 65557,
+      "end": 209708669,
+      "start": 209643113
+    },
+    {
+      "bytes": 256,
+      "end": 56531685,
+      "start": 56531430
+    },
+    {
+      "bytes": 11126114,
+      "end": 67657630,
+      "start": 56531517
+    }
+  ],
+  "retrieved_at_UTC": "2026-11-18T07:44:51.296185+00:00",
+  "schema_version": "nasa-discharge-acquisition/1.0.1",
+  "selected_package_bytes": 11123439,
+  "selected_package_sha256": "7fa159be0c4e78d97233ef777587f46270d1389b5d8a21d33c6e7573a8c8e3b8",
+  "source_numeric_values_examined": false,
+  "source_provenance": "Official NASA PCoE catalog directly links this S3 outer archive. NASA source attribution retained.",
+  "transferred_source_bytes": 11191927
+}

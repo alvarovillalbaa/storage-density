@@ -1,0 +1,264 @@
+{
+  "dataset_doi": "10.17632/kxsbr4x3j2.2",
+  "source_manifest_sha256": "0d7a984f77552c5bad294ce5ae668bbf5ee36de0811773245eb182a9a9a8bfca",
+  "source_archive_checks": 36,
+  "existing_1C_and_3C_release_records_matched": 72,
+  "source_bytes": 46735911,
+  "sample_count": 57771,
+  "export_sha256": "1d5fa334dc31a709351b1da0543375b595df625bfe46296011fcb94dcd6a331f",
+  "independent_sheet_xml_readback": "Each selected step-5 row matched the inherited reader before compression.",
+  "files": [
+    {
+      "extract_sha256": "288d306dfc2d76a5b51d572e7814605d59de861e8fb1bb0f0d16b688fe1cf066",
+      "source_bytes": 872901,
+      "source_sha256": "c3dde53739bc26d15295e57894ee6ebc89388d740a3b41cf09126f9a7f2c6fd8",
+      "step5_samples": 1626,
+      "workbook": "LFP_k1_2C_05degC.xlsx"
+    },
+    {
+      "extract_sha256": "0245a8cbc70dea3e9c3c2ce2ed19d176aad2506a719e4877b913b48193d0ddab",
+      "source_bytes": 987599,
+      "source_sha256": "929e14793b96435637fe34c059bdd0bb8cbb5bf192fd455d1ac289fa6f585b22",
+      "step5_samples": 1821,
+      "workbook": "LFP_k1_2C_25degC.xlsx"
+    },
+    {
+      "extract_sha256": "22e24c0206caf36f45b6e8f4706670f37fcb640c3fda9e9550f5c091e72c9b45",
+      "source_bytes": 976488,
+      "source_sha256": "cf7ffe1215d365ba4a396a49908da94b69f2ede3ecaf64dfa1e6d4a92783a793",
+      "step5_samples": 1768,
+      "workbook": "LFP_k2_2C_05degC.xlsx"
+    },
+    {
+      "extract_sha256": "beef0cefe7d18cf9abd9121977e035addcf234a9b9632f27a84cc33dec1deae7",
+      "source_bytes": 974040,
+      "source_sha256": "61b4447831b6e5b2cadd6dc76a834d94051852573225a423f14bbe00b5d39781",
+      "step5_samples": 1768,
+      "workbook": "LFP_k2_2C_25degC.xlsx"
+    },
+    {
+      "extract_sha256": "91ab84eac90dd623b98ac0373f46eed2ed084d0b3a830a5e053e99d3d7f23d1b",
+      "source_bytes": 879234,
+      "source_sha256": "7d7027ff318b1cbe30057b2ca3662caa9400e2c453ced0ad531b37fe03b3143d",
+      "step5_samples": 1692,
+      "workbook": "LFP_k3_2C_05degC.xlsx"
+    },
+    {
+      "extract_sha256": "026dcdb1d29b427bc0e85e6231e91d19654c489ad07d69d714d66e75c9f60ba3",
+      "source_bytes": 1009333,
+      "source_sha256": "3915b4967a91c690b44cc0bff279ff43676e2d7d356f8874cd25784bad8d1c4d",
+      "step5_samples": 1831,
+      "workbook": "LFP_k3_2C_25degC.xlsx"
+    },
+    {
+      "extract_sha256": "164d924468cc1a0d23fe38ab096134f4cba6f966b6cc658587ce8e1e16aaa307",
+      "source_bytes": 942011,
+      "source_sha256": "ff1802eac270a1957d31d9020355ac7ea59164c7ed365e78ff50b9efd29c7402",
+      "step5_samples": 1717,
+      "workbook": "LFP_k4_2C_05degC.xlsx"
+    },
+    {
+      "extract_sha256": "7f44f1aba369d0b7ff50348ebc79ad6832b2f35f5ba7ffcb810e7b246667b138",
+      "source_bytes": 999395,
+      "source_sha256": "2f294d4a00e87ddbcc0ddf7244dadb6cfcf5241d551503717c8e39b3185ed63c",
+      "step5_samples": 1823,
+      "workbook": "LFP_k4_2C_25degC.xlsx"
+    },
+    {
+      "extract_sha256": "4fe0be235f2a50b608db3e12640f2e607e0d29454d954f3963378e17b83c3180",
+      "source_bytes": 969212,
+      "source_sha256": "952749c96b083ab089819e9dab24524209efaca05f0a40cefee4e50e0417ed08",
+      "step5_samples": 1772,
+      "workbook": "LFP_k5_2C_05degC.xlsx"
+    },
+    {
+      "extract_sha256": "f36af78247b995b553810960bf87b0fb0f7cc7b2d92a492a472673c057dccc7e",
+      "source_bytes": 963835,
+      "source_sha256": "0ccd4b5856a9562de8bd8a1a40c7260ed79357ecaab35d444d47d3b597f6905d",
+      "step5_samples": 1797,
+      "workbook": "LFP_k5_2C_25degC.xlsx"
+    },
+    {
+      "extract_sha256": "6e3b8d068c3de5701907025fe6deaefe7a63991bc6aae61a93764733b3955cf1",
+      "source_bytes": 936430,
+      "source_sha256": "52f79e9d393fb822ce05ed52e4c8fe1bd2e683f206044557eaa7533a65778d1c",
+      "step5_samples": 1711,
+      "workbook": "LFP_k6_2C_05degC.xlsx"
+    },
+    {
+      "extract_sha256": "bd1d58e2ac91742b976c5bc9e29de3fbcbf3788556902e78723ce528fac66e97",
+      "source_bytes": 882706,
+      "source_sha256": "1b6473206bbecf4628d42649ccd6b5afb713d7ae2172ebce4814d79759e2e460",
+      "step5_samples": 1761,
+      "workbook": "LFP_k6_2C_25degC.xlsx"
+    },
+    {
+      "extract_sha256": "5609e16088513292a58ad3a05e9be25c4b023d8318c1d1d26f7a0cc8e00c3cc6",
+      "source_bytes": 1791984,
+      "source_sha256": "65b2b51c552b38b8d787c06b3bfb3684a8b36a7b7f86549e5b8e7edaa0764e95",
+      "step5_samples": 982,
+      "workbook": "NCA_k1_2C_05degC.xlsx"
+    },
+    {
+      "extract_sha256": "17ad84737604f3828b093a213a9575e40a42969555674834209f8ceeb536d971",
+      "source_bytes": 1455940,
+      "source_sha256": "8722642e195961c0945bd18229b334833486f2069e6fe35c3c35cceac9476219",
+      "step5_samples": 1669,
+      "workbook": "NCA_k1_2C_25degC.xlsx"
+    },
+    {
+      "extract_sha256": "72dd941849b974125d80c08a421ed9223d491b13aceea18b4d66004531fb1778",
+      "source_bytes": 1791482,
+      "source_sha256": "4feb72c5c7c433ddf03e1148a2a8b495049a2cd372b2d5819bdff577fc14791d",
+      "step5_samples": 898,
+      "workbook": "NCA_k2_2C_05degC.xlsx"
+    },
+    {
+      "extract_sha256": "d56106ef66ad6986173220c17bcd39c61ce71050727200e4e32ec27fb84805e3",
+      "source_bytes": 1409945,
+      "source_sha256": "6bf5bb680b4a499303c00e8b3f023ee1b61a847a295111765c1bfb651fb30a16",
+      "step5_samples": 1680,
+      "workbook": "NCA_k2_2C_25degC.xlsx"
+    },
+    {
+      "extract_sha256": "e98ab70f6d0631f27d623795c277d314a9375895ce4c1baeab6ae10066840171",
+      "source_bytes": 1765960,
+      "source_sha256": "4b6e96ec52d5d237df186ba255af0a0eaed999cbd5778b7a6f4e29b5fee3f22e",
+      "step5_samples": 976,
+      "workbook": "NCA_k3_2C_05degC.xlsx"
+    },
+    {
+      "extract_sha256": "e65fe51557ef4bc287ea28925220506de7d43a61ddd34b0958f2da7975643b69",
+      "source_bytes": 1443917,
+      "source_sha256": "52f8a5af97cf0b959a803c2014c0d4761533edc4c42a663003c7076a260a83b1",
+      "step5_samples": 1714,
+      "workbook": "NCA_k3_2C_25degC.xlsx"
+    },
+    {
+      "extract_sha256": "32394d96ce6b7637f94a29f56c6f31a768838c79427963bbf306fb3d29f8f39b",
+      "source_bytes": 1875965,
+      "source_sha256": "98a02d1cb280723fada30621081959d8d92f99192f0ea2a480df6c689b3ba2b7",
+      "step5_samples": 1610,
+      "workbook": "NCA_k4_2C_05degC.xlsx"
+    },
+    {
+      "extract_sha256": "303867b392c70da5d8a5f58d30f839b258cc0af659789735968013a4cb2f81aa",
+      "source_bytes": 1468053,
+      "source_sha256": "381ad6cee2bb15bfa825ddb7ac6cf147a0c446e752389f82973e7af6ce274698",
+      "step5_samples": 1793,
+      "workbook": "NCA_k4_2C_25degC.xlsx"
+    },
+    {
+      "extract_sha256": "0f02e231c0e52a8c5c78b808b16a4b8c8fc3330d8b334abd7fa5674aafad336b",
+      "source_bytes": 1843145,
+      "source_sha256": "7dffe3653533d9567519d0555bff21bf8b79bac1484f0d592c3ad57aee70f856",
+      "step5_samples": 1613,
+      "workbook": "NCA_k5_2C_05degC.xlsx"
+    },
+    {
+      "extract_sha256": "202db4a16c6c05853dc1f77986b64da7741a7ac78f0e4d5079393aa752c936b1",
+      "source_bytes": 1422002,
+      "source_sha256": "162488ba4ef887c8be142d502345837b8244af06fd4384a451399e5bd36b9ac9",
+      "step5_samples": 1823,
+      "workbook": "NCA_k5_2C_25degC.xlsx"
+    },
+    {
+      "extract_sha256": "93883f7c315d541b999fd10c9768ab451a00f6a8b1711b58a30d14494f5e354b",
+      "source_bytes": 1858724,
+      "source_sha256": "08a68fd7ddc307c48d08f80a2a6dbe7abe6fcd324f3bc3e006c83facfba9ad07",
+      "step5_samples": 1486,
+      "workbook": "NCA_k6_2C_05degC.xlsx"
+    },
+    {
+      "extract_sha256": "850118dcd945bc58f2462b116619b0d078dcb6899c8f130c8a2806bd74675fef",
+      "source_bytes": 1433634,
+      "source_sha256": "52a5a1fbd2f3044ab54b293b694efccca8a35148d4ed2cf758f6b8fe10cdc719",
+      "step5_samples": 1743,
+      "workbook": "NCA_k6_2C_25degC.xlsx"
+    },
+    {
+      "extract_sha256": "2399141920ce530a9655f6c00b6f211c5196ef86f0043711450f02ca3454793d",
+      "source_bytes": 1320944,
+      "source_sha256": "8f3c24b5000b746c045b48ba25f9d98b955772c37bfa3516207449fefc83c00c",
+      "step5_samples": 1347,
+      "workbook": "NMC_k1_2C_05degC.xlsx"
+    },
+    {
+      "extract_sha256": "11e98cb3aacb9cfa839a96a138c567e1335cd3dc4ac310670576422f2c881e0c",
+      "source_bytes": 1435703,
+      "source_sha256": "d4b766f4b3b98405c56b7846872052a79ee8ad666503b33f02083f1666da0b1d",
+      "step5_samples": 1623,
+      "workbook": "NMC_k1_2C_25degC.xlsx"
+    },
+    {
+      "extract_sha256": "e8de47c13b145e9f64ea0e83d63728618e708cf692746e01a6204de680051a3f",
+      "source_bytes": 1391287,
+      "source_sha256": "afc210772d304007ba78dd595b5cd1e26ba02b135ddd2d26aa2ec37923b1609b",
+      "step5_samples": 1440,
+      "workbook": "NMC_k2_2C_05degC.xlsx"
+    },
+    {
+      "extract_sha256": "9ac35a384b08b7debc0a9ada662c49ae9ba361d77bff5a9f948f059360c11c36",
+      "source_bytes": 799534,
+      "source_sha256": "70f93e2e49bb2fd901b5a33352d5ab68bc1e40c8471e1d2dc674470250197b55",
+      "step5_samples": 1695,
+      "workbook": "NMC_k2_2C_25degC.xlsx"
+    },
+    {
+      "extract_sha256": "6872a916192cc972a62d93a1c412b41179eb63a47173e407fdc5a7b994cc3eed",
+      "source_bytes": 1375538,
+      "source_sha256": "4be50332ce7b972983f3aa9600c3d0e783fac19b3d94b72a859c4b45b2e78682",
+      "step5_samples": 1486,
+      "workbook": "NMC_k3_2C_05degC.xlsx"
+    },
+    {
+      "extract_sha256": "4d34a5ee583b5a2819d88b2d223abe070b0732d90f60465328f1f4bfa495a1dd",
+      "source_bytes": 1205325,
+      "source_sha256": "6d0a3c6e0455690e84c32dabcc2ebb8912ac1445967506f08ca5a813e6481827",
+      "step5_samples": 1673,
+      "workbook": "NMC_k3_2C_25degC.xlsx"
+    },
+    {
+      "extract_sha256": "1d1f3df2841d9a32ce8e02a0f6e52538ce5a351304ac866f847eb772558512c5",
+      "source_bytes": 1337449,
+      "source_sha256": "2e370553f0ffde8ed880a6c1fae25693c79fc31731ee60791ce46ff9feb809e5",
+      "step5_samples": 1504,
+      "workbook": "NMC_k4_2C_05degC.xlsx"
+    },
+    {
+      "extract_sha256": "964318b5c69a2a96a86c6f11cb5b23dfe550e75fe4927d33428bacfa3b9cb979",
+      "source_bytes": 1573889,
+      "source_sha256": "e78a841eb5c117b13b5fbbb8fe4a88ffb89fdb2f7223e2f7baa2c6bee5f31f02",
+      "step5_samples": 1622,
+      "workbook": "NMC_k4_2C_25degC.xlsx"
+    },
+    {
+      "extract_sha256": "9af0085d583a88408c85758fe4c71a182376d26e0d13b7917eb94690308aa7de",
+      "source_bytes": 1586183,
+      "source_sha256": "ddb0ff73fdffceb99863dddbefe1471bf2e4806f2dea4583853a3443eeaa7338",
+      "step5_samples": 1501,
+      "workbook": "NMC_k5_2C_05degC.xlsx"
+    },
+    {
+      "extract_sha256": "a0d357e68508a19a7ff04d86cc8cfc428f087fd1090b7da85de098bebca77bde",
+      "source_bytes": 1466005,
+      "source_sha256": "0734cb4709b3c9e22ecfd6d0f2c8a51bc2ad247e1e0f0b0844c4873b3680239e",
+      "step5_samples": 1632,
+      "workbook": "NMC_k5_2C_25degC.xlsx"
+    },
+    {
+      "extract_sha256": "7f8a2b0ef5285c0f24803e3d41287e59ae3f5286ca6f5af80f6df5269dde685c",
+      "source_bytes": 1571887,
+      "source_sha256": "7d80f5f5ab0971bfec7d56f34174043a016d63b3089061981c13e154ce00a896",
+      "step5_samples": 1526,
+      "workbook": "NMC_k6_2C_05degC.xlsx"
+    },
+    {
+      "extract_sha256": "1255b6825d242fb4cf12a5ef48c1c22700cd3e3cab9a7b8db4b3ee2a56e5654a",
+      "source_bytes": 718232,
+      "source_sha256": "4f3e9b4b2ad2a8a812a7b327db40bb1801148b0503026f1bb8e13ccb843f5019",
+      "step5_samples": 1648,
+      "workbook": "NMC_k6_2C_25degC.xlsx"
+    }
+  ]
+}

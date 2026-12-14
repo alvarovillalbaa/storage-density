@@ -1,0 +1,14 @@
+{
+  "status": "FAIL_PRESERVED",
+  "command": "python3 -B docs/results/2026/11-19/check_gradient_thresholds_workspace.py",
+  "returncode": 1,
+  "checker_before_correction_sha256": "464bd03116115fa3610d4663be663909411a44028641b7aaf5871e33a461d2d2",
+  "failure_type": "AssertionError",
+  "failure_location": "navigation check before final receipts",
+  "reason": "The inherited navigation regex treated [0,cap](-C*tau-A*tau²) inside an indented mathematical code block as a Markdown link.",
+  "scientific_study_and_audit_status": "PASS",
+  "frozen_scientific_files_changed": false,
+  "first_scientific_outcomes_overwritten": false,
+  "final_receipts_created_by_failed_attempt": false,
+  "correction": "The successor workspace checker skips fenced and indented code when validating Markdown links. The frozen reference and all scientific results remain unchanged."
+}

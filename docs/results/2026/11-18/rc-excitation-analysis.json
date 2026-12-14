@@ -1,0 +1,72 @@
+{
+  "CSV": {
+    "rc-excitation-profiles.csv": {
+      "rows": 8,
+      "sha256": "8932e9755f9050cedb74b5c9f0076a6684ff35524e42890e80155254b9fe9b0c"
+    },
+    "rc-excitation-records.csv": {
+      "rows": 112,
+      "sha256": "9a93d03fff22ba78afdf030b2484d01fb8ba33a6a9854d57b13a403875d002b4"
+    }
+  },
+  "by_cell": [
+    {
+      "cell_id": "B0025",
+      "free_initial_admitted_signed_witnesses": 1,
+      "free_initial_profile_RMS_V_per_ohm": 0.3279414760197803,
+      "known_initial_admitted_signed_witnesses": 1,
+      "known_initial_profile_RMS_V_per_ohm": 0.38499292034035165,
+      "retained_profile_sensitivity": 0.8518117053421782
+    },
+    {
+      "cell_id": "B0026",
+      "free_initial_admitted_signed_witnesses": 1,
+      "free_initial_profile_RMS_V_per_ohm": 0.3791174945284061,
+      "known_initial_admitted_signed_witnesses": 0,
+      "known_initial_profile_RMS_V_per_ohm": 0.4681341373839715,
+      "retained_profile_sensitivity": 0.8098479992230251
+    },
+    {
+      "cell_id": "B0027",
+      "free_initial_admitted_signed_witnesses": 1,
+      "free_initial_profile_RMS_V_per_ohm": 0.27482071871293273,
+      "known_initial_admitted_signed_witnesses": 1,
+      "known_initial_profile_RMS_V_per_ohm": 0.32785056260484285,
+      "retained_profile_sensitivity": 0.838249953056122
+    },
+    {
+      "cell_id": "B0028",
+      "free_initial_admitted_signed_witnesses": 1,
+      "free_initial_profile_RMS_V_per_ohm": 0.007423223248434137,
+      "known_initial_admitted_signed_witnesses": 0,
+      "known_initial_profile_RMS_V_per_ohm": 0.14544068241043626,
+      "retained_profile_sensitivity": 0.05103952432982723
+    }
+  ],
+  "counts": {
+    "admitted_parametric_nonseparation_witnesses": 6,
+    "distinct_current_time_histories": 112,
+    "input_samples": 65352,
+    "nonanchor_samples": 65240,
+    "profile_cases": 8,
+    "scalar_record_cases": 112,
+    "signed_witnesses": 16
+  },
+  "independent_unresolved_witness_signs": 0,
+  "interpretation": "Fixed-model current-path sensitivity and signed parameter-card comparisons. No observed-voltage refit, measured confidence interval, constrained-optimum claim or physical parameter identification. Source history and initial stored energy remain unidentified.",
+  "new_measurements": 0,
+  "new_untouched_holdout": false,
+  "nonnegative_coefficient_card_refusals": 10,
+  "operating_authority": "none",
+  "physical_parameters_identified": false,
+  "pins": {
+    "freeze.json": "47c57e7381d33a6e54b00dc7c08c7b1b7c858a24a7a28c7bd092f4af73275fed",
+    "results/independent.json": "0de57042e12933094cd837ec427d95cbe1f9e4707afb4ca771c74b0c15a64e6a",
+    "results/study.json": "f54d193529d5bdc7ff9a16bd795d64519f152d3ed108947728babc2e7c1e7053"
+  },
+  "scalar_retention_maximum": 0.7627297966801456,
+  "scalar_retention_minimum": 0.008254728476468735,
+  "status": "PASS",
+  "unconstrained_witnesses_within_authored_RMS_budget": 16,
+  "version": "en02/rc-excitation/1.0.0"
+}

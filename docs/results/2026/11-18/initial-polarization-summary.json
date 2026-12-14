@@ -1,0 +1,369 @@
+{
+  "cell_cutoff_summary": [
+    {
+      "cell_id": "B0025",
+      "complete_records": 28,
+      "cutoff_s": 30,
+      "scores": {
+        "oneRC_prefix_bias": {
+          "macro_MSE_V2": "0.011106518588961724",
+          "macro_RMSE_V": "0.10538746884218125",
+          "relative_macro_RMSE_reduction_vs_zero": "0.00044063735101895762"
+        },
+        "oneRC_prefix_state": {
+          "macro_MSE_V2": "0.01970099629161301",
+          "macro_RMSE_V": "0.14036023757322802",
+          "relative_macro_RMSE_reduction_vs_zero": "-0.3312625414702155"
+        },
+        "oneRC_suffix_oracle": {
+          "macro_MSE_V2": "0.010761920455091122",
+          "macro_RMSE_V": "0.10373967637838052",
+          "relative_macro_RMSE_reduction_vs_zero": "0.016069311262534414"
+        },
+        "oneRC_zero": {
+          "macro_MSE_V2": "0.01111631295599228",
+          "macro_RMSE_V": "0.10543392696846816"
+        },
+        "rint": {
+          "macro_MSE_V2": "0.011754636642531556",
+          "macro_RMSE_V": "0.1084188020710963"
+        }
+      }
+    },
+    {
+      "cell_id": "B0025",
+      "complete_records": 28,
+      "cutoff_s": 100,
+      "scores": {
+        "oneRC_prefix_bias": {
+          "macro_MSE_V2": "0.011211140162316406",
+          "macro_RMSE_V": "0.10588267168104706",
+          "relative_macro_RMSE_reduction_vs_zero": "-0.0042561699585854651"
+        },
+        "oneRC_prefix_state": {
+          "macro_MSE_V2": "0.012368381944171883",
+          "macro_RMSE_V": "0.11121322737953378",
+          "relative_macro_RMSE_reduction_vs_zero": "-0.054814428118512781"
+        },
+        "oneRC_suffix_oracle": {
+          "macro_MSE_V2": "0.010761920455091122",
+          "macro_RMSE_V": "0.10373967637838052",
+          "relative_macro_RMSE_reduction_vs_zero": "0.016069311262534414"
+        },
+        "oneRC_zero": {
+          "macro_MSE_V2": "0.01111631295599228",
+          "macro_RMSE_V": "0.10543392696846816"
+        },
+        "rint": {
+          "macro_MSE_V2": "0.011754636642531556",
+          "macro_RMSE_V": "0.1084188020710963"
+        }
+      }
+    },
+    {
+      "cell_id": "B0025",
+      "complete_records": 28,
+      "cutoff_s": 300,
+      "scores": {
+        "oneRC_prefix_bias": {
+          "macro_MSE_V2": "0.011345777513296195",
+          "macro_RMSE_V": "0.10651655980783549",
+          "relative_macro_RMSE_reduction_vs_zero": "-0.010268353560340282"
+        },
+        "oneRC_prefix_state": {
+          "macro_MSE_V2": "0.011672001592882958",
+          "macro_RMSE_V": "0.10803703806048627",
+          "relative_macro_RMSE_reduction_vs_zero": "-0.024689501442895168"
+        },
+        "oneRC_suffix_oracle": {
+          "macro_MSE_V2": "0.010761920455091122",
+          "macro_RMSE_V": "0.10373967637838052",
+          "relative_macro_RMSE_reduction_vs_zero": "0.016069311262534414"
+        },
+        "oneRC_zero": {
+          "macro_MSE_V2": "0.01111631295599228",
+          "macro_RMSE_V": "0.10543392696846816"
+        },
+        "rint": {
+          "macro_MSE_V2": "0.011754636642531556",
+          "macro_RMSE_V": "0.1084188020710963"
+        }
+      }
+    },
+    {
+      "cell_id": "B0026",
+      "complete_records": 28,
+      "cutoff_s": 30,
+      "scores": {
+        "oneRC_prefix_bias": {
+          "macro_MSE_V2": "0.011228653523267133",
+          "macro_RMSE_V": "0.10596534114165411",
+          "relative_macro_RMSE_reduction_vs_zero": "-0.0052640383226236764"
+        },
+        "oneRC_prefix_state": {
+          "macro_MSE_V2": "0.028696774654846071",
+          "macro_RMSE_V": "0.16940122388827678",
+          "relative_macro_RMSE_reduction_vs_zero": "-0.60706280551748493"
+        },
+        "oneRC_suffix_oracle": {
+          "macro_MSE_V2": "0.010144887842766901",
+          "macro_RMSE_V": "0.10072183399227251",
+          "relative_macro_RMSE_reduction_vs_zero": "0.044479671414643041"
+        },
+        "oneRC_zero": {
+          "macro_MSE_V2": "0.011111364330946888",
+          "macro_RMSE_V": "0.10541045645924738"
+        },
+        "rint": {
+          "macro_MSE_V2": "0.011208387227727634",
+          "macro_RMSE_V": "0.10586967095314707"
+        }
+      }
+    },
+    {
+      "cell_id": "B0026",
+      "complete_records": 28,
+      "cutoff_s": 100,
+      "scores": {
+        "oneRC_prefix_bias": {
+          "macro_MSE_V2": "0.011421674495026271",
+          "macro_RMSE_V": "0.10687223444387355",
+          "relative_macro_RMSE_reduction_vs_zero": "-0.013867485577119254"
+        },
+        "oneRC_prefix_state": {
+          "macro_MSE_V2": "0.013401698609256748",
+          "macro_RMSE_V": "0.1157657056699295",
+          "relative_macro_RMSE_reduction_vs_zero": "-0.098237400334999503"
+        },
+        "oneRC_suffix_oracle": {
+          "macro_MSE_V2": "0.010144887842766901",
+          "macro_RMSE_V": "0.10072183399227251",
+          "relative_macro_RMSE_reduction_vs_zero": "0.044479671414643041"
+        },
+        "oneRC_zero": {
+          "macro_MSE_V2": "0.011111364330946888",
+          "macro_RMSE_V": "0.10541045645924738"
+        },
+        "rint": {
+          "macro_MSE_V2": "0.011208387227727634",
+          "macro_RMSE_V": "0.10586967095314707"
+        }
+      }
+    },
+    {
+      "cell_id": "B0026",
+      "complete_records": 28,
+      "cutoff_s": 300,
+      "scores": {
+        "oneRC_prefix_bias": {
+          "macro_MSE_V2": "0.011691812328011354",
+          "macro_RMSE_V": "0.10812868411301117",
+          "relative_macro_RMSE_reduction_vs_zero": "-0.025787077914938061"
+        },
+        "oneRC_prefix_state": {
+          "macro_MSE_V2": "0.012243216729199135",
+          "macro_RMSE_V": "0.11064907016870559",
+          "relative_macro_RMSE_reduction_vs_zero": "-0.049697287018992453"
+        },
+        "oneRC_suffix_oracle": {
+          "macro_MSE_V2": "0.010144887842766901",
+          "macro_RMSE_V": "0.10072183399227251",
+          "relative_macro_RMSE_reduction_vs_zero": "0.044479671414643041"
+        },
+        "oneRC_zero": {
+          "macro_MSE_V2": "0.011111364330946888",
+          "macro_RMSE_V": "0.10541045645924738"
+        },
+        "rint": {
+          "macro_MSE_V2": "0.011208387227727634",
+          "macro_RMSE_V": "0.10586967095314707"
+        }
+      }
+    },
+    {
+      "cell_id": "B0027",
+      "complete_records": 28,
+      "cutoff_s": 30,
+      "scores": {
+        "oneRC_prefix_bias": {
+          "macro_MSE_V2": "0.021523018564490813",
+          "macro_RMSE_V": "0.14670725464165299",
+          "relative_macro_RMSE_reduction_vs_zero": "-0.18848285981835033"
+        },
+        "oneRC_prefix_state": {
+          "macro_MSE_V2": "0.89958208282277885",
+          "macro_RMSE_V": "0.94846301078259176",
+          "relative_macro_RMSE_reduction_vs_zero": "-6.6835466265127348"
+        },
+        "oneRC_suffix_oracle": {
+          "macro_MSE_V2": "0.014216670110592201",
+          "macro_RMSE_V": "0.11923367859204966",
+          "relative_macro_RMSE_reduction_vs_zero": "0.034081963663794013"
+        },
+        "oneRC_zero": {
+          "macro_MSE_V2": "0.015237626875163668",
+          "macro_RMSE_V": "0.12344078286840078"
+        },
+        "rint": {
+          "macro_MSE_V2": "0.014376473144517576",
+          "macro_RMSE_V": "0.11990193136274985"
+        }
+      }
+    },
+    {
+      "cell_id": "B0027",
+      "complete_records": 28,
+      "cutoff_s": 100,
+      "scores": {
+        "oneRC_prefix_bias": {
+          "macro_MSE_V2": "0.021846169324516683",
+          "macro_RMSE_V": "0.14780449696987127",
+          "relative_macro_RMSE_reduction_vs_zero": "-0.1973716751897503"
+        },
+        "oneRC_prefix_state": {
+          "macro_MSE_V2": "0.069761311945495216",
+          "macro_RMSE_V": "0.26412366790103309",
+          "relative_macro_RMSE_reduction_vs_zero": "-1.1396791381549578"
+        },
+        "oneRC_suffix_oracle": {
+          "macro_MSE_V2": "0.014216670110592201",
+          "macro_RMSE_V": "0.11923367859204966",
+          "relative_macro_RMSE_reduction_vs_zero": "0.034081963663794013"
+        },
+        "oneRC_zero": {
+          "macro_MSE_V2": "0.015237626875163668",
+          "macro_RMSE_V": "0.12344078286840078"
+        },
+        "rint": {
+          "macro_MSE_V2": "0.014376473144517576",
+          "macro_RMSE_V": "0.11990193136274985"
+        }
+      }
+    },
+    {
+      "cell_id": "B0027",
+      "complete_records": 28,
+      "cutoff_s": 300,
+      "scores": {
+        "oneRC_prefix_bias": {
+          "macro_MSE_V2": "0.023768567772920888",
+          "macro_RMSE_V": "0.15417058011475759",
+          "relative_macro_RMSE_reduction_vs_zero": "-0.24894363542005071"
+        },
+        "oneRC_prefix_state": {
+          "macro_MSE_V2": "0.032860386598731674",
+          "macro_RMSE_V": "0.18127434070692872",
+          "relative_macro_RMSE_reduction_vs_zero": "-0.46851256525312079"
+        },
+        "oneRC_suffix_oracle": {
+          "macro_MSE_V2": "0.014216670110592201",
+          "macro_RMSE_V": "0.11923367859204966",
+          "relative_macro_RMSE_reduction_vs_zero": "0.034081963663794013"
+        },
+        "oneRC_zero": {
+          "macro_MSE_V2": "0.015237626875163668",
+          "macro_RMSE_V": "0.12344078286840078"
+        },
+        "rint": {
+          "macro_MSE_V2": "0.014376473144517576",
+          "macro_RMSE_V": "0.11990193136274985"
+        }
+      }
+    },
+    {
+      "cell_id": "B0028",
+      "complete_records": 28,
+      "cutoff_s": 30,
+      "scores": {
+        "oneRC_prefix_bias": {
+          "macro_MSE_V2": "0.0091371846478939429",
+          "macro_RMSE_V": "0.095588621958337394",
+          "relative_macro_RMSE_reduction_vs_zero": "0.017829078502761497"
+        },
+        "oneRC_prefix_state": {
+          "macro_MSE_V2": "0.012435702898180093",
+          "macro_RMSE_V": "0.11151548277338036",
+          "relative_macro_RMSE_reduction_vs_zero": "-0.14581905495486924"
+        },
+        "oneRC_suffix_oracle": {
+          "macro_MSE_V2": "0.008920537727766218",
+          "macro_RMSE_V": "0.09444859833669432",
+          "relative_macro_RMSE_reduction_vs_zero": "0.029542795345398054"
+        },
+        "oneRC_zero": {
+          "macro_MSE_V2": "0.0094719251437562491",
+          "macro_RMSE_V": "0.097323815912428391"
+        },
+        "rint": {
+          "macro_MSE_V2": "0.0092046742197628029",
+          "macro_RMSE_V": "0.095940993427016397"
+        }
+      }
+    },
+    {
+      "cell_id": "B0028",
+      "complete_records": 28,
+      "cutoff_s": 100,
+      "scores": {
+        "oneRC_prefix_bias": {
+          "macro_MSE_V2": "0.0090896883559936775",
+          "macro_RMSE_V": "0.095339857121739369",
+          "relative_macro_RMSE_reduction_vs_zero": "0.020385131553762537"
+        },
+        "oneRC_prefix_state": {
+          "macro_MSE_V2": "0.0090132442702762928",
+          "macro_RMSE_V": "0.094938107576864481",
+          "relative_macro_RMSE_reduction_vs_zero": "0.024513099010735062"
+        },
+        "oneRC_suffix_oracle": {
+          "macro_MSE_V2": "0.008920537727766218",
+          "macro_RMSE_V": "0.09444859833669432",
+          "relative_macro_RMSE_reduction_vs_zero": "0.029542795345398054"
+        },
+        "oneRC_zero": {
+          "macro_MSE_V2": "0.0094719251437562491",
+          "macro_RMSE_V": "0.097323815912428391"
+        },
+        "rint": {
+          "macro_MSE_V2": "0.0092046742197628029",
+          "macro_RMSE_V": "0.095940993427016397"
+        }
+      }
+    },
+    {
+      "cell_id": "B0028",
+      "complete_records": 28,
+      "cutoff_s": 300,
+      "scores": {
+        "oneRC_prefix_bias": {
+          "macro_MSE_V2": "0.0090431976236095678",
+          "macro_RMSE_V": "0.095095728734836293",
+          "relative_macro_RMSE_reduction_vs_zero": "0.022893545189359599"
+        },
+        "oneRC_prefix_state": {
+          "macro_MSE_V2": "0.0089848507735010765",
+          "macro_RMSE_V": "0.09478845274347017",
+          "relative_macro_RMSE_reduction_vs_zero": "0.026050799027850791"
+        },
+        "oneRC_suffix_oracle": {
+          "macro_MSE_V2": "0.008920537727766218",
+          "macro_RMSE_V": "0.09444859833669432",
+          "relative_macro_RMSE_reduction_vs_zero": "0.029542795345398054"
+        },
+        "oneRC_zero": {
+          "macro_MSE_V2": "0.0094719251437562491",
+          "macro_RMSE_V": "0.097323815912428391"
+        },
+        "rint": {
+          "macro_MSE_V2": "0.0092046742197628029",
+          "macro_RMSE_V": "0.095940993427016397"
+        }
+      }
+    }
+  ],
+  "reference_numeric_comparisons": 9900,
+  "scientific_direction": {
+    "improved_cell_cutoffs": 2,
+    "worsened_cell_cutoffs": 10
+  }
+}

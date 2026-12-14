@@ -1,0 +1,31 @@
+{
+  "study": "en02/lfp-quartic-entropy/1.0.0",
+  "shape_receipt_sha256": "e454392b2467543fb33e3096d3d01eec9e6a47fe0b65df7909275a9721eaa49e",
+  "monotone_heating_screen": {
+    "test_warming_at_x": "0.53",
+    "li_poor_x_domains": {"quartic": ["0.30", "0.37"], "quintic": ["0.34", "0.37"]},
+    "cells_per_composition_axis": 64,
+    "report_upper_denominator": 1000000000
+  },
+  "quintic_witness": {
+    "li_poor_x": "0.31",
+    "li_poor_temperature_C": "315",
+    "li_rich_temperature_C": "281",
+    "li_rich_mesh_intervals": 512,
+    "coefficient_rounding_denominator": 100000000
+  },
+  "figure6_holdout": {
+    "temperature_C": "300",
+    "li_poor_contacts": [["0.18", "0.22"], ["0.455", "0.50"]],
+    "reading": "Use the previously verified 144 dpi rendering of page A154. On the temperature row near y=244 the markers are near x=291 and x=407. The composition axis is x=209 to x=626. Retain the outward graphical bands. These crossings do not enter coefficient or slope selection.",
+    "test_tangent_slopes": ["-3.046", "-3.0454"],
+    "convex_search_domains": [["0.05", "0.24"], ["0.375", "0.60"]],
+    "slope_root_bisections": 28,
+    "log_series_terms": 40,
+    "log_decimal_places": 32
+  },
+  "maximum_composition_cell_width": "0.0000002",
+  "maximum_cover_depth": 24,
+  "maximum_visited_cells_per_gap": 4095,
+  "lineage": "Exploratory midpoint-coefficient grids selected the warming witness, the candidate Li-poor closure, and the 300 C slope bracket. The full-domain exclusion, closure enclosures and common-tangent certificates are evaluated after sealing."
+}

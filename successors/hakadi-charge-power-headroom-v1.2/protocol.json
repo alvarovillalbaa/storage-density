@@ -1,0 +1,9 @@
+{
+  "study": "en02/hakadi-charge-power-headroom/1.2.0",
+  "headroom_verification_sha256": "04a85c294837b549edfb29ae4ec7be592ee911ac7188502d6b9039f394a8b8f9",
+  "preceding_attempt_freeze_sha256": "038312cc68ddf6df11906db91e74a2088d50b0ba953b82a86a93c507691ace5b",
+  "upper_cap_pack_bracket_width_W": "1/1000",
+  "question": "Can the archive supply the 1 W pack-terminal reserve at each registered upper cap, and if so what is the first cap on the 0.1 mV grid?",
+  "deviation": "The previous reserve attempt stopped because the inherited rational pair for 80 strings met the original power floor but supplied only 0.764 W of margin. This correction maximizes power at the registered upper cap when the inherited pair falls below 1 W. An upper bound below the reserve gives an exclusion. A qualifying rational witness seeds the original voltage solver.",
+  "audit": "Recompute all upper-cap searches and voltage brackets from the literal source rows with exact quadrature and the reverse sweep."
+}

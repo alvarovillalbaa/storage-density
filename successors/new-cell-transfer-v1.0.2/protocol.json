@@ -1,0 +1,17 @@
+{
+  "version": "en02/new-cell-transfer-source-boundary/1.0.2",
+  "question": "The original registered four-model new-cell transfer question,with one exact source documentary-name correction before any new numeric MAT decode",
+  "parent_registration_sha256": "369b7c0933f9fee45389f8b038b0f0c49a4151dd8c8ac2debf8bdafbed9e5409",
+  "transport_freeze_sha256": "fb64dffa7c9d384e966c3e69a9ca05458c35710692b92ee5176d7d575c00e9c5",
+  "documentary_member": "README_45_46_47_48.txt",
+  "allowed_members": ["README_45_46_47_48.txt", "B0045.mat", "B0046.mat", "B0047.mat", "B0048.mat"],
+  "pre_numeric_context": {"source_ambient_C": 4, "source_discharge_A": 1, "source_terminal_cutoffs_V": {"B0045": 2, "B0046": 2.2, "B0047": 2.5, "B0048": 2.7}, "source_reports_unexplained_low_capacity_discharges": true, "exposed_training_ambient_C": 24, "exposed_training_current": "pulsed", "matched_condition_replication": false},
+  "deviation": "Change only the admitted documentary name and exact member-set gate. Freeze before decoding new MAT fields. Preserve the first admission refusal and raw compressed source. Do not change models,thresholds,features,score,prior histories,numeric decoder or source group.",
+  "resource_amendment": "Retain both original compressed range and the required decompressed selected ZIP once,with distinct hashes. Increase final new-evidence cap from24to40MiB before extra source write;no new GET or refetch. Existing32MiB transfer scratch cap remains. No installation,environment,archive of source trees,build,database or fresh-install proof.",
+  "maximum_new_evidence_bytes": 41943040,
+  "additional_network_GETs": 0,
+  "phase_wall_seconds": 300,
+  "physical_parameters_identified": false,
+  "physical_pack_thermal_lifetime_validated": false,
+  "operating_authority": "none"
+}

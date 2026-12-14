@@ -1,0 +1,12 @@
+{
+  "study": "en02/hakadi-charge-voltage-ceiling/1.0.0",
+  "recharge_receipt_sha256": "09cec4a212f4f084cd7915cce4a1001687b4b26130bacd5855eef1c6cb06c8bd",
+  "taltech_threshold_receipt_sha256": "1a9efa359385e2d57a53c87801850e1c0f0467ab32d627ac570f9fbb8177645e",
+  "voltage_tick_V": "1/10000",
+  "voltage_checkpoints_ticks": [37000, 38000, 39000, 39500, 40000, 40250, 40500, 40750, 41000, 42000],
+  "block_size": 256,
+  "primary": "Recompute the maximum ten-second mean terminal recharge power in each archived phase under a common per-cell voltage ceiling. Retain all windows fully inside an observed phase and below the ceiling for their entire duration, including equality. For two cells, choose the more generous archived recharge for each and allow independent window times. Compare the resulting necessary envelope with the exact modeled TalTech terminal requirement for 79 strings.",
+  "inverse": "Use the smallest power-admitted checkpoint and greatest excluded checkpoint and refine them on the 0.1 mV voltage grid. If a probe's power enclosure straddles the requirement, try adjacent voltage ticks and retain the best proved bracket. Report any cap with no admissible complete window.",
+  "integration": "Both voltage and current are linear between native readings. The ten-second mean is cubic between start and end knots. Use exact endpoint values and Bernstein control points to bound its maximum on each clipped interval. No extrapolation or interpolation across missing gaps.",
+  "scope": "A voltage-conditioned necessary screen on these two cells and four archived recharges. Independent timing and the observed archive define the bound. State-dependent availability throughout the TalTech schedule, synchronized charging, measurement errors, degradation and hardware qualification remain open."
+}

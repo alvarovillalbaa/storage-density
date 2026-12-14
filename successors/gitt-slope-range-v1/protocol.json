@@ -1,0 +1,17 @@
+{
+  "version": "en02/gitt-slope-range/1.0.0",
+  "question": "Which shared root-time voltage slopes are compatible with the measured pulse and rest windows, and how much of their width is set by the chosen peak-rate limit?",
+  "registration": "Exploratory follow-up after exposure to the prior feasibility and peak-rate results. Freeze before projecting either slope envelope on the 73 prior decisions.",
+  "source_files_sha256": {
+    "successors/gitt-monotone-drift-v1.0.1/freeze.json": "c6c42879df3d4fadc5895f545a2da32869c3758ab736ff3028ee6b10f6bee68c",
+    "successors/gitt-monotone-drift-v1.0.1/protocol.json": "6d15120358b6ba9059e3fc7c8718fb2ea46cc530f5b2184ff4dcaa53293bb102",
+    "successors/gitt-monotone-drift-v1.0.1/results/study.json": "eb6ef2065885cb165fa1e97c00dad5a4d1676f6083957337432af4d035070ec8",
+    "successors/gitt-monotone-drift-v1.0.1/results/audit.json": "c33f0c6fe3d2361729fe05b1a679be506e5e00970d723dfade8723af16ecde12",
+    "docs/results/2026/11-25/gitt-monotone-drift-verification.json": "73ed76a05084f520d0a92a7a4f44624c49d907090e843bb084720e785b46f3d9"
+  },
+  "families": ["ZERO_HISTORY", "EQUAL_HISTORY", "COMMON_ZERO_TO_TWO"],
+  "peak_rate_policies": ["PARENT_UPPER_RATE", "NO_PEAK_CAP"],
+  "max_projection_endpoint_gap_V_per_sqrt_s": "1/1000000000",
+  "denominators": {"decisions": 73, "history_fits": 219, "slope_projections": 438},
+  "scope": "Unchanged voltage samples, midpoint clocks including the authored initial-edge rule, three shared amplitude families, nonincreasing loaded decline, constant rest offset and residual allowances. The parent cap is the verified upper endpoint of the minimum peak-rate bracket for each fit. The no-cap arm still requires a finite monotone piecewise-linear decline."
+}

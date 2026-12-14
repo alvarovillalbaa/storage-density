@@ -1,0 +1,13 @@
+{
+  "before_first_complete_corrected_audit": true,
+  "files_sha256": {
+    "README.md": "519f6dd55ff288b92d469ec608707cdd6961b37e85931667036844b0b605f9fb",
+    "audit_corrected.py": "edf9ee81b1fbf5ae2a17326bcdee0b95898ae645e005a70f8e63c258adf86a5f",
+    "corrected_support_audit.py": "3202028edb77e215ca5e65735dbdc5bcaea2cae79fe1a2a6ea7302b96b8d507a",
+    "protocol.json": "edf98abbd4dfe92b9e905b3e98d8b5f887d951c19ca649b45ec0b11b56366f56",
+    "tests/unit/test_correction.py": "cb9dc367096368303018cbdaeba1d596db0b8504757c0c9107a90dc23d9b075b"
+  },
+  "original_primary_and_failed_audit_already_exposed": true,
+  "recorded_at": "2026-11-19T19:50:20.668431+00:00",
+  "version": "en02/off-half-support/1.0.1"
+}

@@ -1,0 +1,10 @@
+{
+  "accessed_on": "2026-11-19",
+  "source": "https://arxiv.org/html/0906.3869v1",
+  "authors": "Damian Burch and Martin Z. Bazant",
+  "title": "Size-dependent spinodal and miscibility gaps for intercalation in nano-particles",
+  "inspected": "HTML model equations1-7,linearized equations9-10,and the closed one-dimensional cosine-mode discussion. This successor uses the closed/no-reaction subcase and derives its own exact dimensionless certificates and trial bounds. No reaction-boundary spectrum,figures,material parameter5,4nm estimate or measurement is imported.",
+  "distinction": "Known CH finite-size theory,not novelty. Positive effective homogeneous mobility is absorbed into normalized time. The full source's reaction boundary can change allowed modes and is not represented by these closed Neumann certificates.",
+  "source_representation": "Read web-rendered HTML only;no original article byte acquisition,digest authentication,figure reproduction or independent scientific assessor claimed.",
+  "new_measurements": 0
+}

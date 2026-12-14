@@ -1,0 +1,10 @@
+{
+  "study": "en02/lfp-quartic-tolerance/1.0.0",
+  "parent_verification_sha256": "fc833466612f303838ed3a3142d8b07ef2bba741c16e40ae2b6582da4f56ca4c",
+  "radius_search": ["0.020", "0.021"],
+  "root_max_width": "0.0000000001",
+  "log_terms": 88,
+  "log_decimal_places": 24,
+  "maximum_boxes_per_cover": 32767,
+  "maximum_box_depth": 18
+}

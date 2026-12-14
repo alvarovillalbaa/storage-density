@@ -1,0 +1,44 @@
+{
+  "study": "stanford-discharge-energy-v1",
+  "source_doi": "10.17632/kxsbr4x3j2.2",
+  "source_manifest": "successors/stanford-discharge-energy-v1/source-manifest.json",
+  "published_artifacts_verified_by_byte_count_and_sha256": 73,
+  "published_artifacts_total_bytes": 98603467,
+  "step5_extract": {
+    "path": "successors/stanford-discharge-energy-v1/step5.csv.gz",
+    "sha256": "b0ad245b934f36bfb2184ec32f4d59eebf410c0873b0a348b47ab9a1df64490d",
+    "bytes": 3154062,
+    "workbooks": 72,
+    "samples": 154170,
+    "python_3_11_and_3_12_extractions_byte_equal": true
+  },
+  "frozen_protocol": {
+    "path": "successors/stanford-discharge-energy-v1/freeze.json",
+    "sha256": "592d25e97e58d1dcc6621825fd5a6b8115013dcc23867c9edcd15164effafbdd",
+    "written_before_first_calculation": true,
+    "tampered_protocol_bytes_rejected": true
+  },
+  "first_result": {
+    "path": "docs/results/2026/11-25/stanford-discharge-energy-first.json",
+    "sha256": "ca3620e209de1c765fa4b96184674210a2d1b6b5b9c538fae9dcd9735a809851",
+    "energy_rows": 216,
+    "comparison_groups": 12,
+    "complete_pairwise_comparisons": 36,
+    "bracket_separated_pairs": 19,
+    "python_3_11_and_socket_denied_3_12_replay_byte_equal": true
+  },
+  "independent_audit": {
+    "path": "docs/results/2026/11-25/stanford-discharge-energy-audit.json",
+    "sha256": "c071a02764c9d8ec2821e218a6966ac1b92f63f28a723d3622bc455ce5eccef1",
+    "integration": "Simpson integration for the product of affine voltage and current",
+    "max_energy_difference_wh": 7.105427357601002e-14,
+    "max_stop_time_difference_s": 4.547473508864641e-13
+  },
+  "checks": {
+    "owner_unit_tests_passed": 25,
+    "workspace_unit_tests_passed": 18,
+    "crossing_edge_checks": ["at start", "interpolated", "exact on sample", "right censored", "duplicate time rejected"],
+    "owner_git_diff_check_passed": true
+  },
+  "scope": "Published cell-level curves at four nominal conditions, first logged discharge sample to first cutoff. Common diagnostic thresholds, listed mass per model, and unquantified population and instrumentation uncertainty."
+}

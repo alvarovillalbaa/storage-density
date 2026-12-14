@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "runtime": "existing Python3.12.14",
+  "command": "import sys,json;sys.path[:0]=[\"src\",\".\",\"../research-contracts/src\"];from scripts.verify import verify;print(json.dumps(verify(),sort_keys=True))",
+  "exit_code": 0,
+  "verification": {
+    "contract_payload_tamper_rejected": true,
+    "fnd01_envelopes": 31,
+    "fresh_installation": false,
+    "main_rows_independently_accounted": 816,
+    "main_status_counts": {"feasible": 632, "infeasible": 184, "invalid_input": 0},
+    "maximum_normalized_decimal_residual": 4.092728e-13,
+    "provider_calls": 0,
+    "replay": [
+      {"scheduled_count": 8, "stage": "pilot", "status": "PASS"},
+      {"scheduled_count": 816, "stage": "main", "status": "PASS"}
+    ],
+    "report_table_figure_exact": true,
+    "status": "PASS",
+    "unit_tests": 25,
+    "v1_to_current_numerical_outcomes_unchanged": true
+  },
+  "new_dependencies_or_environments": 0,
+  "current_copied_gitless_network_denied_source_export": "NOT_EXECUTED_storage_guard_failed",
+  "fresh_installation": false
+}

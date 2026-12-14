@@ -1,0 +1,13 @@
+{
+  "study": "en02/hakadi-continuous-refit/1.0.0",
+  "continuous_receipt_sha256": "3f7c27dd8a6a5693cbb7a86710f4b50626b88d5df6636a9110b7bb896a770df2",
+  "separate_width_V": "1/1000000",
+  "common_width_V": "1/200000",
+  "maximum_rounds_per_fit": 12,
+  "interior_cut_bits": 24,
+  "primary": "At each pulse window, hold each specimen's charge shift fixed to its archived common-gain witness. Refit affine offset and slope and compare zero gain, independently fitted nonnegative gain, and one nonnegative gain shared by both specimens. Enclose each cellwise continuous minimax error and the least worst-cell common-gain increase above the fixed-alignment separate optima. Classify the inherited descriptive 25 mV threshold using exact bounds.",
+  "support": "Reuse the continuous interval, recorded pulse resistance at nominal charge, and interpolated voltage/current at translated charge from the previous study. Start with the eight original anchors and all prior worst-charge witnesses in each cell. Seed the common fit from the union of each cell's zero and separate fit supports.",
+  "method": "Solve each finite support exactly via signed three-point contrasts with affine background eliminated, minimizing the upper envelope of lower lines over nonnegative gain, or setting gain to zero. Reconstruct the attained finite affine backgrounds. Check all piecewise quadratics for a feasible continuous upper bound. Add a worst absolute residual charge per specimen. For a strict interior stationary point use its nearest point on a local dyadic subdivision, avoiding a growing rational denominator. Retain the best continuous witness, final support, active dual and refinement history.",
+  "audit": "Reconstruct literal source curves independently. For a lower certificate use a convex combination of signed three-point contrasts or the zero bound, subtracting certified separate upper endpoints for common gain. For an upper certificate independently check endpoints and vertices on all observed quadratic pieces, subtracting certified separate lower endpoints for common gain.",
+  "scope": "Conditional on the inherited fixed shifts. The descriptive threshold, the two archive cells, and within-archive interpolation do not determine calibrated shift, independent specimen transfer, physical operating limits or the optimum with freely reselected shifts."
+}

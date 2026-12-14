@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "study": "en02/stanford-thermal-scaling/1.0.0",
+  "scope": "Transfer of a single-state surface-temperature forecast from the paired 1C record to the first four minutes of the archived labeled 3C discharge. Heating mechanisms and installed thermal behavior remain unidentified.",
+  "source": {
+    "doi": "10.17632/kxsbr4x3j2.2",
+    "source_receipt_sha256": "576d905be8e6caaec4f5b098dcbbcc4d88c463418129fbc631e52726e0ac7fa0",
+    "projection_sha256": "b0ad245b934f36bfb2184ec32f4d59eebf410c0873b0a348b47ab9a1df64490d",
+    "traces": 72,
+    "samples": 154170,
+    "same_cell_and_ambient_pairs": 36
+  },
+  "primary": {
+    "score_time_s": 240,
+    "criterion_met": false,
+    "pooled_linear_MAE_K_rounded": 6.791,
+    "pooled_quadratic_MAE_K_rounded": 5.186,
+    "quadratic_wins": 30,
+    "quadratic_losses": 6,
+    "groups_improved": 5,
+    "groups_total": 6,
+    "NMC_at_5C_linear_MAE_K_rounded": 5.573,
+    "NMC_at_5C_quadratic_MAE_K_rounded": 16.423,
+    "measured_initial_current_ratio_diagnostic_retains_cold_NMC_worsening": true
+  },
+  "checks": {
+    "frozen_files": 6,
+    "capture_python": "3.12.14",
+    "independently_refit_pairs": 36,
+    "independent_predictions": 1080,
+    "exact_metric_groups": 210,
+    "maximum_temperature_difference_K": 4.999982650133461e-10,
+    "gitless_replay": {
+      "python": "3.11.16",
+      "files": 17,
+      "bytes": 3308794,
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical": true,
+      "independent_audit_replayed": true
+    },
+    "wrong_pin_duplicate_freeze_duplicate_capture_and_changed_protocol_refused": true,
+    "successor_unit_tests_per_interpreter": 3,
+    "owner_unit_tests": 25,
+    "owner_native_pilot_rows_replayed": 8,
+    "owner_native_main_rows_replayed": 816,
+    "owner_git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/stanford-thermal-scaling-v1/freeze.json": "5440120a13824cce8afd9a9d56a0b02778eed8e4700a1198e6261c6643cc5c0a",
+    "successors/stanford-thermal-scaling-v1/results/first-attempt.json": "d5ee3f20da64c0e4c9a8b2a5c42694aca0c0913113b99632a11c6cf5cce34dfd",
+    "successors/stanford-thermal-scaling-v1/results/study.json": "c5da61113fa5106c279e9745a7bdd2b9ce15a493ff371a9fe2b67972b15cdfdb",
+    "docs/results/2026/11-26/stanford-thermal-scaling-findings.md": "f4a6d17bbd9c69865442207031254fb81b39ce0c7659c883aab6d85cb3bb8a7e"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "status": "seed_power_below_reserve",
+  "exit_code": 1,
+  "error": "admissible rational seed above prior excluded caps",
+  "freeze_sha256": "038312cc68ddf6df11906db91e74a2088d50b0ba953b82a86a93c507691ace5b",
+  "first_attempt_sha256": "cd312f8b0137d2bfd96a33141b34189d0def786c70a1aa30aafe9f6d4afea61f",
+  "study_result_written": false,
+  "diagnosis": {
+    "count": 80,
+    "quarter_witness_cap_ticks": 41000,
+    "seed_peak_voltage_ticks": 40918,
+    "seed_pack_margin_W": "23495331539529488753407131108829191207719/30753554137935275326624392806400000000000",
+    "required_pack_margin_W": "1"
+  }
+}

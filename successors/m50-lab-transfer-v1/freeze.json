@@ -1,0 +1,14 @@
+{
+  "before_first_matched_cutoff_calculation": true,
+  "files_sha256": {
+    "README.md": "d50930dd5b982a74826c2db6336db16ebc8fa97ec3b86c930fb9a71542d80018",
+    "chen.py": "6586a7b75a0603cea27ac562d5da84562afa0900cccb2e9194d8416efb0a7b25",
+    "protocol.json": "064faad8f2c7a35a25122753a55ce791208d54cd584a636abb15c9c5376def74",
+    "run.py": "77c47fa63ba0f64fbdbf1fa5d8a7e8636aa9fb0bff62d921ae60fd81be68d654",
+    "source-manifest.json": "17ca30b6603c2eb82b5dbae8c45d95125a20f64471b834f547192552066d9ff8",
+    "source/LGM50_cell02.csv": "650e7f9ac5217b4db158047e50b6b464100b13f4859002421114edebca629b35",
+    "source/LGM50_cell03.csv": "fcc13423786d6044f3ec41b1b278fb1d42ff55018666be743243f7c34b1b98cb",
+    "source/LGM50_cell04.csv": "e1cbb60e79911824d5559f12db8e8ecdd4781d077a45f5b1ecbcf103aa271d9e"
+  },
+  "version": "en02/m50-lab-transfer/1.0.0"
+}

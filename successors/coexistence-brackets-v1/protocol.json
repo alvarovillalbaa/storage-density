@@ -1,0 +1,18 @@
+{
+  "version": "en02/coexistence-brackets/1.0.0",
+  "source_views": 147,
+  "source_grid_roles": 1470,
+  "coexistence_roles": 20,
+  "complementary_pairs": 10,
+  "upper_decimal_places": 12,
+  "witness_interval_decimal_places": 18,
+  "profile_budget": 25,
+  "units": {"composition": "1", "stiffness": "1", "energy": "1", "coordinate": "1"},
+  "limits": [
+    "One scalar composition on the unit interval with a fixed inventory and free endpoints.",
+    "Strict upper certificates cover the whole admissible H1 class. Lower certificates use admissible piecewise-linear profiles.",
+    "Floating proposal search is exploratory. Every accepted numerical assertion uses rational enclosures.",
+    "Dimensionless regular-solution parameters. No materials calibration, kinetic or storage-device validation, or operating authority."
+  ],
+  "physical_validation": false
+}

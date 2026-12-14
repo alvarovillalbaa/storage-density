@@ -1,0 +1,6 @@
+{
+  "study": "en02/lfp-calorimetry-gain/1.1.0",
+  "previous_freeze_sha256": "f811b4effe2fd32f4ea0ebd91cdceca760e4a8de32486da9e3db4f56eaea6336",
+  "maximum_examined_boxes": 151,
+  "deviation": "Retain the same measured quantity, fitted laws, feasible pairs, uncertainty inputs, gain grid and whole-domain proof. Stop refinement earlier when interval width is limited by the source coefficients. Leave the undecided grid points visible."
+}

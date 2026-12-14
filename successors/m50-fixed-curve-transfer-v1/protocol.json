@@ -1,0 +1,10 @@
+{
+  "study": "en02/m50-fixed-curve-transfer/1.0.0",
+  "parent_receipt_sha256": "e6ebf4c86cc9ba19eab0c8e1af1cee665684057171683da680dc4b713b0a5abc",
+  "cells": ["02", "03", "04"],
+  "training_origin_rule": "componentwise maximum of exact origin potentials",
+  "training_knot_rule": "lower monotone Lipschitz envelope at training coordinates, with linear interpolation within their common support",
+  "maximum_test_error_mV": "500",
+  "test_bracket_width_mV": "1/1024",
+  "scope": "Leave out each entire Warwick cell and refit curves using the other two. Pin the source roster, finite droop and initial charge spread from the preceding compatibility study. Score supported voltage intervals before conditioning on test voltages. Separately measure the joint voltage allowance attainable by inferring held-out starting offsets and current integrals under the frozen curves. No extrapolation, curve refit on test readings, or independent campaign claim."
+}

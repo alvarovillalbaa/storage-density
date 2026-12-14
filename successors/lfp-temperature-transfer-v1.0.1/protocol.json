@@ -1,0 +1,5 @@
+{
+  "study": "en02/lfp-temperature-transfer/1.0.1",
+  "initial_verification_sha256": "7f9057c1bccf28cb824f1f51bd3e06124215ebe445c96aa6aa16fc25f69d11f2",
+  "deviation": "Retain the first derivative partitions and compare every stationary region and both endpoints. Certify the winning region by strict dominance and local concavity. Apply the same frozen inputs and thresholds to both fits."
+}

@@ -1,0 +1,37 @@
+{
+  "artifact_id": "en02-binary-global-v2",
+  "artifact_type": "BinaryGlobalEpsilonSupportingPlane",
+  "evidence_class": "derived",
+  "limitations": [
+    "Only complete-domain epsilon supporting-plane and candidate-gap bounds under the retained PR model,serialized states and trusted interval implementation. No exact coexistence or machine-checked formal proof.",
+    "The analytical and AD derivative routes share the retained directed Decimal kernel and mathematical identities;they are not independent interval libraries. Their derivations remain reviewable trust assumptions.",
+    "All source cases,phase solutions and v1 failures are exposed.No new observation,measurement holdout,parameter fit,empirical validation,physical uncertainty interval,original source reduction or temperature-scale correction.",
+    "Only nonreacting binary O2/water with H2 absent and fixed T/P/species totals. No reaction,other species,kinetics,adiabatic path,observed phase amount or installed performance.",
+    "Unresolved cells or failing tails remain indeterminate. A negative point invalidates the approximate plane only. No candidate global gap is reported without a complete certificate.",
+    "All earlier frozen versions,first outputs,empirical discrepancies and development failures remain immutable. V2 changes bounds,traversal,checker and serialization only;the tolerance,domain,visit/depth/report caps and physical parameters are unchanged.",
+    "Storage Guard fails. Use bounded stdlib computation in existing runtimes. No installation,source export,fresh-installation,provider,publication or physical operating authority.",
+    "FND validates structure and raw integrity only,not interval mathematics or physical truth."
+  ],
+  "payload_path": "successors/binary-global-v2/results/study.json",
+  "payload_schema": "en02/binary-global/2.0.0",
+  "payload_sha256": "e975361c31bf945ba4b81d0aa07111eda7fe4049e816c794c2ee170fe4ce0c2e",
+  "producer_version": "2.0.0",
+  "project_id": "EN-02",
+  "provenance": {
+    "created_at": "2026-11-18T00:50:28.670799+00:00",
+    "parent_artifact_ids": [
+      "en02-binary-global-v1"
+    ],
+    "producer_revision": "sha256:8ba6011d44c8dad7821b277cd3d3c1ef96906a5cd882647b3d85be6b8091a91b",
+    "source_refs": [
+      "urn:sha256:d5db6c00beb0347761fc06aed3591941f2d970fd25185567af2ff7b326e33343",
+      "urn:sha256:031b9895579122b7338f17353dd85fad94b69c9f0461e94ee0dcb5c3cb18d521"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "composition": "mol/mol",
+    "free_energy_gap": "dimensionless",
+    "volume_coordinate": "dimensionless"
+  }
+}

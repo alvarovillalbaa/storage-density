@@ -1,0 +1,11 @@
+{
+  "bounded_gains": 540,
+  "contacts": 120,
+  "forecasts": 720,
+  "freeze_sha256": "cfac2548714fc02c27a5fd320b3b99417373edcf7ba3c48093d6ac93d2e6962f",
+  "roles": 180,
+  "samples": 40069,
+  "status": "PASS",
+  "study_sha256": "dda8c4d7990907cd51425296ff5a0db18d94b0c5659d7adacdbbe7e2df80313f",
+  "traces": 15
+}

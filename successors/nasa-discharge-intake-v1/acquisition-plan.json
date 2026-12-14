@@ -1,0 +1,31 @@
+{
+  "acquisition": "Strict HTTP range retrieval of archive central directory and selected FY08Q4 member only;If-Match and Content-Range required. Never download entire outer archive.",
+  "analysis_before_scientific_code_freeze": "Read format/schema/documentation only;no cycle quality,capacity/energy calculation or model fitting. Registered analysis starts only after subsequent source/code seal.",
+  "dependencies": "No SciPy,Octave or MATLAB available;no installation allowed. Use a narrowly supported MAT5 reader grounded in the format documentation with distinct synthetic binary fixtures and a separate decoding check.",
+  "new_physical_model_or_calibration": false,
+  "observed_ETag": "\"d97c40652800c2cce87ad16b0ff15dff-13\"",
+  "observed_archive_bytes": 209708670,
+  "official_archive_URL": "https://phm-datasets.s3.amazonaws.com/NASA/5.%20Battery%20Data%20Set.zip",
+  "official_catalog_dataset_citation": "B.Saha and K.Goebel(2007),Battery Data Set,NASA Prognostics Data Repository,NASA Ames Research Center,Moffett Field,CA",
+  "planned_outputs": [
+    "Complete operation/count/chronology and V/I/T discharge audit",
+    "Complete-cycle duplicate comparison between selected cells",
+    "Full recorded and2.7V-clipped coulomb/terminal-energy ledgers;source-capacity comparison retained separately",
+    "Quality limitations and specimen/source-history boundaries"
+  ],
+  "raw_transfer_cap_bytes": 16777216,
+  "rights": "Official portal says license not specified. Public primary-source acquisition for local research only;do not infer a redistribution license or erase attribution.",
+  "roles": {
+    "B0005": "development-designated;quality audit only",
+    "B0006": "reserved-validation-designated;quality audit exposed;not an untouched confirmatory holdout"
+  },
+  "schema_version": "nasa-discharge-acquisition-plan/1",
+  "selected_cells": [
+    "B0005",
+    "B0006"
+  ],
+  "selection": "Require these two complete source-labeled histories from the FY08Q4 package;no outcome-dependent replacement,cycle dropping or source-data edits. Other members retained in the bounded package remain explicitly unanalysed.",
+  "source_catalog": "https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/",
+  "stage": "before source payload acquisition",
+  "temporary_plus_retained_byte_cap": 33554432
+}

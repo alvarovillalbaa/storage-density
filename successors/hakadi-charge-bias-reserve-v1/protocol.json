@@ -1,0 +1,21 @@
+{
+  "study": "en02/hakadi-charge-bias-reserve/1.0.0",
+  "reserve_verification_sha256": "6638ab866eeaf14b1e5f0a08adcd37c226b7e763c7e45743987ad4054ddd290e",
+  "exact_frontier_verification_sha256": "c7c50d8e50d75beffbec325993e8c9d30e04b47791c7f4a900488fd4a0b15375",
+  "voltage_bias_bound_V": "1/20000",
+  "current_bias_bound_A": "1/40000",
+  "half_increment_current_bias_bound_A": "1/20000",
+  "current_modes": ["shared", "independent"],
+  "upper_cap_pack_bracket_width_W": "1/1000",
+  "outer_current_units_per_A": 1000000,
+  "maximum_subdivisions_per_case": 16384,
+  "cases": [
+    {"count": 80, "quarter_witness_cap_ticks": 41000},
+    {"count": 81, "quarter_witness_cap_ticks": 40704},
+    {"count": 82, "quarter_witness_cap_ticks": 40227}
+  ],
+  "question": "How do shared and cell-independent constant current biases change the first archive cap that guarantees a 1 W terminal reserve under the same 100 microamp quarter-current tolerance and a bounded voltage bias?",
+  "method": "For each recorded cell, positive voltage and current make the simultaneous negative offsets attain minimum terminal power. Their positive voltage counterparts attain maximum cell voltage. Shared current bias cancels in the quarter difference. Independent symmetric current bias adds twice its radius to the largest nominal difference. Translate the voltage grid for the worst-case peak and use the exact power and crossover solvers on the low-offset samples at each reduced nominal current tolerance. Certify the independent half-increment case from the inherited exact equality exclusion through 120 strings.",
+  "audit": "Reparse the observed traces and repeat the offset arithmetic using exact Simpson quadrature, independent current interpolation and the reverse sweep. Reconstruct the high voltage peak and the worst-case current differences in every attaining pair.",
+  "scope": "A sensitivity to fixed additive biases. The radii are fractions of printed increments; calibration, dynamic measurement errors and synchronous pack recharge require separate evidence."
+}

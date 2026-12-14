@@ -1,0 +1,15 @@
+{
+  "files_sha256": {
+    "README.md": "17dda63c5b9041d2e148d64b2fb9e4f1667472c7c886d544c8cd2763f8480470",
+    "audit.py": "b2583c3d8df169e482af0d71b80c81e22a07d71119506e662d1a05afd6cb5581",
+    "common.py": "be1cdb8cded41029098af9947297e7f948c862100127000555c76c5c5bb23d3d",
+    "kernel.py": "2421297f898fead1f118de844ba7ee09e6d5d6338f0be55c57b26fa13f7aa5c7",
+    "protocol.json": "66c8d018cea9535178fe0907372c9bad9b3af3d2a1174761cd68a62650786c98",
+    "reference.md": "34aeadfba3cc6f4c42dc5e8a556f07ffe1d1a66bfcdd7a1af805ffd77fcba6a0",
+    "source-binding.json": "e8957164ccf8072b76d88b05958283fc0bf5cce3a4ac43c3679bbac32ab75d09",
+    "study.py": "dc307b7e2662ec331a629f2158d9bb58764400a8beafa34a033ff13d38b91858",
+    "tests/test_excitation.py": "936c237a1e8be66068103125bf0c053140a3095e388dd4630c2287ba62f3f3e6"
+  },
+  "recorded_at": "2026-11-18T22:11:44.464936+00:00",
+  "version": "en02/rc-excitation/1.0.0"
+}

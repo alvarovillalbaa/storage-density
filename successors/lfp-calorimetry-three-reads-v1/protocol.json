@@ -1,0 +1,15 @@
+{
+  "study": "en02/lfp-calorimetry-three-reads/1.0.0",
+  "refined_gain_receipt_sha256": "c9c3bcde1767cfcb14e95e0d8e74cb0d328a1a2591d5f49a9c4bef5e28dd9824",
+  "composition_halfwidth": "0.00145",
+  "nominal_composition_step": "0.005",
+  "supplementary_compositions": ["0.40875", "0.41203125", "0.4175"],
+  "heat_range_quantization_per_J_mol": 100000,
+  "gain_halfwidths": ["0.060", "0.0625", "0.065", "0.100", "0.250"],
+  "continuous_common_gain_halfwidth": "0.0625",
+  "independent_heat_error_per_read_J_mol": "1",
+  "common_alternative": "degree_five_control",
+  "cover_tolerance_J_mol": "0.0001",
+  "maximum_cover_cells_per_orientation": 511,
+  "scope": "Compare two and three readings on an augmented composition grid. Test one common gain and offset ambiguity across the continuous composition domain for any finite number of readings. Use independent composition and post-gain heat error per sample."
+}

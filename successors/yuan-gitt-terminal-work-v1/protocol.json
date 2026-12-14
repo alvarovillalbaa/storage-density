@@ -1,0 +1,9 @@
+{
+  "study": "yuan-gitt-terminal-work-v1",
+  "parent_receipt_sha256": "58fff95bdd042aa8a1e09ff3c6d44b650a6f3de4809966a25e5acc4758294d48",
+  "fractions_of_common_charge": ["1/4", "1/2", "3/4", "1"],
+  "common_support": "Minimum measured total throughput in Ah of the two charge and two discharge branches per matched type.",
+  "alignment": "Use the last q Ah of logged charging and the first q Ah of logged discharging at the observed polarity reversal.",
+  "accounting": "Add signed-direction magnitudes of the published pulse-local Energy(Wh) and interpolate cumulative work in Capacity(Ah) for a partial pulse. Exclude the preparation and rest rows.",
+  "scope": "Retrospective terminal work of the pinned ten published runs. No equilibrium, full-system loss, common state of charge or causal rest-duration effect."
+}

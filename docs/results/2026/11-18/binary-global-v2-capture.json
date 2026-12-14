@@ -1,0 +1,16 @@
+{
+  "accepted_leaves": 3036,
+  "capture_seconds_from_first_claim_to_output": 418.343,
+  "cases": 6,
+  "empirical_validation": false,
+  "exit_code": 0,
+  "freeze_sha256": "d5db6c00beb0347761fc06aed3591941f2d970fd25185567af2ff7b326e33343",
+  "outcome_driven_budget_expansion": false,
+  "primary_certified_cases": 6,
+  "report_budget_bytes": 8388608,
+  "report_bytes": 856919,
+  "status": "CAPTURE_COMPLETE_PENDING_AUDIT",
+  "study_sha256": "e975361c31bf945ba4b81d0aa07111eda7fe4049e816c794c2ee170fe4ce0c2e",
+  "unresolved_cells": 0,
+  "visited_cells": 6066
+}

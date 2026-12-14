@@ -1,0 +1,135 @@
+{
+  "checks": [
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=successors/standard-thermodynamics-v1/src python3.12 -m unittest discover -s successors/standard-thermodynamics-v1/tests",
+      "covers": [
+        "independent exact Fraction H/S/G and exact SI2F arithmetic",
+        "separate rounded JANAF Gf display checks",
+        "phase enthalpy/entropy identity",
+        "exact reactant/product/atom mass closure in both supply modes",
+        "consumer recomputation from full species Hf/S fields",
+        "hostile caller precision/rounding/exponent limits/clamp/capitals/Inexact trap",
+        "input immutability/sourcecard change/implementation drift refusal",
+        "unsupported T/p/phase/activities/electron/supply/nonfinite refusal"
+      ],
+      "name": "focused-scientific-tests",
+      "status": "PASS",
+      "tests": 8
+    },
+    {
+      "arithmetic_display_tolerance_J_mol_water": "1",
+      "attempted": 4,
+      "failed": 0,
+      "independent_Gf_absolute_residual_J_mol_water": {
+        "ideal_gas": "0.326075",
+        "liquid": "0.061475"
+      },
+      "measured_devices": 0,
+      "name": "frozen-four-output-science-diagnostics",
+      "scheduled": 4,
+      "status": "PASS",
+      "uncertainty_model": false
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 successors/standard-thermodynamics-v1/scripts/study.py replay",
+      "comparison": "Complete recalculated payload JSON and external SHA equality",
+      "name": "exact-four-output-replay",
+      "status": "PASS"
+    },
+    {
+      "environment": "Existing compatible read-only FND validator interpreter/jsonschema; no installation",
+      "name": "machine-schema-validation",
+      "payloads": 4,
+      "schema": "schema.json",
+      "schema_dialect": "JSON Schema2020-12",
+      "status": "PASS"
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python3.12 -m unittest discover -s tests/unit",
+      "name": "original-pack-unit-tests",
+      "status": "PASS",
+      "tests": 25
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. python3.12 -c \"from scripts.study import check_freeze; check_freeze()\"",
+      "name": "original-check-freeze",
+      "original_freeze_changed": false,
+      "source_discovery_changed": false,
+      "status": "PASS"
+    },
+    {
+      "bound_files": 143,
+      "name": "prior-dirty-successors-and-evidence",
+      "status": "PASS",
+      "verification": "Exact hashes in successor freeze; all checked unchanged in place, no copies"
+    },
+    {
+      "name": "git-diff-check-and-new-text-whitespace",
+      "status": "PASS"
+    },
+    {
+      "name": "source-export-fresh-installation-and-device-validation",
+      "reason": "No copied export, dependency install or device study required or performed. Earlier current-turn reserve refusal remains respected. Original unchanged full pack replay was not redundantly rerun.",
+      "status": "NOT_CLAIMED"
+    }
+  ],
+  "development_failures_preserved": [
+    "Root pre-freeze review found inherited Decimal context settings and a live-file hash that could mislabel loaded code. Both corrected before first freeze/output; hostile-context and drift refusal tests pass.",
+    "After the new implementation guard, a broad mocked Path.read_bytes in one test caused the earlier implementation-drift refusal instead of source-card refusal. Scoped the mock to reference.json; no real source was mutated."
+  ],
+  "evidence": {
+    "freeze.json": "190e2f225e66fa284ae0cf6a1b13ae70f790048ef5774558a989e70f481c3f25",
+    "protocol.json": "bbc470742398c0ac46b6f6044647c25eb5b847b45aa48586f2d50c048038ffc8",
+    "receipt.json": "afbeb7da3488e1107835492d8cc3ea4e8d256920978380442ab360672167a564",
+    "reference.json": "73905059084b61a8cd8efb12e612a6d01ab31200f50094316b8f25df2cbdbc19",
+    "results/diagnostics.json": "37057360b7b29864bf7b6e32c1667ed93f90ea5a6572fb8bcfb08846f3e5ab68",
+    "schema.json": "73021abe16fafd3c1dcf0f3325cb557492043f7f6bff85bf5c3b514186fb1704"
+  },
+  "limits": [
+    "Only298.15K/100000Pa/unitactivities water-formation standard states, n2 and fixed1molwater basis.",
+    "Gas-water result is hypothetical ideal-gas reference, not stable1bar steam operation; no Shomate/Nernst/temperature extrapolation.",
+    "All consumed reactants and onboard-only denominator distinguished; no tank/stack/volume/drymass/product-retention/actualair/LH2feeding model.",
+    "No measured battery/fuel-cell performance, kinetics, power, efficiency, reversible hardware, mission feasibility or aircraft qualification claim.",
+    "Prior measured-intake duplicate trace and contaminated validation partition remain unchanged."
+  ],
+  "payloads": {
+    "ideal_gas-oxygen-external": {
+      "path": "results/ideal_gas-oxygen-external.json",
+      "sha256": "095aba5efdba25945d83532b440ff62f407a53d0d01ae7cf57af65a1c6181b78"
+    },
+    "ideal_gas-oxygen-onboard": {
+      "path": "results/ideal_gas-oxygen-onboard.json",
+      "sha256": "c67754acfd50df802f8fdb6f8d0a61b3e33e5d0cdad26fa00b73bbd889891189"
+    },
+    "liquid-oxygen-external": {
+      "path": "results/liquid-oxygen-external.json",
+      "sha256": "bbc63d7813ba0f82a522e6ee71911bb3059146243b8a985d64f5f87bd047d7c2"
+    },
+    "liquid-oxygen-onboard": {
+      "path": "results/liquid-oxygen-onboard.json",
+      "sha256": "dbcd4a0fd605a22b46227bef1a6d4385f916901dfc8e722a64455399a9d19c5f"
+    }
+  },
+  "python": "3.12.14",
+  "recorded_at": "2026-11-16T21:19:14.514306+00:00",
+  "schema_version": "en02/standard-thermodynamics/1.0.0",
+  "source_review": {
+    "accessed_on": "2026-11-16",
+    "bulk_tables_copied": false,
+    "large_pdf_downloaded": false,
+    "mass_headers": [
+      "https://webbook.nist.gov/cgi/cbook.cgi?ID=C1333740&Mask=1",
+      "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7782447&Mask=1"
+    ],
+    "primary_thermochemistry": [
+      "https://janaf.nist.gov/tables/H-050.html",
+      "https://janaf.nist.gov/tables/O-029.html",
+      "https://janaf.nist.gov/tables/H-063.html",
+      "https://janaf.nist.gov/tables/H-064.html"
+    ],
+    "raw_page_copy": false,
+    "source_uncertainty": "Central tabulated values only; no physical interval inferred from decimal arithmetic or rounded Gf residual.",
+    "unverified_pdf_mass_headers": "Screenshot wrapper gave no viewable image; not relied on. Water molar mass derived from exact reactant closure."
+  },
+  "status": "PASS_BOUNDED_STANDARD_STATE_REFERENCE"
+}

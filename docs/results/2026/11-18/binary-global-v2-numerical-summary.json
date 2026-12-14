@@ -1,0 +1,127 @@
+{
+  "cases": [
+    {
+      "kij": "-0.05",
+      "observation_id": "Cramer1982-water-25",
+      "primary_boundary_convex_active_x": 12,
+      "primary_methods": {
+        "Taylor": 67,
+        "convex": 127,
+        "face": 208
+      },
+      "primary_monotone_leaves": 383,
+      "reference_boundary_convex_active_x": 11,
+      "reference_methods": {
+        "Taylor": 356,
+        "convex": 18,
+        "face": 17,
+        "mean_value": 5,
+        "natural": 6
+      },
+      "reference_monotone_leaves": 202
+    },
+    {
+      "kij": "0",
+      "observation_id": "Cramer1982-water-25",
+      "primary_boundary_convex_active_x": 12,
+      "primary_methods": {
+        "Taylor": 66,
+        "convex": 133,
+        "face": 219
+      },
+      "primary_monotone_leaves": 401,
+      "reference_boundary_convex_active_x": 10,
+      "reference_methods": {
+        "Taylor": 371,
+        "convex": 18,
+        "face": 18,
+        "mean_value": 5,
+        "natural": 6
+      },
+      "reference_monotone_leaves": 205
+    },
+    {
+      "kij": "0.05",
+      "observation_id": "Cramer1982-water-25",
+      "primary_boundary_convex_active_x": 12,
+      "primary_methods": {
+        "Taylor": 67,
+        "convex": 138,
+        "face": 222
+      },
+      "primary_monotone_leaves": 410,
+      "reference_boundary_convex_active_x": 10,
+      "reference_methods": {
+        "Taylor": 380,
+        "convex": 18,
+        "face": 18,
+        "mean_value": 5,
+        "natural": 6
+      },
+      "reference_monotone_leaves": 198
+    },
+    {
+      "kij": "-0.05",
+      "observation_id": "Cramer1982-water-26",
+      "primary_boundary_convex_active_x": 11,
+      "primary_methods": {
+        "Taylor": 165,
+        "convex": 242,
+        "face": 247
+      },
+      "primary_monotone_leaves": 605,
+      "reference_boundary_convex_active_x": 12,
+      "reference_methods": {
+        "Taylor": 588,
+        "convex": 40,
+        "face": 15,
+        "mean_value": 7,
+        "natural": 4
+      },
+      "reference_monotone_leaves": 240
+    },
+    {
+      "kij": "0",
+      "observation_id": "Cramer1982-water-26",
+      "primary_boundary_convex_active_x": 12,
+      "primary_methods": {
+        "Taylor": 161,
+        "convex": 174,
+        "face": 244
+      },
+      "primary_monotone_leaves": 540,
+      "reference_boundary_convex_active_x": 12,
+      "reference_methods": {
+        "Taylor": 520,
+        "convex": 32,
+        "face": 16,
+        "mean_value": 7,
+        "natural": 4
+      },
+      "reference_monotone_leaves": 250
+    },
+    {
+      "kij": "0.05",
+      "observation_id": "Cramer1982-water-26",
+      "primary_boundary_convex_active_x": 11,
+      "primary_methods": {
+        "Taylor": 166,
+        "convex": 183,
+        "face": 207
+      },
+      "primary_monotone_leaves": 510,
+      "reference_boundary_convex_active_x": 12,
+      "reference_methods": {
+        "Taylor": 496,
+        "convex": 33,
+        "face": 17,
+        "mean_value": 6,
+        "natural": 4
+      },
+      "reference_monotone_leaves": 242
+    }
+  ],
+  "energy_gap_units": "J/mol of total binary mixture,not per mole of H2 or installed device",
+  "model_only": true,
+  "report_stage": "primary capture;separate audit/replay receipts determine verification"
+}

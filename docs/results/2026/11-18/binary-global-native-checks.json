@@ -1,0 +1,15 @@
+{
+  "PYTHONPATH": "src:.:../research-contracts/src",
+  "command": [
+    "existing-python3.12",
+    "-B",
+    "scripts/verify.py"
+  ],
+  "exit_code": 0,
+  "new_environments_or_dependencies": 0,
+  "seconds": 3.73,
+  "source_export_or_fresh_install": false,
+  "status": "PASS",
+  "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.063s\n\nOK\n",
+  "stdout": "{\n  \"status\": \"PASS\",\n  \"unit_tests\": 25,\n  \"replay\": [\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"pilot\",\n      \"scheduled_count\": 8\n    },\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"main\",\n      \"scheduled_count\": 816\n    }\n  ],\n  \"main_status_counts\": {\n    \"feasible\": 632,\n    \"infeasible\": 184,\n    \"invalid_input\": 0\n  },\n  \"main_rows_independently_accounted\": 816,\n  \"maximum_normalized_decimal_residual\": 4.092728e-13,\n  \"v1_to_current_numerical_outcomes_unchanged\": true,\n  \"fnd01_envelopes\": 31,\n  \"contract_payload_tamper_rejected\": true,\n  \"report_table_figure_exact\": true,\n  \"provider_calls\": 0,\n  \"fresh_installation\": false\n}\n"
+}

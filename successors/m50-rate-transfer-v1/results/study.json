@@ -1,0 +1,1211 @@
+{
+  "cases": [
+    {
+      "arms": {
+        "donor_corrected": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "0.002477",
+              "common_voltage_Wh": "0.000136",
+              "observation_status": "crossed",
+              "observed_Ah": "4.368905",
+              "observed_Wh": "15.908838",
+              "predicted_Ah": "4.369680",
+              "predicted_Wh": "15.911452",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.000774",
+              "signed_Wh": "0.002614",
+              "within_0_25_Wh_and_0_10_Ah": true
+            },
+            "3": {
+              "charge_reach_Wh": "0.001541",
+              "common_voltage_Wh": "0.000328",
+              "observation_status": "crossed",
+              "observed_Ah": "4.640710",
+              "observed_Wh": "16.754347",
+              "predicted_Ah": "4.641224",
+              "predicted_Wh": "16.756216",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.000514",
+              "signed_Wh": "0.001869",
+              "within_0_25_Wh_and_0_10_Ah": true
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.000239",
+            "knots": 4900,
+            "max_absolute_V": "0.003935",
+            "shared_Ah": "4.923743",
+            "signed_common_Wh": "0.000601"
+          }
+        },
+        "donor_mean": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "0.021606",
+              "common_voltage_Wh": "0.014514",
+              "observation_status": "crossed",
+              "observed_Ah": "4.368905",
+              "observed_Wh": "15.908838",
+              "predicted_Ah": "4.375654",
+              "predicted_Wh": "15.944958",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.006748",
+              "signed_Wh": "0.036120",
+              "within_0_25_Wh_and_0_10_Ah": true
+            },
+            "3": {
+              "charge_reach_Wh": "0.012566",
+              "common_voltage_Wh": "0.015552",
+              "observation_status": "crossed",
+              "observed_Ah": "4.640710",
+              "observed_Wh": "16.754347",
+              "predicted_Ah": "4.644896",
+              "predicted_Wh": "16.782465",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.004186",
+              "signed_Wh": "0.028118",
+              "within_0_25_Wh_and_0_10_Ah": true
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.003417",
+            "knots": 4900,
+            "max_absolute_V": "0.008464",
+            "shared_Ah": "4.923743",
+            "signed_common_Wh": "0.016824"
+          }
+        },
+        "local_affine": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "0.095389",
+              "common_voltage_Wh": "0.044448",
+              "observation_status": "crossed",
+              "observed_Ah": "4.368905",
+              "observed_Wh": "15.908838",
+              "predicted_Ah": "4.398646",
+              "predicted_Wh": "16.048675",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.029741",
+              "signed_Wh": "0.139837",
+              "within_0_25_Wh_and_0_10_Ah": true
+            },
+            "3": {
+              "charge_reach_Wh": "0.131125",
+              "common_voltage_Wh": "0.050628",
+              "observation_status": "crossed",
+              "observed_Ah": "4.640710",
+              "observed_Wh": "16.754347",
+              "predicted_Ah": "4.684165",
+              "predicted_Wh": "16.936100",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.043454",
+              "signed_Wh": "0.181753",
+              "within_0_25_Wh_and_0_10_Ah": true
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.014820",
+            "knots": 4900,
+            "max_absolute_V": "0.178402",
+            "shared_Ah": "4.923743",
+            "signed_common_Wh": "0.072968"
+          }
+        },
+        "own_5A": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "-0.996081",
+              "common_voltage_Wh": "-0.425732",
+              "observation_status": "crossed",
+              "observed_Ah": "4.368905",
+              "observed_Wh": "15.908838",
+              "predicted_Ah": "4.063183",
+              "predicted_Wh": "14.487025",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.305722",
+              "signed_Wh": "-1.421813",
+              "within_0_25_Wh_and_0_10_Ah": false
+            },
+            "3": {
+              "charge_reach_Wh": "-0.291252",
+              "common_voltage_Wh": "-0.473101",
+              "observation_status": "crossed",
+              "observed_Ah": "4.640710",
+              "observed_Wh": "16.754347",
+              "predicted_Ah": "4.545006",
+              "predicted_Wh": "15.989994",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.095705",
+              "signed_Wh": "-0.764354",
+              "within_0_25_Wh_and_0_10_Ah": false
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.100254",
+            "knots": 4900,
+            "max_absolute_V": "0.108008",
+            "shared_Ah": "4.923743",
+            "signed_common_Wh": "-0.493007"
+          }
+        }
+      },
+      "cell": "02",
+      "donors": [
+        "03",
+        "04"
+      ],
+      "prediction_support_Ah": "4.923743",
+      "query_A": "5/2",
+      "weight": "4/9"
+    },
+    {
+      "arms": {
+        "donor_corrected": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "0.002596",
+              "common_voltage_Wh": "0.000021",
+              "observation_status": "crossed",
+              "observed_Ah": "4.375863",
+              "observed_Wh": "15.944931",
+              "predicted_Ah": "4.376675",
+              "predicted_Wh": "15.947549",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.000811",
+              "signed_Wh": "0.002618",
+              "within_0_25_Wh_and_0_10_Ah": true
+            },
+            "3": {
+              "charge_reach_Wh": "0.007642",
+              "common_voltage_Wh": "0.000188",
+              "observation_status": "crossed",
+              "observed_Ah": "4.644410",
+              "observed_Wh": "16.780404",
+              "predicted_Ah": "4.646957",
+              "predicted_Wh": "16.788234",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.002546",
+              "signed_Wh": "0.007830",
+              "within_0_25_Wh_and_0_10_Ah": true
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.000762",
+            "knots": 4900,
+            "max_absolute_V": "0.023360",
+            "shared_Ah": "4.923743",
+            "signed_common_Wh": "0.003036"
+          }
+        },
+        "donor_mean": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "-0.011633",
+              "common_voltage_Wh": "-0.006215",
+              "observation_status": "crossed",
+              "observed_Ah": "4.375863",
+              "observed_Wh": "15.944931",
+              "predicted_Ah": "4.372229",
+              "predicted_Wh": "15.927083",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.003634",
+              "signed_Wh": "-0.017848",
+              "within_0_25_Wh_and_0_10_Ah": true
+            },
+            "3": {
+              "charge_reach_Wh": "-0.004108",
+              "common_voltage_Wh": "-0.006877",
+              "observation_status": "crossed",
+              "observed_Ah": "4.644410",
+              "observed_Wh": "16.780404",
+              "predicted_Ah": "4.643041",
+              "predicted_Wh": "16.769419",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.001369",
+              "signed_Wh": "-0.010985",
+              "within_0_25_Wh_and_0_10_Ah": true
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.001717",
+            "knots": 4900,
+            "max_absolute_V": "0.012290",
+            "shared_Ah": "4.923743",
+            "signed_common_Wh": "-0.005357"
+          }
+        },
+        "local_affine": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "0.095129",
+              "common_voltage_Wh": "0.044472",
+              "observation_status": "crossed",
+              "observed_Ah": "4.375863",
+              "observed_Wh": "15.944931",
+              "predicted_Ah": "4.405522",
+              "predicted_Wh": "16.084532",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.029659",
+              "signed_Wh": "0.139601",
+              "within_0_25_Wh_and_0_10_Ah": true
+            },
+            "3": {
+              "charge_reach_Wh": "0.136686",
+              "common_voltage_Wh": "0.050664",
+              "observation_status": "crossed",
+              "observed_Ah": "4.644410",
+              "observed_Wh": "16.780404",
+              "predicted_Ah": "4.689694",
+              "predicted_Wh": "16.967754",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.045284",
+              "signed_Wh": "0.187350",
+              "within_0_25_Wh_and_0_10_Ah": true
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.015150",
+            "knots": 4900,
+            "max_absolute_V": "0.191352",
+            "shared_Ah": "4.923743",
+            "signed_common_Wh": "0.074592"
+          }
+        },
+        "own_5A": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "-0.938497",
+              "common_voltage_Wh": "-0.412967",
+              "observation_status": "crossed",
+              "observed_Ah": "4.375863",
+              "observed_Wh": "15.944931",
+              "predicted_Ah": "4.087637",
+              "predicted_Wh": "14.593466",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.288226",
+              "signed_Wh": "-1.351465",
+              "within_0_25_Wh_and_0_10_Ah": false
+            },
+            "3": {
+              "charge_reach_Wh": "-0.270417",
+              "common_voltage_Wh": "-0.457370",
+              "observation_status": "crossed",
+              "observed_Ah": "4.644410",
+              "observed_Wh": "16.780404",
+              "predicted_Ah": "4.555496",
+              "predicted_Wh": "16.052617",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.088914",
+              "signed_Wh": "-0.727787",
+              "within_0_25_Wh_and_0_10_Ah": false
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.096567",
+            "knots": 4900,
+            "max_absolute_V": "0.104513",
+            "shared_Ah": "4.923743",
+            "signed_common_Wh": "-0.473575"
+          }
+        }
+      },
+      "cell": "03",
+      "donors": [
+        "02",
+        "04"
+      ],
+      "prediction_support_Ah": "4.923953",
+      "query_A": "5/2",
+      "weight": "4/9"
+    },
+    {
+      "arms": {
+        "donor_corrected": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "-0.004459",
+              "common_voltage_Wh": "-0.000159",
+              "observation_status": "crossed",
+              "observed_Ah": "4.375449",
+              "observed_Wh": "15.945001",
+              "predicted_Ah": "4.374056",
+              "predicted_Wh": "15.940383",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.001393",
+              "signed_Wh": "-0.004618",
+              "within_0_25_Wh_and_0_10_Ah": true
+            },
+            "3": {
+              "charge_reach_Wh": "-0.009412",
+              "common_voltage_Wh": "-0.000511",
+              "observation_status": "crossed",
+              "observed_Ah": "4.645383",
+              "observed_Wh": "16.784530",
+              "predicted_Ah": "4.642247",
+              "predicted_Wh": "16.774607",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.003136",
+              "signed_Wh": "-0.009923",
+              "within_0_25_Wh_and_0_10_Ah": true
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.000854",
+            "knots": 4900,
+            "max_absolute_V": "0.027295",
+            "shared_Ah": "4.923743",
+            "signed_common_Wh": "-0.003637"
+          }
+        },
+        "donor_mean": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "-0.009766",
+              "common_voltage_Wh": "-0.008310",
+              "observation_status": "crossed",
+              "observed_Ah": "4.375449",
+              "observed_Wh": "15.945001",
+              "predicted_Ah": "4.372398",
+              "predicted_Wh": "15.926925",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.003051",
+              "signed_Wh": "-0.018076",
+              "within_0_25_Wh_and_0_10_Ah": true
+            },
+            "3": {
+              "charge_reach_Wh": "-0.008480",
+              "common_voltage_Wh": "-0.008683",
+              "observation_status": "crossed",
+              "observed_Ah": "4.645383",
+              "observed_Wh": "16.784530",
+              "predicted_Ah": "4.642558",
+              "predicted_Wh": "16.767366",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.002825",
+              "signed_Wh": "-0.017163",
+              "within_0_25_Wh_and_0_10_Ah": true
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.002329",
+            "knots": 4900,
+            "max_absolute_V": "0.019010",
+            "shared_Ah": "4.923743",
+            "signed_common_Wh": "-0.011468"
+          }
+        },
+        "local_affine": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "0.090484",
+              "common_voltage_Wh": "0.044345",
+              "observation_status": "crossed",
+              "observed_Ah": "4.375449",
+              "observed_Wh": "15.945001",
+              "predicted_Ah": "4.403663",
+              "predicted_Wh": "16.079830",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.028214",
+              "signed_Wh": "0.134829",
+              "within_0_25_Wh_and_0_10_Ah": true
+            },
+            "3": {
+              "charge_reach_Wh": "0.125839",
+              "common_voltage_Wh": "0.050226",
+              "observation_status": "crossed",
+              "observed_Ah": "4.645383",
+              "observed_Wh": "16.784530",
+              "predicted_Ah": "4.687097",
+              "predicted_Wh": "16.960595",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.041714",
+              "signed_Wh": "0.176065",
+              "within_0_25_Wh_and_0_10_Ah": true
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.014246",
+            "knots": 4900,
+            "max_absolute_V": "0.157582",
+            "shared_Ah": "4.923743",
+            "signed_common_Wh": "0.070142"
+          }
+        },
+        "own_5A": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "-0.900500",
+              "common_voltage_Wh": "-0.409699",
+              "observation_status": "crossed",
+              "observed_Ah": "4.375449",
+              "observed_Wh": "15.945001",
+              "predicted_Ah": "4.098776",
+              "predicted_Wh": "14.634803",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.276673",
+              "signed_Wh": "-1.310198",
+              "within_0_25_Wh_and_0_10_Ah": false
+            },
+            "3": {
+              "charge_reach_Wh": "-0.271800",
+              "common_voltage_Wh": "-0.451945",
+              "observation_status": "crossed",
+              "observed_Ah": "4.645383",
+              "observed_Wh": "16.784530",
+              "predicted_Ah": "4.555980",
+              "predicted_Wh": "16.060785",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.089403",
+              "signed_Wh": "-0.723745",
+              "within_0_25_Wh_and_0_10_Ah": false
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.095628",
+            "knots": 4900,
+            "max_absolute_V": "0.103518",
+            "shared_Ah": "4.923743",
+            "signed_common_Wh": "-0.470656"
+          }
+        }
+      },
+      "cell": "04",
+      "donors": [
+        "02",
+        "03"
+      ],
+      "prediction_support_Ah": "4.923743",
+      "query_A": "5/2",
+      "weight": "4/9"
+    },
+    {
+      "arms": {
+        "donor_corrected": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "-0.002387",
+              "common_voltage_Wh": "0.000637",
+              "observation_status": "crossed",
+              "observed_Ah": "3.624637",
+              "observed_Wh": "12.726990",
+              "predicted_Ah": "3.623890",
+              "predicted_Wh": "12.725240",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.000746",
+              "signed_Wh": "-0.001750",
+              "within_0_25_Wh_and_0_10_Ah": true
+            },
+            "3": {
+              "charge_reach_Wh": "0.001188",
+              "common_voltage_Wh": "0.000662",
+              "observation_status": "crossed",
+              "observed_Ah": "4.419986",
+              "observed_Wh": "15.207028",
+              "predicted_Ah": "4.420382",
+              "predicted_Wh": "15.208878",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.000396",
+              "signed_Wh": "0.001850",
+              "within_0_25_Wh_and_0_10_Ah": true
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.000330",
+            "knots": 4488,
+            "max_absolute_V": "0.004350",
+            "shared_Ah": "4.922523",
+            "signed_common_Wh": "0.000521"
+          }
+        },
+        "donor_mean": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "0.226813",
+              "common_voltage_Wh": "0.043981",
+              "observation_status": "crossed",
+              "observed_Ah": "3.624637",
+              "observed_Wh": "12.726990",
+              "predicted_Ah": "3.695388",
+              "predicted_Wh": "12.997784",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.070752",
+              "signed_Wh": "0.270794",
+              "within_0_25_Wh_and_0_10_Ah": false
+            },
+            "3": {
+              "charge_reach_Wh": "0.071074",
+              "common_voltage_Wh": "0.053196",
+              "observation_status": "crossed",
+              "observed_Ah": "4.419986",
+              "observed_Wh": "15.207028",
+              "predicted_Ah": "4.443630",
+              "predicted_Wh": "15.331298",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.023644",
+              "signed_Wh": "0.124270",
+              "within_0_25_Wh_and_0_10_Ah": true
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.012129",
+            "knots": 4488,
+            "max_absolute_V": "0.015481",
+            "shared_Ah": "4.922523",
+            "signed_common_Wh": "0.059705"
+          }
+        },
+        "local_affine": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "-0.787079",
+              "common_voltage_Wh": "-0.072188",
+              "observation_status": "crossed",
+              "observed_Ah": "3.624637",
+              "observed_Wh": "12.726990",
+              "predicted_Ah": "3.380070",
+              "predicted_Wh": "11.867723",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.244566",
+              "signed_Wh": "-0.859267",
+              "within_0_25_Wh_and_0_10_Ah": false
+            },
+            "3": {
+              "charge_reach_Wh": "-0.226719",
+              "common_voltage_Wh": "-0.101884",
+              "observation_status": "crossed",
+              "observed_Ah": "4.419986",
+              "observed_Wh": "15.207028",
+              "predicted_Ah": "4.344840",
+              "predicted_Wh": "14.878425",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.075146",
+              "signed_Wh": "-0.328602",
+              "within_0_25_Wh_and_0_10_Ah": false
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.026878",
+            "knots": 4488,
+            "max_absolute_V": "0.128238",
+            "shared_Ah": "4.922523",
+            "signed_common_Wh": "-0.132305"
+          }
+        },
+        "own_5A": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "1.423717",
+              "common_voltage_Wh": "0.336318",
+              "observation_status": "crossed",
+              "observed_Ah": "3.624637",
+              "observed_Wh": "12.726990",
+              "predicted_Ah": "4.063183",
+              "predicted_Wh": "14.487025",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.438546",
+              "signed_Wh": "1.760035",
+              "within_0_25_Wh_and_0_10_Ah": false
+            },
+            "3": {
+              "charge_reach_Wh": "0.380230",
+              "common_voltage_Wh": "0.402736",
+              "observation_status": "crossed",
+              "observed_Ah": "4.419986",
+              "observed_Wh": "15.207028",
+              "predicted_Ah": "4.545006",
+              "predicted_Wh": "15.989994",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.125020",
+              "signed_Wh": "0.782966",
+              "within_0_25_Wh_and_0_10_Ah": false
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.088060",
+            "knots": 4488,
+            "max_absolute_V": "0.097227",
+            "shared_Ah": "4.922523",
+            "signed_common_Wh": "0.433479"
+          }
+        }
+      },
+      "cell": "02",
+      "donors": [
+        "03",
+        "04"
+      ],
+      "prediction_support_Ah": "4.922932",
+      "query_A": "15/2",
+      "weight": "14/9"
+    },
+    {
+      "arms": {
+        "donor_corrected": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "-0.039623",
+              "common_voltage_Wh": "-0.001357",
+              "observation_status": "crossed",
+              "observed_Ah": "3.686755",
+              "observed_Wh": "12.966923",
+              "predicted_Ah": "3.674377",
+              "predicted_Wh": "12.925943",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.012378",
+              "signed_Wh": "-0.040980",
+              "within_0_25_Wh_and_0_10_Ah": true
+            },
+            "3": {
+              "charge_reach_Wh": "-0.024069",
+              "common_voltage_Wh": "-0.003139",
+              "observation_status": "crossed",
+              "observed_Ah": "4.443916",
+              "observed_Wh": "15.328058",
+              "predicted_Ah": "4.435898",
+              "predicted_Wh": "15.300851",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.008017",
+              "signed_Wh": "-0.027207",
+              "within_0_25_Wh_and_0_10_Ah": true
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.001781",
+            "knots": 4488,
+            "max_absolute_V": "0.014881",
+            "shared_Ah": "4.922523",
+            "signed_common_Wh": "-0.006548"
+          }
+        },
+        "donor_mean": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "-0.070361",
+              "common_voltage_Wh": "-0.017425",
+              "observation_status": "crossed",
+              "observed_Ah": "3.686755",
+              "observed_Wh": "12.966923",
+              "predicted_Ah": "3.664779",
+              "predicted_Wh": "12.879136",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.021976",
+              "signed_Wh": "-0.087786",
+              "within_0_25_Wh_and_0_10_Ah": true
+            },
+            "3": {
+              "charge_reach_Wh": "-0.036096",
+              "common_voltage_Wh": "-0.020521",
+              "observation_status": "crossed",
+              "observed_Ah": "4.443916",
+              "observed_Wh": "15.328058",
+              "predicted_Ah": "4.431896",
+              "predicted_Wh": "15.271440",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.012020",
+              "signed_Wh": "-0.056617",
+              "within_0_25_Wh_and_0_10_Ah": true
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.005153",
+            "knots": 4488,
+            "max_absolute_V": "0.028245",
+            "shared_Ah": "4.922523",
+            "signed_common_Wh": "-0.025365"
+          }
+        },
+        "local_affine": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "-0.761106",
+              "common_voltage_Wh": "-0.075791",
+              "observation_status": "crossed",
+              "observed_Ah": "3.686755",
+              "observed_Wh": "12.966923",
+              "predicted_Ah": "3.450264",
+              "predicted_Wh": "12.130026",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.236491",
+              "signed_Wh": "-0.836897",
+              "within_0_25_Wh_and_0_10_Ah": false
+            },
+            "3": {
+              "charge_reach_Wh": "-0.228118",
+              "common_voltage_Wh": "-0.105039",
+              "observation_status": "crossed",
+              "observed_Ah": "4.443916",
+              "observed_Wh": "15.328058",
+              "predicted_Ah": "4.368326",
+              "predicted_Wh": "14.994902",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.075589",
+              "signed_Wh": "-0.333156",
+              "within_0_25_Wh_and_0_10_Ah": false
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.027835",
+            "knots": 4488,
+            "max_absolute_V": "0.134920",
+            "shared_Ah": "4.922523",
+            "signed_common_Wh": "-0.137018"
+          }
+        },
+        "own_5A": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "1.300359",
+              "common_voltage_Wh": "0.326184",
+              "observation_status": "crossed",
+              "observed_Ah": "3.686755",
+              "observed_Wh": "12.966923",
+              "predicted_Ah": "4.087637",
+              "predicted_Wh": "14.593466",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.400882",
+              "signed_Wh": "1.626543",
+              "within_0_25_Wh_and_0_10_Ah": false
+            },
+            "3": {
+              "charge_reach_Wh": "0.338935",
+              "common_voltage_Wh": "0.385624",
+              "observation_status": "crossed",
+              "observed_Ah": "4.443916",
+              "observed_Wh": "15.328058",
+              "predicted_Ah": "4.555496",
+              "predicted_Wh": "16.052617",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.111580",
+              "signed_Wh": "0.724559",
+              "within_0_25_Wh_and_0_10_Ah": false
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.083487",
+            "knots": 4488,
+            "max_absolute_V": "0.093630",
+            "shared_Ah": "4.922523",
+            "signed_common_Wh": "0.410965"
+          }
+        }
+      },
+      "cell": "03",
+      "donors": [
+        "02",
+        "04"
+      ],
+      "prediction_support_Ah": "4.922523",
+      "query_A": "15/2",
+      "weight": "14/9"
+    },
+    {
+      "arms": {
+        "donor_corrected": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "0.043659",
+              "common_voltage_Wh": "0.000797",
+              "observation_status": "crossed",
+              "observed_Ah": "3.703934",
+              "observed_Wh": "13.028375",
+              "predicted_Ah": "3.717573",
+              "predicted_Wh": "13.072831",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.013639",
+              "signed_Wh": "0.044456",
+              "within_0_25_Wh_and_0_10_Ah": true
+            },
+            "3": {
+              "charge_reach_Wh": "0.019934",
+              "common_voltage_Wh": "0.002500",
+              "observation_status": "crossed",
+              "observed_Ah": "4.443351",
+              "observed_Wh": "15.334558",
+              "predicted_Ah": "4.449992",
+              "predicted_Wh": "15.356992",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.006641",
+              "signed_Wh": "0.022434",
+              "within_0_25_Wh_and_0_10_Ah": true
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.001775",
+            "knots": 4488,
+            "max_absolute_V": "0.018922",
+            "shared_Ah": "4.922523",
+            "signed_common_Wh": "0.006026"
+          }
+        },
+        "donor_mean": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "-0.154377",
+              "common_voltage_Wh": "-0.026944",
+              "observation_status": "crossed",
+              "observed_Ah": "3.703934",
+              "observed_Wh": "13.028375",
+              "predicted_Ah": "3.655751",
+              "predicted_Wh": "12.847055",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.048183",
+              "signed_Wh": "-0.181320",
+              "within_0_25_Wh_and_0_10_Ah": true
+            },
+            "3": {
+              "charge_reach_Wh": "-0.033876",
+              "common_voltage_Wh": "-0.032817",
+              "observation_status": "crossed",
+              "observed_Ah": "4.443351",
+              "observed_Wh": "15.334558",
+              "predicted_Ah": "4.432070",
+              "predicted_Wh": "15.267865",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.011281",
+              "signed_Wh": "-0.066693",
+              "within_0_25_Wh_and_0_10_Ah": true
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.007105",
+            "knots": 4488,
+            "max_absolute_V": "0.012764",
+            "shared_Ah": "4.922523",
+            "signed_common_Wh": "-0.034341"
+          }
+        },
+        "local_affine": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "-0.691408",
+              "common_voltage_Wh": "-0.076233",
+              "observation_status": "crossed",
+              "observed_Ah": "3.703934",
+              "observed_Wh": "13.028375",
+              "predicted_Ah": "3.489017",
+              "predicted_Wh": "12.260735",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.214916",
+              "signed_Wh": "-0.767640",
+              "within_0_25_Wh_and_0_10_Ah": false
+            },
+            "3": {
+              "charge_reach_Wh": "-0.193479",
+              "common_voltage_Wh": "-0.101929",
+              "observation_status": "crossed",
+              "observed_Ah": "4.443351",
+              "observed_Wh": "15.334558",
+              "predicted_Ah": "4.379198",
+              "predicted_Wh": "15.039150",
+              "prediction_status": "crossed",
+              "signed_Ah": "-0.064153",
+              "signed_Wh": "-0.295408",
+              "within_0_25_Wh_and_0_10_Ah": false
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.026132",
+            "knots": 4488,
+            "max_absolute_V": "0.112855",
+            "shared_Ah": "4.922523",
+            "signed_common_Wh": "-0.128635"
+          }
+        },
+        "own_5A": {
+          "cutoffs": {
+            "16/5": {
+              "charge_reach_Wh": "1.280862",
+              "common_voltage_Wh": "0.325565",
+              "observation_status": "crossed",
+              "observed_Ah": "3.703934",
+              "observed_Wh": "13.028375",
+              "predicted_Ah": "4.098776",
+              "predicted_Wh": "14.634803",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.394843",
+              "signed_Wh": "1.606427",
+              "within_0_25_Wh_and_0_10_Ah": false
+            },
+            "3": {
+              "charge_reach_Wh": "0.342250",
+              "common_voltage_Wh": "0.383977",
+              "observation_status": "crossed",
+              "observed_Ah": "4.443351",
+              "observed_Wh": "15.334558",
+              "predicted_Ah": "4.555980",
+              "predicted_Wh": "16.060785",
+              "prediction_status": "crossed",
+              "signed_Ah": "0.112629",
+              "signed_Wh": "0.726227",
+              "within_0_25_Wh_and_0_10_Ah": false
+            }
+          },
+          "voltage": {
+            "MAE_V": "0.083694",
+            "knots": 4488,
+            "max_absolute_V": "0.092163",
+            "shared_Ah": "4.922523",
+            "signed_common_Wh": "0.411985"
+          }
+        }
+      },
+      "cell": "04",
+      "donors": [
+        "02",
+        "03"
+      ],
+      "prediction_support_Ah": "4.922523",
+      "query_A": "15/2",
+      "weight": "14/9"
+    }
+  ],
+  "freeze_sha256": "9cb5082b4ba5249b56f620fdc1ecf178b30c9fcbb6565595e897d9e375e6c829",
+  "source_roles": [
+    {
+      "Ah": "4.997659",
+      "cell": "02",
+      "current_A": "1/2",
+      "elapsed_s": "35985.230040",
+      "intervals": 1212,
+      "return_status": "return_observed",
+      "step": 7
+    },
+    {
+      "Ah": "4.923953",
+      "cell": "02",
+      "current_A": "5/2",
+      "elapsed_s": "7090.529980",
+      "intervals": 283,
+      "return_status": "return_observed",
+      "step": 12
+    },
+    {
+      "Ah": "4.929670",
+      "cell": "02",
+      "current_A": "5",
+      "elapsed_s": "3549.370000",
+      "intervals": 175,
+      "return_status": "return_observed",
+      "step": 17
+    },
+    {
+      "Ah": "4.922523",
+      "cell": "02",
+      "current_A": "15/2",
+      "elapsed_s": "2362.840000",
+      "intervals": 145,
+      "return_status": "return_unobserved",
+      "step": 22
+    },
+    {
+      "Ah": "5.001829",
+      "cell": "03",
+      "current_A": "1/2",
+      "elapsed_s": "36014.359980",
+      "intervals": 1213,
+      "return_status": "return_observed",
+      "step": 7
+    },
+    {
+      "Ah": "4.923743",
+      "cell": "03",
+      "current_A": "5/2",
+      "elapsed_s": "7090.310020",
+      "intervals": 283,
+      "return_status": "return_observed",
+      "step": 12
+    },
+    {
+      "Ah": "4.934683",
+      "cell": "03",
+      "current_A": "5",
+      "elapsed_s": "3552.950000",
+      "intervals": 175,
+      "return_status": "return_observed",
+      "step": 17
+    },
+    {
+      "Ah": "4.931758",
+      "cell": "03",
+      "current_A": "15/2",
+      "elapsed_s": "2367.280000",
+      "intervals": 147,
+      "return_status": "return_unobserved",
+      "step": 22
+    },
+    {
+      "Ah": "4.993267",
+      "cell": "04",
+      "current_A": "1/2",
+      "elapsed_s": "35953.070040",
+      "intervals": 1211,
+      "return_status": "return_observed",
+      "step": 7
+    },
+    {
+      "Ah": "4.927947",
+      "cell": "04",
+      "current_A": "5/2",
+      "elapsed_s": "7096.310020",
+      "intervals": 283,
+      "return_status": "return_observed",
+      "step": 12
+    },
+    {
+      "Ah": "4.931165",
+      "cell": "04",
+      "current_A": "5",
+      "elapsed_s": "3550.420000",
+      "intervals": 176,
+      "return_status": "return_observed",
+      "step": 17
+    },
+    {
+      "Ah": "4.922932",
+      "cell": "04",
+      "current_A": "15/2",
+      "elapsed_s": "2363.030000",
+      "intervals": 147,
+      "return_status": "return_unobserved",
+      "step": 22
+    }
+  ],
+  "status": "PASS",
+  "summary": {
+    "15/2": {
+      "cutoffs": {
+        "16/5": {
+          "arms": {
+            "donor_corrected": {
+              "MAE_Wh": "0.029062",
+              "observed_and_predicted_crossing_cells": 3,
+              "within_joint_tolerance_cells": 3
+            },
+            "donor_mean": {
+              "MAE_Wh": "0.179967",
+              "observed_and_predicted_crossing_cells": 3,
+              "within_joint_tolerance_cells": 2
+            },
+            "local_affine": {
+              "MAE_Wh": "0.821268",
+              "observed_and_predicted_crossing_cells": 3,
+              "within_joint_tolerance_cells": 0
+            },
+            "own_5A": {
+              "MAE_Wh": "1.664335",
+              "observed_and_predicted_crossing_cells": 3,
+              "within_joint_tolerance_cells": 0
+            }
+          },
+          "common_crossing_cells": 3,
+          "paired_corrected_minus_local_cells": 3,
+          "strict_improvements": 3,
+          "strict_losses": 0
+        },
+        "3": {
+          "arms": {
+            "donor_corrected": {
+              "MAE_Wh": "0.017164",
+              "observed_and_predicted_crossing_cells": 3,
+              "within_joint_tolerance_cells": 3
+            },
+            "donor_mean": {
+              "MAE_Wh": "0.082527",
+              "observed_and_predicted_crossing_cells": 3,
+              "within_joint_tolerance_cells": 3
+            },
+            "local_affine": {
+              "MAE_Wh": "0.319055",
+              "observed_and_predicted_crossing_cells": 3,
+              "within_joint_tolerance_cells": 0
+            },
+            "own_5A": {
+              "MAE_Wh": "0.744584",
+              "observed_and_predicted_crossing_cells": 3,
+              "within_joint_tolerance_cells": 0
+            }
+          },
+          "common_crossing_cells": 3,
+          "paired_corrected_minus_local_cells": 3,
+          "strict_improvements": 3,
+          "strict_losses": 0
+        }
+      },
+      "mean_profile_MAE_V": {
+        "donor_corrected": "0.001295",
+        "donor_mean": "0.008129",
+        "local_affine": "0.026948",
+        "own_5A": "0.085080"
+      }
+    },
+    "5/2": {
+      "cutoffs": {
+        "16/5": {
+          "arms": {
+            "donor_corrected": {
+              "MAE_Wh": "0.003283",
+              "observed_and_predicted_crossing_cells": 3,
+              "within_joint_tolerance_cells": 3
+            },
+            "donor_mean": {
+              "MAE_Wh": "0.024015",
+              "observed_and_predicted_crossing_cells": 3,
+              "within_joint_tolerance_cells": 3
+            },
+            "local_affine": {
+              "MAE_Wh": "0.138089",
+              "observed_and_predicted_crossing_cells": 3,
+              "within_joint_tolerance_cells": 3
+            },
+            "own_5A": {
+              "MAE_Wh": "1.361159",
+              "observed_and_predicted_crossing_cells": 3,
+              "within_joint_tolerance_cells": 0
+            }
+          },
+          "common_crossing_cells": 3,
+          "paired_corrected_minus_local_cells": 3,
+          "strict_improvements": 3,
+          "strict_losses": 0
+        },
+        "3": {
+          "arms": {
+            "donor_corrected": {
+              "MAE_Wh": "0.006540",
+              "observed_and_predicted_crossing_cells": 3,
+              "within_joint_tolerance_cells": 3
+            },
+            "donor_mean": {
+              "MAE_Wh": "0.018756",
+              "observed_and_predicted_crossing_cells": 3,
+              "within_joint_tolerance_cells": 3
+            },
+            "local_affine": {
+              "MAE_Wh": "0.181723",
+              "observed_and_predicted_crossing_cells": 3,
+              "within_joint_tolerance_cells": 3
+            },
+            "own_5A": {
+              "MAE_Wh": "0.738628",
+              "observed_and_predicted_crossing_cells": 3,
+              "within_joint_tolerance_cells": 0
+            }
+          },
+          "common_crossing_cells": 3,
+          "paired_corrected_minus_local_cells": 3,
+          "strict_improvements": 3,
+          "strict_losses": 0
+        }
+      },
+      "mean_profile_MAE_V": {
+        "donor_corrected": "0.000618",
+        "donor_mean": "0.002488",
+        "local_affine": "0.014738",
+        "own_5A": "0.097483"
+      }
+    }
+  },
+  "version": "en02/m50-rate-transfer/1.0.0"
+}

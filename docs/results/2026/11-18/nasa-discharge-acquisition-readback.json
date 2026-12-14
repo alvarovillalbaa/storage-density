@@ -1,0 +1,14 @@
+{
+  "format_reference_and_structure_render_hashes_verified": true,
+  "outer_package_CRC32": "c16d4cb5",
+  "range_response_headers": {
+    "en02-nasa-outer-tail.headers": "HTTP/1.1 206 Partial Content\r\nx-amz-id-2: 1hzyWkkz9XnY1Ih3B7c4rNGOlgFFxclEW3jona+3x6deJRP6wQnG7EDHTplWwNp8hkTjF//bDz4=\r\nx-amz-request-id: 5199DESGDGR6WM0P\r\nServer: AmazonS3\r\nDate: Wed, 18 Nov 2026 07:42:19 GMT\r\nLast-Modified: Sun, 18 Sep 2022 03:42:06 GMT\r\nETag: \"d97c40652800c2cce87ad16b0ff15dff-13\"\r\nAccept-Ranges: bytes\r\nContent-Range: bytes 209643113-209708669/209708670\r\nContent-Type: application/zip\r\nContent-Length: 65557\r\n\r\n",
+    "en02-nasa-selected-local.headers": "HTTP/1.1 206 Partial Content\r\nx-amz-id-2: amPCv9GLUK48AHln8W4dfDTYk5FoJAlEQn1UuDCOGX/ud6Er2rAq7W678+y46gDM/siUi7P9XIFT269lKcc8ROjLweqCG+8c\r\nx-amz-request-id: R97D12HJCPZ2VNDR\r\nServer: AmazonS3\r\nDate: Wed, 18 Nov 2026 07:43:44 GMT\r\nLast-Modified: Sun, 18 Sep 2022 03:42:06 GMT\r\nETag: \"d97c40652800c2cce87ad16b0ff15dff-13\"\r\nAccept-Ranges: bytes\r\nContent-Range: bytes 56531430-56531685/209708670\r\nContent-Type: application/zip\r\nContent-Length: 256\r\n\r\n",
+    "en02-nasa-selected-payload.headers": "HTTP/1.1 206 Partial Content\r\nx-amz-id-2: +z04YaMGwcJ1f//m886yzoJ5/gAI6qLXlResPbfId2oN8fmc7K3UYoYxr5cL6PQlQNiQS4sVZ1BwdnMc6vZkmxMVNjzjHflC\r\nx-amz-request-id: 4MJ3SAK4TJPYQGB2\r\nServer: AmazonS3\r\nDate: Wed, 18 Nov 2026 07:44:18 GMT\r\nLast-Modified: Sun, 18 Sep 2022 03:42:06 GMT\r\nETag: \"d97c40652800c2cce87ad16b0ff15dff-13\"\r\nAccept-Ranges: bytes\r\nContent-Range: bytes 56531517-67657630/209708670\r\nContent-Type: application/zip\r\nContent-Length: 11126114\r\n\r\n"
+  },
+  "raw_source_archive_and_README_preserved": true,
+  "raw_source_zip_bytes": 11123439,
+  "source_transfer_cap_bytes": 16777216,
+  "source_transferred_bytes": 11191927,
+  "status": "PASS"
+}

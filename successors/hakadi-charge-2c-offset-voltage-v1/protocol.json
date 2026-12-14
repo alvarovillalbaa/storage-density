@@ -1,0 +1,11 @@
+{
+  "study": "en02/hakadi-charge-2c-offset-voltage/1.0.0",
+  "offset_power_verification_sha256": "08530b308f9cdd39fa06606d81c018bf7af7d113929bd56748b97f26846a6926",
+  "opening_offset_allowance_mAh": [148, 150],
+  "power_roles": ["dispatch", "dispatch_with_reserve"],
+  "count": 83,
+  "excluded_seed_ticks": 40400,
+  "attaining_seed_ticks": 40760,
+  "outer_current_units_per_A": 1000000,
+  "maximum_subdivisions_per_case": 16384
+}

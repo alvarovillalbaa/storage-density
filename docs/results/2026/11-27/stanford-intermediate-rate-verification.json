@@ -1,0 +1,72 @@
+{
+  "study": "en02/stanford-intermediate-rate/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "7e16b59137148b624943eb628259748bcc7e3f4373ddad56d4db6d42532173ce",
+  "source": {
+    "dataset": "https://data.mendeley.com/datasets/kxsbr4x3j2/2",
+    "dataset_doi": "10.17632/kxsbr4x3j2.2",
+    "data_article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7941039/",
+    "authors": ["Edoardo Catenaro", "Simona Onori"],
+    "license": "CC BY 4.0",
+    "prior_frontier_receipt_sha256": "4b66425ea91980cbfbccb82ef143a9c7b7d644616a65a859a7a739a367abe843",
+    "registered_specimens": 18,
+    "verified_new_workbooks": 36,
+    "total_new_workbook_bytes": 46735911,
+    "new_step5_samples": 57771,
+    "published_hashes_of_comparator_workbooks_read_back": 72,
+    "rate_labels_C": [1, 2, 3],
+    "chamber_C": [5, 25]
+  },
+  "primary": {
+    "dwell_s": 60,
+    "chamber_C": 5,
+    "cohort": "LG INR21700-M50",
+    "sensing_arm": "adverse",
+    "all_six_at_2C_meet_300_W_per_kg_and_5_K": true,
+    "power_ceiling_W_per_kg_at_5_K_rounded": {"rates_1_and_3": 259.089402, "rates_1_2_and_3": 498.237669},
+    "minimum_rise_K_at_300_W_per_kg_rounded": {"rates_1_and_3": 5.224372, "rates_1_2_and_3": 2.727261},
+    "common_rate_frontier_panels_changed": 43,
+    "frontier_panels": 90,
+    "matching_midpoint_classes_at_300_W_per_kg_and_5_K_each_arm": 36,
+    "eligible_measured_2C_rows_each_arm": 23,
+    "nominal_midpoint_cutoff_work_mae_Wh_rounded": 1.172508,
+    "maximum_nominal_midpoint_energy_error": {
+      "workbook": "LFP_k2_2C_25degC.xlsx",
+      "absolute_work_error_Wh_rounded": 5.737380,
+      "first_contact_s_rounded": 23.605018,
+      "observed_work_Wh_rounded": 0.100023
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "new_step5_rows_matched_by_two_xml_readers": 57771,
+    "independent_2C_prefix_checks": 540,
+    "independent_cutoff_work_checks_all_rates": 108,
+    "independent_frontier_panels": 90,
+    "independent_midpoint_sensing_checks": 108,
+    "original_paired_frontiers_reproduced": 90,
+    "focused_tests_per_runtime": 3,
+    "native_unit_tests": 25,
+    "native_exact_replay": {"pilot": 8, "main": 816},
+    "gitless": {
+      "primary_replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "files": 60,
+      "bytes": 6274520,
+      "denial_probes": ["socket creation", "DNS", "original checkout reads", "file writes", "directory creation"],
+      "tamper_refusals": ["wrong method pin", "changed 2C extract", "changed first attempt", "changed study"]
+    }
+  },
+  "files_sha256": {
+    "successors/stanford-intermediate-rate-v1/freeze.json": "7e16b59137148b624943eb628259748bcc7e3f4373ddad56d4db6d42532173ce",
+    "successors/stanford-intermediate-rate-v1/source-manifest.json": "0d7a984f77552c5bad294ce5ae668bbf5ee36de0811773245eb182a9a9a8bfca",
+    "successors/stanford-intermediate-rate-v1/source-readback.json": "3d60056414f0e073f90c214fce9158fd10198852c182ee014c1ef99d36d8696a",
+    "successors/stanford-intermediate-rate-v1/step5-2c.csv.gz": "1d5fa334dc31a709351b1da0543375b595df625bfe46296011fcb94dcd6a331f",
+    "successors/stanford-intermediate-rate-v1/results/first-attempt.json": "6389e1bce23dc52e4ac2584eefb4b670afebd35948548cd734730dfbec61a62c",
+    "successors/stanford-intermediate-rate-v1/results/study.json": "65e592c8c563076d08926160aec8f978321f1ac37d8290af9e1883cecfa6bcea",
+    "successors/stanford-intermediate-rate-v1/results/audit.json": "aa3c31da011b1b8374b36db132a105a706db047e6e622753ed03301091a0b50d",
+    "successors/stanford-intermediate-rate-v1/results/export-manifest.json": "284a333e65939ef68753653ae334e8b0b27077437fc7db0814b73ae677b282c9",
+    "docs/results/2026/11-27/stanford-intermediate-rate-findings.md": "d03dd9d34291dc384db235073205ad68c19bd047ca7f9bf49b66a6bf284210ac"
+  },
+  "remaining_scientific_evidence": "Cause of the early A123 first contact, independent cell lots, validated measurement uncertainty, core temperature, dynamic current and integrated pack performance."
+}

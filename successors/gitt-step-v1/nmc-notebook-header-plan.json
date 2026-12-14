@@ -1,0 +1,11 @@
+{
+  "source": "10.17632/98thdkgp8z.1",
+  "selection": "The complete admitted central directory has five I-V_cycler_tr_{4,8,10,16,32}mins.npyfiles and separately five heat-sensor files. Inspect the author example notebook as documentation only;do not execute it or its outputs. Electrical measurement question retains all five declared rest times,not a favourable subset.",
+  "member": "example_code.ipynb",
+  "member_compressed_bytes": 119417,
+  "member_decoded_bytes": 343779,
+  "member_CRC32": "2180a847",
+  "object_ETag": "\"ed05bb0dacd60ecc5088e4a1ee87dca1\"",
+  "request": {"id":"nmc-notebook-header","range":"bytes=0-255","maximum_bytes":256,"url":"https://data.mendeley.com/public-files/datasets/98thdkgp8z/files/8f1c2470-88ef-46af-9b9f-a806248b3a06/file_downloaded"},
+  "policy": "One public HTTPSGET,HTTP1.1,TLS verified,If-Match exactETag,at most3HTTPSredirects,no retries/authentication,30smaximum. Require206,exactContent-Range/ETag/body length and local ZIPfilename/method before registering the compressed-body range. No full-archive SHAclaim."
+}

@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE_LFP_COHORT_NOT_ACQUIRED",
+  "scientific_matrix_started": false,
+  "dataset": "10.17632/68rs3d99zc.2",
+  "registered_rates": ["C/6","C/3","C/2","1C"],
+  "numeric_files_in_official_folder": 4,
+  "numeric_total_original_bytes": 68919307,
+  "C6_original_bytes": 68378136,
+  "format_inspection": "The exact206prefix is a256byteMATLAB5header. Its first data tag is miCOMPRESSED(type15),declaring33749599compressed bytes for the first element. It is not an uncompressed68MBrepresentation that can be assumed to fit the8MiBpersisted-source scope. No complete C/6body or original full-file hash is claimed.",
+  "archive_status": "Official archive HEAD returned403after redirect. No archive body and no retry/bypass. The signed redirect header is retained locally as a failed transport record,not an acquired scientific source.",
+  "numeric_originals_acquired": 0,
+  "three_rate_subset_admitted_as_complete": false,
+  "decision": "Keep this four-rate study pending storage-compatible complete acquisition. Do not weaken its cohort or infer missing C/6behavior. A different complete dataset can advance the general measured-current interruption question under a separately recorded source-selection protocol.",
+  "preservation": "All original plans,metadata,README,property image,failed query route,format prefix and acquisition setup refusals remain unchanged. No old EN02science or native SDK changed."
+}

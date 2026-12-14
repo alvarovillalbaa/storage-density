@@ -1,0 +1,13 @@
+{
+  "owner_files": {
+    "AGENTS.md": "bccf778f7d13a18353974094284aa1652724e09b64b3405ef0c765a31c04d87e",
+    "docs/references/model.md": "acad2805512cba62c77d5697477c5be8d6f3a445d7c54dbee25f66f297485294",
+    "docs/results/2026/11-19/new-cell-recovery-findings.md": "e34a52ca48895bc0af491f36ccde5a34f5645d91a0de547cae74f00fa4b21263",
+    "docs/results/2026/11-19/regular-solution-findings.md": "e3b140771c945d7225a6a8c8dfd7ce2f75173f5e8c8ec5ef6b3301dfe572f6b4",
+    "docs/sources/EN-02-storage-density.md": "735fff24a05820b5fae6cc264c772207dc534555c632d9332b55684b561dc973",
+    "successors/regular-solution-v1/freeze.json": "4d1e811df13be49d56d9dd68d63f1920b6a12dc69ab93d941e5cbd644bb5299f",
+    "successors/regular-solution-v1/protocol.json": "15aef14226ccd45fbe81635fc000767023b1b388a7b935a135ec934d323005f6",
+    "successors/regular-solution-v1/results/study.json": "ff48c44a5a90732f745f02b4dbd42c2797f1478540eb9e8ab0116b0d1ea49153"
+  },
+  "scope": "Preserved generic bulk equilibrium and earlier exposed-cell failures;new finite-rest source is not admitted as electrode stoichiometry,OCV calibration,pack/thermal/lifetime evidence."
+}

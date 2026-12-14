@@ -1,0 +1,33 @@
+{
+  "capacity_relative_diagnostic_threshold": "0.01",
+  "cells": [
+    "B0025",
+    "B0026"
+  ],
+  "independent_absolute_tolerance": "1e-60",
+  "limits": [
+    "Only source-labeledB0025/B0026 histories in the acquired NASA package. B0027/B0028 remain unparsed. No new laboratory experiment,authenticated serial/lot identity or complete pre-release cell history is established.",
+    "Exact source-decimal/binary interpretation and sample-linear V/I quadrature do not establish real pulse waveforms,physical integration accuracy or source Capacity reduction semantics. Source date vectors retain unknown timezone.",
+    "All source discharges,invalid records,chronology issues and complete-trace duplicates are retained. Quality inspection exposes both designated cell roles;there is no untouched confirmatory holdout.",
+    "Source README calls load fields Current_charge/Voltage_charge;raw files use Current_load/Voltage_load. Explicit measured-negative/load-positive sign mappings are authored and raw fields are preserved.",
+    "The shared MAT tree parser and source metadata remain trusted. Native-array numeric decoding and independent Decimal Simpson controls do not constitute an independent full MATLAB reader or formal proof.",
+    "No model/parameter fit,chemistry ranking,pack/device performance,thermal/lifetime validation,calibrated uncertainty or hardware/operating authority. Earlier voltage duplicate,chemical discrepancies and all prior failed findings remain unchanged.",
+    "NASA portal does not specify a redistribution license. Local primary-source research copy only;no redistribution right,endorsement or general license for original code inferred.",
+    "Storage Guard fails. No installation,dependency change,current copied source export,fresh-install proof,publication,infrastructure or recovered-laptop merge. Raw source transfer cap16MiB and temporary-plus-retained cap32MiB remain unchanged."
+  ],
+  "maximum_operations_per_cell": 1024,
+  "maximum_report_bytes": 2097152,
+  "question": "Can released source V/I/T histories support complete digital-channel accounting and source-capacity comparisons under explicitly separate cutoff/interpolation conventions?",
+  "registration": "All selected source records,all discharge histories,no fit or result-driven replacement. Schema-only preseal decode is exposed;no measured quality,capacity or energy result computed before seal.",
+  "roles": {
+    "B0025": "development-designated;quality audit only",
+    "B0026": "reserved-validation-designated;quality exposed;not untouched holdout"
+  },
+  "sampling_gap_diagnostic_s": "2",
+  "source_cutoffs_V": {
+    "B0025": "2.0",
+    "B0026": "2.2"
+  },
+  "source_readme_capacity_cutoff_V": "2.7",
+  "version": "en02/nasa-discharge-intake/1.0.1"
+}

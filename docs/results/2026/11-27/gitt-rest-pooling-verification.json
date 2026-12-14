@@ -1,0 +1,65 @@
+{
+  "study": "en02/gitt-rest-pooling/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset": "https://data.mendeley.com/datasets/98thdkgp8z/1",
+    "licence": "CC BY 4.0",
+    "cell": "1 Ah NMC811/graphite full cell",
+    "rest_labels_minutes": [4, 8, 10, 16, 32],
+    "earlier_slope_decisions": 73,
+    "same_ordinal_residual_groups": 26,
+    "multi_record_groups": 21,
+    "singleton_groups": 5,
+    "input_files_pinned": 12
+  },
+  "primary": {
+    "common_slope_all_63_group_history_comparisons": {
+      "local_rate_cap": {"compatible": 0, "joint_excluded": 63, "individual_exclusion": 0},
+      "held_out_rate_cap": {"compatible": 43, "joint_excluded": 7, "individual_exclusion": 13},
+      "without_rate_cap": {"compatible": 55, "joint_excluded": 8, "individual_exclusion": 0}
+    },
+    "common_slope_at_0_5_mV_of_36": {
+      "local_rate_cap": 0, "held_out_rate_cap": 26, "without_rate_cap": 29
+    },
+    "relative_discharged_charge": {
+      "conditional_intersample_envelope": "signed current remains between adjacent recorded endpoints",
+      "nominal_half_step_mAh": 12.5,
+      "five_record_ordinals": 38,
+      "ordinals_with_spread_bounded_by_half_step": 22,
+      "ordinals_with_spread_bracket_crossing_half_step": 16,
+      "matched_groups_with_spread_bounded_by_half_step": 8,
+      "uncapped_comparisons_in_those_groups": 24,
+      "uncapped_common_slope_exclusions_in_those_groups": 0,
+      "local_cap_common_slope_exclusions_in_those_groups": 24,
+      "uncapped_exclusions_with_charge_bracket_crossing_half_step": 8
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_unit_tests_per_python": 3,
+    "focused_python_versions": ["3.11.16", "3.12.14"],
+    "independently_decoded_current_rows": 176320,
+    "independently_reconstructed_pulse_starts": 190,
+    "verified_joint_slope_roles_with_every_record_admitted": 176,
+    "isolated_paths": 21,
+    "isolated_logical_bytes": 4384295,
+    "isolated_byte_exact_replay_python": "3.11.16",
+    "isolated_independent_audit_python": "3.12.14",
+    "isolated_denial_probes": 5,
+    "isolated_tamper_refusals": 4,
+    "native_unit_tests": 25,
+    "native_replay": {"python": "3.12.14", "pilot": 8, "main": 816, "fnd01_envelopes": 31},
+    "native_other_runtime_observation": "An initial check with the available Python 3.11.8 environment differed from retained pilot bytes. The native reference check then passed with the existing Python 3.12.14 environment.",
+    "workspace_unit_tests": 18,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/gitt-rest-pooling-v1/freeze.json": "00da3e845174394fc4bf068d8a4bcb61705ba73c03aeeb5b3b416ad88a622885",
+    "successors/gitt-rest-pooling-v1/results/first-attempt.json": "8b423a8045729a979285a2ad4df1ef6ece7c181ced3ca98f439bcf9345a2c157",
+    "successors/gitt-rest-pooling-v1/results/study.json": "20307145769e3ecb01020c567252e5e358322a18cd2246b6f1ef671ac5a6f4b1",
+    "successors/gitt-rest-pooling-v1/results/audit.json": "b8853a2311690d94506d90b2017640420876138ad6ead5859ab5263b577dc802",
+    "successors/gitt-rest-pooling-v1/results/export-manifest.json": "af818e5c251d79036e9d6e7a291dac6cceb5ca29cb350923f944524c5f49dd94",
+    "docs/results/2026/11-27/gitt-rest-pooling-findings.md": "3431fb01262739144b813fd70abfeb7693fbe6e14d2d34d3f4daca826a7a8f84"
+  },
+  "scope": "One measured NMC811/graphite full cell, selected exposed windows, inherited midpoint-clock projections and fitted nuisance terms. Nominal pulse ordinals and bounded relative charge do not establish absolute SOC, a causal rest effect, electrode diffusion or pack evidence."
+}

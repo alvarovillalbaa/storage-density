@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "python": "3.11.16 (main, Aug 12 2026, 23:03:19) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "network_denial_probes": 3,
+  "copied_source_export": false,
+  "records": [
+    {
+      "argv": [
+        "successors/oxygen-metrology-v1/study.py",
+        "replay",
+        "--freeze-sha256",
+        "594fa46ecae633b9288edf4e555d8f7156aad6a4a2b8c26eba7ad74594bf5d51",
+        "--study-sha256",
+        "0e1698e87fe4b5ed749513159e3dcbe1308831f61ea80ab468e5c42d554a117f",
+        "--audit-sha256",
+        "1880223d88289666ed738543a24be770bb7c30f60875e55eb4e09b4d8bbe2c12"
+      ],
+      "returncode": 0,
+      "stdout": "{\"status\": \"PASS\", \"file\": \"study.json\", \"sha256\": \"0e1698e87fe4b5ed749513159e3dcbe1308831f61ea80ab468e5c42d554a117f\"}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "successors/oxygen-metrology-v1/study.py",
+        "audit-replay",
+        "--freeze-sha256",
+        "594fa46ecae633b9288edf4e555d8f7156aad6a4a2b8c26eba7ad74594bf5d51",
+        "--study-sha256",
+        "0e1698e87fe4b5ed749513159e3dcbe1308831f61ea80ab468e5c42d554a117f",
+        "--audit-sha256",
+        "1880223d88289666ed738543a24be770bb7c30f60875e55eb4e09b4d8bbe2c12"
+      ],
+      "returncode": 0,
+      "stdout": "{\"status\": \"PASS\", \"file\": \"independent.json\", \"sha256\": \"1880223d88289666ed738543a24be770bb7c30f60875e55eb4e09b4d8bbe2c12\"}\n",
+      "stderr": ""
+    }
+  ]
+}

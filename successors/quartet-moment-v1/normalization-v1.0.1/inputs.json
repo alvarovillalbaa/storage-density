@@ -1,0 +1,12 @@
+{
+  "windows": [{"id":"full_0_24h","first_source_index":0},{"id":"tail_12_24h","first_source_index":720},{"id":"tail_23_24h","first_source_index":1380}],
+  "source_index_strides": [3,6,12,24,48,96,192,384],
+  "uniform_error_budgets_V": ["0","1/10000","1/1000"],
+  "integer_voltage_scale_per_V":1000000,
+  "source_traces":18,
+  "source_samples":25938,
+  "trace_window_roles":54,
+  "lag_roles":432,
+  "lag_budget_roles":1296,
+  "exact_clock_required":true
+}

@@ -1,0 +1,209 @@
+{
+  "status": "PASS",
+  "date": "2026-11-28",
+  "parent_receipt": {
+    "path": "docs/results/2026/11-28/hakadi-sodium-voltage-window-verification.json",
+    "sha256": "e54d08e1876c55ea97dc9a1d023b19c2952eb7e74555c50423069c818e0b2719"
+  },
+  "source": {
+    "project": "MaxMax-embedded/hakadi_soidum_ion_18650",
+    "source_commit": "a13c42d6191927a813bdb9e4ea525579c1c8a130",
+    "projection_sha256": "1e9ccc32b988a1c479cdd7c813b02f216af3c46ad02ada2189085ce5f0e1cf77",
+    "specimens": 2,
+    "traces": 4
+  },
+  "studies": [
+    {
+      "path": "successors/hakadi-sodium-coupled-cutoff-v1",
+      "freeze_sha256": "a76bfcd7683dec886a50e234593401812121dacb9a3daa9791a22fd7c0bbe496",
+      "study_sha256": "c33f2b19597eccf057abdfcb0685c3a0af9dea246ea251114953a6aac22a6487"
+    },
+    {
+      "path": "successors/hakadi-sodium-cutoff-skew-v1",
+      "freeze_sha256": "5ccc836174c9e641f0ff3808efbcfdafc68a7117650f055ab7c52a18ed7cfb90",
+      "study_sha256": "b50d570d31dd63710380b02a4bc1d0afdc1c8f6a49780628c696223b20b9bbfb"
+    }
+  ],
+  "primary": {
+    "nominal_cutoff_range_V": [
+      "41/20",
+      "16/5"
+    ],
+    "individual_cutoff_allowance_V": "1/40",
+    "charge_reach_dominates_both_under_shared_offset_V": [
+      "24297/10000",
+      "16/5"
+    ],
+    "same_guarded_verdicts": {
+      "independent": {
+        "left_closed_right_open": [
+          [
+            20500,
+            32000,
+            "UNRESOLVED",
+            true
+          ]
+        ],
+        "tick_counts": {
+          "BOTH_ORDERS": 0,
+          "CHARGE_REACH": 0,
+          "POSITIVE_TOTAL_LOSS": 11500,
+          "UNRESOLVED": 11500,
+          "VOLTAGE": 0
+        },
+        "upper_endpoint": [
+          "UNRESOLVED",
+          true
+        ]
+      },
+      "shared": {
+        "left_closed_right_open": [
+          [
+            20500,
+            24297,
+            "UNRESOLVED",
+            true
+          ],
+          [
+            24297,
+            32000,
+            "CHARGE_REACH",
+            true
+          ]
+        ],
+        "tick_counts": {
+          "BOTH_ORDERS": 0,
+          "CHARGE_REACH": 7703,
+          "POSITIVE_TOTAL_LOSS": 11500,
+          "UNRESOLVED": 3797,
+          "VOLTAGE": 0
+        },
+        "upper_endpoint": [
+          "CHARGE_REACH",
+          true
+        ]
+      }
+    },
+    "differential_cutoff_limits_at_3V": [
+      {
+        "cell": 1,
+        "failure_at_infimum": false,
+        "failure_infimum_ticks": 496,
+        "nominal_ticks": 30000,
+        "witness": {
+          "absolute_difference_ticks": "993/2",
+          "effective_cutoffs_ticks": [
+            "30249",
+            "59505/2"
+          ],
+          "margin_Wh": [
+            "-7337430459338510095671074570543451305761/34226566206162193840410986545152000000000000",
+            "-117398887349416129891644671743398036660649/547625059298595101446575784722432000000000000"
+          ],
+          "total_loss_Wh": "169888796797901/1080000000000000"
+        }
+      },
+      {
+        "cell": 2,
+        "failure_at_infimum": false,
+        "failure_infimum_ticks": 373,
+        "nominal_ticks": 30000,
+        "witness": {
+          "absolute_difference_ticks": "747/2",
+          "effective_cutoffs_ticks": [
+            "30126",
+            "59505/2"
+          ],
+          "margin_Wh": [
+            "-396039044042835919806433985786882996300917/2738125296492975507232878923612160000000000000",
+            "-316831235234268611128358554427587806343529/2190500237194380405786303138889728000000000000"
+          ],
+          "total_loss_Wh": "2946465327949/28800000000000"
+        }
+      }
+    ]
+  },
+  "checks": {
+    "owner_unit_tests": 25,
+    "focused_tests_per_isolated_runtime": 7,
+    "native_3_12_replay_scheduled_counts": {
+      "pilot": 8,
+      "main": 816
+    },
+    "native_report_artifacts_exact": true,
+    "native_export_outputs_reproduced": 32,
+    "fnd01_retained_manifests": 31,
+    "fnd01_linked_results": 24,
+    "fnd01_tamper_modes_refused": 3,
+    "native_runtime_note": "The combined verifier under Python 3.11 refused the retained native pilot replay. Python 3.12 reproduced the native numerical and export artifacts, and Python 3.11 separately validated the retained FND-01 envelopes and linked bundles.",
+    "independent_audits": {
+      "cutoff": {
+        "checkpoint_extrema_checked": 20,
+        "common_effective_threshold_cells_checked": 24002,
+        "continuous_atomic_interval_checks": 69000,
+        "independent_charge_queries": 29132,
+        "source_samples": 106363,
+        "source_traces": 4,
+        "status": "PASS",
+        "study_sha256": "c33f2b19597eccf057abdfcb0685c3a0af9dea246ea251114953a6aac22a6487",
+        "top_endpoint_checks": 6
+      },
+      "skew": {
+        "effective_high_current_positions_checked": 5010,
+        "failure_witnesses_checked": 9,
+        "skew_boundaries_checked": 10,
+        "status": "PASS",
+        "study_sha256": "b50d570d31dd63710380b02a4bc1d0afdc1c8f6a49780628c696223b20b9bbfb"
+      }
+    },
+    "staged_file_count": 39,
+    "isolated_source_replay": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replays": 2,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "mkdir"
+      ],
+      "focused_tests_per_runtime": 7,
+      "fresh_installation": false,
+      "gitless": true,
+      "logical_bytes": 862465,
+      "payload_bytes_copied": 0,
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals_each": [
+        "wrong freeze pin",
+        "wrong outcome pin"
+      ],
+      "temporary_tree_removed": true
+    }
+  },
+  "evidence_boundary": "Measured terminal curves, alignment by extracted charge, and authored effective-cutoff uncertainty. Lab calibration, temperature-controlled tests, electrochemical mechanism and pack-level transfer remain unverified.",
+  "files_sha256": {
+    "docs/results/2026/11-28/hakadi-sodium-coupled-cutoff-findings.md": "6ea459ac593337449383736f916544c747cdce5a938be93b97d2a52127732c72",
+    "successors/hakadi-sodium-coupled-cutoff-v1/README.md": "77481282166c9d9916a5ffc4c89397c4e907c30bb6009ae9d67b12bf13a35bff",
+    "successors/hakadi-sodium-coupled-cutoff-v1/audit_cutoff.py": "77ce19bba574b94972ae3d369dc9fdb9998a5f7367293ba01b913fe92d4a0d21",
+    "successors/hakadi-sodium-coupled-cutoff-v1/freeze.json": "a76bfcd7683dec886a50e234593401812121dacb9a3daa9791a22fd7c0bbe496",
+    "successors/hakadi-sodium-coupled-cutoff-v1/protocol.json": "d689fe5f6503fd9989388864d9f7c5eb779dadf3a24bd6a87468a3f24fed93b7",
+    "successors/hakadi-sodium-coupled-cutoff-v1/results/audit.json": "06e99ff035d29f45eb0d171ca03b93f6860ea600c2f33db989ffb5a76f44671f",
+    "successors/hakadi-sodium-coupled-cutoff-v1/results/first-attempt.json": "1814e3bca81da87c5372b933d166436872734d4c8c5f7086dd2c182ad726d782",
+    "successors/hakadi-sodium-coupled-cutoff-v1/results/study.json": "c33f2b19597eccf057abdfcb0685c3a0af9dea246ea251114953a6aac22a6487",
+    "successors/hakadi-sodium-coupled-cutoff-v1/run_cutoff.py": "0181401c864520579718782bca72f9530e1cfd12761e013b03052ae6bd7672ef",
+    "successors/hakadi-sodium-coupled-cutoff-v1/sweep.py": "9a1a9145b3cba53bcb01d4bb4b264d1c6fca9184c8b92bb739722a6dc28bef58",
+    "successors/hakadi-sodium-coupled-cutoff-v1/tests/test_sweep.py": "e31d416f4cd9a4a27cdd8538e1ff1d0d98bcdd970dc37dccdf11a535a6b6e29a",
+    "successors/hakadi-sodium-cutoff-skew-v1/README.md": "f974d35b96e5581b5dc894a865c7817f20f32ebdc9ff48842d135f859cbb46e8",
+    "successors/hakadi-sodium-cutoff-skew-v1/audit_skew.py": "b2c17cd84d5954b8bf7c8afcfe6f7297e11af908e6805e305bb0d850c447e021",
+    "successors/hakadi-sodium-cutoff-skew-v1/freeze.json": "5ccc836174c9e641f0ff3808efbcfdafc68a7117650f055ab7c52a18ed7cfb90",
+    "successors/hakadi-sodium-cutoff-skew-v1/protocol.json": "81e5b1bcef8618c9cc221b42cfb3f41af0a694fe438e513879c7cbf4ae657865",
+    "successors/hakadi-sodium-cutoff-skew-v1/results/audit.json": "3e295d99f7da152eafe957675628ff5d225024653ee8183e3fec120f5c09b955",
+    "successors/hakadi-sodium-cutoff-skew-v1/results/export-manifest.json": "d69e4c6809e999adfb753d1c73b6867d575037eaf027b199bc6d8f3012adb85b",
+    "successors/hakadi-sodium-cutoff-skew-v1/results/first-attempt.json": "47924dc2c628b047815d8f2b1bba16261b8f8450ff73369bd1d1c8b51c0c7b02",
+    "successors/hakadi-sodium-cutoff-skew-v1/results/study.json": "b50d570d31dd63710380b02a4bc1d0afdc1c8f6a49780628c696223b20b9bbfb",
+    "successors/hakadi-sodium-cutoff-skew-v1/run_skew.py": "ca7ce493a06a1c14d932615daba9a0aa4862c8e8b74fe7064721457e93164e77",
+    "successors/hakadi-sodium-cutoff-skew-v1/tests/test_skew.py": "3e41f0aa6fa7bf3847d12ae5ed9ad0a701865e39bfd348cf8371797b5c2ebb53"
+  }
+}

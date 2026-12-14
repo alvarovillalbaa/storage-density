@@ -1,0 +1,1466 @@
+{
+  "commands": [
+    {
+      "command": "EXISTING_PYTHON3_12 -B -m unittest discover -s tests/unit",
+      "elapsed_seconds": 0.1875697920040693,
+      "environment": {
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONPATH": "src:.:../research-contracts/src"
+      },
+      "exit_code": 0,
+      "started_at_utc": "2026-11-17T08:03:31.311797+00:00",
+      "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.040s\n\nOK\n",
+      "stdout": "",
+      "working_directory": "storage-density"
+    },
+    {
+      "command": "EXISTING_PYTHON3_12 -B scripts/verify.py",
+      "elapsed_seconds": 2.0877530830039177,
+      "environment": {
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONPATH": "src:.:../research-contracts/src"
+      },
+      "exit_code": 0,
+      "started_at_utc": "2026-11-17T08:03:31.499428+00:00",
+      "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.036s\n\nOK\n",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"unit_tests\": 25,\n  \"replay\": [\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"pilot\",\n      \"scheduled_count\": 8\n    },\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"main\",\n      \"scheduled_count\": 816\n    }\n  ],\n  \"main_status_counts\": {\n    \"feasible\": 632,\n    \"infeasible\": 184,\n    \"invalid_input\": 0\n  },\n  \"main_rows_independently_accounted\": 816,\n  \"maximum_normalized_decimal_residual\": 4.092728e-13,\n  \"v1_to_current_numerical_outcomes_unchanged\": true,\n  \"fnd01_envelopes\": 31,\n  \"contract_payload_tamper_rejected\": true,\n  \"report_table_figure_exact\": true,\n  \"provider_calls\": 0,\n  \"fresh_installation\": false\n}\n",
+      "working_directory": "storage-density"
+    }
+  ],
+  "failures": [],
+  "git_diff_check": {
+    "command": "git diff --check",
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  "limits": [
+    "Native unit/replay/Decimal/FND/report checks prove their retained invented pack-accounting scope only.",
+    "This baseline is not a water nonideality result, real-fluid validation, empirical pack validation, chemistry ranking, uncertainty calibration, hardware readiness or operating authority.",
+    "Living EN02 README is intentionally excluded from immutable source/outcome snapshots; existing successor READMEs remain protected.",
+    "No source export/build, environment/dependency change, provider, database, actuator or new scientific case was run."
+  ],
+  "native_verify_result": {
+    "contract_payload_tamper_rejected": true,
+    "fnd01_envelopes": 31,
+    "fresh_installation": false,
+    "main_rows_independently_accounted": 816,
+    "main_status_counts": {
+      "feasible": 632,
+      "infeasible": 184,
+      "invalid_input": 0
+    },
+    "maximum_normalized_decimal_residual": 4.092728e-13,
+    "provider_calls": 0,
+    "replay": [
+      {
+        "scheduled_count": 8,
+        "stage": "pilot",
+        "status": "PASS"
+      },
+      {
+        "scheduled_count": 816,
+        "stage": "main",
+        "status": "PASS"
+      }
+    ],
+    "report_table_figure_exact": true,
+    "status": "PASS",
+    "unit_tests": 25,
+    "v1_to_current_numerical_outcomes_unchanged": true
+  },
+  "old_frozen_bindings": {
+    "after": [
+      {
+        "bindings": 23,
+        "drift": [],
+        "freeze_path": "protocols/freeze.json",
+        "freeze_sha256": "363ebd3ffc080c96aef0c34f90e889f4479244227f97aa92bb506fac7f2a52a1",
+        "map": "files_sha256"
+      },
+      {
+        "bindings": 6,
+        "drift": [],
+        "freeze_path": "successors/standard-thermodynamics-v1/freeze.json",
+        "freeze_sha256": "190e2f225e66fa284ae0cf6a1b13ae70f790048ef5774558a989e70f481c3f25",
+        "map": "source"
+      },
+      {
+        "bindings": 143,
+        "drift": [],
+        "freeze_path": "successors/standard-thermodynamics-v1/freeze.json",
+        "freeze_sha256": "190e2f225e66fa284ae0cf6a1b13ae70f790048ef5774558a989e70f481c3f25",
+        "map": "prior_work"
+      },
+      {
+        "bindings": 13,
+        "drift": [],
+        "freeze_path": "successors/gas-thermodynamics-v1/freeze.json",
+        "freeze_sha256": "76d8ffc88a7c5f430545ab65192a67ee38e3513abbd842d69417ac5fbca80fc2",
+        "map": "files"
+      },
+      {
+        "bindings": 157,
+        "drift": [],
+        "freeze_path": "successors/gas-thermodynamics-v1/freeze.json",
+        "freeze_sha256": "76d8ffc88a7c5f430545ab65192a67ee38e3513abbd842d69417ac5fbca80fc2",
+        "map": "prior_work"
+      }
+    ],
+    "before": [
+      {
+        "bindings": 23,
+        "drift": [],
+        "freeze_path": "protocols/freeze.json",
+        "freeze_sha256": "363ebd3ffc080c96aef0c34f90e889f4479244227f97aa92bb506fac7f2a52a1",
+        "map": "files_sha256"
+      },
+      {
+        "bindings": 6,
+        "drift": [],
+        "freeze_path": "successors/standard-thermodynamics-v1/freeze.json",
+        "freeze_sha256": "190e2f225e66fa284ae0cf6a1b13ae70f790048ef5774558a989e70f481c3f25",
+        "map": "source"
+      },
+      {
+        "bindings": 143,
+        "drift": [],
+        "freeze_path": "successors/standard-thermodynamics-v1/freeze.json",
+        "freeze_sha256": "190e2f225e66fa284ae0cf6a1b13ae70f790048ef5774558a989e70f481c3f25",
+        "map": "prior_work"
+      },
+      {
+        "bindings": 13,
+        "drift": [],
+        "freeze_path": "successors/gas-thermodynamics-v1/freeze.json",
+        "freeze_sha256": "76d8ffc88a7c5f430545ab65192a67ee38e3513abbd842d69417ac5fbca80fc2",
+        "map": "files"
+      },
+      {
+        "bindings": 157,
+        "drift": [],
+        "freeze_path": "successors/gas-thermodynamics-v1/freeze.json",
+        "freeze_sha256": "76d8ffc88a7c5f430545ab65192a67ee38e3513abbd842d69417ac5fbca80fc2",
+        "map": "prior_work"
+      }
+    ]
+  },
+  "preservation": {
+    "drift": [],
+    "existing_successor_files": 87,
+    "existing_successor_stage_names": [
+      "chemistry-screening-v1",
+      "measured-voltage-intake-v1",
+      "standard-thermodynamics-v1",
+      "gas-thermodynamics-v1"
+    ],
+    "native_tracked_files_except_living_README": 167,
+    "ns_format": "Exact decimal STRING from stat().st_mtime_ns before and after; never binary64.",
+    "prior_root_bindings": 525,
+    "prior_root_drift_after": [],
+    "prior_root_drift_before": [],
+    "prior_root_reference": "docs/results/2026/11-17/blade-stiffening-verification.json",
+    "prior_root_reference_sha256": "0aa3c5ab80b3f2f4588cdd7bbd98ef4b53f3bb2f70e020c99d4836dee7d51f1c",
+    "protected_after_equal": true,
+    "protected_after_snapshot_sha256": "cb3363d468587f7800c3a67368056d89dedbe55e69b15b37cfb9e7ad64c16bb5",
+    "protected_before": {
+      ".gitignore": {
+        "bytes": 41,
+        "mtime_ns": "1793608843992341277",
+        "sha256": "d7c806104e08a8a2d262337aef9a6911f3cb6137e556966b34e34e79f03fcecc"
+      },
+      "AGENTS.md": {
+        "bytes": 801,
+        "mtime_ns": "1793608843959976328",
+        "sha256": "bccf778f7d13a18353974094284aa1652724e09b64b3405ef0c765a31c04d87e"
+      },
+      "configs/catalog.json": {
+        "bytes": 44679,
+        "mtime_ns": "1793746851263247601",
+        "sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f"
+      },
+      "configs/development.json": {
+        "bytes": 87746,
+        "mtime_ns": "1793746851263728936",
+        "sha256": "3e776928af3cb63bba6b608788110c580918bbd92a6db77dab785b6c9bf8f162"
+      },
+      "configs/holdout.json": {
+        "bytes": 87686,
+        "mtime_ns": "1793746851264559146",
+        "sha256": "50acc6d4070b618db5ac0cc19924ac5979c39ea825e7c97172aa5bbccbb56186"
+      },
+      "configs/pilot.json": {
+        "bytes": 15599,
+        "mtime_ns": "1793746851265031856",
+        "sha256": "573bb31bf70fb14b71d1e9d7fed632af1323c6f476789219901c5d4d374eee8a"
+      },
+      "data/manifests/catalog.json": {
+        "bytes": 1563,
+        "mtime_ns": "1793746851265441023",
+        "sha256": "81ea48bd146f91d33a3a6599ea16502e94c19c05bfd9f2e6ed97bca78eb9aa18"
+      },
+      "docs/references/acceptance.md": {
+        "bytes": 4283,
+        "mtime_ns": "1793746851265929400",
+        "sha256": "9bd05521cc92f8b1f11867789db4dc303cd793f0f36ce0cfa54108e98e675140"
+      },
+      "docs/references/commands.md": {
+        "bytes": 2324,
+        "mtime_ns": "1793746851266226317",
+        "sha256": "a77edef31bc9e89b8f95f671c315d9fea6dd89d6566af7fe53cc454cdde9f163"
+      },
+      "docs/references/model.md": {
+        "bytes": 5820,
+        "mtime_ns": "1793746851266463026",
+        "sha256": "acad2805512cba62c77d5697477c5be8d6f3a445d7c54dbee25f66f297485294"
+      },
+      "docs/references/pilot.md": {
+        "bytes": 1209,
+        "mtime_ns": "1793746851266673277",
+        "sha256": "36d9809eff11e98efdb525742b4ee2669997993089c3f02ca49985a73390978c"
+      },
+      "docs/release-status.json": {
+        "bytes": 1785,
+        "mtime_ns": "1793746925408581172",
+        "sha256": "b2ab5cc0725890526dd25f00ff2096e1595b39f53e4cebb764b23b228a8db985"
+      },
+      "docs/results/2026/11-02/contract-verifier-failure.json": {
+        "bytes": 810,
+        "mtime_ns": "1793746851267228778",
+        "sha256": "d1ce8c29e4e64a169c067bba789f88318d14e802a8e99114fa9313e1d86c3283"
+      },
+      "docs/results/2026/11-02/execution.md": {
+        "bytes": 1767,
+        "mtime_ns": "1793746851267519404",
+        "sha256": "aa8e86b747619a904c5caf81f84d9ac160e173ffe5bd99cee976f2e6af6a1f4a"
+      },
+      "docs/results/2026/11-02/initial-check.json": {
+        "bytes": 635,
+        "mtime_ns": "1793746851267816446",
+        "sha256": "cfc08a077bcee0beeeb5c55faf330ba3d8393bb122e3aa2f1559b5c6c2a6d48d"
+      },
+      "docs/results/2026/11-02/protocol-count-failure.json": {
+        "bytes": 847,
+        "mtime_ns": "1793746851268170655",
+        "sha256": "e1738be0db4bd34b75d6111a68edffd98533c8708758146a602b50bf8d69885f"
+      },
+      "docs/results/2026/11-02/runtime.json": {
+        "bytes": 433,
+        "mtime_ns": "1793746851268497948",
+        "sha256": "5e9c45c4747a5c67db5f7be9fa99cb54f573cfe780d7bb3191490e4d9f19fc43"
+      },
+      "docs/results/2026/11-02/source-export.json": {
+        "bytes": 1485,
+        "mtime_ns": "1793746851268839698",
+        "sha256": "68503e4f47cac46a821f20e4af36537dffb095b72aa73b212e0fa4f5e4de22d0"
+      },
+      "docs/results/2026/11-02/verification.json": {
+        "bytes": 649,
+        "mtime_ns": "1793746851269146324",
+        "sha256": "5326d30c6637f39269ad8b5c43fbb025f9c366eb71df884d7625616f228563ac"
+      },
+      "docs/results/2026/11-03/cli.json": {
+        "bytes": 968,
+        "mtime_ns": "1793746851269651700",
+        "sha256": "0eb17f4cb36be847e9a5921fabdfbdaff7f93fc3c16db571c3be4fa79bb309a0"
+      },
+      "docs/results/2026/11-03/source-export.json": {
+        "bytes": 1485,
+        "mtime_ns": "1793746851269942910",
+        "sha256": "7350aaa66f82099d4274e4deb41bce13396d99127b5016097e236bcda1736f0a"
+      },
+      "docs/results/2026/11-03/step-size.json": {
+        "bytes": 9970,
+        "mtime_ns": "1793746851270332952",
+        "sha256": "cdbb5a980018b4aee9bd419b6edfde132311c139db1d58e0f9d0e3e6145e96ff"
+      },
+      "docs/results/2026/11-04/completion-audit.json": {
+        "bytes": 6671,
+        "mtime_ns": "1793746925408363880",
+        "sha256": "e2cb431525371c339156194a0a542de6cde31047d595f8c48d5eceda13120633"
+      },
+      "docs/sources/01-research-method.md": {
+        "bytes": 11433,
+        "mtime_ns": "1793608844268434464",
+        "sha256": "4b81599ed7548e9200e8efd3319737c00a8a6ad8f9478b28cfb0787c1cd59d8e"
+      },
+      "docs/sources/02-interface-contracts.md": {
+        "bytes": 11747,
+        "mtime_ns": "1793608844268722796",
+        "sha256": "0f63455ea2dc622dcb3ea37f90b3dc419acb79120f09c9a920577dc908d68499"
+      },
+      "docs/sources/03-execution-plan.md": {
+        "bytes": 7020,
+        "mtime_ns": "1793608844268968837",
+        "sha256": "53847ec5dfab0ce285f18b45ec6d4ddf0dfa150ff4a448a9abf910d7a1d08945"
+      },
+      "docs/sources/EN-02-storage-density.md": {
+        "bytes": 14152,
+        "mtime_ns": "1793608844267603092",
+        "sha256": "735fff24a05820b5fae6cc264c772207dc534555c632d9332b55684b561dc973"
+      },
+      "docs/sources/README.md": {
+        "bytes": 1242,
+        "mtime_ns": "1793746851270844204",
+        "sha256": "fb67b5d97cfcf20adcccabde5f8b6874a6bcb646d4abf96bfacd58389d4d9164"
+      },
+      "docs/sources/package-provenance.json": {
+        "bytes": 976,
+        "mtime_ns": "1793608844269730292",
+        "sha256": "ca45d3afe4304b188dc1af9f74ee57a155e64a205419109339d5b3a9ff93fffb"
+      },
+      "environment.json": {
+        "bytes": 288,
+        "mtime_ns": "1793608844057397924",
+        "sha256": "0a292d1d0deabd600219cbf7bfeb227f322f0758020a1756c5be531227015207"
+      },
+      "examples/comparison.json": {
+        "bytes": 16102,
+        "mtime_ns": "1793746851271286038",
+        "sha256": "bd063c7af894ada6bbb1c285820c089625364cfc0517572ecdb313202bd40558"
+      },
+      "examples/design.json": {
+        "bytes": 1704,
+        "mtime_ns": "1793746851271574830",
+        "sha256": "62d6044546a768c79dbda198a1ea3c4c991d2db8270149623321b2eeaa93dbac"
+      },
+      "examples/duty.csv": {
+        "bytes": 1705,
+        "mtime_ns": "1793746851271840664",
+        "sha256": "d77697baf94892c8a126510f51b59b85a577db3a7506548137c3580dfbe28f28"
+      },
+      "examples/duty.json": {
+        "bytes": 8513,
+        "mtime_ns": "1793746851272180749",
+        "sha256": "eb25c1be5aa443220be79296173bc5b259f7e9a3bdf86281ee2c05b8a6b297da"
+      },
+      "examples/requirements.json": {
+        "bytes": 10055,
+        "mtime_ns": "1793746851272616041",
+        "sha256": "78b33e8eed06b3c7d8b60ca2598226fae3039a1ce436d9c91795be12955f845d"
+      },
+      "examples/state.json": {
+        "bytes": 343,
+        "mtime_ns": "1793746851272904084",
+        "sha256": "f45168c4d54973befee46d9fc239f689b6dc24e1aeac97e1a6397ef7b01af081"
+      },
+      "examples/trace.json": {
+        "bytes": 99904,
+        "mtime_ns": "1793746851273325251",
+        "sha256": "77688f930236fe4be598aa870f01c21fc08f83db55cdcc933793e9531599a13d"
+      },
+      "protocols/archive/v1/freeze.json": {
+        "bytes": 2527,
+        "mtime_ns": "1793746851273871669",
+        "sha256": "e9714ca88ca6b02a54700aa46656ed60d185ee09d63381100ddee70d4f0bf3a4"
+      },
+      "protocols/archive/v1/study.json": {
+        "bytes": 4601,
+        "mtime_ns": "1793746851274181462",
+        "sha256": "f9bcba9b299224f64563fd85e4e8e4d3df3077505049bbd0879c3882dc1953b3"
+      },
+      "protocols/archive/v2/freeze.json": {
+        "bytes": 2717,
+        "mtime_ns": "1793746851274537463",
+        "sha256": "a22b479a7e3c21dfed34eff15786da82b970672a2cc1210cad41587fc52ca528"
+      },
+      "protocols/archive/v2/study.json": {
+        "bytes": 5175,
+        "mtime_ns": "1793746851274899005",
+        "sha256": "6e4f1377847846f0a6cb2c21bb743562d7cde2822b52bfa0b773873a471e6f59"
+      },
+      "protocols/freeze.json": {
+        "bytes": 2722,
+        "mtime_ns": "1793746851275465923",
+        "sha256": "363ebd3ffc080c96aef0c34f90e889f4479244227f97aa92bb506fac7f2a52a1"
+      },
+      "protocols/study.json": {
+        "bytes": 5587,
+        "mtime_ns": "1793746851275796549",
+        "sha256": "b54b3ef4526b3372aca5adc83c0da20663f273d9303fe2782606cd32367587a0"
+      },
+      "reports/archive/v1/comparison.csv": {
+        "bytes": 122034,
+        "mtime_ns": "1793746851276981260",
+        "sha256": "ac807b7bad15847eaf43483fb0e3143471a4b4a6956dc23de380bdf3d3f2da5d"
+      },
+      "reports/archive/v1/pareto.svg": {
+        "bytes": 4084,
+        "mtime_ns": "1793746851277478137",
+        "sha256": "a7baae04afa3ac987bab3ee09c7117f7b5288a3fd24ec9db5e2f28720f12679b"
+      },
+      "reports/comparison.csv": {
+        "bytes": 122034,
+        "mtime_ns": "1793746851277822762",
+        "sha256": "ac807b7bad15847eaf43483fb0e3143471a4b4a6956dc23de380bdf3d3f2da5d"
+      },
+      "reports/pareto.svg": {
+        "bytes": 4084,
+        "mtime_ns": "1793746851278020263",
+        "sha256": "a7baae04afa3ac987bab3ee09c7117f7b5288a3fd24ec9db5e2f28720f12679b"
+      },
+      "reports/thesis.md": {
+        "bytes": 9458,
+        "mtime_ns": "1793746851278432847",
+        "sha256": "108858222f2b87455b7cf64fcc1ec18e2438975d747d6362a47405daba78a31a"
+      },
+      "results/archive/v1/contracts/A-p12-cool0-window0-result.json": {
+        "bytes": 1223,
+        "mtime_ns": "1793746851278990599",
+        "sha256": "7db5b59093c1d0509044292ae5117181b78d06456adf7cc73bf04bfae0123a3b"
+      },
+      "results/archive/v1/contracts/A-p12-cool0-window1-result.json": {
+        "bytes": 1223,
+        "mtime_ns": "1793746851279268683",
+        "sha256": "792657c6457434e995fc0e5618dfa6503f92f1ac1e53e5445d65b0fedbb9bc57"
+      },
+      "results/archive/v1/contracts/A-p12-cool1-window0-result.json": {
+        "bytes": 1223,
+        "mtime_ns": "1793746851280140310",
+        "sha256": "3aa8a0a32283525c7c5a24084c86c9f765978e0f5ea0e7faa2fd6b7af666be6f"
+      },
+      "results/archive/v1/contracts/A-p12-cool1-window1-result.json": {
+        "bytes": 1223,
+        "mtime_ns": "1793746851280444269",
+        "sha256": "3e039f5cc039e1b06716fe8ab4d1aaa4991aa521619e1ae51bea520cb319157d"
+      },
+      "results/archive/v1/contracts/A-p16-cool0-window0-result.json": {
+        "bytes": 1129,
+        "mtime_ns": "1793746851281245771",
+        "sha256": "33b1eba1fc5bad09258ab98201be05352495233161119aba99aaeb128cbd5c63"
+      },
+      "results/archive/v1/contracts/A-p16-cool0-window1-result.json": {
+        "bytes": 1129,
+        "mtime_ns": "1793746851281589772",
+        "sha256": "b38d1e559ebceb59f2befc15131a525f5f8bc8b49b6a6b8bbec473e67d042402"
+      },
+      "results/archive/v1/contracts/A-p16-cool1-window0-result.json": {
+        "bytes": 1146,
+        "mtime_ns": "1793746851281885648",
+        "sha256": "c292a907fb22e018eccd86b6a2f1ececaf84c56c144d48f434a48d3a82b78541"
+      },
+      "results/archive/v1/contracts/A-p16-cool1-window1-result.json": {
+        "bytes": 1146,
+        "mtime_ns": "1793746851282697983",
+        "sha256": "cc6733edf4382286805acc6691e213d95b9d80d7bac213498fd1f696f59595c2"
+      },
+      "results/archive/v1/contracts/A-p8-cool0-window0-result.json": {
+        "bytes": 1221,
+        "mtime_ns": "1793746851283081984",
+        "sha256": "5a2cbe4ff23f4b1b25ed6bc1dca3097374e53d999ff5a4596a6fb8c91aaf06cd"
+      },
+      "results/archive/v1/contracts/A-p8-cool0-window1-result.json": {
+        "bytes": 1221,
+        "mtime_ns": "1793746851283269693",
+        "sha256": "f770b7a9a2ba00c959e95094ca6a36d32cf17fae1c1c049b4f744f48c528e252"
+      },
+      "results/archive/v1/contracts/A-p8-cool1-window0-result.json": {
+        "bytes": 1221,
+        "mtime_ns": "1793746851283465360",
+        "sha256": "7e59d3e80667653a4b4e52d8cc63b22ffeeac08f4e26b9fbc3e0fb4e9eec1c7a"
+      },
+      "results/archive/v1/contracts/A-p8-cool1-window1-result.json": {
+        "bytes": 1221,
+        "mtime_ns": "1793746851283661694",
+        "sha256": "98ba09db9aeb0e808fa0a027b590aa6ec78086df2bb97d2f06bb28c70ccf6143"
+      },
+      "results/archive/v1/contracts/B-p12-cool0-window0-result.json": {
+        "bytes": 1145,
+        "mtime_ns": "1793746851283848486",
+        "sha256": "4ed39f3baf864144381ba77ac47a3dc9cadf5550bb7077f7fd36c31744d69673"
+      },
+      "results/archive/v1/contracts/B-p12-cool0-window1-result.json": {
+        "bytes": 1145,
+        "mtime_ns": "1793746851284068903",
+        "sha256": "868f620b09b611da241d1a26edb0a0e3b0fe8720bf039e6a90be67a38b7eafca"
+      },
+      "results/archive/v1/contracts/B-p12-cool1-window0-result.json": {
+        "bytes": 1144,
+        "mtime_ns": "1793746851284254653",
+        "sha256": "3a2272c3529287bede0f3fa44d84d56935f4138e5cc6339c172ee4b48462a078"
+      },
+      "results/archive/v1/contracts/B-p12-cool1-window1-result.json": {
+        "bytes": 1144,
+        "mtime_ns": "1793746851284588738",
+        "sha256": "ebab2053bda467dd738abc0192c6068d1c96f6def32833940137a6ac00b89d94"
+      },
+      "results/archive/v1/contracts/B-p16-cool0-window0-result.json": {
+        "bytes": 1145,
+        "mtime_ns": "1793746851284816780",
+        "sha256": "256c8e760f2e3aa30a27938f4dd390ce58947298462bf2e4f784260db6f8a638"
+      },
+      "results/archive/v1/contracts/B-p16-cool0-window1-result.json": {
+        "bytes": 1145,
+        "mtime_ns": "1793746851285021072",
+        "sha256": "fb2bebc9923166c4835127dac6b3db8c90400f8295ec236378df9ee406a9e55d"
+      },
+      "results/archive/v1/contracts/B-p16-cool1-window0-result.json": {
+        "bytes": 1145,
+        "mtime_ns": "1793746851285210781",
+        "sha256": "b7ab43534de5109a2ca448ca71c787067470c89c8ec36434a5e0eebea5c1ca3d"
+      },
+      "results/archive/v1/contracts/B-p16-cool1-window1-result.json": {
+        "bytes": 1145,
+        "mtime_ns": "1793746851285404615",
+        "sha256": "9cd7d1ae09e7ae4f7a8a3d1b43222cff6b7bb08361448cd35de01b2df1a179af"
+      },
+      "results/archive/v1/contracts/B-p8-cool0-window0-result.json": {
+        "bytes": 1221,
+        "mtime_ns": "1793746851285585073",
+        "sha256": "2413c25949b40dc5251f034b078cbb2cfd7c976ee821d23e7f59f345a8d15fbf"
+      },
+      "results/archive/v1/contracts/B-p8-cool0-window1-result.json": {
+        "bytes": 1221,
+        "mtime_ns": "1793746851285814282",
+        "sha256": "cb528ff84714c2552bb61c2bc1db22fada89f47ab55a5e15f9508412c4dfdfdc"
+      },
+      "results/archive/v1/contracts/B-p8-cool1-window0-result.json": {
+        "bytes": 1221,
+        "mtime_ns": "1793746851286195158",
+        "sha256": "2ada6683f58e5b8ed17a954691e2ce9d467a1e3ec2173574cbae427668d06347"
+      },
+      "results/archive/v1/contracts/B-p8-cool1-window1-result.json": {
+        "bytes": 1221,
+        "mtime_ns": "1793746851286380367",
+        "sha256": "2d67909d0b99969b7b70b437233bd63a7e8de14b2b32405ceb76c29520e58fcf"
+      },
+      "results/archive/v1/contracts/dataset.json": {
+        "bytes": 1796,
+        "mtime_ns": "1793746851286573701",
+        "sha256": "520c65cf971df605c7453c5ed1f8c400f84bbe0182b5b7778752a1c6f21955d3"
+      },
+      "results/archive/v1/contracts/en02-catalog-artifact.json": {
+        "bytes": 1035,
+        "mtime_ns": "1793746851286765618",
+        "sha256": "4037fa2c8cc2155ff3d720e8f92524bace8df24b9f47ce517b54b37e114d99f7"
+      },
+      "results/archive/v1/contracts/en02-envelope-artifact.json": {
+        "bytes": 1045,
+        "mtime_ns": "1793746851286964577",
+        "sha256": "26ed20318bdf6da7831d34e91f0cefac3916a679350a76f3988dfa86dddedc5f"
+      },
+      "results/archive/v1/contracts/en02-holdout-artifact.json": {
+        "bytes": 1025,
+        "mtime_ns": "1793746851287162911",
+        "sha256": "723e057026f4555f42168c55ef9e33357edba7388efc451d43df7daf06b8b6d4"
+      },
+      "results/archive/v1/contracts/en02-study-artifact.json": {
+        "bytes": 1001,
+        "mtime_ns": "1793746851287358870",
+        "sha256": "23e0f3058d7b191ae4f7fd5f025ff17f9312516e42fae7165bc36be909813b76"
+      },
+      "results/archive/v1/contracts/en02-trace-artifact.json": {
+        "bytes": 1008,
+        "mtime_ns": "1793746851287534953",
+        "sha256": "cb241e5f7461340352c15bdbdfbfdbd61f9b49c1f94f577804291db2ba13798c"
+      },
+      "results/archive/v1/contracts/experiment.json": {
+        "bytes": 15087,
+        "mtime_ns": "1793746851287952371",
+        "sha256": "299d7137ef9ae57938f147befa5d8ef6f0656e93dd3f020f269e5376b2bb421d"
+      },
+      "results/archive/v1/envelope.json": {
+        "bytes": 40967,
+        "mtime_ns": "1793746851288269038",
+        "sha256": "eff55660dbd2b9d16f4cfe85361a3cddf7d1efbe2827d419bcde05dfd48ab832"
+      },
+      "results/archive/v1/main/resources.json": {
+        "bytes": 622,
+        "mtime_ns": "1793746851289091874",
+        "sha256": "1e366767a96d919b03931bdae3458ed69e38fa26c7de26d47b0d1dd9ab7bbfcf"
+      },
+      "results/archive/v1/main/study.json": {
+        "bytes": 1757741,
+        "mtime_ns": "1793746851293233676",
+        "sha256": "7b453e049f812e42a53cca1eb53050e866b8de9e021385950b75e98de3427394"
+      },
+      "results/archive/v2/contracts/A-p12-cool0-window0-result.json": {
+        "bytes": 1333,
+        "mtime_ns": "1793746851295966016",
+        "sha256": "4b9d25a67703633dcdf96e0a7d03ec54087a37010acd5f73be2c19e6195948b6"
+      },
+      "results/archive/v2/contracts/A-p12-cool0-window1-result.json": {
+        "bytes": 1333,
+        "mtime_ns": "1793746851296493184",
+        "sha256": "6ffd6903138c6ec4e65c06c880776d40595b22809cea6f29b4dd859e91a18d29"
+      },
+      "results/archive/v2/contracts/A-p12-cool1-window0-result.json": {
+        "bytes": 1333,
+        "mtime_ns": "1793746851297329936",
+        "sha256": "7e1dd054aafe2f79fb6058d41971ad48806395b4cf524410ef9d49025e8b2da3"
+      },
+      "results/archive/v2/contracts/A-p12-cool1-window1-result.json": {
+        "bytes": 1333,
+        "mtime_ns": "1793746851297522228",
+        "sha256": "f306366684c84143cab4b2b2c6152f1d60bc322a4e2b72840ddb242a63c8f752"
+      },
+      "results/archive/v2/contracts/A-p16-cool0-window0-result.json": {
+        "bytes": 1239,
+        "mtime_ns": "1793746851297730645",
+        "sha256": "4f5f553ae6be9899e790ac65a6b4b916847ae9508ed79853210b5de247768f38"
+      },
+      "results/archive/v2/contracts/A-p16-cool0-window1-result.json": {
+        "bytes": 1239,
+        "mtime_ns": "1793746851297918312",
+        "sha256": "c3d3e228f32bc21d4b04aa07a92c2bc38417c805112ed0de0cbe12f66e97be9e"
+      },
+      "results/archive/v2/contracts/A-p16-cool1-window0-result.json": {
+        "bytes": 1256,
+        "mtime_ns": "1793746851298555731",
+        "sha256": "2eb3c7db3ea2524e2594bc17f3f77bdf552072e925c31625f6c004689442c046"
+      },
+      "results/archive/v2/contracts/A-p16-cool1-window1-result.json": {
+        "bytes": 1256,
+        "mtime_ns": "1793746851298752023",
+        "sha256": "761c9780806b502e5b8861b7e68594e4c63b4b89e9ec120fc4c74d911eb48f6e"
+      },
+      "results/archive/v2/contracts/A-p8-cool0-window0-result.json": {
+        "bytes": 1331,
+        "mtime_ns": "1793746851298948148",
+        "sha256": "6a324cf1aa9ca2162fd0d2bef8d7a32b29ab10b5b32581b8e683c22678161710"
+      },
+      "results/archive/v2/contracts/A-p8-cool0-window1-result.json": {
+        "bytes": 1331,
+        "mtime_ns": "1793746851299133065",
+        "sha256": "7125d39b7ce5d38e70db36729b3e29bb6d1011ad2d64ff94b18f0315fbefb24a"
+      },
+      "results/archive/v2/contracts/A-p8-cool1-window0-result.json": {
+        "bytes": 1331,
+        "mtime_ns": "1793746851299324899",
+        "sha256": "57be90a63aab4dacad697b177fbff3d0e0221eaa446eb5b7bf7c44aae5ce8825"
+      },
+      "results/archive/v2/contracts/A-p8-cool1-window1-result.json": {
+        "bytes": 1331,
+        "mtime_ns": "1793746851299511441",
+        "sha256": "6d993a1da4f155a5b90388ab3e9d0a00774cf1b51a88059ec8e82591dbf69462"
+      },
+      "results/archive/v2/contracts/B-p12-cool0-window0-result.json": {
+        "bytes": 1255,
+        "mtime_ns": "1793746851299690483",
+        "sha256": "c7488ec4c46c724516f8ceae70012701414a9ad0d55c05504c405a5dfa17ad17"
+      },
+      "results/archive/v2/contracts/B-p12-cool0-window1-result.json": {
+        "bytes": 1255,
+        "mtime_ns": "1793746851299868942",
+        "sha256": "bc4a597cfd0c955611d8b82a36f416cf1d38f1a5534990a1ff3df06cebfc429f"
+      },
+      "results/archive/v2/contracts/B-p12-cool1-window0-result.json": {
+        "bytes": 1254,
+        "mtime_ns": "1793746851300079401",
+        "sha256": "923739e89da489e88e5e301241bcca2617e915bc365e7a836cbae08e5528aba9"
+      },
+      "results/archive/v2/contracts/B-p12-cool1-window1-result.json": {
+        "bytes": 1254,
+        "mtime_ns": "1793746851300265943",
+        "sha256": "2007d959ac9e6c7224b2a0cf3c887c662289e9f887f99bd73c5dd8092bd5fc72"
+      },
+      "results/archive/v2/contracts/B-p16-cool0-window0-result.json": {
+        "bytes": 1255,
+        "mtime_ns": "1793746851300456069",
+        "sha256": "a374b33e4aaa29a98cec5569e96b4d3a58c780f115bab33fca21727032f1107d"
+      },
+      "results/archive/v2/contracts/B-p16-cool0-window1-result.json": {
+        "bytes": 1255,
+        "mtime_ns": "1793746851300672777",
+        "sha256": "f30ed44b93758a4d225a62a64b55607cab76d3391e477a87685a9a9ff95585d3"
+      },
+      "results/archive/v2/contracts/B-p16-cool1-window0-result.json": {
+        "bytes": 1255,
+        "mtime_ns": "1793746851300895778",
+        "sha256": "d9fbab363599c3b0f34a3b24ea779ae8fccfd90fb140794451806ee20aec38df"
+      },
+      "results/archive/v2/contracts/B-p16-cool1-window1-result.json": {
+        "bytes": 1255,
+        "mtime_ns": "1793746851301097195",
+        "sha256": "55d182e7d4daed0d2d68ea6fd82c04f281a9509f1aa06510862f25717717ee70"
+      },
+      "results/archive/v2/contracts/B-p8-cool0-window0-result.json": {
+        "bytes": 1331,
+        "mtime_ns": "1793746851301300821",
+        "sha256": "e7525a9d27ceb2e4722cd30f25667488841622b6871919969c4fee71537dadca"
+      },
+      "results/archive/v2/contracts/B-p8-cool0-window1-result.json": {
+        "bytes": 1331,
+        "mtime_ns": "1793746851301608321",
+        "sha256": "9c5442af40d3f3566fc19a1eea50acd2950b1a658da3476f4c00869fe70ca5e7"
+      },
+      "results/archive/v2/contracts/B-p8-cool1-window0-result.json": {
+        "bytes": 1331,
+        "mtime_ns": "1793746851301807072",
+        "sha256": "9d94226560dd84fd03bdccc33947492364a289c23563ac6ff2530d793b35ba3b"
+      },
+      "results/archive/v2/contracts/B-p8-cool1-window1-result.json": {
+        "bytes": 1331,
+        "mtime_ns": "1793746851302021072",
+        "sha256": "ea20eaa90da5330d75c8b98afbae7f187823e476783739095652a0689df169a8"
+      },
+      "results/archive/v2/contracts/dataset.json": {
+        "bytes": 1889,
+        "mtime_ns": "1793746851302224948",
+        "sha256": "5c8bd6a0a240bdcc0aa915327fdd35ccea52e0bdc5bd8e8dc2e1d5c5e2c6a8d5"
+      },
+      "results/archive/v2/contracts/en02-catalog-artifact.json": {
+        "bytes": 1128,
+        "mtime_ns": "1793746851302418323",
+        "sha256": "173967b5032ca49f9b118ce00793159714ecd6585b36caaf07e82104daed1657"
+      },
+      "results/archive/v2/contracts/en02-envelope-artifact.json": {
+        "bytes": 1138,
+        "mtime_ns": "1793746851302618991",
+        "sha256": "1fe433e91d8a22ee87f4ff67d624f3d47fd9d8873c6d7d5e7b75e1c2de4c3f56"
+      },
+      "results/archive/v2/contracts/en02-holdout-artifact.json": {
+        "bytes": 1118,
+        "mtime_ns": "1793746851302799533",
+        "sha256": "30480e96fa1a6558561b0bec76ecc6a84e1d2c1dab3ecf4214f52619c55fddd2"
+      },
+      "results/archive/v2/contracts/en02-study-artifact.json": {
+        "bytes": 1094,
+        "mtime_ns": "1793746851302987742",
+        "sha256": "e83feb29ceb06d2f8e4cee4063e86b0450e282069ec964f3de783c298ae0f228"
+      },
+      "results/archive/v2/contracts/en02-trace-artifact.json": {
+        "bytes": 1101,
+        "mtime_ns": "1793746851303169200",
+        "sha256": "5ce07faa0206a53cf54f1cf6c210766cd19c315b28829a70d65d9e3ab6019555"
+      },
+      "results/archive/v2/contracts/experiment.json": {
+        "bytes": 15192,
+        "mtime_ns": "1793746851303498743",
+        "sha256": "d1b44ecacd072d9222e3d56c8c1e32861696b0372fc92a31a0ac325dace5acf9"
+      },
+      "results/archive/v2/envelope.json": {
+        "bytes": 43247,
+        "mtime_ns": "1793746851303709868",
+        "sha256": "7cf8bbfa7d7b3009b33bfb11f7f1adafa90717d5f8dfae72640afb2f1e910c7e"
+      },
+      "results/archive/v2/main/resources.json": {
+        "bytes": 632,
+        "mtime_ns": "1793746851304012536",
+        "sha256": "14d36ea29597d430cf7c4ec5e51b604a76439d80d84be6d277529b81b99a24d9"
+      },
+      "results/archive/v2/main/study.json": {
+        "bytes": 1757928,
+        "mtime_ns": "1793746851309187007",
+        "sha256": "35b8bb2910b3c7ca974e9436a615fd9eef07cbd600694dadd307fce157358a7e"
+      },
+      "results/contracts/A-p12-cool0-window0-result.json": {
+        "bytes": 1335,
+        "mtime_ns": "1793746851310875719",
+        "sha256": "27d712c839e00b4930a761c8500c57e93225261d08566ee57432bd3a6a25effa"
+      },
+      "results/contracts/A-p12-cool0-window1-result.json": {
+        "bytes": 1335,
+        "mtime_ns": "1793746851311358720",
+        "sha256": "00ecbf334cd4702af6649279c5ff442a5830d8bc7bb5a1a3db7824a3905f3190"
+      },
+      "results/contracts/A-p12-cool1-window0-result.json": {
+        "bytes": 1335,
+        "mtime_ns": "1793746851311898514",
+        "sha256": "9ffe0c2e88e81e674498d9b208a703f529f62e3544fa13c87e7a3082388b3e23"
+      },
+      "results/contracts/A-p12-cool1-window1-result.json": {
+        "bytes": 1335,
+        "mtime_ns": "1793746851312705557",
+        "sha256": "f69da23191b76d4ea54bc0b410b4afdb39574adff3d744fc2ca9405449471d6d"
+      },
+      "results/contracts/A-p16-cool0-window0-result.json": {
+        "bytes": 1241,
+        "mtime_ns": "1793746851312922599",
+        "sha256": "12562bdc6af03bc7bdd6f9971c5468fe7b52794ab2a2275b6fc9ce17291938a8"
+      },
+      "results/contracts/A-p16-cool0-window1-result.json": {
+        "bytes": 1241,
+        "mtime_ns": "1793746851313118058",
+        "sha256": "c8cb498184bed88c944e239eed85265fe295867938e871fd3db9a9c74afb69aa"
+      },
+      "results/contracts/A-p16-cool1-window0-result.json": {
+        "bytes": 1258,
+        "mtime_ns": "1793746851313317184",
+        "sha256": "11ba0a2edf167bc142b4862aef76092995ad476c6da957cc6861d192439a4458"
+      },
+      "results/contracts/A-p16-cool1-window1-result.json": {
+        "bytes": 1258,
+        "mtime_ns": "1793746851313528101",
+        "sha256": "6f4925bfad775797636fb616e8b05f2acba6b502d8e89f6aecb4629c07a57f75"
+      },
+      "results/contracts/A-p8-cool0-window0-result.json": {
+        "bytes": 1333,
+        "mtime_ns": "1793746851313729560",
+        "sha256": "b7880225aaa10d204f267c248e1dd43d6e8f55238f67217b99e725b6e5344e6b"
+      },
+      "results/contracts/A-p8-cool0-window1-result.json": {
+        "bytes": 1333,
+        "mtime_ns": "1793746851313919935",
+        "sha256": "33689ce288d6ac75ebb8431530bc76495b337e76efacad331e22f008aad9ecd6"
+      },
+      "results/contracts/A-p8-cool1-window0-result.json": {
+        "bytes": 1333,
+        "mtime_ns": "1793746851314111477",
+        "sha256": "4dd6a99cfbd73ed0d9e0c66c42d60f06cd95a995702f5a25b44394b673bd1ce9"
+      },
+      "results/contracts/A-p8-cool1-window1-result.json": {
+        "bytes": 1333,
+        "mtime_ns": "1793746851314295186",
+        "sha256": "23cad54c49b8c5b155cc9a4028d2c30b1cab5b4fd40694d709dc72b840bec7cb"
+      },
+      "results/contracts/B-p12-cool0-window0-result.json": {
+        "bytes": 1257,
+        "mtime_ns": "1793746851314497103",
+        "sha256": "e404ac5998e01e12a72df5e1d52852fc4c0c24688d32fc46efca000b0b41b38a"
+      },
+      "results/contracts/B-p12-cool0-window1-result.json": {
+        "bytes": 1257,
+        "mtime_ns": "1793746851314674729",
+        "sha256": "9194bf103277aa0c5fa188152d1480a2585ec86531985e3cd0f7e3c3cf4462f7"
+      },
+      "results/contracts/B-p12-cool1-window0-result.json": {
+        "bytes": 1256,
+        "mtime_ns": "1793746851314971271",
+        "sha256": "8164c2814ef8eb55e2b2ce874a5002b12b31e14506f20edfdabe72370a941eef"
+      },
+      "results/contracts/B-p12-cool1-window1-result.json": {
+        "bytes": 1256,
+        "mtime_ns": "1793746851315236772",
+        "sha256": "3f427e322bea655ac610f7be63e805798593b5ed45d0e8759aa2a5ea3b16ba5c"
+      },
+      "results/contracts/B-p16-cool0-window0-result.json": {
+        "bytes": 1257,
+        "mtime_ns": "1793746851315430647",
+        "sha256": "14f774dbbbed74787be870f96bbc702b98f1cde84e965d8876acb393b2c66e8e"
+      },
+      "results/contracts/B-p16-cool0-window1-result.json": {
+        "bytes": 1257,
+        "mtime_ns": "1793746851315618481",
+        "sha256": "7ed4bdf560891b0153eddaa55fa9d972ea552d8bdfb6469dc7de31f113737851"
+      },
+      "results/contracts/B-p16-cool1-window0-result.json": {
+        "bytes": 1257,
+        "mtime_ns": "1793746851315808065",
+        "sha256": "0c104944fd867ca4e349743e73ff378347abe257637249bd224dfce7db7cbc0b"
+      },
+      "results/contracts/B-p16-cool1-window1-result.json": {
+        "bytes": 1257,
+        "mtime_ns": "1793746851315977149",
+        "sha256": "3e05a4d864dad410dd1a6d6697376b44ca8dd77187df5cb30b4a3bebcaca9dea"
+      },
+      "results/contracts/B-p8-cool0-window0-result.json": {
+        "bytes": 1333,
+        "mtime_ns": "1793746851316161399",
+        "sha256": "04367fcde7f330692d92a5dd87d781bf1e504298dbc6b7e9eddf8ea37bb4f371"
+      },
+      "results/contracts/B-p8-cool0-window1-result.json": {
+        "bytes": 1333,
+        "mtime_ns": "1793746851316341191",
+        "sha256": "17b234ebd3ec7fbf92138bffd5d0ddc5925f28b9d4bbe019a68aa4d506faf13c"
+      },
+      "results/contracts/B-p8-cool1-window0-result.json": {
+        "bytes": 1333,
+        "mtime_ns": "1793746851316525233",
+        "sha256": "ef77467be752dd0b8d5354ff860cc31691639a5517392132f12086d571346a97"
+      },
+      "results/contracts/B-p8-cool1-window1-result.json": {
+        "bytes": 1333,
+        "mtime_ns": "1793746851316693901",
+        "sha256": "95c5278966ed32684fc54b4a461b9663c894bf78f84c1395484792b9129c0ad6"
+      },
+      "results/contracts/dataset.json": {
+        "bytes": 1886,
+        "mtime_ns": "1793746851316866984",
+        "sha256": "a2c0f598e03c16f7678d37e64b88540e014d6d3eaeab135979475e85675d56ed"
+      },
+      "results/contracts/en02-catalog-artifact.json": {
+        "bytes": 1125,
+        "mtime_ns": "1793746851317042235",
+        "sha256": "8403ed9326b1b4458b4e5ad0d92032e56d556447630ac91fcff1cf02e81e3f3d"
+      },
+      "results/contracts/en02-envelope-artifact.json": {
+        "bytes": 1135,
+        "mtime_ns": "1793746851317207902",
+        "sha256": "4de128630d0cc52a0d04deb77479ebaf7ee7e8345004ecdcf55d4fb947d673bf"
+      },
+      "results/contracts/en02-holdout-artifact.json": {
+        "bytes": 1115,
+        "mtime_ns": "1793746851317379361",
+        "sha256": "258cefdf813ee938cfe49efdeeffbee0c788412405cae7a93bbc861e6aa1ad2b"
+      },
+      "results/contracts/en02-study-artifact.json": {
+        "bytes": 1091,
+        "mtime_ns": "1793746851317572403",
+        "sha256": "133e8ec3f8c3917f9040e73b1ef6f90a3569684de59a24c90c8038d2346268ef"
+      },
+      "results/contracts/en02-trace-artifact.json": {
+        "bytes": 1098,
+        "mtime_ns": "1793746851317745695",
+        "sha256": "27830990491e2e77a0d285b1662e89d9821ff656e137a3e65a28d6d3e1bd10e6"
+      },
+      "results/contracts/experiment.json": {
+        "bytes": 15199,
+        "mtime_ns": "1793746851318200404",
+        "sha256": "4158a1be4e1a537b5697cdac86907e7b91cdc5ef0deab2cb4468ed28c0168732"
+      },
+      "results/envelope.json": {
+        "bytes": 43175,
+        "mtime_ns": "1793746851318404738",
+        "sha256": "bc4443111c858e128f10a5ee8720fb898e8183fb3b3a3ce2d7e2dcf79e378b6b"
+      },
+      "results/main/resources.json": {
+        "bytes": 622,
+        "mtime_ns": "1793746851318719822",
+        "sha256": "4cf6e0fe02e47b6cfd496b5a4574e04bfb567fdaa8f99c4b435f408f76033dc7"
+      },
+      "results/main/study.json": {
+        "bytes": 1757983,
+        "mtime_ns": "1793746851321901497",
+        "sha256": "8e7c7b5440d7c7fde4fc8256124b468d34568a425d4074fa4b3c48109a1c9aea"
+      },
+      "results/pilot/resources.json": {
+        "bytes": 637,
+        "mtime_ns": "1793746851323133541",
+        "sha256": "46c540bc97c3ce30d0217a8c6aadf876c572d0419a709c9f67f1179908023cf3"
+      },
+      "results/pilot/study.json": {
+        "bytes": 17647,
+        "mtime_ns": "1793746851323674835",
+        "sha256": "ca14e25b7f7fb4d3bfba884a11e4a60ea29a98d9e3cd5ebfe7dd35a413d1d29b"
+      },
+      "scripts/__init__.py": {
+        "bytes": 0,
+        "mtime_ns": "1793746851323791501",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "scripts/check_source_export.py": {
+        "bytes": 2662,
+        "mtime_ns": "1793746851325068088",
+        "sha256": "08fa387de3d228277a6e84d6c3576d359f51caccec24aa03561e8e820ee2782d"
+      },
+      "scripts/export_contracts.py": {
+        "bytes": 8114,
+        "mtime_ns": "1793746851325693423",
+        "sha256": "c1fa1752925112eadd14b23b542cfc29dd2aa384866c01833d90b860fbc10d18"
+      },
+      "scripts/isolated.py": {
+        "bytes": 785,
+        "mtime_ns": "1793746851326200341",
+        "sha256": "4ec9b676168158583b4477cc4a7f91d5797ed2f9e5d3f639aa289b45cd85ee35"
+      },
+      "scripts/render_report.py": {
+        "bytes": 3395,
+        "mtime_ns": "1793746851326396174",
+        "sha256": "f60e662b6c75f7e6d11c0636fe036a7226186b75cab3deb4c7646c93f93b8069"
+      },
+      "scripts/study.py": {
+        "bytes": 10031,
+        "mtime_ns": "1793746851327061010",
+        "sha256": "96597447ce669148b0478afa82e5b26f64bd96c08c89066df394ebc93103f383"
+      },
+      "scripts/verify.py": {
+        "bytes": 6430,
+        "mtime_ns": "1793746851327465760",
+        "sha256": "d3ae5a76a3b36ae8739104eeb1070af19bc277b177a473153c8b22e74aa079e3"
+      },
+      "src/storage_density/__init__.py": {
+        "bytes": 192,
+        "mtime_ns": "1793746851327661928",
+        "sha256": "5f5be5d575542b8f8785360c3f0710f2ba3682576b663fcbf73206db6f10f5d4"
+      },
+      "src/storage_density/__main__.py": {
+        "bytes": 48,
+        "mtime_ns": "1793746851327963220",
+        "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+      },
+      "src/storage_density/cli.py": {
+        "bytes": 2797,
+        "mtime_ns": "1793746851328240138",
+        "sha256": "038d19cef297281d38131769d9a55c25627aae7131597b4ec48c5b3d59096e2c"
+      },
+      "src/storage_density/comparison.py": {
+        "bytes": 7538,
+        "mtime_ns": "1793746851328452180",
+        "sha256": "35b114335054ebd4eaa0a948c1f81f9ed3a78f10657b7079d8887f4025e369a8"
+      },
+      "src/storage_density/fixtures.py": {
+        "bytes": 4678,
+        "mtime_ns": "1793746851328645097",
+        "sha256": "e96bb4655a68ae291f144d005da627edb1b2e76e7b435f7199dd6e96254a8aa7"
+      },
+      "src/storage_density/model.py": {
+        "bytes": 18652,
+        "mtime_ns": "1793746851328959139",
+        "sha256": "29b909d29a4d2358fc8dba1f969ed53c2ca0e32aa534474319c4e4d0b13d2cbf"
+      },
+      "successors/chemistry-screening-v1/README.md": {
+        "bytes": 639,
+        "mtime_ns": "1794854987672790911",
+        "sha256": "f7ffd82410f5ef10341d51549260ded192c5844ed6cb225d3919578ac1d4b8a3"
+      },
+      "successors/chemistry-screening-v1/examples/chemistry-screening-v1.json": {
+        "bytes": 1528,
+        "mtime_ns": "1794854921913062945",
+        "sha256": "d292a80cf01dccff4b48008a8f2e7515bb3dbe3572480f47a456565beadaded2"
+      },
+      "successors/chemistry-screening-v1/results/example-result.json": {
+        "bytes": 1304,
+        "mtime_ns": "1794854950634405500",
+        "sha256": "09747aad5a6f2d8a46ea7ee09e68b257b83029452d3697264e70a86e07c9cdca"
+      },
+      "successors/chemistry-screening-v1/src/storage_chemistry_v1.py": {
+        "bytes": 8862,
+        "mtime_ns": "1794854921766702104",
+        "sha256": "f7c420b071aefc8020a789a5770ecc28a9aea79cbe2dd1911e5eb81c42455d21"
+      },
+      "successors/chemistry-screening-v1/tests/test_chemistry_v1.py": {
+        "bytes": 6735,
+        "mtime_ns": "1794854921840052606",
+        "sha256": "30c583277ba8bb5777b5b52612e8bb525ca655e205e00accf3b022949c621981"
+      },
+      "successors/gas-thermodynamics-v1/README.md": {
+        "bytes": 7037,
+        "mtime_ns": "1794877957899104797",
+        "sha256": "954430c6ab195c72182a7b8f5da73043e71896f717a9b0898644c6faf87b8358"
+      },
+      "successors/gas-thermodynamics-v1/development-checks-v1.0.1.json": {
+        "bytes": 3204,
+        "mtime_ns": "1794878371845174125",
+        "sha256": "355a51a3b4facff3906e3e1a47c13e2200b41aa194553a23ca2d2a95a7fdb0bf"
+      },
+      "successors/gas-thermodynamics-v1/development-checks.json": {
+        "bytes": 4960,
+        "mtime_ns": "1794878003731978046",
+        "sha256": "d18e4ace3bd3202666b57c4ead7a2edb775ceec82a0f5e2fda3527b7898b3f91"
+      },
+      "successors/gas-thermodynamics-v1/examples/T500-reference.unit.json": {
+        "bytes": 6523,
+        "mtime_ns": "1794877514226097649",
+        "sha256": "e9d29581153024ca43b2fa49250f457db690913e41790ebea075bc87314dad48"
+      },
+      "successors/gas-thermodynamics-v1/examples/T700-all_high.unit.json": {
+        "bytes": 7177,
+        "mtime_ns": "1794877514226737194",
+        "sha256": "d8ede6449c1bed6263003509482475064fea9956764b4b609f711b4f5bd64dfc"
+      },
+      "successors/gas-thermodynamics-v1/examples/unit-fixtures.json": {
+        "bytes": 1013,
+        "mtime_ns": "1794877514227172654",
+        "sha256": "24d9def1d3966afc0fa365bfd4510bd6efa83a86dea5e51c08448adcc299f7b5"
+      },
+      "successors/gas-thermodynamics-v1/freeze.json": {
+        "bytes": 20717,
+        "mtime_ns": "1794879082263012122",
+        "sha256": "76d8ffc88a7c5f430545ab65192a67ee38e3513abbd842d69417ac5fbca80fc2"
+      },
+      "successors/gas-thermodynamics-v1/protocol.json": {
+        "bytes": 5029,
+        "mtime_ns": "1794877302422379049",
+        "sha256": "bdc957d61488718bb3e48bf7b23ad834fec38fc4aae2be2f5de3fb54af15b9a6"
+      },
+      "successors/gas-thermodynamics-v1/reference.json": {
+        "bytes": 5524,
+        "mtime_ns": "1794876938747612643",
+        "sha256": "b7572fcab0ab06146c669eac1f6fd7bdfbb74d172fc54546f2e048381052379e"
+      },
+      "successors/gas-thermodynamics-v1/results/T1000-all_high.json": {
+        "bytes": 6818,
+        "mtime_ns": "1794879168703832719",
+        "sha256": "cf27d86c2a641ea539dba3608d744a834ab478d54fe65b985842cf1653189c3f"
+      },
+      "successors/gas-thermodynamics-v1/results/T1000-all_high.json.artifact.json": {
+        "bytes": 1385,
+        "mtime_ns": "1794879168703940344",
+        "sha256": "705428692bd46bf02a4c09b3cee825ea469a5d779c12edf9f4e731632905d7c1"
+      },
+      "successors/gas-thermodynamics-v1/results/T1000-all_low.json": {
+        "bytes": 6817,
+        "mtime_ns": "1794879168703263425",
+        "sha256": "f72e57cef7d78db2859404e65df7aa37d1b9222d2578f6b877792d1bf05c19a0"
+      },
+      "successors/gas-thermodynamics-v1/results/T1000-all_low.json.artifact.json": {
+        "bytes": 1384,
+        "mtime_ns": "1794879168703370675",
+        "sha256": "f150d8d171f9d8be0ccdfd0c41b5a39d35a2abd2917d85baf959e81969d11bd6"
+      },
+      "successors/gas-thermodynamics-v1/results/T1000-hydrogen_high.json": {
+        "bytes": 6558,
+        "mtime_ns": "1794879168704529513",
+        "sha256": "5b430d0a228c383e78c6842f72d10e7007e63c00ffbf8449a8ad0463d9444bb2"
+      },
+      "successors/gas-thermodynamics-v1/results/T1000-hydrogen_high.json.artifact.json": {
+        "bytes": 1390,
+        "mtime_ns": "1794879168704640305",
+        "sha256": "ad54a1095c8d6ea0f94c3c423f0027eb5ffee656ce6d9aa47cb2140f70201962"
+      },
+      "successors/gas-thermodynamics-v1/results/T1000-oxygen_high.json": {
+        "bytes": 6555,
+        "mtime_ns": "1794879168705078349",
+        "sha256": "9fad889bfc3d401faa2fbee487703586d362f161bc4ec1dff67b5b8655d9d011"
+      },
+      "successors/gas-thermodynamics-v1/results/T1000-oxygen_high.json.artifact.json": {
+        "bytes": 1388,
+        "mtime_ns": "1794879168705186641",
+        "sha256": "e226aff992db9710f7135e13fbe40dd3914f118cec8d816a3d8ab031087257b1"
+      },
+      "successors/gas-thermodynamics-v1/results/T1000-reference.json": {
+        "bytes": 6280,
+        "mtime_ns": "1794879168702401838",
+        "sha256": "b33f3c51daa6894c782085c27143440a0471bb84a843a3d5e47e79deda86d102"
+      },
+      "successors/gas-thermodynamics-v1/results/T1000-reference.json.artifact.json": {
+        "bytes": 1386,
+        "mtime_ns": "1794879168702656839",
+        "sha256": "6aedaf7b65f3e63e740511baef3ef14a1f4898bdeac8dc64d37939584373865e"
+      },
+      "successors/gas-thermodynamics-v1/results/T1000-water_high.json": {
+        "bytes": 6549,
+        "mtime_ns": "1794879168705621934",
+        "sha256": "a369d5c651ecdc6ad10650a6d1d4d1687754fe03ceddd1182631389644813eff"
+      },
+      "successors/gas-thermodynamics-v1/results/T1000-water_high.json.artifact.json": {
+        "bytes": 1387,
+        "mtime_ns": "1794879168705749976",
+        "sha256": "00fd0175352e675ade097b94c6dceeb280c1ff076ab5f441fc7f2bed7c4564b1"
+      },
+      "successors/gas-thermodynamics-v1/results/T500-all_high.json": {
+        "bytes": 6875,
+        "mtime_ns": "1794879168694342724",
+        "sha256": "c5d4117352a89bf78ccdbaaa5edf7e62e976eeda4a8863e62eb01b6201e6851f"
+      },
+      "successors/gas-thermodynamics-v1/results/T500-all_high.json.artifact.json": {
+        "bytes": 1384,
+        "mtime_ns": "1794879168694471266",
+        "sha256": "a2d7e76995a1a8aff48b2bf48b766266c8311ebe8172dc14b0315972e8f044c2"
+      },
+      "successors/gas-thermodynamics-v1/results/T500-all_low.json": {
+        "bytes": 6875,
+        "mtime_ns": "1794879168693609096",
+        "sha256": "e70b3614f8d489e1adfaa24440d2e36be3b11f96826c45c58e17f793e44dc723"
+      },
+      "successors/gas-thermodynamics-v1/results/T500-all_low.json.artifact.json": {
+        "bytes": 1383,
+        "mtime_ns": "1794879168693727388",
+        "sha256": "0b698bee187271c7e30984825c6511458f42803eace5cd6731db89cff4a82484"
+      },
+      "successors/gas-thermodynamics-v1/results/T500-hydrogen_high.json": {
+        "bytes": 6741,
+        "mtime_ns": "1794879168695233394",
+        "sha256": "5ab07a04442e07ce8ca98cd822d10e38b0c6407cb0c3e70ae9d0c250fcfd8589"
+      },
+      "successors/gas-thermodynamics-v1/results/T500-hydrogen_high.json.artifact.json": {
+        "bytes": 1389,
+        "mtime_ns": "1794879168695341311",
+        "sha256": "0b7a5446517d58dc1f6cb34f081fa604eb54ddb6b67e4fcf23969aa8a81d4734"
+      },
+      "successors/gas-thermodynamics-v1/results/T500-oxygen_high.json": {
+        "bytes": 6734,
+        "mtime_ns": "1794879168695939855",
+        "sha256": "90db441b069934203ca1a0a43d3e5f1c8878bf13ed46a20e108a88f1f90cc2c3"
+      },
+      "successors/gas-thermodynamics-v1/results/T500-oxygen_high.json.artifact.json": {
+        "bytes": 1387,
+        "mtime_ns": "1794879168696089939",
+        "sha256": "c47ae0fc73c5dfaace117eb1c5a06a2bf6b22d964fa97b8f143a5b78f2461e16"
+      },
+      "successors/gas-thermodynamics-v1/results/T500-reference.json": {
+        "bytes": 6523,
+        "mtime_ns": "1794879168692471966",
+        "sha256": "e9d29581153024ca43b2fa49250f457db690913e41790ebea075bc87314dad48"
+      },
+      "successors/gas-thermodynamics-v1/results/T500-reference.json.artifact.json": {
+        "bytes": 1385,
+        "mtime_ns": "1794879168692693717",
+        "sha256": "f3733dd4c5b97f7eed810ebad7047c71872f1531620876915acc5eb9baec6422"
+      },
+      "successors/gas-thermodynamics-v1/results/T500-water_high.json": {
+        "bytes": 6734,
+        "mtime_ns": "1794879168697040193",
+        "sha256": "39227e038b2929b63fac2ec8bd1379123ec0e3bb71fac166c05c30c7d44d6b40"
+      },
+      "successors/gas-thermodynamics-v1/results/T500-water_high.json.artifact.json": {
+        "bytes": 1386,
+        "mtime_ns": "1794879168697158901",
+        "sha256": "bd84834349928093cd0ed0727123751c15d247b580c0eed5fd98ec5d7e7d9df5"
+      },
+      "successors/gas-thermodynamics-v1/results/T700-all_high.json": {
+        "bytes": 7177,
+        "mtime_ns": "1794879168699428035",
+        "sha256": "d8ede6449c1bed6263003509482475064fea9956764b4b609f711b4f5bd64dfc"
+      },
+      "successors/gas-thermodynamics-v1/results/T700-all_high.json.artifact.json": {
+        "bytes": 1384,
+        "mtime_ns": "1794879168699546285",
+        "sha256": "57dc69cbf6398d1c117f3995caddbcbbdba8fd3e4626a895a7bee0b7f9e2b722"
+      },
+      "successors/gas-thermodynamics-v1/results/T700-all_low.json": {
+        "bytes": 7176,
+        "mtime_ns": "1794879168698530198",
+        "sha256": "84421f750a99e4973cd11482d11e78691a17b67cad6109c7f3e2f798e65a7fc6"
+      },
+      "successors/gas-thermodynamics-v1/results/T700-all_low.json.artifact.json": {
+        "bytes": 1383,
+        "mtime_ns": "1794879168698658782",
+        "sha256": "c7239d016ecf73d6c7869fd0cd38a0249c9e86a2bf573b24d4005d6974a4b1d6"
+      },
+      "successors/gas-thermodynamics-v1/results/T700-hydrogen_high.json": {
+        "bytes": 7038,
+        "mtime_ns": "1794879168700138913",
+        "sha256": "f50a2605a8c04a306e8c5f58b94a9da9758ab8f1e2da27db5a22a9c46f551155"
+      },
+      "successors/gas-thermodynamics-v1/results/T700-hydrogen_high.json.artifact.json": {
+        "bytes": 1389,
+        "mtime_ns": "1794879168700250205",
+        "sha256": "1f984df74730b3d3f28d552e3a32cc38f820aaec17c32aa1d54d4dcb73a71afc"
+      },
+      "successors/gas-thermodynamics-v1/results/T700-oxygen_high.json": {
+        "bytes": 7036,
+        "mtime_ns": "1794879168701111083",
+        "sha256": "b1485a9f4c462d3091dde023e6ecd14a3dd5ce6046a9d123551f86965088f044"
+      },
+      "successors/gas-thermodynamics-v1/results/T700-oxygen_high.json.artifact.json": {
+        "bytes": 1387,
+        "mtime_ns": "1794879168701227625",
+        "sha256": "fac66ed371fc8fd70753aad9b4f15fd6cc4ac5e25fb257e2db49c081d04b3865"
+      },
+      "successors/gas-thermodynamics-v1/results/T700-reference.json": {
+        "bytes": 6821,
+        "mtime_ns": "1794879168697763445",
+        "sha256": "83d7a1565ac46f3d13c545ff5621d15bfba3a746f7b19a1edf85dc2e8898828a"
+      },
+      "successors/gas-thermodynamics-v1/results/T700-reference.json.artifact.json": {
+        "bytes": 1385,
+        "mtime_ns": "1794879168697893279",
+        "sha256": "825b40565f304eea81581f69f3b251a939f3f03d6ca7e31e00c05bd5cddafa9c"
+      },
+      "successors/gas-thermodynamics-v1/results/T700-water_high.json": {
+        "bytes": 7034,
+        "mtime_ns": "1794879168701820086",
+        "sha256": "2885099b2336486bdd48f5208259b362c35853f50eb68d6031aa3a1c94a618cb"
+      },
+      "successors/gas-thermodynamics-v1/results/T700-water_high.json.artifact.json": {
+        "bytes": 1386,
+        "mtime_ns": "1794879168701944462",
+        "sha256": "777b4e38547243784db4240698c65800fcb13a255e178e00a8b1f4f07309cca9"
+      },
+      "successors/gas-thermodynamics-v1/results/first-capture.json": {
+        "bytes": 808,
+        "mtime_ns": "1794879168710913163",
+        "sha256": "254f5967c40a2eea1796de3792ffff122836dc1d3bf4794d7f4a487bef3945bc"
+      },
+      "successors/gas-thermodynamics-v1/results/fit-boundary.json": {
+        "bytes": 1440,
+        "mtime_ns": "1794879168706157853",
+        "sha256": "336decb9172794633b0574b556ddda13aa78c366d84e61582267bbcd96b6ea63"
+      },
+      "successors/gas-thermodynamics-v1/results/receipt.json": {
+        "bytes": 10644,
+        "mtime_ns": "1794879168706575021",
+        "sha256": "bfcba605a938abad4f4a0142b18fcf5caad9def54d5f644fd7bed7af7aaf0f8c"
+      },
+      "successors/gas-thermodynamics-v1/results/replay-verification.json": {
+        "bytes": 9027,
+        "mtime_ns": "1794879470366372947",
+        "sha256": "37efa9973743bbed8cd414408518a212be4b22de9674059acb1753f73d28b93a"
+      },
+      "successors/gas-thermodynamics-v1/schema.json": {
+        "bytes": 6554,
+        "mtime_ns": "1794877394693800602",
+        "sha256": "38975ea29e33e47c53c62da77135ea3c8c50f5a5863b98ebcf52425358a95d6f"
+      },
+      "successors/gas-thermodynamics-v1/scripts/study.py": {
+        "bytes": 12368,
+        "mtime_ns": "1794878261835673989",
+        "sha256": "ee91c433173ff9f5b5627b9fee69eef895026f3b85e0d19d7e1f5872070a3888"
+      },
+      "successors/gas-thermodynamics-v1/source-audit.json": {
+        "bytes": 2145,
+        "mtime_ns": "1794877302442523973",
+        "sha256": "c94609226b9e6d8171d0d2aa19103c30f2f85f39c90d3e14a14a01a3f65088bc"
+      },
+      "successors/gas-thermodynamics-v1/src/gas_thermodynamics_v1.py": {
+        "bytes": 11545,
+        "mtime_ns": "1794877077181515496",
+        "sha256": "c859428df77d5fccc6bcbe887b8fd2346e99d93f893505db5ee1450b4de12b6b"
+      },
+      "successors/gas-thermodynamics-v1/tests/test_gas_thermodynamics_v1.py": {
+        "bytes": 13535,
+        "mtime_ns": "1794878322071492776",
+        "sha256": "c638ea4cd14de52b0741d3988e83c2a6241b4af1fcaf555294de311c415c163c"
+      },
+      "successors/measured-voltage-intake-v1/README.md": {
+        "bytes": 1543,
+        "mtime_ns": "1794855916997816163",
+        "sha256": "4c55d23f017b6c0e05d2526df1aa57434c025171df8cdc612114aa5490c48da5"
+      },
+      "successors/measured-voltage-intake-v1/acquisition.json": {
+        "bytes": 3924,
+        "mtime_ns": "1794855669815949472",
+        "sha256": "b8b64e23f09b9e8fb7da0febbfbbae2c332a6b7493b724b607a6b7634e7aa9c3"
+      },
+      "successors/measured-voltage-intake-v1/protocol-initial.json": {
+        "bytes": 2182,
+        "mtime_ns": "1794855742158699218",
+        "sha256": "a3905d864378497c1629afbb7b1f58091e5ac462d18aacd6f83b392afce77363"
+      },
+      "successors/measured-voltage-intake-v1/protocol.json": {
+        "bytes": 2203,
+        "mtime_ns": "1794855636825698965",
+        "sha256": "5cb7dfd355636a7a72de4f62b394205ae7d5a62548f376a3753959ebd525a802"
+      },
+      "successors/measured-voltage-intake-v1/results/cross-cell-duplicate-audit.json": {
+        "bytes": 536,
+        "mtime_ns": "1794855821126972990",
+        "sha256": "5e7ce8896814aedec7ffbaefd8f3b187079d4404cca64cae007880384d3c1953"
+      },
+      "successors/measured-voltage-intake-v1/results/initial-chronology-only-audit.json": {
+        "bytes": 4527,
+        "mtime_ns": "1794855742107979470",
+        "sha256": "75772e88e87bb1807c2a6d4ff92a785cc06a5de6d70dc3b77628f8cce42feb3f"
+      },
+      "successors/measured-voltage-intake-v1/results/intake-audit.json": {
+        "bytes": 5594,
+        "mtime_ns": "1794855821102759269",
+        "sha256": "ce4a2d4e2b01282357c031690b4a16f84174433d033dfc4bc6befc303cadfcdb"
+      },
+      "successors/measured-voltage-intake-v1/source/SOURCE-LICENSE.txt": {
+        "bytes": 1529,
+        "mtime_ns": "1794855505783957617",
+        "sha256": "39a6c6bae7fa41b0391153c681381c22799350eec6816621b5256f434545edd3"
+      },
+      "successors/measured-voltage-intake-v1/source/SOURCE-README.md": {
+        "bytes": 9723,
+        "mtime_ns": "1794855505803805846",
+        "sha256": "df4ffbf17177a72d98e2acd6ee9b1d2f6811a17f40d157a7501d0bf156ab1750"
+      },
+      "successors/measured-voltage-intake-v1/source/charge_discharge_voltage_curves__dchg_apreh171000701957.csv": {
+        "bytes": 1215894,
+        "mtime_ns": "1794855520915986916",
+        "sha256": "da720079824b33f1bceb7b18399f3a9396c6d2ee0124aa3cb8892b00e71f3e50"
+      },
+      "successors/measured-voltage-intake-v1/source/charge_discharge_voltage_curves__dchg_apreh171000707901.csv": {
+        "bytes": 1276664,
+        "mtime_ns": "1794855521208182210",
+        "sha256": "ce5d8daef7738fcd81fe83f34a243aeaff217e114bf2cf7725207870d585b8f7"
+      },
+      "successors/measured-voltage-intake-v1/src/measured_voltage_intake_v1.py": {
+        "bytes": 12783,
+        "mtime_ns": "1794855957707396945",
+        "sha256": "e14193ac9424adb0e3786e4fdc43566ef3a453cf30bcd17d0a8bd97b034aaf6e"
+      },
+      "successors/measured-voltage-intake-v1/tests/test_intake.py": {
+        "bytes": 7555,
+        "mtime_ns": "1794855803198615384",
+        "sha256": "3ae985217bdb28869ea21b9ea810441dcd4c234b724724273c791cc63f3c6cbd"
+      },
+      "successors/standard-thermodynamics-v1/README.md": {
+        "bytes": 763,
+        "mtime_ns": "1794863894023663340",
+        "sha256": "db2282c96c26736104011ba5c429be494ef8c57b8f3211d38d40b24e0d60e8fc"
+      },
+      "successors/standard-thermodynamics-v1/freeze.json": {
+        "bytes": 18927,
+        "mtime_ns": "1794863791150917692",
+        "sha256": "190e2f225e66fa284ae0cf6a1b13ae70f790048ef5774558a989e70f481c3f25"
+      },
+      "successors/standard-thermodynamics-v1/protocol.json": {
+        "bytes": 2820,
+        "mtime_ns": "1794863464432616842",
+        "sha256": "bbc470742398c0ac46b6f6044647c25eb5b847b45aa48586f2d50c048038ffc8"
+      },
+      "successors/standard-thermodynamics-v1/receipt.json": {
+        "bytes": 1197,
+        "mtime_ns": "1794863791395164426",
+        "sha256": "afbeb7da3488e1107835492d8cc3ea4e8d256920978380442ab360672167a564"
+      },
+      "successors/standard-thermodynamics-v1/reference.json": {
+        "bytes": 2861,
+        "mtime_ns": "1794863464402175225",
+        "sha256": "73905059084b61a8cd8efb12e612a6d01ab31200f50094316b8f25df2cbdbc19"
+      },
+      "successors/standard-thermodynamics-v1/results/diagnostics.json": {
+        "bytes": 1199,
+        "mtime_ns": "1794863791394082745",
+        "sha256": "37057360b7b29864bf7b6e32c1667ed93f90ea5a6572fb8bcfb08846f3e5ab68"
+      },
+      "successors/standard-thermodynamics-v1/results/ideal_gas-oxygen-external.json": {
+        "bytes": 4811,
+        "mtime_ns": "1794863791393593739",
+        "sha256": "095aba5efdba25945d83532b440ff62f407a53d0d01ae7cf57af65a1c6181b78"
+      },
+      "successors/standard-thermodynamics-v1/results/ideal_gas-oxygen-onboard.json": {
+        "bytes": 4802,
+        "mtime_ns": "1794863791392980314",
+        "sha256": "c67754acfd50df802f8fdb6f8d0a61b3e33e5d0cdad26fa00b73bbd889891189"
+      },
+      "successors/standard-thermodynamics-v1/results/liquid-oxygen-external.json": {
+        "bytes": 4805,
+        "mtime_ns": "1794863791391964425",
+        "sha256": "bbc63d7813ba0f82a522e6ee71911bb3059146243b8a985d64f5f87bd047d7c2"
+      },
+      "successors/standard-thermodynamics-v1/results/liquid-oxygen-onboard.json": {
+        "bytes": 4796,
+        "mtime_ns": "1794863791391003745",
+        "sha256": "dbcd4a0fd605a22b46227bef1a6d4385f916901dfc8e722a64455399a9d19c5f"
+      },
+      "successors/standard-thermodynamics-v1/schema.json": {
+        "bytes": 4199,
+        "mtime_ns": "1794863716170968253",
+        "sha256": "73021abe16fafd3c1dcf0f3325cb557492043f7f6bff85bf5c3b514186fb1704"
+      },
+      "successors/standard-thermodynamics-v1/scripts/study.py": {
+        "bytes": 6364,
+        "mtime_ns": "1794863760517571956",
+        "sha256": "361602ba17a68d8a705e2afbc2d9f744c1cc0e7059cd0d32d4587c00cf12c18d"
+      },
+      "successors/standard-thermodynamics-v1/src/standard_thermodynamics_v1.py": {
+        "bytes": 9647,
+        "mtime_ns": "1794863760478572558",
+        "sha256": "4efcfda54707625ecceed19d1586bc4c44456b5799604a75f41b36410ff06d63"
+      },
+      "successors/standard-thermodynamics-v1/tests/test_standard_thermodynamics_v1.py": {
+        "bytes": 7914,
+        "mtime_ns": "1794863770885481054",
+        "sha256": "4e82f1de2a63de870a26d927a5b0f1d9a1ce106f35ff917190b8b8b98119c691"
+      },
+      "successors/standard-thermodynamics-v1/verification.json": {
+        "bytes": 6434,
+        "mtime_ns": "1794863954515829978",
+        "sha256": "53a0a461cea1794f33ea8f7a79e394ca26b3bc0924d1f3dfa181978bc509f6e6"
+      },
+      "tests/unit/test_comparison.py": {
+        "bytes": 4046,
+        "mtime_ns": "1793746851329301557",
+        "sha256": "b24f4025a193a6c302ee7720dca6ce12143c7d5ef9497bed980c9b6d48aa01b5"
+      },
+      "tests/unit/test_model.py": {
+        "bytes": 9255,
+        "mtime_ns": "1793746851329581349",
+        "sha256": "05e43280489d93518b7630025f16607730cb9d3c417c9097d2b88336e87a632d"
+      }
+    },
+    "protected_before_snapshot_sha256": "cb3363d468587f7800c3a67368056d89dedbe55e69b15b37cfb9e7ad64c16bb5",
+    "protected_bytes": 9328828,
+    "protected_files": 254
+  },
+  "recorded_at_utc": "2026-11-17T08:03:33.649088+00:00",
+  "runtime": {
+    "dependencies_installed": false,
+    "existing_environment": true,
+    "python": "3.12.14",
+    "research_contracts_source": "../research-contracts/src"
+  },
+  "schema": "en02-water-nonideality-native-baseline/1.0.0",
+  "scope": "Existing native pack-accounting checks and preservation only. No water-property/new scientific cases, new source evaluation, export or installation.",
+  "started_at_utc": "2026-11-17T08:03:31.311242+00:00",
+  "status": "PASS_NATIVE_BASELINE_ONLY",
+  "workspace_inventory": {
+    "bytes": 68538,
+    "identities_match_blade_stiffening_end": 24,
+    "mtime_ns": "1794902517254245639",
+    "path": "docs/results/2026/11-17/water-nonideality-start.json",
+    "sha256": "66cd0218d683b84ee893712063045b80e7f2ae9a8a5c62500c528fc657023fe4"
+  },
+  "writer_inspection": {
+    "FND_and_reports": "export_contracts.build() and render_report.artifacts() return in-memory documents/bytes; verifier compares existing files. Writer-only module __main__ paths were not called.",
+    "study_replay": "scripts.study.run(...,replay=True) compares encoded first bytes and returns before write_once branch. Both original pilot8/main816 replay checks executed inside verify().",
+    "temporary_fixture": "Verifier creates/removes only its own TemporaryDirectory(prefix=en02-tamper-) for a deliberate payload-refusal probe.",
+    "verify_cli": "Unmodified scripts/verify.py invoked; verify() returns and __main__ prints only. No receipt writer exists; no interception needed."
+  }
+}

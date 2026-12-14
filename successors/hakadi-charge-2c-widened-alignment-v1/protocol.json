@@ -1,0 +1,10 @@
+{
+  "study": "en02/hakadi-charge-2c-widened-alignment/1.0.0",
+  "complete_nominal_verification_sha256": "d24849882eb94a313bb5106853a3c977774a4cf1c1b6ce872971e7aeab93f0ac",
+  "caps_ticks_descending": [40760, 40400],
+  "maximum_subdivisions": 8192,
+  "current_prefilter_units_per_A": 1000000,
+  "question": "Can the bounded current and stage-transition uncertainties restore a common net charge from the recorded post-2C discharge origins at any string count?",
+  "method": "Sweep every voltage-eligible start box and widen the signed charge coordinate by the inherited ±4 A transition sensitivity and static current bias. Filter by full-window and quarter-current intervals. Subdivide surviving boxes in descending order of the certified power upper bound. An attaining pair uses exact starts, overlapping attainable charge intervals, and the original worst-corner voltage, power and quarter-current constraints. Infer a count bracket from power bounds and the fixed terminal floor including reserve.",
+  "scope": "A sensitivity to an existential common net charge within the stated uncertainty family. Observed discharge origins are fixed. Within-stage interpolation, fixed window starts and nominal channel alignment carry forward. The overlap permits a choice of admissible offsets and transition currents and does not establish a common series-current history."
+}

@@ -1,0 +1,45 @@
+{
+  "full_original_or_modern_reports_audited": false,
+  "modern_reference_disposition": {
+    "admitted_as_reference_for_current_513_85_or_561_15_K_cases": false,
+    "article_url": "https://www.frontiersin.org/journals/nuclear-engineering/articles/10.3389/fnuen.2023.1158109/full",
+    "coefficients_or_measurements_imported": 0,
+    "correction_url": "https://www.frontiersin.org/journals/nuclear-engineering/articles/10.3389/fnuen.2023.1292254/full",
+    "higher_temperature_data_excluded_by_authors": true,
+    "pure_water_fit_temperature_range_K": [
+      "273.15",
+      "373.15"
+    ],
+    "sections_read": [
+      "3 Data assessment",
+      "4.5 Validity ranges",
+      "Corrigendum corrected Tables5/9 and footnotes"
+    ]
+  },
+  "new_independent_measurements": 0,
+  "no_new_environment": true,
+  "original_report": {
+    "bounded_rendering_DPI": 90,
+    "local_path": "../oxygen-observation-v1/sources/Cramer1982-RI8706.pdf",
+    "methods_visually_reviewed_PDF_pages": [
+      12,
+      13
+    ],
+    "official_url": "https://stacks.cdc.gov/view/cdc/201794",
+    "printed_pages": [
+      4,
+      5
+    ],
+    "rendered_page_sha256": {
+      "12": "fa419c48eee770b1412816660548a59053530b342926a3fdcd92f4e77d5d8298",
+      "13": "88c6cb3d8982008a2dbde27c3ec2a7f407bec9641495354eee0c324b0bb256fd"
+    },
+    "rights": "Public-domain status rechecked on official CDC metadata;source bytes retained unchanged.",
+    "scope": "Theory equation10 and associated experiment/results text. No raw repeats,generalized-chart row values or original water-pressure values recovered.",
+    "sha256": "5d9d84c12e2681543eaa57a11761cf6584ddb31c65596c7763bb1e8c842d3be0",
+    "source_id": "Cramer1982-RI8706",
+    "table_data_reused": "Existing26-row published-mean transcription;no new transcription or independent sample."
+  },
+  "reviewed_at_UTC": "2026-11-18T07:31:40.573831+00:00",
+  "schema_version": "en02-reduction-inversion-source-audit/1"
+}

@@ -1,0 +1,9 @@
+{
+  "control_authority": "none",
+  "empirical_validation": false,
+  "exact_rational_atom_amount_mass_identities": 684,
+  "primary_sha256": "ae1f3ba05c7319777b000710f742dd869fb75a940652af938ac1c2c8ed2efc3c",
+  "raw_parcels": 171,
+  "scope": "Full finite-decimal species amounts,including all9 ideal controls,retain exact H/O atoms,total amount and source molar mass. Thermodynamic output rounding is separate;no empirical accuracy or global-phase assertion.",
+  "status": "PASS"
+}

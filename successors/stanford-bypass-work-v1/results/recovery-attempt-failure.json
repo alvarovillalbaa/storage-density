@@ -1,0 +1,9 @@
+{
+  "study": "en02/stanford-bypass-work/1.0.0",
+  "freeze_sha256": "9f3fad408b9d0fb3c338b9dde715a08aacf4039375e92067d38389cec51f4fd1",
+  "status": "scratch_allocation_check_failed",
+  "phase": "The identical result exceeded an imposed 512 KiB scratch limit before writing",
+  "exit_code": 1,
+  "missing_output_confirmed": true,
+  "recovery": "Remove the scratch size check. Keep the inputs, computation, JSON encoding and first-attempt marker unchanged."
+}

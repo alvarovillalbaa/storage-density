@@ -1,0 +1,78 @@
+{
+  "CSV_rows": {
+    "nasa-voltage-cells.csv": 4,
+    "nasa-voltage-records.csv": 112
+  },
+  "CSV_sha256": {
+    "nasa-voltage-cells.csv": "b55ace2f4562f69aa96b8f8813021c661d01501350e19147e7e45f137b7adee7",
+    "nasa-voltage-records.csv": "80b7f511bdaacbb087cd5fc28adb7df42bc2b8bdb256a16619b4d7bec4ce8fa9"
+  },
+  "display_rows": [
+    {
+      "absolute_diagnostics": {
+        "macro_voltage_RMSE_pass": false,
+        "maximum_energy_error_pass": false,
+        "maximum_voltage_error_pass": false
+      },
+      "cell_id": "B0027",
+      "macro_RMSE_mV_up": "126.040914",
+      "maximum_absolute_energy_error_percent_up": "3.959391",
+      "maximum_absolute_error_mV_up": "429.129319",
+      "model": "oneRC"
+    },
+    {
+      "absolute_diagnostics": {
+        "macro_voltage_RMSE_pass": false,
+        "maximum_energy_error_pass": false,
+        "maximum_voltage_error_pass": false
+      },
+      "cell_id": "B0027",
+      "macro_RMSE_mV_up": "124.653121",
+      "maximum_absolute_energy_error_percent_up": "4.154747",
+      "maximum_absolute_error_mV_up": "497.917434",
+      "model": "rint"
+    },
+    {
+      "absolute_diagnostics": {
+        "macro_voltage_RMSE_pass": false,
+        "maximum_energy_error_pass": false,
+        "maximum_voltage_error_pass": false
+      },
+      "cell_id": "B0028",
+      "macro_RMSE_mV_up": "95.077076",
+      "maximum_absolute_energy_error_percent_up": "1.009107",
+      "maximum_absolute_error_mV_up": "592.815957",
+      "model": "oneRC"
+    },
+    {
+      "absolute_diagnostics": {
+        "macro_voltage_RMSE_pass": false,
+        "maximum_energy_error_pass": true,
+        "maximum_voltage_error_pass": false
+      },
+      "cell_id": "B0028",
+      "macro_RMSE_mV_up": "93.993032",
+      "maximum_absolute_energy_error_percent_up": "0.694795",
+      "maximum_absolute_error_mV_up": "596.373137",
+      "model": "rint"
+    }
+  ],
+  "evaluation_audit_checks": 66517,
+  "fit_audit_checks": 83158,
+  "global_prior_exposure_ruled_out": false,
+  "independent_nodal_prediction_comparisons": 147042,
+  "local_evaluation_admitted": true,
+  "paired_RMSE_reduction": {
+    "B0027": "-0.011133234543379",
+    "B0028": "-0.011533233659343223"
+  },
+  "physical_model_validated": false,
+  "relative_improvement_hypothesis": "NOT_MET",
+  "selected_tau_is_grid_upper_edge": true,
+  "selected_tau_s": "100",
+  "selection_RMSE_V": {
+    "oneRC": "0.10312148261633189",
+    "rint": "0.10451044483874547"
+  },
+  "status": "PASS"
+}

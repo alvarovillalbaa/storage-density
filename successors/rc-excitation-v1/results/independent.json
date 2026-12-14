@@ -1,0 +1,24 @@
+{
+  "feature_values_compared": 717640,
+  "formal_accumulated_error_enclosure": false,
+  "freeze_sha256": "47c57e7381d33a6e54b00dc7c08c7b1b7c858a24a7a28c7bd092f4af73275fed",
+  "imports_primary_QR_kernel": false,
+  "operating_authority": "none",
+  "physical_parameters_identified": false,
+  "precision": 80,
+  "primary_frozen_feature_kernel_reexecuted_for_comparison": true,
+  "profile_cases_reconstructed": 8,
+  "projection_coefficients_compared": 376,
+  "record_cases_reconstructed": 112,
+  "scalar_fields_compared": 464,
+  "shared_dependencies": [
+    "MAT source decoder and bound current/time data",
+    "frozen parameter packet",
+    "written circuit and weighting definitions"
+  ],
+  "signed_witnesses_rebuilt": 16,
+  "status": "PASS",
+  "study_sha256": "f54d193529d5bdc7ff9a16bd795d64519f152d3ed108947728babc2e7c1e7053",
+  "unresolved_witness_signs": 0,
+  "version": "en02/rc-excitation/1.0.0"
+}

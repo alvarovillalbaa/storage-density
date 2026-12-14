@@ -1,0 +1,702 @@
+{
+  "change": "Add binary finite-composition coexistence and source-like apparent-Henry factors without changing prior pressure domains,observations or outcomes.",
+  "files": {
+    "successors/cubic-gas-thermodynamics-v1/README.md": {
+      "bytes": 1972,
+      "sha256": "2f23283afa09340265d6ec5be75183a6d67babd3ecc201eab63e15801ef8f3dd"
+    },
+    "successors/cubic-gas-thermodynamics-v1/development.json": {
+      "bytes": 1544,
+      "sha256": "130d97e15f393c83527372205d1a2d796279adff10785e466d6d8a9c791f892f"
+    },
+    "successors/cubic-gas-thermodynamics-v1/eos.py": {
+      "bytes": 5755,
+      "sha256": "5b2dc088467ade337a351e6524b273d438487c52f5baf9160e314e9272ba3851"
+    },
+    "successors/cubic-gas-thermodynamics-v1/freeze.json": {
+      "bytes": 1276,
+      "sha256": "5438d530ae4357ff95c96558484ef118c29cdb9bb23c2c604d13a28955fb2d0d"
+    },
+    "successors/cubic-gas-thermodynamics-v1/independent.py": {
+      "bytes": 10912,
+      "sha256": "7db635c7d72cfa35ac6715f86bdd75c386ee827c7e1b1b4c2a92b552f198fff2"
+    },
+    "successors/cubic-gas-thermodynamics-v1/parameters.json": {
+      "bytes": 1032,
+      "sha256": "4e6b6d692242d1008fc36224ced85f6a08d2d2b0c1bc1fe15432c88b08afe5e1"
+    },
+    "successors/cubic-gas-thermodynamics-v1/protocol.json": {
+      "bytes": 4338,
+      "sha256": "a1a7dc4a0afb0259ea31fc0cf2da7139ec60043f9c8b10faf640fbe6fd19eb3e"
+    },
+    "successors/cubic-gas-thermodynamics-v1/reference.md": {
+      "bytes": 3891,
+      "sha256": "f2717f0443627ccd8efd1d6ff314aa2618d64a3ee0fcb1feb26640ec00d7f5bb"
+    },
+    "successors/cubic-gas-thermodynamics-v1/results/first-attempt.json": {
+      "bytes": 207,
+      "sha256": "ab3ed1e94c2c30bda51e5c76993ed16b04e45b9df69476ab0cbf76c875891e12"
+    },
+    "successors/cubic-gas-thermodynamics-v1/results/first-audit-attempt.json": {
+      "bytes": 176,
+      "sha256": "bcb7f220263976785f0b3ac46928b574ce2f81433512c855fbdc50d0a8d67dea"
+    },
+    "successors/cubic-gas-thermodynamics-v1/results/independent.json": {
+      "bytes": 2685,
+      "sha256": "862baedfe2335c7926deba6079f8954a852bd8066b3cd43a26a379c4b1238789"
+    },
+    "successors/cubic-gas-thermodynamics-v1/results/study.json": {
+      "bytes": 118583,
+      "sha256": "c01658f6fa88016467d201f9c3cdba7717e4826e0b282a0c34816972b39ac66e"
+    },
+    "successors/cubic-gas-thermodynamics-v1/results/study.json.artifact.json": {
+      "bytes": 1821,
+      "sha256": "537d28c61477ceca6b855f9297f9bef812118ad2c6d645d7d4ee2a9120dab7e2"
+    },
+    "successors/cubic-gas-thermodynamics-v1/source-contract.json": {
+      "bytes": 5740,
+      "sha256": "7e37ef725d21a43cf2457edb9180cf5bdd7d75490a52aeb32ef2dcd21c8122ba"
+    },
+    "successors/cubic-gas-thermodynamics-v1/sources/CoolProp-LICENSE": {
+      "bytes": 1103,
+      "sha256": "9bf835333ef602af4cb19338b9f9d43671e174fa029b00280e9bdba6ea4719b2"
+    },
+    "successors/cubic-gas-thermodynamics-v1/sources/GeneralizedCubic.cpp": {
+      "bytes": 34594,
+      "sha256": "43879b30a5c9c635c2de88df5fb229915b95b93ce042bc9b3aaa4b2c2ed09e7f"
+    },
+    "successors/cubic-gas-thermodynamics-v1/sources/all_cubic_fluids.json": {
+      "bytes": 115014,
+      "sha256": "8aac1bc9d41d64e2847a6776a3a6bcad0275b4c39d951a62325db3143f3c29ef"
+    },
+    "successors/cubic-gas-thermodynamics-v1/study.py": {
+      "bytes": 9714,
+      "sha256": "1b67b1b4898eeaf98e5cadd70e119b743bc5ff0c854ca6fc7a858a5833f696e4"
+    },
+    "successors/cubic-gas-thermodynamics-v1/tests/unit/test_eos.py": {
+      "bytes": 4152,
+      "sha256": "ae4d5e86d7ed1f693d0ff9d14bdd5e152c4457e2ce28f3c1c0cddcfd2188f883"
+    },
+    "successors/gas-thermodynamics-v1/README.md": {
+      "bytes": 7037,
+      "sha256": "954430c6ab195c72182a7b8f5da73043e71896f717a9b0898644c6faf87b8358"
+    },
+    "successors/gas-thermodynamics-v1/development-checks-v1.0.1.json": {
+      "bytes": 3204,
+      "sha256": "355a51a3b4facff3906e3e1a47c13e2200b41aa194553a23ca2d2a95a7fdb0bf"
+    },
+    "successors/gas-thermodynamics-v1/development-checks.json": {
+      "bytes": 4960,
+      "sha256": "d18e4ace3bd3202666b57c4ead7a2edb775ceec82a0f5e2fda3527b7898b3f91"
+    },
+    "successors/gas-thermodynamics-v1/examples/T500-reference.unit.json": {
+      "bytes": 6523,
+      "sha256": "e9d29581153024ca43b2fa49250f457db690913e41790ebea075bc87314dad48"
+    },
+    "successors/gas-thermodynamics-v1/examples/T700-all_high.unit.json": {
+      "bytes": 7177,
+      "sha256": "d8ede6449c1bed6263003509482475064fea9956764b4b609f711b4f5bd64dfc"
+    },
+    "successors/gas-thermodynamics-v1/examples/unit-fixtures.json": {
+      "bytes": 1013,
+      "sha256": "24d9def1d3966afc0fa365bfd4510bd6efa83a86dea5e51c08448adcc299f7b5"
+    },
+    "successors/gas-thermodynamics-v1/freeze.json": {
+      "bytes": 20717,
+      "sha256": "76d8ffc88a7c5f430545ab65192a67ee38e3513abbd842d69417ac5fbca80fc2"
+    },
+    "successors/gas-thermodynamics-v1/protocol.json": {
+      "bytes": 5029,
+      "sha256": "bdc957d61488718bb3e48bf7b23ad834fec38fc4aae2be2f5de3fb54af15b9a6"
+    },
+    "successors/gas-thermodynamics-v1/reference.json": {
+      "bytes": 5524,
+      "sha256": "b7572fcab0ab06146c669eac1f6fd7bdfbb74d172fc54546f2e048381052379e"
+    },
+    "successors/gas-thermodynamics-v1/results/T1000-all_high.json": {
+      "bytes": 6818,
+      "sha256": "cf27d86c2a641ea539dba3608d744a834ab478d54fe65b985842cf1653189c3f"
+    },
+    "successors/gas-thermodynamics-v1/results/T1000-all_high.json.artifact.json": {
+      "bytes": 1385,
+      "sha256": "705428692bd46bf02a4c09b3cee825ea469a5d779c12edf9f4e731632905d7c1"
+    },
+    "successors/gas-thermodynamics-v1/results/T1000-all_low.json": {
+      "bytes": 6817,
+      "sha256": "f72e57cef7d78db2859404e65df7aa37d1b9222d2578f6b877792d1bf05c19a0"
+    },
+    "successors/gas-thermodynamics-v1/results/T1000-all_low.json.artifact.json": {
+      "bytes": 1384,
+      "sha256": "f150d8d171f9d8be0ccdfd0c41b5a39d35a2abd2917d85baf959e81969d11bd6"
+    },
+    "successors/gas-thermodynamics-v1/results/T1000-hydrogen_high.json": {
+      "bytes": 6558,
+      "sha256": "5b430d0a228c383e78c6842f72d10e7007e63c00ffbf8449a8ad0463d9444bb2"
+    },
+    "successors/gas-thermodynamics-v1/results/T1000-hydrogen_high.json.artifact.json": {
+      "bytes": 1390,
+      "sha256": "ad54a1095c8d6ea0f94c3c423f0027eb5ffee656ce6d9aa47cb2140f70201962"
+    },
+    "successors/gas-thermodynamics-v1/results/T1000-oxygen_high.json": {
+      "bytes": 6555,
+      "sha256": "9fad889bfc3d401faa2fbee487703586d362f161bc4ec1dff67b5b8655d9d011"
+    },
+    "successors/gas-thermodynamics-v1/results/T1000-oxygen_high.json.artifact.json": {
+      "bytes": 1388,
+      "sha256": "e226aff992db9710f7135e13fbe40dd3914f118cec8d816a3d8ab031087257b1"
+    },
+    "successors/gas-thermodynamics-v1/results/T1000-reference.json": {
+      "bytes": 6280,
+      "sha256": "b33f3c51daa6894c782085c27143440a0471bb84a843a3d5e47e79deda86d102"
+    },
+    "successors/gas-thermodynamics-v1/results/T1000-reference.json.artifact.json": {
+      "bytes": 1386,
+      "sha256": "6aedaf7b65f3e63e740511baef3ef14a1f4898bdeac8dc64d37939584373865e"
+    },
+    "successors/gas-thermodynamics-v1/results/T1000-water_high.json": {
+      "bytes": 6549,
+      "sha256": "a369d5c651ecdc6ad10650a6d1d4d1687754fe03ceddd1182631389644813eff"
+    },
+    "successors/gas-thermodynamics-v1/results/T1000-water_high.json.artifact.json": {
+      "bytes": 1387,
+      "sha256": "00fd0175352e675ade097b94c6dceeb280c1ff076ab5f441fc7f2bed7c4564b1"
+    },
+    "successors/gas-thermodynamics-v1/results/T500-all_high.json": {
+      "bytes": 6875,
+      "sha256": "c5d4117352a89bf78ccdbaaa5edf7e62e976eeda4a8863e62eb01b6201e6851f"
+    },
+    "successors/gas-thermodynamics-v1/results/T500-all_high.json.artifact.json": {
+      "bytes": 1384,
+      "sha256": "a2d7e76995a1a8aff48b2bf48b766266c8311ebe8172dc14b0315972e8f044c2"
+    },
+    "successors/gas-thermodynamics-v1/results/T500-all_low.json": {
+      "bytes": 6875,
+      "sha256": "e70b3614f8d489e1adfaa24440d2e36be3b11f96826c45c58e17f793e44dc723"
+    },
+    "successors/gas-thermodynamics-v1/results/T500-all_low.json.artifact.json": {
+      "bytes": 1383,
+      "sha256": "0b698bee187271c7e30984825c6511458f42803eace5cd6731db89cff4a82484"
+    },
+    "successors/gas-thermodynamics-v1/results/T500-hydrogen_high.json": {
+      "bytes": 6741,
+      "sha256": "5ab07a04442e07ce8ca98cd822d10e38b0c6407cb0c3e70ae9d0c250fcfd8589"
+    },
+    "successors/gas-thermodynamics-v1/results/T500-hydrogen_high.json.artifact.json": {
+      "bytes": 1389,
+      "sha256": "0b7a5446517d58dc1f6cb34f081fa604eb54ddb6b67e4fcf23969aa8a81d4734"
+    },
+    "successors/gas-thermodynamics-v1/results/T500-oxygen_high.json": {
+      "bytes": 6734,
+      "sha256": "90db441b069934203ca1a0a43d3e5f1c8878bf13ed46a20e108a88f1f90cc2c3"
+    },
+    "successors/gas-thermodynamics-v1/results/T500-oxygen_high.json.artifact.json": {
+      "bytes": 1387,
+      "sha256": "c47ae0fc73c5dfaace117eb1c5a06a2bf6b22d964fa97b8f143a5b78f2461e16"
+    },
+    "successors/gas-thermodynamics-v1/results/T500-reference.json": {
+      "bytes": 6523,
+      "sha256": "e9d29581153024ca43b2fa49250f457db690913e41790ebea075bc87314dad48"
+    },
+    "successors/gas-thermodynamics-v1/results/T500-reference.json.artifact.json": {
+      "bytes": 1385,
+      "sha256": "f3733dd4c5b97f7eed810ebad7047c71872f1531620876915acc5eb9baec6422"
+    },
+    "successors/gas-thermodynamics-v1/results/T500-water_high.json": {
+      "bytes": 6734,
+      "sha256": "39227e038b2929b63fac2ec8bd1379123ec0e3bb71fac166c05c30c7d44d6b40"
+    },
+    "successors/gas-thermodynamics-v1/results/T500-water_high.json.artifact.json": {
+      "bytes": 1386,
+      "sha256": "bd84834349928093cd0ed0727123751c15d247b580c0eed5fd98ec5d7e7d9df5"
+    },
+    "successors/gas-thermodynamics-v1/results/T700-all_high.json": {
+      "bytes": 7177,
+      "sha256": "d8ede6449c1bed6263003509482475064fea9956764b4b609f711b4f5bd64dfc"
+    },
+    "successors/gas-thermodynamics-v1/results/T700-all_high.json.artifact.json": {
+      "bytes": 1384,
+      "sha256": "57dc69cbf6398d1c117f3995caddbcbbdba8fd3e4626a895a7bee0b7f9e2b722"
+    },
+    "successors/gas-thermodynamics-v1/results/T700-all_low.json": {
+      "bytes": 7176,
+      "sha256": "84421f750a99e4973cd11482d11e78691a17b67cad6109c7f3e2f798e65a7fc6"
+    },
+    "successors/gas-thermodynamics-v1/results/T700-all_low.json.artifact.json": {
+      "bytes": 1383,
+      "sha256": "c7239d016ecf73d6c7869fd0cd38a0249c9e86a2bf573b24d4005d6974a4b1d6"
+    },
+    "successors/gas-thermodynamics-v1/results/T700-hydrogen_high.json": {
+      "bytes": 7038,
+      "sha256": "f50a2605a8c04a306e8c5f58b94a9da9758ab8f1e2da27db5a22a9c46f551155"
+    },
+    "successors/gas-thermodynamics-v1/results/T700-hydrogen_high.json.artifact.json": {
+      "bytes": 1389,
+      "sha256": "1f984df74730b3d3f28d552e3a32cc38f820aaec17c32aa1d54d4dcb73a71afc"
+    },
+    "successors/gas-thermodynamics-v1/results/T700-oxygen_high.json": {
+      "bytes": 7036,
+      "sha256": "b1485a9f4c462d3091dde023e6ecd14a3dd5ce6046a9d123551f86965088f044"
+    },
+    "successors/gas-thermodynamics-v1/results/T700-oxygen_high.json.artifact.json": {
+      "bytes": 1387,
+      "sha256": "fac66ed371fc8fd70753aad9b4f15fd6cc4ac5e25fb257e2db49c081d04b3865"
+    },
+    "successors/gas-thermodynamics-v1/results/T700-reference.json": {
+      "bytes": 6821,
+      "sha256": "83d7a1565ac46f3d13c545ff5621d15bfba3a746f7b19a1edf85dc2e8898828a"
+    },
+    "successors/gas-thermodynamics-v1/results/T700-reference.json.artifact.json": {
+      "bytes": 1385,
+      "sha256": "825b40565f304eea81581f69f3b251a939f3f03d6ca7e31e00c05bd5cddafa9c"
+    },
+    "successors/gas-thermodynamics-v1/results/T700-water_high.json": {
+      "bytes": 7034,
+      "sha256": "2885099b2336486bdd48f5208259b362c35853f50eb68d6031aa3a1c94a618cb"
+    },
+    "successors/gas-thermodynamics-v1/results/T700-water_high.json.artifact.json": {
+      "bytes": 1386,
+      "sha256": "777b4e38547243784db4240698c65800fcb13a255e178e00a8b1f4f07309cca9"
+    },
+    "successors/gas-thermodynamics-v1/results/first-capture.json": {
+      "bytes": 808,
+      "sha256": "254f5967c40a2eea1796de3792ffff122836dc1d3bf4794d7f4a487bef3945bc"
+    },
+    "successors/gas-thermodynamics-v1/results/fit-boundary.json": {
+      "bytes": 1440,
+      "sha256": "336decb9172794633b0574b556ddda13aa78c366d84e61582267bbcd96b6ea63"
+    },
+    "successors/gas-thermodynamics-v1/results/receipt.json": {
+      "bytes": 10644,
+      "sha256": "bfcba605a938abad4f4a0142b18fcf5caad9def54d5f644fd7bed7af7aaf0f8c"
+    },
+    "successors/gas-thermodynamics-v1/results/replay-verification.json": {
+      "bytes": 9027,
+      "sha256": "37efa9973743bbed8cd414408518a212be4b22de9674059acb1753f73d28b93a"
+    },
+    "successors/gas-thermodynamics-v1/schema.json": {
+      "bytes": 6554,
+      "sha256": "38975ea29e33e47c53c62da77135ea3c8c50f5a5863b98ebcf52425358a95d6f"
+    },
+    "successors/gas-thermodynamics-v1/scripts/study.py": {
+      "bytes": 12368,
+      "sha256": "ee91c433173ff9f5b5627b9fee69eef895026f3b85e0d19d7e1f5872070a3888"
+    },
+    "successors/gas-thermodynamics-v1/source-audit.json": {
+      "bytes": 2145,
+      "sha256": "c94609226b9e6d8171d0d2aa19103c30f2f85f39c90d3e14a14a01a3f65088bc"
+    },
+    "successors/gas-thermodynamics-v1/src/gas_thermodynamics_v1.py": {
+      "bytes": 11545,
+      "sha256": "c859428df77d5fccc6bcbe887b8fd2346e99d93f893505db5ee1450b4de12b6b"
+    },
+    "successors/gas-thermodynamics-v1/tests/test_gas_thermodynamics_v1.py": {
+      "bytes": 13535,
+      "sha256": "c638ea4cd14de52b0741d3988e83c2a6241b4af1fcaf555294de311c415c163c"
+    },
+    "successors/henry-comparison-v1/README.md": {
+      "bytes": 1609,
+      "sha256": "28a085ca08f4552b946ee90a88759981694c2c3f0c1c1a79af45f2a1733e8ef8"
+    },
+    "successors/henry-comparison-v1/audit.py": {
+      "bytes": 8957,
+      "sha256": "6b9c49a6f15185bad08edcaf8dbd892d7007dbdb94e462ed3cf7833683636bb8"
+    },
+    "successors/henry-comparison-v1/development.json": {
+      "bytes": 1279,
+      "sha256": "6fe3b83f5aea27b21277a58a0d19481e390a8f8d06c717a9e0c2f65ff872b6e8"
+    },
+    "successors/henry-comparison-v1/freeze.json": {
+      "bytes": 1234,
+      "sha256": "477c5b7489a23832ed8abdb1d7b3bdf2db5ca9a5fb87e72f185f162d037c1b45"
+    },
+    "successors/henry-comparison-v1/henry.py": {
+      "bytes": 3580,
+      "sha256": "5cc99c403f96aaefafb2e99ff8da1cfe1a2df90f58b8856ed3c9aef61018150a"
+    },
+    "successors/henry-comparison-v1/iapws-card.json": {
+      "bytes": 1811,
+      "sha256": "81d4e4bebcaba505d1d188f2007a26374a94166d5f4661198493a4778418c8da"
+    },
+    "successors/henry-comparison-v1/protocol.json": {
+      "bytes": 4241,
+      "sha256": "104aaec40eebf45646e655c6f816ab0214d7e6b01e73cbd7ba06fdeabd98b84a"
+    },
+    "successors/henry-comparison-v1/reference.md": {
+      "bytes": 2882,
+      "sha256": "2bc3bf90609e99f5ad2729b64a2dc1bc94ba92e8c03986b69b36a39aaef138e2"
+    },
+    "successors/henry-comparison-v1/reference.py": {
+      "bytes": 1959,
+      "sha256": "d87420dda330af7faec514579b618c58eff62385b663bf65699836856fd40447"
+    },
+    "successors/henry-comparison-v1/results/first-attempt.json": {
+      "bytes": 137,
+      "sha256": "1c3b31b3387e451090733abbdfeffc42e936163b63c64bb09e8692d512e5e3cb"
+    },
+    "successors/henry-comparison-v1/results/first-audit-attempt.json": {
+      "bytes": 197,
+      "sha256": "41778d452ca0d47ab80d88321881a09db250c22e721b4f67fa36e057c4c222f5"
+    },
+    "successors/henry-comparison-v1/results/independent.json": {
+      "bytes": 137424,
+      "sha256": "0b1a4cf09eaefa9e496e633952694b2ec7b22c678a5c67d9dd39d8b66e7db0d5"
+    },
+    "successors/henry-comparison-v1/results/study.json": {
+      "bytes": 105314,
+      "sha256": "f86b93bd14da286fedcc41b0635def1aef67d3dd54222106299b2ceddfa5956c"
+    },
+    "successors/henry-comparison-v1/source-audit.json": {
+      "bytes": 1400,
+      "sha256": "1628258b0bbd35b9f90b2acd07b87495212ac551e03c297460aab8498b65d299"
+    },
+    "successors/henry-comparison-v1/source-contract.json": {
+      "bytes": 24451,
+      "sha256": "0b0c66243edfd89a825358b7f0a7122bf15a2f8ce6addf19daabeaef2810d3c3"
+    },
+    "successors/henry-comparison-v1/sources/HenGuide.pdf": {
+      "bytes": 82948,
+      "sha256": "1e258e8d68e02ec7fb207f99c8e344ee41c13b28302165b262853096eead42b5"
+    },
+    "successors/henry-comparison-v1/study.py": {
+      "bytes": 7747,
+      "sha256": "0edb84b88c6e9f326d00d9b54e63476700385cf6fd1b3b5f392ba9169c944a1f"
+    },
+    "successors/henry-comparison-v1/tests/unit/test_henry.py": {
+      "bytes": 4218,
+      "sha256": "b719836d49e9257f00d8771e3324815c032e85da1a9a5c1d01b848cdc4583461"
+    },
+    "successors/oxygen-observation-v1/README.md": {
+      "bytes": 1464,
+      "sha256": "80dc2c7df1873a30488a2b63a6f61c35e3fa92b0f43aba4fc54b3e67691d3f2b"
+    },
+    "successors/oxygen-observation-v1/audit.py": {
+      "bytes": 8141,
+      "sha256": "6da548241ddb4166df0697ef5ad9a7a3cb6541a269c83d1db1ed055d35b1e033"
+    },
+    "successors/oxygen-observation-v1/development.json": {
+      "bytes": 1243,
+      "sha256": "57b6b9e690078e785bee55162f02ca7924bbb85b4e1ee5bf220a7774ca2d1ac2"
+    },
+    "successors/oxygen-observation-v1/freeze.json": {
+      "bytes": 1347,
+      "sha256": "fb6d182ecced30bb8faedd87abed3f6bebbe1d2743b073617c0b2a72c5a52a2a"
+    },
+    "successors/oxygen-observation-v1/observations.json": {
+      "bytes": 2029,
+      "sha256": "ee1c965d32a56618e08dc7dc420dca58975d38da2c32be149c29eb90f4e6f3ef"
+    },
+    "successors/oxygen-observation-v1/oxygen.py": {
+      "bytes": 3109,
+      "sha256": "8d8338cfdd3bed11707468444386caebaf084f1f75464b8ed3d188f71d16457f"
+    },
+    "successors/oxygen-observation-v1/protocol.json": {
+      "bytes": 3440,
+      "sha256": "9e7a626e9a68c687172696d6223b38d72e64409a635b6d4bdd0fad63247b15a3"
+    },
+    "successors/oxygen-observation-v1/reference.md": {
+      "bytes": 3535,
+      "sha256": "2ac0be025c76a6a403570fee60ba92d534183306453ebf630a9d9c274b6b84ae"
+    },
+    "successors/oxygen-observation-v1/reference.py": {
+      "bytes": 908,
+      "sha256": "250bb8f8fed72329a3741e18c6d6b4be97952dafec991d8ed2c789f1a0e9b738"
+    },
+    "successors/oxygen-observation-v1/results/first-attempt.json": {
+      "bytes": 137,
+      "sha256": "524487450ec2438d87bfeb6eda9775b3cdacb3c122c066de8d177a6829e844cc"
+    },
+    "successors/oxygen-observation-v1/results/first-audit-attempt.json": {
+      "bytes": 197,
+      "sha256": "e747be53a9d9f62886f9fb90a557fffd49e8f4deb7d33af53c2fd71a82a0b832"
+    },
+    "successors/oxygen-observation-v1/results/independent.json": {
+      "bytes": 7730,
+      "sha256": "1a653f02d7302b52c7f7f66d74683ae074f8f2026da0154017f4e3d0f65c6f2a"
+    },
+    "successors/oxygen-observation-v1/results/study.json": {
+      "bytes": 257054,
+      "sha256": "11a99258575dc40d6fbe4a354f08d27e212b4578c5788fa1d5a0ff6dd4a55d13"
+    },
+    "successors/oxygen-observation-v1/source-audit.json": {
+      "bytes": 2712,
+      "sha256": "5037d49b6825cf8a1dd7ed4c89898ba09f57dc64e61ac73ae1b593614baff3f6"
+    },
+    "successors/oxygen-observation-v1/source-contract.json": {
+      "bytes": 27471,
+      "sha256": "9ac20c9da79f39682f7152eb1eaf7a7b22c302af22d208cbda080f1bdfc479ac"
+    },
+    "successors/oxygen-observation-v1/sources/Cramer1982-RI8706.pdf": {
+      "bytes": 1413410,
+      "sha256": "5d9d84c12e2681543eaa57a11761cf6584ddb31c65596c7763bb1e8c842d3be0"
+    },
+    "successors/oxygen-observation-v1/sources/Harvey2003.pdf": {
+      "bytes": 119671,
+      "sha256": "a0f4da71e2f1380a2440516f966a7108a7b75683f5f50c7c40b554aadc265569"
+    },
+    "successors/oxygen-observation-v1/study.py": {
+      "bytes": 6888,
+      "sha256": "01083e96a47401fddcc86bef190abcad172cbebb257f8a3eb378c7c148ae60fc"
+    },
+    "successors/oxygen-observation-v1/tests/unit/test_oxygen.py": {
+      "bytes": 2222,
+      "sha256": "fee8eb7bd3137be9d76b1d459f41194abb228745d8a2609de620aef54ead6ac9"
+    },
+    "successors/phase-equilibrium-v1.0.1/README.md": {
+      "bytes": 1824,
+      "sha256": "e33da0b3b04c02cb7e6b689cb61fed7cee1a59c4c324ce1d5a49df29d6591dd5"
+    },
+    "successors/phase-equilibrium-v1.0.1/audit.py": {
+      "bytes": 9292,
+      "sha256": "ce193199dce4b760edb9305e20f5744e84399bfe092dfe3d7f7b1a5b8bb792c8"
+    },
+    "successors/phase-equilibrium-v1.0.1/development.json": {
+      "bytes": 937,
+      "sha256": "f9d09942e7b902a52e646f55299200ab166d85d615fc7ff97c63331463036c41"
+    },
+    "successors/phase-equilibrium-v1.0.1/deviation.md": {
+      "bytes": 1395,
+      "sha256": "e3b7efa88021c3799e8b15e26b6fa042a56b7454138c1c9f57e9e01943d7075f"
+    },
+    "successors/phase-equilibrium-v1.0.1/flash.py": {
+      "bytes": 7027,
+      "sha256": "75138a43502be03cf2501f1e007fd1b6bccc7f10ae575c5f92b14078da13827c"
+    },
+    "successors/phase-equilibrium-v1.0.1/freeze.json": {
+      "bytes": 1051,
+      "sha256": "fb75282e187177501ffe7920ec72e00e6bda9177de2717d7323357b4eba09807"
+    },
+    "successors/phase-equilibrium-v1.0.1/helmholtz_minimum.py": {
+      "bytes": 6325,
+      "sha256": "eab51b043a3afcb06ce11b02f9a6fa28a86daafb63b8063f3bca8ad9da012ced"
+    },
+    "successors/phase-equilibrium-v1.0.1/protocol.json": {
+      "bytes": 4528,
+      "sha256": "b340acca9c4becf05abb159a2e72ecb52aa6a3c8389e983bc87dd4a0a1cc6b39"
+    },
+    "successors/phase-equilibrium-v1.0.1/reference.md": {
+      "bytes": 3467,
+      "sha256": "43c2c1bdbba97791e8c67b3cd4d5d367ccf9a4e04b2afbf7b11dc1d8f0c92c94"
+    },
+    "successors/phase-equilibrium-v1.0.1/results/first-attempt.json": {
+      "bytes": 137,
+      "sha256": "f597db1af5dfc3e12d01f16f50337f606ed96ad17f8e3670d77d4524d2d84f41"
+    },
+    "successors/phase-equilibrium-v1.0.1/results/first-audit-attempt.json": {
+      "bytes": 197,
+      "sha256": "ef67554e25da2e42560e44a39504b53f77b936b07b5f758ab82ababe19b8837f"
+    },
+    "successors/phase-equilibrium-v1.0.1/results/independent.json": {
+      "bytes": 72099,
+      "sha256": "4ef178e4c5218df483502dc16c64c6b97396a7a24d6e4b8b7af88789235b94a5"
+    },
+    "successors/phase-equilibrium-v1.0.1/results/study.json": {
+      "bytes": 1216490,
+      "sha256": "713fc4a04bdf25b0531bb665ce082349e180772a46d371951456d494831ba37c"
+    },
+    "successors/phase-equilibrium-v1.0.1/source-contract.json": {
+      "bytes": 21697,
+      "sha256": "03b779908fcd3caeed8b6d1ad5fc84bcbc0514840ea0c11479865d19fee9c12a"
+    },
+    "successors/phase-equilibrium-v1.0.1/study.py": {
+      "bytes": 9575,
+      "sha256": "428d84f329308c7f6e3e93cab24038ee69b84622d91e783f9d16711ddbd1fbac"
+    },
+    "successors/phase-equilibrium-v1.0.1/tests/unit/test_flash.py": {
+      "bytes": 5496,
+      "sha256": "da966e663a49f0abe7caad9e1c76021b7936563560015cd624e68f160d154ba5"
+    },
+    "successors/phase-equilibrium-v1/README.md": {
+      "bytes": 1703,
+      "sha256": "e4722a9d16d61407177de0ae414b7de72dc55800067a1eb7d8ef59c68ddd588c"
+    },
+    "successors/phase-equilibrium-v1/audit.py": {
+      "bytes": 9292,
+      "sha256": "ce193199dce4b760edb9305e20f5744e84399bfe092dfe3d7f7b1a5b8bb792c8"
+    },
+    "successors/phase-equilibrium-v1/development.json": {
+      "bytes": 1423,
+      "sha256": "7c9b73f26ab0530235e57c6ddf89f8eb53f6260b1b9a949b1768e7613f748b3d"
+    },
+    "successors/phase-equilibrium-v1/flash.py": {
+      "bytes": 6117,
+      "sha256": "5d73e2f08d0b737e2716a0cd8175b0588f94931e0e668c459d019e03b8fa7beb"
+    },
+    "successors/phase-equilibrium-v1/freeze.json": {
+      "bytes": 963,
+      "sha256": "ca8adfad38c56a8df57415d90a63bf5221a5ec2fc9fdd0bd6a3cfd2c45fbc591"
+    },
+    "successors/phase-equilibrium-v1/helmholtz_minimum.py": {
+      "bytes": 6325,
+      "sha256": "eab51b043a3afcb06ce11b02f9a6fa28a86daafb63b8063f3bca8ad9da012ced"
+    },
+    "successors/phase-equilibrium-v1/protocol.json": {
+      "bytes": 4269,
+      "sha256": "bc5000ced3ed965aa34ec95ee428f508eaee3c1ed1b3cad602acaa22b372148f"
+    },
+    "successors/phase-equilibrium-v1/reference.md": {
+      "bytes": 3467,
+      "sha256": "43c2c1bdbba97791e8c67b3cd4d5d367ccf9a4e04b2afbf7b11dc1d8f0c92c94"
+    },
+    "successors/phase-equilibrium-v1/results/first-attempt.json": {
+      "bytes": 137,
+      "sha256": "01fd708f8d4468a90fb905d15356e031b120ab6aebd309ee6fafcf5df7d03534"
+    },
+    "successors/phase-equilibrium-v1/results/first-audit-attempt.json": {
+      "bytes": 197,
+      "sha256": "8c7618d566cf34e3654b53981473bcc740d15d01027f7d1d5da7dfb95f923336"
+    },
+    "successors/phase-equilibrium-v1/results/independent.json": {
+      "bytes": 48958,
+      "sha256": "2a09e98bf0834ebbaeeadca788792cc1f6d6acf507aa6e9fbfb85cfc3ee60ef3"
+    },
+    "successors/phase-equilibrium-v1/results/study.json": {
+      "bytes": 819220,
+      "sha256": "1bfca30c8d5d0191341e07289d678a2e1123d15757d285a042f510a680abfe4f"
+    },
+    "successors/phase-equilibrium-v1/source-contract.json": {
+      "bytes": 19114,
+      "sha256": "5e9bdf8e5b921662d124fa969b3053a4754276202421920718a0ddd102aa7a3a"
+    },
+    "successors/phase-equilibrium-v1/study.py": {
+      "bytes": 9559,
+      "sha256": "c1c5cec5b2678ab2c9582b09476f9112b5f0286323e8ca0c2314f9134ac62da6"
+    },
+    "successors/phase-equilibrium-v1/tests/unit/test_flash.py": {
+      "bytes": 4960,
+      "sha256": "dfcce605c5644e3d3282924298a333ee0c3cbf031e395059ebf63a23bd53cbe1"
+    },
+    "successors/phase-witness-v1/README.md": {
+      "bytes": 1654,
+      "sha256": "be2eb854e59a20d3ad0b2ec33c21a8e5f0a8916dd5fc79831040ec8e9d06acc4"
+    },
+    "successors/phase-witness-v1/audit.py": {
+      "bytes": 7403,
+      "sha256": "baef193a7a70ce48707c8bff75bca3772496532b6b13e042d4e0c92df325dd1f"
+    },
+    "successors/phase-witness-v1/development.json": {
+      "bytes": 1502,
+      "sha256": "cfcce5eeb6636e481f30e11c72cf8b5f371ebc3d5d9dd2f4fc3e0dcec827e50c"
+    },
+    "successors/phase-witness-v1/freeze.json": {
+      "bytes": 951,
+      "sha256": "c61399ea235dbefc114d2f4832812c5e7ceb2c50a89e73b35f54cbb1cb21c32d"
+    },
+    "successors/phase-witness-v1/phase.py": {
+      "bytes": 4945,
+      "sha256": "88acdcb65f2f87d972f4b167ba438c58a1ec9d42fd3802d83491d2f7ed8ac3c5"
+    },
+    "successors/phase-witness-v1/protocol.json": {
+      "bytes": 4802,
+      "sha256": "5bb54cf95f26339899bb0dda6ed3e4fd4205645144f3aa678d50da426aa34eaa"
+    },
+    "successors/phase-witness-v1/reference.md": {
+      "bytes": 4053,
+      "sha256": "5dffb2c47f358c1531c8a08b79a49c67c50d3987064ec0c4317cb3d87839e72a"
+    },
+    "successors/phase-witness-v1/reference.py": {
+      "bytes": 3519,
+      "sha256": "423b568abe70001f9c4d31db0ae20a0771a20052ac03182f889a9f8ba9bf7f77"
+    },
+    "successors/phase-witness-v1/results/first-attempt.json": {
+      "bytes": 137,
+      "sha256": "eb8682333b1dd1d98b7294e205cb1e1e80a2fab0dc830a39b84c9daa557d7be3"
+    },
+    "successors/phase-witness-v1/results/first-audit-attempt.json": {
+      "bytes": 197,
+      "sha256": "976bbdeed5f093c44126a23c371a5465570476c190905b477459d6bef6797171"
+    },
+    "successors/phase-witness-v1/results/independent.json": {
+      "bytes": 1868239,
+      "sha256": "676c93d153525c2cf828991b2c76dfb52ad0fdaf5f98f34d7dc73b89678aa993"
+    },
+    "successors/phase-witness-v1/results/study.json": {
+      "bytes": 3919085,
+      "sha256": "04ed8c61d80702312242b716b2b1f605f3a063f2e356cf5269c0fa1e42711d52"
+    },
+    "successors/phase-witness-v1/source-contract.json": {
+      "bytes": 16683,
+      "sha256": "9e4e18325b8c2f9b742843c8b0f6d73c50830cd6f54464d6879c8cd6ca52bcd0"
+    },
+    "successors/phase-witness-v1/study.py": {
+      "bytes": 11153,
+      "sha256": "0a1b5d7a8b290d1c378ee2b4cec00da2645aaf73b6b40327ee3889e7a1c49e6b"
+    },
+    "successors/phase-witness-v1/tests/unit/test_phase.py": {
+      "bytes": 4566,
+      "sha256": "c5f05e770c09018d014deef32279af9f722c267abf4eb35ca9e8216b9117942e"
+    },
+    "successors/reactive-mixture-v1/README.md": {
+      "bytes": 1641,
+      "sha256": "a065476fe7fa39f3a545d41aacca068fd267c3b4acbb3fdd1f9f620a92ac4e2e"
+    },
+    "successors/reactive-mixture-v1/audit.py": {
+      "bytes": 6694,
+      "sha256": "d03a9ba011e300dee1342e9c7c9860b0bd06f258261592f6dd97fd13b19e3149"
+    },
+    "successors/reactive-mixture-v1/development.json": {
+      "bytes": 1655,
+      "sha256": "c872c47f63b6b63189572fc987268ed1fc7f37779677220721e69abc05435202"
+    },
+    "successors/reactive-mixture-v1/freeze.json": {
+      "bytes": 958,
+      "sha256": "40bc7332ab88a8a8b072f1036a8d32f3853559bd6c05faed82c9d89452e7516e"
+    },
+    "successors/reactive-mixture-v1/helmholtz.py": {
+      "bytes": 6897,
+      "sha256": "fc704e6b82b554fe1e8cf7a470137de25c480b402171810560a27df0285d69b3"
+    },
+    "successors/reactive-mixture-v1/mixture.py": {
+      "bytes": 7125,
+      "sha256": "88579e1581e35d54f6f6f7d87762bc6f137457342ee95076fa9c4be4bcf70169"
+    },
+    "successors/reactive-mixture-v1/protocol.json": {
+      "bytes": 4212,
+      "sha256": "41d6a1df355433520d621d82dab89601dd93f78ec2b4e871d72b84df8c90df55"
+    },
+    "successors/reactive-mixture-v1/reference.md": {
+      "bytes": 4236,
+      "sha256": "0fd3cc7e1e651dbd6bd433ee30f78f1615153ce8e60ca11006f36f04ee084c90"
+    },
+    "successors/reactive-mixture-v1/results/first-attempt.json": {
+      "bytes": 137,
+      "sha256": "ac83079ff0b540676aefbad91757ae909a961da095f21655aab31aba59f4c67d"
+    },
+    "successors/reactive-mixture-v1/results/first-audit-attempt.json": {
+      "bytes": 197,
+      "sha256": "d61a3ccb0282b997117d67cd3b5671fb3e48e6aa6b0cc7d66376c49fd9250dac"
+    },
+    "successors/reactive-mixture-v1/results/independent.json": {
+      "bytes": 305138,
+      "sha256": "7040e4d1064ad91a745810f06f23a1f8b03ddf4688a7c7bcafa49f0587f0ec1a"
+    },
+    "successors/reactive-mixture-v1/results/study.json": {
+      "bytes": 775108,
+      "sha256": "ae1f3ba05c7319777b000710f742dd869fb75a940652af938ac1c2c8ed2efc3c"
+    },
+    "successors/reactive-mixture-v1/source-contract.json": {
+      "bytes": 14147,
+      "sha256": "220bc9e7849e6f92d7c084987c4743aa475c6d259e59d0ff11d2064c8db5e28c"
+    },
+    "successors/reactive-mixture-v1/study.py": {
+      "bytes": 8393,
+      "sha256": "4ef788e39031f80bed9da0174701818f20ab4d737251c7f06b83a1d7fb70b74b"
+    },
+    "successors/reactive-mixture-v1/tests/unit/test_mixture.py": {
+      "bytes": 4940,
+      "sha256": "c262018a29fd90c5edc3537e10dd3954470bfc07fbe690f8930802053b6cd7aa"
+    },
+    "successors/water-nonideality-v1/freeze.json": {
+      "bytes": 1504,
+      "sha256": "a1cbebcddbfa04f59998a045ac0d78a5f0eafe536cf69488e5c0b637dba8c58b"
+    },
+    "successors/water-nonideality-v1/results/independent.json": {
+      "bytes": 56089,
+      "sha256": "f2fd72b861a28a001934c407f5ffd6c62bcc7c3951c993e73662d893dacf1e01"
+    },
+    "successors/water-nonideality-v1/results/study.json": {
+      "bytes": 39960,
+      "sha256": "690c82630c4db05e8de00f1481df31e3301230f05cbeb84211d64a9760af0071"
+    }
+  },
+  "schema_id": "en02/oxygen-vle-source-contract/1"
+}

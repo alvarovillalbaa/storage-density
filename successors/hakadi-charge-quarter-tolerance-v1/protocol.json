@@ -1,0 +1,13 @@
+{
+  "study": "en02/hakadi-charge-quarter-tolerance/1.0.0",
+  "frontier_receipt_sha256": "c7c50d8e50d75beffbec325993e8c9d30e04b47791c7f4a900488fd4a0b15375",
+  "independent_power_sizing_receipt_sha256": "a52861834ea12fd544d49db7d7f97cb70cf9d07e12a51b42d1a67d47d0799f10",
+  "tolerance_A": "1/10000",
+  "target_bracket_width_A": "1/1000000",
+  "maximum_subdivisions_per_case": 8192,
+  "outer_current_units_per_A": 1000000,
+  "question": "What is the first string count at each earlier voltage cap if the two ten-second windows may differ by at most 100 microamps in each of four quarter means, with no separate equality restriction on halves or the whole window?",
+  "method": "Inherit power-only exclusions and already verified quarter upper witnesses. At each gap, cover all voltage-eligible native start pieces at the fixed pair power floor. Sweep outward-rounded quarter current intervals expanded by half the tolerance on each side. Screen the joined boxes using exact quarter distances and cubic power bounds. Use midpoint subdivision and exact evaluation of endpoints and midpoints. Stop at an exclusion, a bracket of at most one microamp, or the subdivision cap. Retain the remaining lower or upper bounds if the precision target stays open.",
+  "audit": "Recompute from the literal CSV parse with exact Simpson power quadrature, independent current interpolation and the reverse sweep on the fourth quarter. Compare records byte for byte.",
+  "scope": "The declared sensitivity uses one displayed current increment as an absolute difference threshold in the interpolated archive. Instrument uncertainty, synchronous series behavior and state-dependent pack operation require separate evidence."
+}

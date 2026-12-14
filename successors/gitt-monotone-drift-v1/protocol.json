@@ -1,0 +1,22 @@
+{
+  "version": "en02/gitt-monotone-drift/1.0.0",
+  "question": "Does a nonincreasing loaded voltage term resolve the linear-drift failures, and how much peak decline rate is necessary?",
+  "registration": "Exploratory reuse of all 73 decisions from the earlier linear-drift study. Freeze before evaluating the new model on the cohort.",
+  "source_files_sha256": {
+    "successors/gitt-voltage-drift-v1/freeze.json": "bc45d57fdb028e4760de016178a29e3a1d0480ed213ec3978b6abd7b0bf7202e",
+    "successors/gitt-voltage-drift-v1/protocol.json": "b23a922a6c80167dfe53186c23f7d3f9ef475d5b74f6aab09a39fad9e0a3cb05",
+    "successors/gitt-voltage-drift-v1/results/study.json": "ea7de84a99c10c80546aac1da99f43fe3b174cd376e880a9567ef3d8829243c3",
+    "successors/gitt-voltage-drift-v1/results/audit.json": "108251f884dc4497d16113931532f6e360688fdfd80eecdd793418cbb84327cc"
+  },
+  "decisions": 73,
+  "earlier_no_fit": 11,
+  "history_multiplier_intervals": [["0", "0"], ["1", "1"], ["0", "2"]],
+  "clock_controls": "Retain the earlier midpoint times for finite fits, including the upper edge for an unknown initial clock. For each common-family exclusion test an active-pair bound over the full admitted clock and independent amplitude box.",
+  "bounds": "Directed fractional roots at 54 bits for search and independently reconstructed supporting rows at 54 bits for proofs. Finite trajectories independently checked at 86 bits.",
+  "proof_bits": 54,
+  "audit_bits": 86,
+  "rate_bracket_tick_V_per_s": "1/2000000",
+  "maximum_bracket_ticks": 2,
+  "reported_peak_rate_factor_s": 20,
+  "scope": "One measured full cell at the original windows. Free offsets and a shared negative diffusion slope are retained. The added loaded term is nonincreasing and piecewise linear between sampled active times. It contributes no varying term during rest. Neither physical mechanism nor a diffusion coefficient is identified."
+}

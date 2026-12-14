@@ -1,0 +1,20 @@
+{
+  "version": "en02/gitt-voltage-drift/1.0.0",
+  "question": "How much additional loaded voltage decline is required for a shared diffusion slope, and when does a linear decline yield a finite fit?",
+  "registration": "Exploratory successor frozen after exposure to isolated and prior-pulse outcomes and before calculating any drift bounds on the selected cohort.",
+  "source_files_sha256": {
+    "successors/gitt-history-v1/freeze.json": "7c0805576eb3b3a92b12dd043faef4cedba2fd7de4105c1824a20f8a3266d710",
+    "successors/gitt-history-v1/protocol.json": "292b86543acd251ffc36bbedcc89a6fb46f22f36d4a95971b8ea0c45814fcb94",
+    "successors/gitt-history-v1/results/study.json": "9e02f7ba538bd4a7133e751a02df829147c6d37d7c3f28d4865c34f51721f96a",
+    "successors/gitt-history-v1/results/audit.json": "0405d1386c0848d36e4dba833cc7f8ddbc22675cd0aa8a20618f9f8e38bcf58d"
+  },
+  "relaxation_window": "10-60",
+  "decisions_by_budget_V": {"1/2000": 39, "1/1000": 25, "1/500": 5, "1/200": 4},
+  "cohort_rule": "Select every longer-window decision with both an isolated slope mismatch and an amplitude-independent history exclusion.",
+  "reported_decline_window_s": 20,
+  "finite_history_ratios": ["0", "1"],
+  "proof_bits": 54,
+  "audit_bits": 86,
+  "drift_rule": "During the active window add a monotone voltage decline with rate bounded by rho. No decline evolves during zero-current recovery. Independent branch offsets absorb constant terms. For finite witnesses use one constant rate over the active window.",
+  "claims": "Full-cell recorded-window compatibility, conditional sample clocks and inherited semi-infinite history family. No OCV or physical diffusivity identification, cell calibration, pack admission or operating authority."
+}

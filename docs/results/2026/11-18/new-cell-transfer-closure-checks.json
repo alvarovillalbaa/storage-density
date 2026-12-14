@@ -1,0 +1,146 @@
+{
+  "all24_git_checks": [
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "FND-01"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "FND-02"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "EN-01"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "EN-02"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "EN-03"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "EN-04"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "EN-05"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-01"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-02"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-03"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-04"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-05"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-06"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-07"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-08"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AI-01"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AI-02"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AI-03"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AI-04"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AI-05"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "LEGACY-CYBER"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "LEGACY-LLM"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "LEGACY-LOWLEVEL"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "LEGACY-FINANCE"
+    }
+  ],
+  "explicit_navigation_edits": [
+    "README.md",
+    "research-workspace.json",
+    "storage-density/README.md"
+  ],
+  "new_cells_decoded_or_evaluated": 0,
+  "new_source_bytes_acquired": 0,
+  "new_stage_AST_parsed_files": 4,
+  "new_stage_strict_JSON_files": 8,
+  "owner_prior_non_navigation_bytes_and_mtime_unchanged": 815,
+  "owner_receipt_then_consistent_inventory": "pending_final_closure",
+  "prior_raw_bindings": 2779,
+  "producer_coefficient_packet_exact": true,
+  "registration_frozen_files": 11,
+  "root_unit_check": {
+    "exit_code": 0,
+    "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.859s\n\nOK\n",
+    "stdout": ""
+  },
+  "scientific_captures_audits_or_replays": 0,
+  "status": "PASS_PREPARATION_CHECKS_ONLY",
+  "unchanged_prior_raw_bindings": 2776
+}

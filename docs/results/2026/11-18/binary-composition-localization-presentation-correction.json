@@ -1,0 +1,14 @@
+{
+  "affected_core": {
+    "kij": "-0.05",
+    "observation_id": "Cramer1982-water-26",
+    "phase": "vapor",
+    "relative_x_radius_exact": "8924597412250366245421035823587053516497831122135445433842371054076456699632054017133/25408474194824500732490842071647174107032995662244270890867684742108152913399264108034266",
+    "w_radius_exact": "1318846865599257508565104206344620027792108669445672428256211/2000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "fault": "Draft prose and receipt described all composition radii as exactly0.1% of parent guides. The frozen core for row26,kij=-0.05,vapor has smaller radius under the registered parent-margin clipping rule. Final wording is at most0.1%. Frozen intervals and scientific audit unchanged.",
+  "frozen_scientific_files_changed": false,
+  "retained_draft_sha256": "e3ccb17ac9dc33e4420d79914c72c879b1d854f747bfdc5e8f1d2bd7605dc60c",
+  "retained_first_verification_draft": "binary-composition-verification-draft-01.json",
+  "status": "CORRECTED_UNFROZEN_PRESENTATION"
+}

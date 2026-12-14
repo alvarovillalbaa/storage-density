@@ -1,0 +1,26 @@
+{
+  "version":"en02/henry-comparison/1.0.0",
+  "question":"How far do the inherited,unretuned PR H2/O2 infinite-dilution Henry constants depart from the published IAPWS G7-04 correlation at matched pure-water saturation conditions?",
+  "registration":"Official equations,coefficients and public verification values are exposed.Transcription and pseudo-fluid tests precede the seal.All registered PR/reference comparisons follow the seal.No parameters are fitted or selected using comparison outcomes.",
+  "temperatures_K":["500","550","600"],
+  "solutes":["H2_g","O2_g"],
+  "interaction_scenarios":"Exactly the seven inherited phase-witness-v1 cards:zero,and+/-0.05 for one of H2-O2,H2-H2O,O2-H2O.No retuning.",
+  "counts":"3 temperatures*7 interaction cards=21 PR solvent/trace states;2 solutes each=42 comparisons.6 distinct IAPWS reference values.8 published program checks=2 solutes*4 temperatures300/400/500/600K.126 finite-dilution checks=42*3 epsilons.",
+  "reference":"G7-04 Eq3 and Eq4,Tables1/2 at their source constants.Only H2O solvent and H2/O2 solutes.Within each published fitted data range,no extrapolation.Table6 benchmarks are ln(kH/1GPa),not kH or ln(kH/1MPa).Half printed last place0.00005.",
+  "primary_PR":"New explicit kernel500..600K,10000..12500000Pa.Original PR parameters/Z-root solver reused,smallest mechanically stable pure-water root at IAPWS saturation pressure.Closed infinite-dilution lnphi_i with a_iwater=(1-k_iwater)*sqrt(a_i*a_water).kH=P*exp(lnphi_i).Record all physical roots and water dense-minus-dilute lnphi as a solvent coexistence-mismatch diagnostic.Original pressure/domain APIs remain untouched.",
+  "reference_independence":"Decimal110 saturation polynomial in sqrt(tau) via Horner and combined logarithmic Henry expression,versus Decimal90 fractional powers and pressure/exponential route.Independent physical-volume roots and extensive residual Helmholtz amount derivatives at zero solute recover the PR limit.Both share source coefficients,EOS parameters and the disclosed frozen primitive.",
+  "finite_dilution_epsilons":["1e-5","1e-7","1e-9"],
+  "finite_dilution_checks":"Binary solute-in-water exact simplex,other gas exactlyzero.Recompute liquid phi via independent Helmholtz at each epsilon.The ln-kH error relative to infinite dilution must be<=1000*epsilon;each finer error<=0.02*coarser+1e-40.Only a numerical limit check,not measured solubility.",
+  "comparison_metrics":"Signed ln(PR/reference),signed relative ratio exp(log ratio)-1,and log ratio divided by published high-T ln-fit RMS.This last quantity is a descriptive scale,not a z-score or confidence statement.",
+  "authored_reference_screen":{"maximum_absolute_relative_deviation":"0.20","scope":"Descriptive20percent screen only,not an uncertainty bound,intended-use acceptance,calibration or hardware qualification.Keep every failing case and every interaction card."},
+  "gates":{"complete_42_comparisons_21_PR_states_8_program_checks":true,"maximum_scaled_independent_property_gap":"1e-24","published_benchmark_half_last_place":"0.00005","two_distinct_mechanically_stable_water_branches_at_anchors":true,"all_public_benchmarks_within_printed_rounding":true,"exact_inactive_pair_controls":true,"no_experimental_validation_claim":true},
+  "controls":"H2-O2 interactions must leave both infinite-dilution Henry values unchanged;changing one gas-water pair must leave the other gas value unchanged.All pure-water Z roots remain unchanged across cards.",
+  "proof_limits":[
+    "Comparison with an empirical published correlation is not an independent raw-measurement holdout or a fitted/calibrated mixture model.",
+    "Infinite dilution at pure-water saturation is not the earlier finite-composition3/5MPa phase equilibrium or a pressure-transfer correction.",
+    "PR water coexistence need not match the imposed IAPWS boundary;no vapor-liquid distribution constant is claimed from forced PR branch ratios.",
+    "Published ln-fit RMS is not a pointwise confidence interval;authored20percent screen is not measurement uncertainty.",
+    "No reaction/phase-coupled equilibrium,kinetics,installed energy or operating authority.",
+    "Source export/fresh installation deferred;no new dependencies or environments."
+  ]
+}

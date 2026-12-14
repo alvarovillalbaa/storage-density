@@ -1,0 +1,26 @@
+{
+  "version": "en02/zero-gradient/1.0.0",
+  "question": "Which fixed-mean H1 infima are attained at b=0, and how do positive-stiffness recovery bounds approach the bulk hull?",
+  "registration": "Local freeze before complete147view matrix; all sources and positive-b outcomes already exposed. The zero-stiffness extension changes the admissible parameter domain only in this successor. Not empirical confirmation or a novelty-priority claim.",
+  "width_steps": [2,4,6],
+  "critical_amplitudes": ["1/16","1/8","1/4"],
+  "sources": ["successors/gradient-thresholds-v1/results/study.json","successors/regular-solution-v1/results/study.json","successors/zero-quartic-sixth-v1/reference.md"],
+  "proof": {
+    "energy": "E_b[c]=integral[f_w(c)+b*c_s^2/(2*pi^2)]ds on[0,1],fixed mean m;f_w(c)=c ln c+(1-c)ln(1-c)+w c(1-c),continuous endpoint extension.",
+    "spaces": "H1([0,1]) with0<=c<=1 versus measurable bounded fields at the same mean. H1 fields have continuous representatives;the measurable class permits jumps.",
+    "zero_stiffness": "For w<=2 uniform uniquely minimizes. For w>2 let a,1-a be the two global minima:inside(a,1-a),inf E_0=f(a) is attained by measurable two-valued mixtures but by no H1 field. Outside and at either binodal mean,uniform uniquely minimizes in both spaces.",
+    "local": "At b=0,f''>0 gives strict H1-local uniform minimum;f''<0 gives lower cosine fields. At f''=0 off-center,use cos(pi*s)+sign*cos(2*pi*s),sign=-sgn(f'''),whose cubic energy is sign*f'''*amplitude^3/8<0. At w=2,m=1/2,DeltaE>=4/3*integral(c-1/2)^4,so uniform uniquely minimizes globally despite zero Hessian.",
+    "recovery": "Use S(t)=10t^3-15t^4+6t^5 on a width tau ramp between a and1-a,with low plateau alpha-tau/2,high plateau1-alpha-tau/2,alpha=(1-a-m)/(1-2a). S(1-t)=1-S(t),integral S=1/2,integral(S')^2=10/7. Exact mass and positive plateaus hold for tau<=2min(alpha,1-alpha).",
+    "upper_bound": "Let B=f(1/2)-f(a),d=1-2a. The field has E_b-f(a)<=B*tau+5*b*d^2/(7*pi^2*tau). Since pi>3,at b=tau^2 this is <=tau*(B+5*d^2/63). The inherited binodal/minimum/phase-fraction boxes give an outward coefficient. All registered widths cap_lower/2^k are retained. This is a rigorous upper bound,not an evaluated optimizer energy or a physical interface width.",
+    "limit": "The hull is an all-field lower bound for b>=0. The recovery family proves inf E_b tends to the bulk hull as b decreases to0 for every fixed interior coexistence mean. At the authored widths,b=tau^2 exactly. No finite-b global optimizer or exact O(sqrt(b)) coefficient is claimed."
+  },
+  "limits": [
+    "Same authored dimensionless regular-solution model;147parameter views and1470prior state labels retained. No measured material,calibrated gradient coefficient,temperature,length,kinetic time,voltage,Wh/kg or chemistry ranking.",
+    "Nonattainment is specific to the H1 class at exactly zero stiffness. The measurable two-valued mixture attains the hull. A finite-width recovery field is admissible,not a stationary or globally minimizing profile.",
+    "No positive-b global phase map,branch topology,physical interface width,nucleation barrier,hysteresis,dynamic attraction or battery prediction.",
+    "Accepted bulk root/energy intervals and written theory are shared. Separate Decimal root/free-energy readback and exact polynomial identities are not a formal proof checker or physical validation.",
+    "All older freezes,outcomes,uncertainties,failed source acquisitions and numerical refusals remain unchanged. No new acquisition,dependency,environment,hardware,publication,operating authority or recovered-laptop merge;source export/fresh installation storage-gated."
+  ],
+  "maximum_new_evidence_bytes": 8388608,
+  "failure_policy": "First outcomes exclusive;retain all views and all registered widths. Scientific changes after capture require a successor and deviation."
+}

@@ -1,0 +1,178 @@
+{
+  "ETag": null,
+  "HTTP_status_chain": null,
+  "If_Match_sent": null,
+  "arbitrary_unpickling": false,
+  "body_bytes": 16213529,
+  "body_sha256": "5e4ff4ddbfa6e51263f08ea1b3722e0dd3e30d526f2cf7b82ab345f6e37f71c1",
+  "complete_archive_gate": {
+    "entries": [
+      {
+        "CRC32": "2180a847",
+        "compressed_bytes": 119417,
+        "decoded_bytes": 343779,
+        "decoded_sha256": "5d9b560443a82b5a7da1e8de5e77549e6294caeca548570d72fa8ad787fe8ece",
+        "local_header_offset": 0,
+        "member": "example_code.ipynb"
+      },
+      {
+        "CRC32": "d85b62a3",
+        "compressed_bytes": 92,
+        "decoded_bytes": 176,
+        "decoded_sha256": "a1b173feae8e95a791aa7ec8c35d9c90c04cf4ec14c26c687a6c46220525e025",
+        "local_header_offset": 119513,
+        "member": "__MACOSX/._example_code.ipynb"
+      },
+      {
+        "CRC32": "7df792d4",
+        "NPY_data_offset": 128,
+        "NPY_shape": [
+          27333
+        ],
+        "compressed_bytes": 902499,
+        "decoded_bytes": 2924391,
+        "decoded_sha256": "bbe2a8435cd09cd86815c71117eaa1dcffb2c994042693e079a208d114b47de1",
+        "local_header_offset": 119712,
+        "member": "heat_sensor_tr_4mins.npy",
+        "numeric_rows_decoded": 0
+      },
+      {
+        "CRC32": "00b22b2c",
+        "NPY_data_offset": 128,
+        "NPY_shape": [
+          45298
+        ],
+        "compressed_bytes": 1466291,
+        "decoded_bytes": 4846682,
+        "decoded_sha256": "a7791f32b1300c2f8e06616106f6763bc9335b8c241c2de6bde3ac6a1588bec9",
+        "local_header_offset": 1022313,
+        "member": "heat_sensor_tr_8mins.npy",
+        "numeric_rows_decoded": 0
+      },
+      {
+        "CRC32": "6e37b3bf",
+        "NPY_data_offset": 128,
+        "NPY_shape": [
+          53568
+        ],
+        "compressed_bytes": 1713429,
+        "decoded_bytes": 5731588,
+        "decoded_sha256": "24dd3107a51c8734c7a82f05348d145ab1ce5370b15764d5d203b4fa916dc113",
+        "local_header_offset": 2488706,
+        "member": "heat_sensor_tr_10mins.npy",
+        "numeric_rows_decoded": 0
+      },
+      {
+        "CRC32": "9aea5555",
+        "NPY_data_offset": 128,
+        "NPY_shape": [
+          79925
+        ],
+        "compressed_bytes": 2505799,
+        "decoded_bytes": 8551841,
+        "decoded_sha256": "da3d5e5285db8d208cda6025e1d104bc9b9f836b3af6e7b3a3431f62d8de86f6",
+        "local_header_offset": 4202238,
+        "member": "heat_sensor_tr_16mins.npy",
+        "numeric_rows_decoded": 0
+      },
+      {
+        "CRC32": "ed5f5143",
+        "NPY_data_offset": 128,
+        "NPY_shape": [
+          151706
+        ],
+        "compressed_bytes": 4665198,
+        "decoded_bytes": 16232552,
+        "decoded_sha256": "f8084152a2e4ad819a13294279e8fd9a4c0cac4a20bac709cc2baf371cc81e86",
+        "local_header_offset": 6708140,
+        "member": "heat_sensor_tr_32mins.npy",
+        "numeric_rows_decoded": 0
+      },
+      {
+        "CRC32": "f1aeb749",
+        "NPY_data_offset": 128,
+        "NPY_shape": [
+          12480
+        ],
+        "compressed_bytes": 375970,
+        "decoded_bytes": 1335081,
+        "decoded_sha256": "db1660ef89965f5ce26a200dd68c75e5d6515f27e239a5924067075a5b08b056",
+        "local_header_offset": 11373441,
+        "member": "I-V_cycler_tr_4mins.npy",
+        "numeric_rows_decoded": 0
+      },
+      {
+        "CRC32": "56303953",
+        "NPY_data_offset": 128,
+        "NPY_shape": [
+          21603
+        ],
+        "compressed_bytes": 618986,
+        "decoded_bytes": 2311260,
+        "decoded_sha256": "4e30875d61cd455223afe314a5837eac928aed868482f8c579e9efe949d5eac3",
+        "local_header_offset": 11749512,
+        "member": "I-V_cycler_tr_8mins.npy",
+        "numeric_rows_decoded": 0
+      },
+      {
+        "CRC32": "3f2aafab",
+        "NPY_data_offset": 128,
+        "NPY_shape": [
+          26135
+        ],
+        "compressed_bytes": 735718,
+        "decoded_bytes": 2796194,
+        "decoded_sha256": "cbc631c7cca522a99e3516789bb8f6ef14eb5c38da03d0bc523bb95ea013f83e",
+        "local_header_offset": 12368599,
+        "member": "I-V_cycler_tr_10mins.npy",
+        "numeric_rows_decoded": 0
+      },
+      {
+        "CRC32": "b799da47",
+        "NPY_data_offset": 128,
+        "NPY_shape": [
+          39805
+        ],
+        "compressed_bytes": 1087174,
+        "decoded_bytes": 4258910,
+        "decoded_sha256": "bd635feb97c8c81b9c3738d37d1408df285f00588043a1fe58d0d4465517ee23",
+        "local_header_offset": 13104419,
+        "member": "I-V_cycler_tr_16mins.npy",
+        "numeric_rows_decoded": 0
+      },
+      {
+        "CRC32": "cebf1629",
+        "NPY_data_offset": 128,
+        "NPY_shape": [
+          76297
+        ],
+        "compressed_bytes": 2020486,
+        "decoded_bytes": 8163630,
+        "decoded_sha256": "65b7abb3cf8fcbd01a75ba4f84aa1ed22195e3b135322a5656b661b12066789b",
+        "local_header_offset": 14191695,
+        "member": "I-V_cycler_tr_32mins.npy",
+        "numeric_rows_decoded": 0
+      }
+    ],
+    "numeric_rows_decoded": 0,
+    "physical_authentication_or_calibration": false,
+    "status": "PASS",
+    "whole_archive_matches_retained_publisher_SHA256": true
+  },
+  "dataset": "10.17632/98thdkgp8z.1",
+  "failed_transports_preserved": [
+    "acquisition.json",
+    "acquisition-node.json"
+  ],
+  "new_measurements": 0,
+  "observed_UI": "Public dataset page exact first file link matched registered URL. Native Chrome Save Link As saved directly into stage/raw with registered filename. Recent download history displayed nmc-complete-browser.zip 15.5 MB Done.",
+  "physical_validation": false,
+  "raw_path": "raw/nmc-complete-browser.zip",
+  "recorded_at": "2026-11-21T16:45:36.870895+00:00",
+  "source_code_executed": false,
+  "source_url": "https://data.mendeley.com/public-files/datasets/98thdkgp8z/files/8f1c2470-88ef-46af-9b9f-a806248b3a06/file_downloaded",
+  "status": "PASS",
+  "transport": "Existing native Chrome public download through CUA; ordinary existing browser network configuration",
+  "transport_headers_verified": false,
+  "version": "en02/gitt-thermal-browser-receipt/1.0.0"
+}

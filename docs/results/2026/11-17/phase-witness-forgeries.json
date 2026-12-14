@@ -1,0 +1,63 @@
+{
+  "canonical_outputs_modified": false,
+  "denials": 6,
+  "pristine_baseline_checks": 28584,
+  "reference_cache": "Every actual all-root Helmholtz state checked on pristine baseline,memoized only for adversarial variants.TPD,finite-G,exact lever,coverage and honesty checks rerun.",
+  "registered_forgeries": [
+    {
+      "denied": true,
+      "errors": [
+        "root_coverage"
+      ],
+      "forgery": "physical_root_omitted"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "selected_same_composition_root"
+      ],
+      "forgery": "same_composition_root_changed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "finite_split_delta_G"
+      ],
+      "forgery": "split_delta_or_witness_forged"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "exact_component_lever_rule",
+        "finite_split_delta_G"
+      ],
+      "forgery": "lever_weight_or_schedule_changed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "proof_limits"
+      ],
+      "forgery": "global_stability_claimed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "screen_coverage",
+        "reference_input_identity",
+        "prior_partial_ln_phi_preserved",
+        "prior_partial_ln_phi_preserved",
+        "trial_coverage",
+        "reference_input_identity",
+        "prior_partial_ln_phi_preserved",
+        "prior_partial_ln_phi_preserved",
+        "trial_coverage",
+        "reference_input_identity",
+        "prior_selected_Z_preserved",
+        "prior_partial_ln_phi_preserved"
+      ],
+      "forgery": "one_prior_screen_removed"
+    }
+  ],
+  "status": "PASS"
+}

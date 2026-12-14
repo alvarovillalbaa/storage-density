@@ -1,0 +1,13 @@
+{
+  "version": "en02/new-cell-curl-transport/1.0.1",
+  "catalog": "https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/",
+  "current_primary_page_inspected": true,
+  "source_context": "NASA PCoE catalog describes Li-ion charging/discharging at different temperatures and requests acknowledgment of repository and donors. The battery download still names the registered S3 object. No new inferred license or specimen independence.",
+  "ordinary_HEAD_attempts": [
+    {"prefix": ["curl", "-ILsS"], "returncode": 6, "reason": "Could not resolve host: phm-datasets.s3.amazonaws.com", "source_body_bytes": 0},
+    {"prefix": ["curl", "-IL"], "returncode": 0, "http_status": 200, "ETag": "\"d97c40652800c2cce87ad16b0ff15dff-13\"", "Content-Length": 209708670, "Accept-Ranges": "bytes", "Last-Modified": "Sun, 18 Sep 2022 03:42:06 GMT", "server_date": "Thu, 19 Nov 2026 05:04:47 GMT", "source_body_bytes": 0}
+  ],
+  "escalation_requested": false,
+  "new_numeric_cells_decoded_at_review": 0,
+  "registered_selection_changed": false
+}

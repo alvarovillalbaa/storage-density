@@ -1,0 +1,23 @@
+{
+  "study": "en02/stanford-electrothermal-prefix/1.0.0",
+  "question": "How long can the observed fixed-current traces sustain the terminal-power floor while staying above 3.0 V and below a surface-rise budget?",
+  "power_owner_receipt": "docs/results/2026/11-26/stanford-power-floor-verification.json",
+  "power_owner_receipt_sha256": "f17ba12e1d3973e9bc919bc1a7538d18460e5e70d9f835bb4e5fc294a6e39df6",
+  "power_result": "successors/stanford-power-floor-v1/results/study.json",
+  "power_freeze": "successors/stanford-power-floor-v1/freeze.json",
+  "source_freeze": "successors/stanford-discharge-energy-v1/freeze.json",
+  "dataset": "https://doi.org/10.17632/kxsbr4x3j2.2",
+  "data_article": "https://doi.org/10.1016/j.dib.2021.106894",
+  "cutoff_V": "3.0",
+  "power_floors_W_per_kg": [0, 300, 325],
+  "primary_floor_W_per_kg": 300,
+  "surface_rise_budgets_K": [null, 2, 5],
+  "voltage_offsets_V": ["-0.025", "0", "0.025"],
+  "independent_surface_reading_error_bound_K": "0.25",
+  "report_service_durations_s": [15, 60, 120, 300, 600],
+  "primary_service_duration_s": 60,
+  "power_event_bisection_steps": 52,
+  "display_units_per_second_or_Wh_per_kg": 1000000,
+  "expected_observations": {"traces": 72, "physical_cells": 18, "samples": 154170},
+  "scope": "The archived two fixed-current launches per cell at each archived chamber setpoint. Linear reconstruction of the sampled channels, listed mass and authored sensing-error regions. Surface rise relative to the first discharge sample. Full terminal work, with no thermal-control credit, load control, pack losses, prospective validation or cell rating."
+}

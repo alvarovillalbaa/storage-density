@@ -1,0 +1,1934 @@
+{
+  "bound_file_bytes": 10132773,
+  "bound_file_count": 299,
+  "checks": {
+    "FND_envelopes_in_3_12": 1,
+    "FND_tamper_denials": 3,
+    "fresh_installation": false,
+    "git_diff_check": {
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": ""
+    },
+    "new_Python_AST": 5,
+    "new_source_export": false,
+    "new_text_whitespace_files": 31,
+    "strict_new_JSON": 23
+  },
+  "development": {
+    "driver_mocks_per_runtime": 31,
+    "first29_driver_receipt_preserved": true,
+    "independent_authored_per_runtime": 97,
+    "official_peer_comparisons_per_runtime": 162,
+    "official_rounding_cells_per_runtime": 22,
+    "postcapture_scientific_edits": false,
+    "primary_methods_per_runtime": 15,
+    "runtimes": [
+      "3.12.14",
+      "3.11.16"
+    ]
+  },
+  "file_key_base": "RESEARCH workspace",
+  "file_records": {
+    "research-contracts/src/research_contracts/__init__.py": {
+      "bytes": 224,
+      "mtime_ns": "1793224985311595463",
+      "sha256": "bc1a9cf71ab0503b2932fd316280877e982161b54762091266c8cb7a3951a89a"
+    },
+    "research-contracts/src/research_contracts/__main__.py": {
+      "bytes": 48,
+      "mtime_ns": "1793224985352357477",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    "research-contracts/src/research_contracts/cli.py": {
+      "bytes": 3088,
+      "mtime_ns": "1793225139404070866",
+      "sha256": "dc0bea44f6537735a8bfdd564c674736609a212d3ccc16e2633650b9bc912a07"
+    },
+    "research-contracts/src/research_contracts/schemas/artifact.schema.json": {
+      "bytes": 1754,
+      "mtime_ns": "1793224855785664445",
+      "sha256": "529222f78c2e1d3d7ad97aac744f76381a9936810ad8e61789c09ee7b9e12986"
+    },
+    "research-contracts/src/research_contracts/schemas/common.schema.json": {
+      "bytes": 3991,
+      "mtime_ns": "1793224855785928489",
+      "sha256": "b075858254a8a19207b18a48d5c6879a8b779a39eaf5aa52d0c550dd7005985b"
+    },
+    "research-contracts/src/research_contracts/schemas/dataset.schema.json": {
+      "bytes": 4038,
+      "mtime_ns": "1793224855786359993",
+      "sha256": "f60816219ef12fab43da9af1baf555f04b0e387e00efd404a54f13ddfd0dd197"
+    },
+    "research-contracts/src/research_contracts/schemas/decision-request.schema.json": {
+      "bytes": 3194,
+      "mtime_ns": "1793224855786658995",
+      "sha256": "9e6219d64b237e3bfe29ae849554c0be64c38fc3c4cc9f655bebed8c8e31392c"
+    },
+    "research-contracts/src/research_contracts/schemas/decision-response.schema.json": {
+      "bytes": 3564,
+      "mtime_ns": "1793224855786954289",
+      "sha256": "bdfcccc1ae3450f0edd341453d02df5a52a7d7a9f586655ec9cb8f80a3da711e"
+    },
+    "research-contracts/src/research_contracts/schemas/experiment.schema.json": {
+      "bytes": 5266,
+      "mtime_ns": "1793224855787229375",
+      "sha256": "40e5e502f853bd038ccf568271bd5860fbef5d344e34414aa02a4da0542adc3f"
+    },
+    "research-contracts/src/research_contracts/schemas/result.schema.json": {
+      "bytes": 4802,
+      "mtime_ns": "1793224855787487294",
+      "sha256": "ea643f98d2f7012d2ea306d208ac071060fdae766673a7b75b50559c937ad51b"
+    },
+    "research-contracts/src/research_contracts/schemas/trace-event.schema.json": {
+      "bytes": 1917,
+      "mtime_ns": "1793224855787657712",
+      "sha256": "d47ad25bc6cdb82fcec7331c235b05fb8a1d5a8a2909c6b7e5734d61ef930436"
+    },
+    "research-contracts/src/research_contracts/validator.py": {
+      "bytes": 22380,
+      "mtime_ns": "1793225245095549201",
+      "sha256": "d4ea2e97d3104d800ae55299f56425086a97dd0418731ed63eeb6645edb7c8be"
+    },
+    "storage-density/.gitignore": {
+      "bytes": 41,
+      "mtime_ns": "1793608843992341277",
+      "sha256": "d7c806104e08a8a2d262337aef9a6911f3cb6137e556966b34e34e79f03fcecc"
+    },
+    "storage-density/AGENTS.md": {
+      "bytes": 801,
+      "mtime_ns": "1793608843959976328",
+      "sha256": "bccf778f7d13a18353974094284aa1652724e09b64b3405ef0c765a31c04d87e"
+    },
+    "storage-density/README.md": {
+      "bytes": 4573,
+      "mtime_ns": "1794903820175304923",
+      "sha256": "b1bb63dd3fe0ac807fd0b70f231cf4d544e79fb7acb7a5f38660dc26ebe20688"
+    },
+    "storage-density/configs/catalog.json": {
+      "bytes": 44679,
+      "mtime_ns": "1793746851263247601",
+      "sha256": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f"
+    },
+    "storage-density/configs/development.json": {
+      "bytes": 87746,
+      "mtime_ns": "1793746851263728936",
+      "sha256": "3e776928af3cb63bba6b608788110c580918bbd92a6db77dab785b6c9bf8f162"
+    },
+    "storage-density/configs/holdout.json": {
+      "bytes": 87686,
+      "mtime_ns": "1793746851264559146",
+      "sha256": "50acc6d4070b618db5ac0cc19924ac5979c39ea825e7c97172aa5bbccbb56186"
+    },
+    "storage-density/configs/pilot.json": {
+      "bytes": 15599,
+      "mtime_ns": "1793746851265031856",
+      "sha256": "573bb31bf70fb14b71d1e9d7fed632af1323c6f476789219901c5d4d374eee8a"
+    },
+    "storage-density/data/manifests/catalog.json": {
+      "bytes": 1563,
+      "mtime_ns": "1793746851265441023",
+      "sha256": "81ea48bd146f91d33a3a6599ea16502e94c19c05bfd9f2e6ed97bca78eb9aa18"
+    },
+    "storage-density/docs/references/acceptance.md": {
+      "bytes": 4283,
+      "mtime_ns": "1793746851265929400",
+      "sha256": "9bd05521cc92f8b1f11867789db4dc303cd793f0f36ce0cfa54108e98e675140"
+    },
+    "storage-density/docs/references/commands.md": {
+      "bytes": 2324,
+      "mtime_ns": "1793746851266226317",
+      "sha256": "a77edef31bc9e89b8f95f671c315d9fea6dd89d6566af7fe53cc454cdde9f163"
+    },
+    "storage-density/docs/references/model.md": {
+      "bytes": 5820,
+      "mtime_ns": "1793746851266463026",
+      "sha256": "acad2805512cba62c77d5697477c5be8d6f3a445d7c54dbee25f66f297485294"
+    },
+    "storage-density/docs/references/pilot.md": {
+      "bytes": 1209,
+      "mtime_ns": "1793746851266673277",
+      "sha256": "36d9809eff11e98efdb525742b4ee2669997993089c3f02ca49985a73390978c"
+    },
+    "storage-density/docs/release-status.json": {
+      "bytes": 1785,
+      "mtime_ns": "1793746925408581172",
+      "sha256": "b2ab5cc0725890526dd25f00ff2096e1595b39f53e4cebb764b23b228a8db985"
+    },
+    "storage-density/docs/results/2026/11-02/contract-verifier-failure.json": {
+      "bytes": 810,
+      "mtime_ns": "1793746851267228778",
+      "sha256": "d1ce8c29e4e64a169c067bba789f88318d14e802a8e99114fa9313e1d86c3283"
+    },
+    "storage-density/docs/results/2026/11-02/execution.md": {
+      "bytes": 1767,
+      "mtime_ns": "1793746851267519404",
+      "sha256": "aa8e86b747619a904c5caf81f84d9ac160e173ffe5bd99cee976f2e6af6a1f4a"
+    },
+    "storage-density/docs/results/2026/11-02/initial-check.json": {
+      "bytes": 635,
+      "mtime_ns": "1793746851267816446",
+      "sha256": "cfc08a077bcee0beeeb5c55faf330ba3d8393bb122e3aa2f1559b5c6c2a6d48d"
+    },
+    "storage-density/docs/results/2026/11-02/protocol-count-failure.json": {
+      "bytes": 847,
+      "mtime_ns": "1793746851268170655",
+      "sha256": "e1738be0db4bd34b75d6111a68edffd98533c8708758146a602b50bf8d69885f"
+    },
+    "storage-density/docs/results/2026/11-02/runtime.json": {
+      "bytes": 433,
+      "mtime_ns": "1793746851268497948",
+      "sha256": "5e9c45c4747a5c67db5f7be9fa99cb54f573cfe780d7bb3191490e4d9f19fc43"
+    },
+    "storage-density/docs/results/2026/11-02/source-export.json": {
+      "bytes": 1485,
+      "mtime_ns": "1793746851268839698",
+      "sha256": "68503e4f47cac46a821f20e4af36537dffb095b72aa73b212e0fa4f5e4de22d0"
+    },
+    "storage-density/docs/results/2026/11-02/verification.json": {
+      "bytes": 649,
+      "mtime_ns": "1793746851269146324",
+      "sha256": "5326d30c6637f39269ad8b5c43fbb025f9c366eb71df884d7625616f228563ac"
+    },
+    "storage-density/docs/results/2026/11-03/cli.json": {
+      "bytes": 968,
+      "mtime_ns": "1793746851269651700",
+      "sha256": "0eb17f4cb36be847e9a5921fabdfbdaff7f93fc3c16db571c3be4fa79bb309a0"
+    },
+    "storage-density/docs/results/2026/11-03/source-export.json": {
+      "bytes": 1485,
+      "mtime_ns": "1793746851269942910",
+      "sha256": "7350aaa66f82099d4274e4deb41bce13396d99127b5016097e236bcda1736f0a"
+    },
+    "storage-density/docs/results/2026/11-03/step-size.json": {
+      "bytes": 9970,
+      "mtime_ns": "1793746851270332952",
+      "sha256": "cdbb5a980018b4aee9bd419b6edfde132311c139db1d58e0f9d0e3e6145e96ff"
+    },
+    "storage-density/docs/results/2026/11-04/completion-audit.json": {
+      "bytes": 6671,
+      "mtime_ns": "1793746925408363880",
+      "sha256": "e2cb431525371c339156194a0a542de6cde31047d595f8c48d5eceda13120633"
+    },
+    "storage-density/docs/results/2026/11-17/water-nonideality-artifact-check.py": {
+      "bytes": 4572,
+      "mtime_ns": "1794903373547759176",
+      "sha256": "7b9ebf172b75b0789bc42880778acd5054c55808e263a66fa2623d4ed34bb605"
+    },
+    "storage-density/docs/results/2026/11-17/water-nonideality-derived-summary.json": {
+      "bytes": 8948,
+      "mtime_ns": "1794903744751584471",
+      "sha256": "2bd288d7922a7f85cd29a3c991abed78a7da33b4dcd2f98790a608f7df4afad8"
+    },
+    "storage-density/docs/results/2026/11-17/water-nonideality-driver-checks-v1.0.1.json": {
+      "bytes": 4381,
+      "mtime_ns": "1794903483802481114",
+      "sha256": "5fa68b9e8f45476046b3f3e0f6d0f2d5eb5f3b91296e06a93b49f7e318d4b21a"
+    },
+    "storage-density/docs/results/2026/11-17/water-nonideality-driver-checks.json": {
+      "bytes": 4442,
+      "mtime_ns": "1794903402989981122",
+      "sha256": "87d3541d94f8aac374b6e41f0a2f5fa7a61369ef5b2d9f7648b5b852ce4a2518"
+    },
+    "storage-density/docs/results/2026/11-17/water-nonideality-fnd-checks.json": {
+      "bytes": 2761,
+      "mtime_ns": "1794903744681201372",
+      "sha256": "b8afc499a39d8f0590f91b7d1ef6e1d54568b3e0689227d17649e892c2ef5211"
+    },
+    "storage-density/docs/results/2026/11-17/water-nonideality-independent-development.json": {
+      "bytes": 8388,
+      "mtime_ns": "1794903625300478302",
+      "sha256": "9c69390cd5716711998f9288602fab146f5f0701c59736f1869d4fc5eb71ea39"
+    },
+    "storage-density/docs/results/2026/11-17/water-nonideality-native-baseline.json": {
+      "bytes": 64845,
+      "mtime_ns": "1794902613651084814",
+      "sha256": "cfa63175507bf42815f14c3c71885636fb583a8c5d2128dc2f9bb97b538a24b1"
+    },
+    "storage-density/docs/results/2026/11-17/water-nonideality-official-peer-crosscheck.json": {
+      "bytes": 10491,
+      "mtime_ns": "1794903524743538085",
+      "sha256": "871e4bb0943ddd749e77f2d60d7f5bc442cdeebdb5540a5ecdb96b609e6bb39f"
+    },
+    "storage-density/docs/results/2026/11-17/water-nonideality-optional-environment.json": {
+      "bytes": 381,
+      "mtime_ns": "1794903761846993173",
+      "sha256": "24f783ce5e6a14bcf76d536fb0cbb58d1b34ceedab486480091e8507024d1378"
+    },
+    "storage-density/docs/results/2026/11-17/water-nonideality-prefreeze-peer-review.json": {
+      "bytes": 3659,
+      "mtime_ns": "1794903585172148426",
+      "sha256": "f3373993050f3f6ea4278802e07fe5d4c291bd23639e4c96da16c536014d3008"
+    },
+    "storage-density/docs/results/2026/11-17/water-nonideality-primary-development.json": {
+      "bytes": 7842,
+      "mtime_ns": "1794903286673126268",
+      "sha256": "77a6bbfb607c7e9ac33dee3ef5025ada02be7fd2ef11d0ea5350bb5e43e34171"
+    },
+    "storage-density/docs/results/2026/11-17/water-nonideality-replay-checks.json": {
+      "bytes": 6154,
+      "mtime_ns": "1794903712483257234",
+      "sha256": "df4665c9cacc2809d34000a8aef71bb989a43c059622a1ddbe50a9dfefef5a28"
+    },
+    "storage-density/docs/results/2026/11-17/water-nonideality-seal.json": {
+      "bytes": 2469,
+      "mtime_ns": "1794903670421064934",
+      "sha256": "4e8e0ac2ab5f78204c985223a9f157d60e741ca3dc48173330ca0099ef2ab9ec"
+    },
+    "storage-density/docs/results/2026/11-17/water-nonideality-v1-findings.md": {
+      "bytes": 4232,
+      "mtime_ns": "1794903851339952386",
+      "sha256": "e1e5e5e7fe617f221021a2031de33522a01a6fd63f079106abc8fc45cc5e6721"
+    },
+    "storage-density/docs/sources/01-research-method.md": {
+      "bytes": 11433,
+      "mtime_ns": "1793608844268434464",
+      "sha256": "4b81599ed7548e9200e8efd3319737c00a8a6ad8f9478b28cfb0787c1cd59d8e"
+    },
+    "storage-density/docs/sources/02-interface-contracts.md": {
+      "bytes": 11747,
+      "mtime_ns": "1793608844268722796",
+      "sha256": "0f63455ea2dc622dcb3ea37f90b3dc419acb79120f09c9a920577dc908d68499"
+    },
+    "storage-density/docs/sources/03-execution-plan.md": {
+      "bytes": 7020,
+      "mtime_ns": "1793608844268968837",
+      "sha256": "53847ec5dfab0ce285f18b45ec6d4ddf0dfa150ff4a448a9abf910d7a1d08945"
+    },
+    "storage-density/docs/sources/EN-02-storage-density.md": {
+      "bytes": 14152,
+      "mtime_ns": "1793608844267603092",
+      "sha256": "735fff24a05820b5fae6cc264c772207dc534555c632d9332b55684b561dc973"
+    },
+    "storage-density/docs/sources/README.md": {
+      "bytes": 1242,
+      "mtime_ns": "1793746851270844204",
+      "sha256": "fb67b5d97cfcf20adcccabde5f8b6874a6bcb646d4abf96bfacd58389d4d9164"
+    },
+    "storage-density/docs/sources/package-provenance.json": {
+      "bytes": 976,
+      "mtime_ns": "1793608844269730292",
+      "sha256": "ca45d3afe4304b188dc1af9f74ee57a155e64a205419109339d5b3a9ff93fffb"
+    },
+    "storage-density/environment.json": {
+      "bytes": 288,
+      "mtime_ns": "1793608844057397924",
+      "sha256": "0a292d1d0deabd600219cbf7bfeb227f322f0758020a1756c5be531227015207"
+    },
+    "storage-density/examples/comparison.json": {
+      "bytes": 16102,
+      "mtime_ns": "1793746851271286038",
+      "sha256": "bd063c7af894ada6bbb1c285820c089625364cfc0517572ecdb313202bd40558"
+    },
+    "storage-density/examples/design.json": {
+      "bytes": 1704,
+      "mtime_ns": "1793746851271574830",
+      "sha256": "62d6044546a768c79dbda198a1ea3c4c991d2db8270149623321b2eeaa93dbac"
+    },
+    "storage-density/examples/duty.csv": {
+      "bytes": 1705,
+      "mtime_ns": "1793746851271840664",
+      "sha256": "d77697baf94892c8a126510f51b59b85a577db3a7506548137c3580dfbe28f28"
+    },
+    "storage-density/examples/duty.json": {
+      "bytes": 8513,
+      "mtime_ns": "1793746851272180749",
+      "sha256": "eb25c1be5aa443220be79296173bc5b259f7e9a3bdf86281ee2c05b8a6b297da"
+    },
+    "storage-density/examples/requirements.json": {
+      "bytes": 10055,
+      "mtime_ns": "1793746851272616041",
+      "sha256": "78b33e8eed06b3c7d8b60ca2598226fae3039a1ce436d9c91795be12955f845d"
+    },
+    "storage-density/examples/state.json": {
+      "bytes": 343,
+      "mtime_ns": "1793746851272904084",
+      "sha256": "f45168c4d54973befee46d9fc239f689b6dc24e1aeac97e1a6397ef7b01af081"
+    },
+    "storage-density/examples/trace.json": {
+      "bytes": 99904,
+      "mtime_ns": "1793746851273325251",
+      "sha256": "77688f930236fe4be598aa870f01c21fc08f83db55cdcc933793e9531599a13d"
+    },
+    "storage-density/protocols/archive/v1/freeze.json": {
+      "bytes": 2527,
+      "mtime_ns": "1793746851273871669",
+      "sha256": "e9714ca88ca6b02a54700aa46656ed60d185ee09d63381100ddee70d4f0bf3a4"
+    },
+    "storage-density/protocols/archive/v1/study.json": {
+      "bytes": 4601,
+      "mtime_ns": "1793746851274181462",
+      "sha256": "f9bcba9b299224f64563fd85e4e8e4d3df3077505049bbd0879c3882dc1953b3"
+    },
+    "storage-density/protocols/archive/v2/freeze.json": {
+      "bytes": 2717,
+      "mtime_ns": "1793746851274537463",
+      "sha256": "a22b479a7e3c21dfed34eff15786da82b970672a2cc1210cad41587fc52ca528"
+    },
+    "storage-density/protocols/archive/v2/study.json": {
+      "bytes": 5175,
+      "mtime_ns": "1793746851274899005",
+      "sha256": "6e4f1377847846f0a6cb2c21bb743562d7cde2822b52bfa0b773873a471e6f59"
+    },
+    "storage-density/protocols/freeze.json": {
+      "bytes": 2722,
+      "mtime_ns": "1793746851275465923",
+      "sha256": "363ebd3ffc080c96aef0c34f90e889f4479244227f97aa92bb506fac7f2a52a1"
+    },
+    "storage-density/protocols/study.json": {
+      "bytes": 5587,
+      "mtime_ns": "1793746851275796549",
+      "sha256": "b54b3ef4526b3372aca5adc83c0da20663f273d9303fe2782606cd32367587a0"
+    },
+    "storage-density/reports/archive/v1/comparison.csv": {
+      "bytes": 122034,
+      "mtime_ns": "1793746851276981260",
+      "sha256": "ac807b7bad15847eaf43483fb0e3143471a4b4a6956dc23de380bdf3d3f2da5d"
+    },
+    "storage-density/reports/archive/v1/pareto.svg": {
+      "bytes": 4084,
+      "mtime_ns": "1793746851277478137",
+      "sha256": "a7baae04afa3ac987bab3ee09c7117f7b5288a3fd24ec9db5e2f28720f12679b"
+    },
+    "storage-density/reports/comparison.csv": {
+      "bytes": 122034,
+      "mtime_ns": "1793746851277822762",
+      "sha256": "ac807b7bad15847eaf43483fb0e3143471a4b4a6956dc23de380bdf3d3f2da5d"
+    },
+    "storage-density/reports/pareto.svg": {
+      "bytes": 4084,
+      "mtime_ns": "1793746851278020263",
+      "sha256": "a7baae04afa3ac987bab3ee09c7117f7b5288a3fd24ec9db5e2f28720f12679b"
+    },
+    "storage-density/reports/thesis.md": {
+      "bytes": 9458,
+      "mtime_ns": "1793746851278432847",
+      "sha256": "108858222f2b87455b7cf64fcc1ec18e2438975d747d6362a47405daba78a31a"
+    },
+    "storage-density/results/archive/v1/contracts/A-p12-cool0-window0-result.json": {
+      "bytes": 1223,
+      "mtime_ns": "1793746851278990599",
+      "sha256": "7db5b59093c1d0509044292ae5117181b78d06456adf7cc73bf04bfae0123a3b"
+    },
+    "storage-density/results/archive/v1/contracts/A-p12-cool0-window1-result.json": {
+      "bytes": 1223,
+      "mtime_ns": "1793746851279268683",
+      "sha256": "792657c6457434e995fc0e5618dfa6503f92f1ac1e53e5445d65b0fedbb9bc57"
+    },
+    "storage-density/results/archive/v1/contracts/A-p12-cool1-window0-result.json": {
+      "bytes": 1223,
+      "mtime_ns": "1793746851280140310",
+      "sha256": "3aa8a0a32283525c7c5a24084c86c9f765978e0f5ea0e7faa2fd6b7af666be6f"
+    },
+    "storage-density/results/archive/v1/contracts/A-p12-cool1-window1-result.json": {
+      "bytes": 1223,
+      "mtime_ns": "1793746851280444269",
+      "sha256": "3e039f5cc039e1b06716fe8ab4d1aaa4991aa521619e1ae51bea520cb319157d"
+    },
+    "storage-density/results/archive/v1/contracts/A-p16-cool0-window0-result.json": {
+      "bytes": 1129,
+      "mtime_ns": "1793746851281245771",
+      "sha256": "33b1eba1fc5bad09258ab98201be05352495233161119aba99aaeb128cbd5c63"
+    },
+    "storage-density/results/archive/v1/contracts/A-p16-cool0-window1-result.json": {
+      "bytes": 1129,
+      "mtime_ns": "1793746851281589772",
+      "sha256": "b38d1e559ebceb59f2befc15131a525f5f8bc8b49b6a6b8bbec473e67d042402"
+    },
+    "storage-density/results/archive/v1/contracts/A-p16-cool1-window0-result.json": {
+      "bytes": 1146,
+      "mtime_ns": "1793746851281885648",
+      "sha256": "c292a907fb22e018eccd86b6a2f1ececaf84c56c144d48f434a48d3a82b78541"
+    },
+    "storage-density/results/archive/v1/contracts/A-p16-cool1-window1-result.json": {
+      "bytes": 1146,
+      "mtime_ns": "1793746851282697983",
+      "sha256": "cc6733edf4382286805acc6691e213d95b9d80d7bac213498fd1f696f59595c2"
+    },
+    "storage-density/results/archive/v1/contracts/A-p8-cool0-window0-result.json": {
+      "bytes": 1221,
+      "mtime_ns": "1793746851283081984",
+      "sha256": "5a2cbe4ff23f4b1b25ed6bc1dca3097374e53d999ff5a4596a6fb8c91aaf06cd"
+    },
+    "storage-density/results/archive/v1/contracts/A-p8-cool0-window1-result.json": {
+      "bytes": 1221,
+      "mtime_ns": "1793746851283269693",
+      "sha256": "f770b7a9a2ba00c959e95094ca6a36d32cf17fae1c1c049b4f744f48c528e252"
+    },
+    "storage-density/results/archive/v1/contracts/A-p8-cool1-window0-result.json": {
+      "bytes": 1221,
+      "mtime_ns": "1793746851283465360",
+      "sha256": "7e59d3e80667653a4b4e52d8cc63b22ffeeac08f4e26b9fbc3e0fb4e9eec1c7a"
+    },
+    "storage-density/results/archive/v1/contracts/A-p8-cool1-window1-result.json": {
+      "bytes": 1221,
+      "mtime_ns": "1793746851283661694",
+      "sha256": "98ba09db9aeb0e808fa0a027b590aa6ec78086df2bb97d2f06bb28c70ccf6143"
+    },
+    "storage-density/results/archive/v1/contracts/B-p12-cool0-window0-result.json": {
+      "bytes": 1145,
+      "mtime_ns": "1793746851283848486",
+      "sha256": "4ed39f3baf864144381ba77ac47a3dc9cadf5550bb7077f7fd36c31744d69673"
+    },
+    "storage-density/results/archive/v1/contracts/B-p12-cool0-window1-result.json": {
+      "bytes": 1145,
+      "mtime_ns": "1793746851284068903",
+      "sha256": "868f620b09b611da241d1a26edb0a0e3b0fe8720bf039e6a90be67a38b7eafca"
+    },
+    "storage-density/results/archive/v1/contracts/B-p12-cool1-window0-result.json": {
+      "bytes": 1144,
+      "mtime_ns": "1793746851284254653",
+      "sha256": "3a2272c3529287bede0f3fa44d84d56935f4138e5cc6339c172ee4b48462a078"
+    },
+    "storage-density/results/archive/v1/contracts/B-p12-cool1-window1-result.json": {
+      "bytes": 1144,
+      "mtime_ns": "1793746851284588738",
+      "sha256": "ebab2053bda467dd738abc0192c6068d1c96f6def32833940137a6ac00b89d94"
+    },
+    "storage-density/results/archive/v1/contracts/B-p16-cool0-window0-result.json": {
+      "bytes": 1145,
+      "mtime_ns": "1793746851284816780",
+      "sha256": "256c8e760f2e3aa30a27938f4dd390ce58947298462bf2e4f784260db6f8a638"
+    },
+    "storage-density/results/archive/v1/contracts/B-p16-cool0-window1-result.json": {
+      "bytes": 1145,
+      "mtime_ns": "1793746851285021072",
+      "sha256": "fb2bebc9923166c4835127dac6b3db8c90400f8295ec236378df9ee406a9e55d"
+    },
+    "storage-density/results/archive/v1/contracts/B-p16-cool1-window0-result.json": {
+      "bytes": 1145,
+      "mtime_ns": "1793746851285210781",
+      "sha256": "b7ab43534de5109a2ca448ca71c787067470c89c8ec36434a5e0eebea5c1ca3d"
+    },
+    "storage-density/results/archive/v1/contracts/B-p16-cool1-window1-result.json": {
+      "bytes": 1145,
+      "mtime_ns": "1793746851285404615",
+      "sha256": "9cd7d1ae09e7ae4f7a8a3d1b43222cff6b7bb08361448cd35de01b2df1a179af"
+    },
+    "storage-density/results/archive/v1/contracts/B-p8-cool0-window0-result.json": {
+      "bytes": 1221,
+      "mtime_ns": "1793746851285585073",
+      "sha256": "2413c25949b40dc5251f034b078cbb2cfd7c976ee821d23e7f59f345a8d15fbf"
+    },
+    "storage-density/results/archive/v1/contracts/B-p8-cool0-window1-result.json": {
+      "bytes": 1221,
+      "mtime_ns": "1793746851285814282",
+      "sha256": "cb528ff84714c2552bb61c2bc1db22fada89f47ab55a5e15f9508412c4dfdfdc"
+    },
+    "storage-density/results/archive/v1/contracts/B-p8-cool1-window0-result.json": {
+      "bytes": 1221,
+      "mtime_ns": "1793746851286195158",
+      "sha256": "2ada6683f58e5b8ed17a954691e2ce9d467a1e3ec2173574cbae427668d06347"
+    },
+    "storage-density/results/archive/v1/contracts/B-p8-cool1-window1-result.json": {
+      "bytes": 1221,
+      "mtime_ns": "1793746851286380367",
+      "sha256": "2d67909d0b99969b7b70b437233bd63a7e8de14b2b32405ceb76c29520e58fcf"
+    },
+    "storage-density/results/archive/v1/contracts/dataset.json": {
+      "bytes": 1796,
+      "mtime_ns": "1793746851286573701",
+      "sha256": "520c65cf971df605c7453c5ed1f8c400f84bbe0182b5b7778752a1c6f21955d3"
+    },
+    "storage-density/results/archive/v1/contracts/en02-catalog-artifact.json": {
+      "bytes": 1035,
+      "mtime_ns": "1793746851286765618",
+      "sha256": "4037fa2c8cc2155ff3d720e8f92524bace8df24b9f47ce517b54b37e114d99f7"
+    },
+    "storage-density/results/archive/v1/contracts/en02-envelope-artifact.json": {
+      "bytes": 1045,
+      "mtime_ns": "1793746851286964577",
+      "sha256": "26ed20318bdf6da7831d34e91f0cefac3916a679350a76f3988dfa86dddedc5f"
+    },
+    "storage-density/results/archive/v1/contracts/en02-holdout-artifact.json": {
+      "bytes": 1025,
+      "mtime_ns": "1793746851287162911",
+      "sha256": "723e057026f4555f42168c55ef9e33357edba7388efc451d43df7daf06b8b6d4"
+    },
+    "storage-density/results/archive/v1/contracts/en02-study-artifact.json": {
+      "bytes": 1001,
+      "mtime_ns": "1793746851287358870",
+      "sha256": "23e0f3058d7b191ae4f7fd5f025ff17f9312516e42fae7165bc36be909813b76"
+    },
+    "storage-density/results/archive/v1/contracts/en02-trace-artifact.json": {
+      "bytes": 1008,
+      "mtime_ns": "1793746851287534953",
+      "sha256": "cb241e5f7461340352c15bdbdfbfdbd61f9b49c1f94f577804291db2ba13798c"
+    },
+    "storage-density/results/archive/v1/contracts/experiment.json": {
+      "bytes": 15087,
+      "mtime_ns": "1793746851287952371",
+      "sha256": "299d7137ef9ae57938f147befa5d8ef6f0656e93dd3f020f269e5376b2bb421d"
+    },
+    "storage-density/results/archive/v1/envelope.json": {
+      "bytes": 40967,
+      "mtime_ns": "1793746851288269038",
+      "sha256": "eff55660dbd2b9d16f4cfe85361a3cddf7d1efbe2827d419bcde05dfd48ab832"
+    },
+    "storage-density/results/archive/v1/main/resources.json": {
+      "bytes": 622,
+      "mtime_ns": "1793746851289091874",
+      "sha256": "1e366767a96d919b03931bdae3458ed69e38fa26c7de26d47b0d1dd9ab7bbfcf"
+    },
+    "storage-density/results/archive/v1/main/study.json": {
+      "bytes": 1757741,
+      "mtime_ns": "1793746851293233676",
+      "sha256": "7b453e049f812e42a53cca1eb53050e866b8de9e021385950b75e98de3427394"
+    },
+    "storage-density/results/archive/v2/contracts/A-p12-cool0-window0-result.json": {
+      "bytes": 1333,
+      "mtime_ns": "1793746851295966016",
+      "sha256": "4b9d25a67703633dcdf96e0a7d03ec54087a37010acd5f73be2c19e6195948b6"
+    },
+    "storage-density/results/archive/v2/contracts/A-p12-cool0-window1-result.json": {
+      "bytes": 1333,
+      "mtime_ns": "1793746851296493184",
+      "sha256": "6ffd6903138c6ec4e65c06c880776d40595b22809cea6f29b4dd859e91a18d29"
+    },
+    "storage-density/results/archive/v2/contracts/A-p12-cool1-window0-result.json": {
+      "bytes": 1333,
+      "mtime_ns": "1793746851297329936",
+      "sha256": "7e1dd054aafe2f79fb6058d41971ad48806395b4cf524410ef9d49025e8b2da3"
+    },
+    "storage-density/results/archive/v2/contracts/A-p12-cool1-window1-result.json": {
+      "bytes": 1333,
+      "mtime_ns": "1793746851297522228",
+      "sha256": "f306366684c84143cab4b2b2c6152f1d60bc322a4e2b72840ddb242a63c8f752"
+    },
+    "storage-density/results/archive/v2/contracts/A-p16-cool0-window0-result.json": {
+      "bytes": 1239,
+      "mtime_ns": "1793746851297730645",
+      "sha256": "4f5f553ae6be9899e790ac65a6b4b916847ae9508ed79853210b5de247768f38"
+    },
+    "storage-density/results/archive/v2/contracts/A-p16-cool0-window1-result.json": {
+      "bytes": 1239,
+      "mtime_ns": "1793746851297918312",
+      "sha256": "c3d3e228f32bc21d4b04aa07a92c2bc38417c805112ed0de0cbe12f66e97be9e"
+    },
+    "storage-density/results/archive/v2/contracts/A-p16-cool1-window0-result.json": {
+      "bytes": 1256,
+      "mtime_ns": "1793746851298555731",
+      "sha256": "2eb3c7db3ea2524e2594bc17f3f77bdf552072e925c31625f6c004689442c046"
+    },
+    "storage-density/results/archive/v2/contracts/A-p16-cool1-window1-result.json": {
+      "bytes": 1256,
+      "mtime_ns": "1793746851298752023",
+      "sha256": "761c9780806b502e5b8861b7e68594e4c63b4b89e9ec120fc4c74d911eb48f6e"
+    },
+    "storage-density/results/archive/v2/contracts/A-p8-cool0-window0-result.json": {
+      "bytes": 1331,
+      "mtime_ns": "1793746851298948148",
+      "sha256": "6a324cf1aa9ca2162fd0d2bef8d7a32b29ab10b5b32581b8e683c22678161710"
+    },
+    "storage-density/results/archive/v2/contracts/A-p8-cool0-window1-result.json": {
+      "bytes": 1331,
+      "mtime_ns": "1793746851299133065",
+      "sha256": "7125d39b7ce5d38e70db36729b3e29bb6d1011ad2d64ff94b18f0315fbefb24a"
+    },
+    "storage-density/results/archive/v2/contracts/A-p8-cool1-window0-result.json": {
+      "bytes": 1331,
+      "mtime_ns": "1793746851299324899",
+      "sha256": "57be90a63aab4dacad697b177fbff3d0e0221eaa446eb5b7bf7c44aae5ce8825"
+    },
+    "storage-density/results/archive/v2/contracts/A-p8-cool1-window1-result.json": {
+      "bytes": 1331,
+      "mtime_ns": "1793746851299511441",
+      "sha256": "6d993a1da4f155a5b90388ab3e9d0a00774cf1b51a88059ec8e82591dbf69462"
+    },
+    "storage-density/results/archive/v2/contracts/B-p12-cool0-window0-result.json": {
+      "bytes": 1255,
+      "mtime_ns": "1793746851299690483",
+      "sha256": "c7488ec4c46c724516f8ceae70012701414a9ad0d55c05504c405a5dfa17ad17"
+    },
+    "storage-density/results/archive/v2/contracts/B-p12-cool0-window1-result.json": {
+      "bytes": 1255,
+      "mtime_ns": "1793746851299868942",
+      "sha256": "bc4a597cfd0c955611d8b82a36f416cf1d38f1a5534990a1ff3df06cebfc429f"
+    },
+    "storage-density/results/archive/v2/contracts/B-p12-cool1-window0-result.json": {
+      "bytes": 1254,
+      "mtime_ns": "1793746851300079401",
+      "sha256": "923739e89da489e88e5e301241bcca2617e915bc365e7a836cbae08e5528aba9"
+    },
+    "storage-density/results/archive/v2/contracts/B-p12-cool1-window1-result.json": {
+      "bytes": 1254,
+      "mtime_ns": "1793746851300265943",
+      "sha256": "2007d959ac9e6c7224b2a0cf3c887c662289e9f887f99bd73c5dd8092bd5fc72"
+    },
+    "storage-density/results/archive/v2/contracts/B-p16-cool0-window0-result.json": {
+      "bytes": 1255,
+      "mtime_ns": "1793746851300456069",
+      "sha256": "a374b33e4aaa29a98cec5569e96b4d3a58c780f115bab33fca21727032f1107d"
+    },
+    "storage-density/results/archive/v2/contracts/B-p16-cool0-window1-result.json": {
+      "bytes": 1255,
+      "mtime_ns": "1793746851300672777",
+      "sha256": "f30ed44b93758a4d225a62a64b55607cab76d3391e477a87685a9a9ff95585d3"
+    },
+    "storage-density/results/archive/v2/contracts/B-p16-cool1-window0-result.json": {
+      "bytes": 1255,
+      "mtime_ns": "1793746851300895778",
+      "sha256": "d9fbab363599c3b0f34a3b24ea779ae8fccfd90fb140794451806ee20aec38df"
+    },
+    "storage-density/results/archive/v2/contracts/B-p16-cool1-window1-result.json": {
+      "bytes": 1255,
+      "mtime_ns": "1793746851301097195",
+      "sha256": "55d182e7d4daed0d2d68ea6fd82c04f281a9509f1aa06510862f25717717ee70"
+    },
+    "storage-density/results/archive/v2/contracts/B-p8-cool0-window0-result.json": {
+      "bytes": 1331,
+      "mtime_ns": "1793746851301300821",
+      "sha256": "e7525a9d27ceb2e4722cd30f25667488841622b6871919969c4fee71537dadca"
+    },
+    "storage-density/results/archive/v2/contracts/B-p8-cool0-window1-result.json": {
+      "bytes": 1331,
+      "mtime_ns": "1793746851301608321",
+      "sha256": "9c5442af40d3f3566fc19a1eea50acd2950b1a658da3476f4c00869fe70ca5e7"
+    },
+    "storage-density/results/archive/v2/contracts/B-p8-cool1-window0-result.json": {
+      "bytes": 1331,
+      "mtime_ns": "1793746851301807072",
+      "sha256": "9d94226560dd84fd03bdccc33947492364a289c23563ac6ff2530d793b35ba3b"
+    },
+    "storage-density/results/archive/v2/contracts/B-p8-cool1-window1-result.json": {
+      "bytes": 1331,
+      "mtime_ns": "1793746851302021072",
+      "sha256": "ea20eaa90da5330d75c8b98afbae7f187823e476783739095652a0689df169a8"
+    },
+    "storage-density/results/archive/v2/contracts/dataset.json": {
+      "bytes": 1889,
+      "mtime_ns": "1793746851302224948",
+      "sha256": "5c8bd6a0a240bdcc0aa915327fdd35ccea52e0bdc5bd8e8dc2e1d5c5e2c6a8d5"
+    },
+    "storage-density/results/archive/v2/contracts/en02-catalog-artifact.json": {
+      "bytes": 1128,
+      "mtime_ns": "1793746851302418323",
+      "sha256": "173967b5032ca49f9b118ce00793159714ecd6585b36caaf07e82104daed1657"
+    },
+    "storage-density/results/archive/v2/contracts/en02-envelope-artifact.json": {
+      "bytes": 1138,
+      "mtime_ns": "1793746851302618991",
+      "sha256": "1fe433e91d8a22ee87f4ff67d624f3d47fd9d8873c6d7d5e7b75e1c2de4c3f56"
+    },
+    "storage-density/results/archive/v2/contracts/en02-holdout-artifact.json": {
+      "bytes": 1118,
+      "mtime_ns": "1793746851302799533",
+      "sha256": "30480e96fa1a6558561b0bec76ecc6a84e1d2c1dab3ecf4214f52619c55fddd2"
+    },
+    "storage-density/results/archive/v2/contracts/en02-study-artifact.json": {
+      "bytes": 1094,
+      "mtime_ns": "1793746851302987742",
+      "sha256": "e83feb29ceb06d2f8e4cee4063e86b0450e282069ec964f3de783c298ae0f228"
+    },
+    "storage-density/results/archive/v2/contracts/en02-trace-artifact.json": {
+      "bytes": 1101,
+      "mtime_ns": "1793746851303169200",
+      "sha256": "5ce07faa0206a53cf54f1cf6c210766cd19c315b28829a70d65d9e3ab6019555"
+    },
+    "storage-density/results/archive/v2/contracts/experiment.json": {
+      "bytes": 15192,
+      "mtime_ns": "1793746851303498743",
+      "sha256": "d1b44ecacd072d9222e3d56c8c1e32861696b0372fc92a31a0ac325dace5acf9"
+    },
+    "storage-density/results/archive/v2/envelope.json": {
+      "bytes": 43247,
+      "mtime_ns": "1793746851303709868",
+      "sha256": "7cf8bbfa7d7b3009b33bfb11f7f1adafa90717d5f8dfae72640afb2f1e910c7e"
+    },
+    "storage-density/results/archive/v2/main/resources.json": {
+      "bytes": 632,
+      "mtime_ns": "1793746851304012536",
+      "sha256": "14d36ea29597d430cf7c4ec5e51b604a76439d80d84be6d277529b81b99a24d9"
+    },
+    "storage-density/results/archive/v2/main/study.json": {
+      "bytes": 1757928,
+      "mtime_ns": "1793746851309187007",
+      "sha256": "35b8bb2910b3c7ca974e9436a615fd9eef07cbd600694dadd307fce157358a7e"
+    },
+    "storage-density/results/contracts/A-p12-cool0-window0-result.json": {
+      "bytes": 1335,
+      "mtime_ns": "1793746851310875719",
+      "sha256": "27d712c839e00b4930a761c8500c57e93225261d08566ee57432bd3a6a25effa"
+    },
+    "storage-density/results/contracts/A-p12-cool0-window1-result.json": {
+      "bytes": 1335,
+      "mtime_ns": "1793746851311358720",
+      "sha256": "00ecbf334cd4702af6649279c5ff442a5830d8bc7bb5a1a3db7824a3905f3190"
+    },
+    "storage-density/results/contracts/A-p12-cool1-window0-result.json": {
+      "bytes": 1335,
+      "mtime_ns": "1793746851311898514",
+      "sha256": "9ffe0c2e88e81e674498d9b208a703f529f62e3544fa13c87e7a3082388b3e23"
+    },
+    "storage-density/results/contracts/A-p12-cool1-window1-result.json": {
+      "bytes": 1335,
+      "mtime_ns": "1793746851312705557",
+      "sha256": "f69da23191b76d4ea54bc0b410b4afdb39574adff3d744fc2ca9405449471d6d"
+    },
+    "storage-density/results/contracts/A-p16-cool0-window0-result.json": {
+      "bytes": 1241,
+      "mtime_ns": "1793746851312922599",
+      "sha256": "12562bdc6af03bc7bdd6f9971c5468fe7b52794ab2a2275b6fc9ce17291938a8"
+    },
+    "storage-density/results/contracts/A-p16-cool0-window1-result.json": {
+      "bytes": 1241,
+      "mtime_ns": "1793746851313118058",
+      "sha256": "c8cb498184bed88c944e239eed85265fe295867938e871fd3db9a9c74afb69aa"
+    },
+    "storage-density/results/contracts/A-p16-cool1-window0-result.json": {
+      "bytes": 1258,
+      "mtime_ns": "1793746851313317184",
+      "sha256": "11ba0a2edf167bc142b4862aef76092995ad476c6da957cc6861d192439a4458"
+    },
+    "storage-density/results/contracts/A-p16-cool1-window1-result.json": {
+      "bytes": 1258,
+      "mtime_ns": "1793746851313528101",
+      "sha256": "6f4925bfad775797636fb616e8b05f2acba6b502d8e89f6aecb4629c07a57f75"
+    },
+    "storage-density/results/contracts/A-p8-cool0-window0-result.json": {
+      "bytes": 1333,
+      "mtime_ns": "1793746851313729560",
+      "sha256": "b7880225aaa10d204f267c248e1dd43d6e8f55238f67217b99e725b6e5344e6b"
+    },
+    "storage-density/results/contracts/A-p8-cool0-window1-result.json": {
+      "bytes": 1333,
+      "mtime_ns": "1793746851313919935",
+      "sha256": "33689ce288d6ac75ebb8431530bc76495b337e76efacad331e22f008aad9ecd6"
+    },
+    "storage-density/results/contracts/A-p8-cool1-window0-result.json": {
+      "bytes": 1333,
+      "mtime_ns": "1793746851314111477",
+      "sha256": "4dd6a99cfbd73ed0d9e0c66c42d60f06cd95a995702f5a25b44394b673bd1ce9"
+    },
+    "storage-density/results/contracts/A-p8-cool1-window1-result.json": {
+      "bytes": 1333,
+      "mtime_ns": "1793746851314295186",
+      "sha256": "23cad54c49b8c5b155cc9a4028d2c30b1cab5b4fd40694d709dc72b840bec7cb"
+    },
+    "storage-density/results/contracts/B-p12-cool0-window0-result.json": {
+      "bytes": 1257,
+      "mtime_ns": "1793746851314497103",
+      "sha256": "e404ac5998e01e12a72df5e1d52852fc4c0c24688d32fc46efca000b0b41b38a"
+    },
+    "storage-density/results/contracts/B-p12-cool0-window1-result.json": {
+      "bytes": 1257,
+      "mtime_ns": "1793746851314674729",
+      "sha256": "9194bf103277aa0c5fa188152d1480a2585ec86531985e3cd0f7e3c3cf4462f7"
+    },
+    "storage-density/results/contracts/B-p12-cool1-window0-result.json": {
+      "bytes": 1256,
+      "mtime_ns": "1793746851314971271",
+      "sha256": "8164c2814ef8eb55e2b2ce874a5002b12b31e14506f20edfdabe72370a941eef"
+    },
+    "storage-density/results/contracts/B-p12-cool1-window1-result.json": {
+      "bytes": 1256,
+      "mtime_ns": "1793746851315236772",
+      "sha256": "3f427e322bea655ac610f7be63e805798593b5ed45d0e8759aa2a5ea3b16ba5c"
+    },
+    "storage-density/results/contracts/B-p16-cool0-window0-result.json": {
+      "bytes": 1257,
+      "mtime_ns": "1793746851315430647",
+      "sha256": "14f774dbbbed74787be870f96bbc702b98f1cde84e965d8876acb393b2c66e8e"
+    },
+    "storage-density/results/contracts/B-p16-cool0-window1-result.json": {
+      "bytes": 1257,
+      "mtime_ns": "1793746851315618481",
+      "sha256": "7ed4bdf560891b0153eddaa55fa9d972ea552d8bdfb6469dc7de31f113737851"
+    },
+    "storage-density/results/contracts/B-p16-cool1-window0-result.json": {
+      "bytes": 1257,
+      "mtime_ns": "1793746851315808065",
+      "sha256": "0c104944fd867ca4e349743e73ff378347abe257637249bd224dfce7db7cbc0b"
+    },
+    "storage-density/results/contracts/B-p16-cool1-window1-result.json": {
+      "bytes": 1257,
+      "mtime_ns": "1793746851315977149",
+      "sha256": "3e05a4d864dad410dd1a6d6697376b44ca8dd77187df5cb30b4a3bebcaca9dea"
+    },
+    "storage-density/results/contracts/B-p8-cool0-window0-result.json": {
+      "bytes": 1333,
+      "mtime_ns": "1793746851316161399",
+      "sha256": "04367fcde7f330692d92a5dd87d781bf1e504298dbc6b7e9eddf8ea37bb4f371"
+    },
+    "storage-density/results/contracts/B-p8-cool0-window1-result.json": {
+      "bytes": 1333,
+      "mtime_ns": "1793746851316341191",
+      "sha256": "17b234ebd3ec7fbf92138bffd5d0ddc5925f28b9d4bbe019a68aa4d506faf13c"
+    },
+    "storage-density/results/contracts/B-p8-cool1-window0-result.json": {
+      "bytes": 1333,
+      "mtime_ns": "1793746851316525233",
+      "sha256": "ef77467be752dd0b8d5354ff860cc31691639a5517392132f12086d571346a97"
+    },
+    "storage-density/results/contracts/B-p8-cool1-window1-result.json": {
+      "bytes": 1333,
+      "mtime_ns": "1793746851316693901",
+      "sha256": "95c5278966ed32684fc54b4a461b9663c894bf78f84c1395484792b9129c0ad6"
+    },
+    "storage-density/results/contracts/dataset.json": {
+      "bytes": 1886,
+      "mtime_ns": "1793746851316866984",
+      "sha256": "a2c0f598e03c16f7678d37e64b88540e014d6d3eaeab135979475e85675d56ed"
+    },
+    "storage-density/results/contracts/en02-catalog-artifact.json": {
+      "bytes": 1125,
+      "mtime_ns": "1793746851317042235",
+      "sha256": "8403ed9326b1b4458b4e5ad0d92032e56d556447630ac91fcff1cf02e81e3f3d"
+    },
+    "storage-density/results/contracts/en02-envelope-artifact.json": {
+      "bytes": 1135,
+      "mtime_ns": "1793746851317207902",
+      "sha256": "4de128630d0cc52a0d04deb77479ebaf7ee7e8345004ecdcf55d4fb947d673bf"
+    },
+    "storage-density/results/contracts/en02-holdout-artifact.json": {
+      "bytes": 1115,
+      "mtime_ns": "1793746851317379361",
+      "sha256": "258cefdf813ee938cfe49efdeeffbee0c788412405cae7a93bbc861e6aa1ad2b"
+    },
+    "storage-density/results/contracts/en02-study-artifact.json": {
+      "bytes": 1091,
+      "mtime_ns": "1793746851317572403",
+      "sha256": "133e8ec3f8c3917f9040e73b1ef6f90a3569684de59a24c90c8038d2346268ef"
+    },
+    "storage-density/results/contracts/en02-trace-artifact.json": {
+      "bytes": 1098,
+      "mtime_ns": "1793746851317745695",
+      "sha256": "27830990491e2e77a0d285b1662e89d9821ff656e137a3e65a28d6d3e1bd10e6"
+    },
+    "storage-density/results/contracts/experiment.json": {
+      "bytes": 15199,
+      "mtime_ns": "1793746851318200404",
+      "sha256": "4158a1be4e1a537b5697cdac86907e7b91cdc5ef0deab2cb4468ed28c0168732"
+    },
+    "storage-density/results/envelope.json": {
+      "bytes": 43175,
+      "mtime_ns": "1793746851318404738",
+      "sha256": "bc4443111c858e128f10a5ee8720fb898e8183fb3b3a3ce2d7e2dcf79e378b6b"
+    },
+    "storage-density/results/main/resources.json": {
+      "bytes": 622,
+      "mtime_ns": "1793746851318719822",
+      "sha256": "4cf6e0fe02e47b6cfd496b5a4574e04bfb567fdaa8f99c4b435f408f76033dc7"
+    },
+    "storage-density/results/main/study.json": {
+      "bytes": 1757983,
+      "mtime_ns": "1793746851321901497",
+      "sha256": "8e7c7b5440d7c7fde4fc8256124b468d34568a425d4074fa4b3c48109a1c9aea"
+    },
+    "storage-density/results/pilot/resources.json": {
+      "bytes": 637,
+      "mtime_ns": "1793746851323133541",
+      "sha256": "46c540bc97c3ce30d0217a8c6aadf876c572d0419a709c9f67f1179908023cf3"
+    },
+    "storage-density/results/pilot/study.json": {
+      "bytes": 17647,
+      "mtime_ns": "1793746851323674835",
+      "sha256": "ca14e25b7f7fb4d3bfba884a11e4a60ea29a98d9e3cd5ebfe7dd35a413d1d29b"
+    },
+    "storage-density/scripts/__init__.py": {
+      "bytes": 0,
+      "mtime_ns": "1793746851323791501",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "storage-density/scripts/check_source_export.py": {
+      "bytes": 2662,
+      "mtime_ns": "1793746851325068088",
+      "sha256": "08fa387de3d228277a6e84d6c3576d359f51caccec24aa03561e8e820ee2782d"
+    },
+    "storage-density/scripts/export_contracts.py": {
+      "bytes": 8114,
+      "mtime_ns": "1793746851325693423",
+      "sha256": "c1fa1752925112eadd14b23b542cfc29dd2aa384866c01833d90b860fbc10d18"
+    },
+    "storage-density/scripts/isolated.py": {
+      "bytes": 785,
+      "mtime_ns": "1793746851326200341",
+      "sha256": "4ec9b676168158583b4477cc4a7f91d5797ed2f9e5d3f639aa289b45cd85ee35"
+    },
+    "storage-density/scripts/render_report.py": {
+      "bytes": 3395,
+      "mtime_ns": "1793746851326396174",
+      "sha256": "f60e662b6c75f7e6d11c0636fe036a7226186b75cab3deb4c7646c93f93b8069"
+    },
+    "storage-density/scripts/study.py": {
+      "bytes": 10031,
+      "mtime_ns": "1793746851327061010",
+      "sha256": "96597447ce669148b0478afa82e5b26f64bd96c08c89066df394ebc93103f383"
+    },
+    "storage-density/scripts/verify.py": {
+      "bytes": 6430,
+      "mtime_ns": "1793746851327465760",
+      "sha256": "d3ae5a76a3b36ae8739104eeb1070af19bc277b177a473153c8b22e74aa079e3"
+    },
+    "storage-density/src/storage_density/__init__.py": {
+      "bytes": 192,
+      "mtime_ns": "1793746851327661928",
+      "sha256": "5f5be5d575542b8f8785360c3f0710f2ba3682576b663fcbf73206db6f10f5d4"
+    },
+    "storage-density/src/storage_density/__main__.py": {
+      "bytes": 48,
+      "mtime_ns": "1793746851327963220",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    "storage-density/src/storage_density/cli.py": {
+      "bytes": 2797,
+      "mtime_ns": "1793746851328240138",
+      "sha256": "038d19cef297281d38131769d9a55c25627aae7131597b4ec48c5b3d59096e2c"
+    },
+    "storage-density/src/storage_density/comparison.py": {
+      "bytes": 7538,
+      "mtime_ns": "1793746851328452180",
+      "sha256": "35b114335054ebd4eaa0a948c1f81f9ed3a78f10657b7079d8887f4025e369a8"
+    },
+    "storage-density/src/storage_density/fixtures.py": {
+      "bytes": 4678,
+      "mtime_ns": "1793746851328645097",
+      "sha256": "e96bb4655a68ae291f144d005da627edb1b2e76e7b435f7199dd6e96254a8aa7"
+    },
+    "storage-density/src/storage_density/model.py": {
+      "bytes": 18652,
+      "mtime_ns": "1793746851328959139",
+      "sha256": "29b909d29a4d2358fc8dba1f969ed53c2ca0e32aa534474319c4e4d0b13d2cbf"
+    },
+    "storage-density/successors/chemistry-screening-v1/README.md": {
+      "bytes": 639,
+      "mtime_ns": "1794854987672790911",
+      "sha256": "f7ffd82410f5ef10341d51549260ded192c5844ed6cb225d3919578ac1d4b8a3"
+    },
+    "storage-density/successors/chemistry-screening-v1/examples/chemistry-screening-v1.json": {
+      "bytes": 1528,
+      "mtime_ns": "1794854921913062945",
+      "sha256": "d292a80cf01dccff4b48008a8f2e7515bb3dbe3572480f47a456565beadaded2"
+    },
+    "storage-density/successors/chemistry-screening-v1/results/example-result.json": {
+      "bytes": 1304,
+      "mtime_ns": "1794854950634405500",
+      "sha256": "09747aad5a6f2d8a46ea7ee09e68b257b83029452d3697264e70a86e07c9cdca"
+    },
+    "storage-density/successors/chemistry-screening-v1/src/storage_chemistry_v1.py": {
+      "bytes": 8862,
+      "mtime_ns": "1794854921766702104",
+      "sha256": "f7c420b071aefc8020a789a5770ecc28a9aea79cbe2dd1911e5eb81c42455d21"
+    },
+    "storage-density/successors/chemistry-screening-v1/tests/test_chemistry_v1.py": {
+      "bytes": 6735,
+      "mtime_ns": "1794854921840052606",
+      "sha256": "30c583277ba8bb5777b5b52612e8bb525ca655e205e00accf3b022949c621981"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/README.md": {
+      "bytes": 7037,
+      "mtime_ns": "1794877957899104797",
+      "sha256": "954430c6ab195c72182a7b8f5da73043e71896f717a9b0898644c6faf87b8358"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/development-checks-v1.0.1.json": {
+      "bytes": 3204,
+      "mtime_ns": "1794878371845174125",
+      "sha256": "355a51a3b4facff3906e3e1a47c13e2200b41aa194553a23ca2d2a95a7fdb0bf"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/development-checks.json": {
+      "bytes": 4960,
+      "mtime_ns": "1794878003731978046",
+      "sha256": "d18e4ace3bd3202666b57c4ead7a2edb775ceec82a0f5e2fda3527b7898b3f91"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/examples/T500-reference.unit.json": {
+      "bytes": 6523,
+      "mtime_ns": "1794877514226097649",
+      "sha256": "e9d29581153024ca43b2fa49250f457db690913e41790ebea075bc87314dad48"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/examples/T700-all_high.unit.json": {
+      "bytes": 7177,
+      "mtime_ns": "1794877514226737194",
+      "sha256": "d8ede6449c1bed6263003509482475064fea9956764b4b609f711b4f5bd64dfc"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/examples/unit-fixtures.json": {
+      "bytes": 1013,
+      "mtime_ns": "1794877514227172654",
+      "sha256": "24d9def1d3966afc0fa365bfd4510bd6efa83a86dea5e51c08448adcc299f7b5"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/freeze.json": {
+      "bytes": 20717,
+      "mtime_ns": "1794879082263012122",
+      "sha256": "76d8ffc88a7c5f430545ab65192a67ee38e3513abbd842d69417ac5fbca80fc2"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/protocol.json": {
+      "bytes": 5029,
+      "mtime_ns": "1794877302422379049",
+      "sha256": "bdc957d61488718bb3e48bf7b23ad834fec38fc4aae2be2f5de3fb54af15b9a6"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/reference.json": {
+      "bytes": 5524,
+      "mtime_ns": "1794876938747612643",
+      "sha256": "b7572fcab0ab06146c669eac1f6fd7bdfbb74d172fc54546f2e048381052379e"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-all_high.json": {
+      "bytes": 6818,
+      "mtime_ns": "1794879168703832719",
+      "sha256": "cf27d86c2a641ea539dba3608d744a834ab478d54fe65b985842cf1653189c3f"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-all_high.json.artifact.json": {
+      "bytes": 1385,
+      "mtime_ns": "1794879168703940344",
+      "sha256": "705428692bd46bf02a4c09b3cee825ea469a5d779c12edf9f4e731632905d7c1"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-all_low.json": {
+      "bytes": 6817,
+      "mtime_ns": "1794879168703263425",
+      "sha256": "f72e57cef7d78db2859404e65df7aa37d1b9222d2578f6b877792d1bf05c19a0"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-all_low.json.artifact.json": {
+      "bytes": 1384,
+      "mtime_ns": "1794879168703370675",
+      "sha256": "f150d8d171f9d8be0ccdfd0c41b5a39d35a2abd2917d85baf959e81969d11bd6"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-hydrogen_high.json": {
+      "bytes": 6558,
+      "mtime_ns": "1794879168704529513",
+      "sha256": "5b430d0a228c383e78c6842f72d10e7007e63c00ffbf8449a8ad0463d9444bb2"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-hydrogen_high.json.artifact.json": {
+      "bytes": 1390,
+      "mtime_ns": "1794879168704640305",
+      "sha256": "ad54a1095c8d6ea0f94c3c423f0027eb5ffee656ce6d9aa47cb2140f70201962"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-oxygen_high.json": {
+      "bytes": 6555,
+      "mtime_ns": "1794879168705078349",
+      "sha256": "9fad889bfc3d401faa2fbee487703586d362f161bc4ec1dff67b5b8655d9d011"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-oxygen_high.json.artifact.json": {
+      "bytes": 1388,
+      "mtime_ns": "1794879168705186641",
+      "sha256": "e226aff992db9710f7135e13fbe40dd3914f118cec8d816a3d8ab031087257b1"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-reference.json": {
+      "bytes": 6280,
+      "mtime_ns": "1794879168702401838",
+      "sha256": "b33f3c51daa6894c782085c27143440a0471bb84a843a3d5e47e79deda86d102"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-reference.json.artifact.json": {
+      "bytes": 1386,
+      "mtime_ns": "1794879168702656839",
+      "sha256": "6aedaf7b65f3e63e740511baef3ef14a1f4898bdeac8dc64d37939584373865e"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-water_high.json": {
+      "bytes": 6549,
+      "mtime_ns": "1794879168705621934",
+      "sha256": "a369d5c651ecdc6ad10650a6d1d4d1687754fe03ceddd1182631389644813eff"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-water_high.json.artifact.json": {
+      "bytes": 1387,
+      "mtime_ns": "1794879168705749976",
+      "sha256": "00fd0175352e675ade097b94c6dceeb280c1ff076ab5f441fc7f2bed7c4564b1"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-all_high.json": {
+      "bytes": 6875,
+      "mtime_ns": "1794879168694342724",
+      "sha256": "c5d4117352a89bf78ccdbaaa5edf7e62e976eeda4a8863e62eb01b6201e6851f"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-all_high.json.artifact.json": {
+      "bytes": 1384,
+      "mtime_ns": "1794879168694471266",
+      "sha256": "a2d7e76995a1a8aff48b2bf48b766266c8311ebe8172dc14b0315972e8f044c2"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-all_low.json": {
+      "bytes": 6875,
+      "mtime_ns": "1794879168693609096",
+      "sha256": "e70b3614f8d489e1adfaa24440d2e36be3b11f96826c45c58e17f793e44dc723"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-all_low.json.artifact.json": {
+      "bytes": 1383,
+      "mtime_ns": "1794879168693727388",
+      "sha256": "0b698bee187271c7e30984825c6511458f42803eace5cd6731db89cff4a82484"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-hydrogen_high.json": {
+      "bytes": 6741,
+      "mtime_ns": "1794879168695233394",
+      "sha256": "5ab07a04442e07ce8ca98cd822d10e38b0c6407cb0c3e70ae9d0c250fcfd8589"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-hydrogen_high.json.artifact.json": {
+      "bytes": 1389,
+      "mtime_ns": "1794879168695341311",
+      "sha256": "0b7a5446517d58dc1f6cb34f081fa604eb54ddb6b67e4fcf23969aa8a81d4734"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-oxygen_high.json": {
+      "bytes": 6734,
+      "mtime_ns": "1794879168695939855",
+      "sha256": "90db441b069934203ca1a0a43d3e5f1c8878bf13ed46a20e108a88f1f90cc2c3"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-oxygen_high.json.artifact.json": {
+      "bytes": 1387,
+      "mtime_ns": "1794879168696089939",
+      "sha256": "c47ae0fc73c5dfaace117eb1c5a06a2bf6b22d964fa97b8f143a5b78f2461e16"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-reference.json": {
+      "bytes": 6523,
+      "mtime_ns": "1794879168692471966",
+      "sha256": "e9d29581153024ca43b2fa49250f457db690913e41790ebea075bc87314dad48"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-reference.json.artifact.json": {
+      "bytes": 1385,
+      "mtime_ns": "1794879168692693717",
+      "sha256": "f3733dd4c5b97f7eed810ebad7047c71872f1531620876915acc5eb9baec6422"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-water_high.json": {
+      "bytes": 6734,
+      "mtime_ns": "1794879168697040193",
+      "sha256": "39227e038b2929b63fac2ec8bd1379123ec0e3bb71fac166c05c30c7d44d6b40"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-water_high.json.artifact.json": {
+      "bytes": 1386,
+      "mtime_ns": "1794879168697158901",
+      "sha256": "bd84834349928093cd0ed0727123751c15d247b580c0eed5fd98ec5d7e7d9df5"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-all_high.json": {
+      "bytes": 7177,
+      "mtime_ns": "1794879168699428035",
+      "sha256": "d8ede6449c1bed6263003509482475064fea9956764b4b609f711b4f5bd64dfc"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-all_high.json.artifact.json": {
+      "bytes": 1384,
+      "mtime_ns": "1794879168699546285",
+      "sha256": "57dc69cbf6398d1c117f3995caddbcbbdba8fd3e4626a895a7bee0b7f9e2b722"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-all_low.json": {
+      "bytes": 7176,
+      "mtime_ns": "1794879168698530198",
+      "sha256": "84421f750a99e4973cd11482d11e78691a17b67cad6109c7f3e2f798e65a7fc6"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-all_low.json.artifact.json": {
+      "bytes": 1383,
+      "mtime_ns": "1794879168698658782",
+      "sha256": "c7239d016ecf73d6c7869fd0cd38a0249c9e86a2bf573b24d4005d6974a4b1d6"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-hydrogen_high.json": {
+      "bytes": 7038,
+      "mtime_ns": "1794879168700138913",
+      "sha256": "f50a2605a8c04a306e8c5f58b94a9da9758ab8f1e2da27db5a22a9c46f551155"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-hydrogen_high.json.artifact.json": {
+      "bytes": 1389,
+      "mtime_ns": "1794879168700250205",
+      "sha256": "1f984df74730b3d3f28d552e3a32cc38f820aaec17c32aa1d54d4dcb73a71afc"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-oxygen_high.json": {
+      "bytes": 7036,
+      "mtime_ns": "1794879168701111083",
+      "sha256": "b1485a9f4c462d3091dde023e6ecd14a3dd5ce6046a9d123551f86965088f044"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-oxygen_high.json.artifact.json": {
+      "bytes": 1387,
+      "mtime_ns": "1794879168701227625",
+      "sha256": "fac66ed371fc8fd70753aad9b4f15fd6cc4ac5e25fb257e2db49c081d04b3865"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-reference.json": {
+      "bytes": 6821,
+      "mtime_ns": "1794879168697763445",
+      "sha256": "83d7a1565ac46f3d13c545ff5621d15bfba3a746f7b19a1edf85dc2e8898828a"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-reference.json.artifact.json": {
+      "bytes": 1385,
+      "mtime_ns": "1794879168697893279",
+      "sha256": "825b40565f304eea81581f69f3b251a939f3f03d6ca7e31e00c05bd5cddafa9c"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-water_high.json": {
+      "bytes": 7034,
+      "mtime_ns": "1794879168701820086",
+      "sha256": "2885099b2336486bdd48f5208259b362c35853f50eb68d6031aa3a1c94a618cb"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-water_high.json.artifact.json": {
+      "bytes": 1386,
+      "mtime_ns": "1794879168701944462",
+      "sha256": "777b4e38547243784db4240698c65800fcb13a255e178e00a8b1f4f07309cca9"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/first-capture.json": {
+      "bytes": 808,
+      "mtime_ns": "1794879168710913163",
+      "sha256": "254f5967c40a2eea1796de3792ffff122836dc1d3bf4794d7f4a487bef3945bc"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/fit-boundary.json": {
+      "bytes": 1440,
+      "mtime_ns": "1794879168706157853",
+      "sha256": "336decb9172794633b0574b556ddda13aa78c366d84e61582267bbcd96b6ea63"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/receipt.json": {
+      "bytes": 10644,
+      "mtime_ns": "1794879168706575021",
+      "sha256": "bfcba605a938abad4f4a0142b18fcf5caad9def54d5f644fd7bed7af7aaf0f8c"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/results/replay-verification.json": {
+      "bytes": 9027,
+      "mtime_ns": "1794879470366372947",
+      "sha256": "37efa9973743bbed8cd414408518a212be4b22de9674059acb1753f73d28b93a"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/schema.json": {
+      "bytes": 6554,
+      "mtime_ns": "1794877394693800602",
+      "sha256": "38975ea29e33e47c53c62da77135ea3c8c50f5a5863b98ebcf52425358a95d6f"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/scripts/study.py": {
+      "bytes": 12368,
+      "mtime_ns": "1794878261835673989",
+      "sha256": "ee91c433173ff9f5b5627b9fee69eef895026f3b85e0d19d7e1f5872070a3888"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/source-audit.json": {
+      "bytes": 2145,
+      "mtime_ns": "1794877302442523973",
+      "sha256": "c94609226b9e6d8171d0d2aa19103c30f2f85f39c90d3e14a14a01a3f65088bc"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/src/gas_thermodynamics_v1.py": {
+      "bytes": 11545,
+      "mtime_ns": "1794877077181515496",
+      "sha256": "c859428df77d5fccc6bcbe887b8fd2346e99d93f893505db5ee1450b4de12b6b"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/tests/test_gas_thermodynamics_v1.py": {
+      "bytes": 13535,
+      "mtime_ns": "1794878322071492776",
+      "sha256": "c638ea4cd14de52b0741d3988e83c2a6241b4af1fcaf555294de311c415c163c"
+    },
+    "storage-density/successors/measured-voltage-intake-v1/README.md": {
+      "bytes": 1543,
+      "mtime_ns": "1794855916997816163",
+      "sha256": "4c55d23f017b6c0e05d2526df1aa57434c025171df8cdc612114aa5490c48da5"
+    },
+    "storage-density/successors/measured-voltage-intake-v1/acquisition.json": {
+      "bytes": 3924,
+      "mtime_ns": "1794855669815949472",
+      "sha256": "b8b64e23f09b9e8fb7da0febbfbbae2c332a6b7493b724b607a6b7634e7aa9c3"
+    },
+    "storage-density/successors/measured-voltage-intake-v1/protocol-initial.json": {
+      "bytes": 2182,
+      "mtime_ns": "1794855742158699218",
+      "sha256": "a3905d864378497c1629afbb7b1f58091e5ac462d18aacd6f83b392afce77363"
+    },
+    "storage-density/successors/measured-voltage-intake-v1/protocol.json": {
+      "bytes": 2203,
+      "mtime_ns": "1794855636825698965",
+      "sha256": "5cb7dfd355636a7a72de4f62b394205ae7d5a62548f376a3753959ebd525a802"
+    },
+    "storage-density/successors/measured-voltage-intake-v1/results/cross-cell-duplicate-audit.json": {
+      "bytes": 536,
+      "mtime_ns": "1794855821126972990",
+      "sha256": "5e7ce8896814aedec7ffbaefd8f3b187079d4404cca64cae007880384d3c1953"
+    },
+    "storage-density/successors/measured-voltage-intake-v1/results/initial-chronology-only-audit.json": {
+      "bytes": 4527,
+      "mtime_ns": "1794855742107979470",
+      "sha256": "75772e88e87bb1807c2a6d4ff92a785cc06a5de6d70dc3b77628f8cce42feb3f"
+    },
+    "storage-density/successors/measured-voltage-intake-v1/results/intake-audit.json": {
+      "bytes": 5594,
+      "mtime_ns": "1794855821102759269",
+      "sha256": "ce4a2d4e2b01282357c031690b4a16f84174433d033dfc4bc6befc303cadfcdb"
+    },
+    "storage-density/successors/measured-voltage-intake-v1/source/SOURCE-LICENSE.txt": {
+      "bytes": 1529,
+      "mtime_ns": "1794855505783957617",
+      "sha256": "39a6c6bae7fa41b0391153c681381c22799350eec6816621b5256f434545edd3"
+    },
+    "storage-density/successors/measured-voltage-intake-v1/source/SOURCE-README.md": {
+      "bytes": 9723,
+      "mtime_ns": "1794855505803805846",
+      "sha256": "df4ffbf17177a72d98e2acd6ee9b1d2f6811a17f40d157a7501d0bf156ab1750"
+    },
+    "storage-density/successors/measured-voltage-intake-v1/source/charge_discharge_voltage_curves__dchg_apreh171000701957.csv": {
+      "bytes": 1215894,
+      "mtime_ns": "1794855520915986916",
+      "sha256": "da720079824b33f1bceb7b18399f3a9396c6d2ee0124aa3cb8892b00e71f3e50"
+    },
+    "storage-density/successors/measured-voltage-intake-v1/source/charge_discharge_voltage_curves__dchg_apreh171000707901.csv": {
+      "bytes": 1276664,
+      "mtime_ns": "1794855521208182210",
+      "sha256": "ce5d8daef7738fcd81fe83f34a243aeaff217e114bf2cf7725207870d585b8f7"
+    },
+    "storage-density/successors/measured-voltage-intake-v1/src/measured_voltage_intake_v1.py": {
+      "bytes": 12783,
+      "mtime_ns": "1794855957707396945",
+      "sha256": "e14193ac9424adb0e3786e4fdc43566ef3a453cf30bcd17d0a8bd97b034aaf6e"
+    },
+    "storage-density/successors/measured-voltage-intake-v1/tests/test_intake.py": {
+      "bytes": 7555,
+      "mtime_ns": "1794855803198615384",
+      "sha256": "3ae985217bdb28869ea21b9ea810441dcd4c234b724724273c791cc63f3c6cbd"
+    },
+    "storage-density/successors/standard-thermodynamics-v1/README.md": {
+      "bytes": 763,
+      "mtime_ns": "1794863894023663340",
+      "sha256": "db2282c96c26736104011ba5c429be494ef8c57b8f3211d38d40b24e0d60e8fc"
+    },
+    "storage-density/successors/standard-thermodynamics-v1/freeze.json": {
+      "bytes": 18927,
+      "mtime_ns": "1794863791150917692",
+      "sha256": "190e2f225e66fa284ae0cf6a1b13ae70f790048ef5774558a989e70f481c3f25"
+    },
+    "storage-density/successors/standard-thermodynamics-v1/protocol.json": {
+      "bytes": 2820,
+      "mtime_ns": "1794863464432616842",
+      "sha256": "bbc470742398c0ac46b6f6044647c25eb5b847b45aa48586f2d50c048038ffc8"
+    },
+    "storage-density/successors/standard-thermodynamics-v1/receipt.json": {
+      "bytes": 1197,
+      "mtime_ns": "1794863791395164426",
+      "sha256": "afbeb7da3488e1107835492d8cc3ea4e8d256920978380442ab360672167a564"
+    },
+    "storage-density/successors/standard-thermodynamics-v1/reference.json": {
+      "bytes": 2861,
+      "mtime_ns": "1794863464402175225",
+      "sha256": "73905059084b61a8cd8efb12e612a6d01ab31200f50094316b8f25df2cbdbc19"
+    },
+    "storage-density/successors/standard-thermodynamics-v1/results/diagnostics.json": {
+      "bytes": 1199,
+      "mtime_ns": "1794863791394082745",
+      "sha256": "37057360b7b29864bf7b6e32c1667ed93f90ea5a6572fb8bcfb08846f3e5ab68"
+    },
+    "storage-density/successors/standard-thermodynamics-v1/results/ideal_gas-oxygen-external.json": {
+      "bytes": 4811,
+      "mtime_ns": "1794863791393593739",
+      "sha256": "095aba5efdba25945d83532b440ff62f407a53d0d01ae7cf57af65a1c6181b78"
+    },
+    "storage-density/successors/standard-thermodynamics-v1/results/ideal_gas-oxygen-onboard.json": {
+      "bytes": 4802,
+      "mtime_ns": "1794863791392980314",
+      "sha256": "c67754acfd50df802f8fdb6f8d0a61b3e33e5d0cdad26fa00b73bbd889891189"
+    },
+    "storage-density/successors/standard-thermodynamics-v1/results/liquid-oxygen-external.json": {
+      "bytes": 4805,
+      "mtime_ns": "1794863791391964425",
+      "sha256": "bbc63d7813ba0f82a522e6ee71911bb3059146243b8a985d64f5f87bd047d7c2"
+    },
+    "storage-density/successors/standard-thermodynamics-v1/results/liquid-oxygen-onboard.json": {
+      "bytes": 4796,
+      "mtime_ns": "1794863791391003745",
+      "sha256": "dbcd4a0fd605a22b46227bef1a6d4385f916901dfc8e722a64455399a9d19c5f"
+    },
+    "storage-density/successors/standard-thermodynamics-v1/schema.json": {
+      "bytes": 4199,
+      "mtime_ns": "1794863716170968253",
+      "sha256": "73021abe16fafd3c1dcf0f3325cb557492043f7f6bff85bf5c3b514186fb1704"
+    },
+    "storage-density/successors/standard-thermodynamics-v1/scripts/study.py": {
+      "bytes": 6364,
+      "mtime_ns": "1794863760517571956",
+      "sha256": "361602ba17a68d8a705e2afbc2d9f744c1cc0e7059cd0d32d4587c00cf12c18d"
+    },
+    "storage-density/successors/standard-thermodynamics-v1/src/standard_thermodynamics_v1.py": {
+      "bytes": 9647,
+      "mtime_ns": "1794863760478572558",
+      "sha256": "4efcfda54707625ecceed19d1586bc4c44456b5799604a75f41b36410ff06d63"
+    },
+    "storage-density/successors/standard-thermodynamics-v1/tests/test_standard_thermodynamics_v1.py": {
+      "bytes": 7914,
+      "mtime_ns": "1794863770885481054",
+      "sha256": "4e82f1de2a63de870a26d927a5b0f1d9a1ce106f35ff917190b8b8b98119c691"
+    },
+    "storage-density/successors/standard-thermodynamics-v1/verification.json": {
+      "bytes": 6434,
+      "mtime_ns": "1794863954515829978",
+      "sha256": "53a0a461cea1794f33ea8f7a79e394ca26b3bc0924d1f3dfa181978bc509f6e6"
+    },
+    "storage-density/successors/water-nonideality-v1/README.md": {
+      "bytes": 2729,
+      "mtime_ns": "1794903518363575828",
+      "sha256": "c6b9b149b7774455d63caa85baca554ac8a0bc7c5a9d217a9024e6df984559e5"
+    },
+    "storage-density/successors/water-nonideality-v1/benchmarks.json": {
+      "bytes": 1466,
+      "mtime_ns": "1794902780146973895",
+      "sha256": "782399e9866c4492ad1db2faa3b4818b31a6148a196b6462ba62d9a35728bd35"
+    },
+    "storage-density/successors/water-nonideality-v1/coefficients.json": {
+      "bytes": 3821,
+      "mtime_ns": "1794902780129977907",
+      "sha256": "0e5e2e4f9e1abc1ab3b2ad6f1124e2cd3e89f7e2416f524d6a748e7d999a01b2"
+    },
+    "storage-density/successors/water-nonideality-v1/freeze.json": {
+      "bytes": 1504,
+      "mtime_ns": "1794903653805435194",
+      "sha256": "a1cbebcddbfa04f59998a045ac0d78a5f0eafe536cf69488e5c0b637dba8c58b"
+    },
+    "storage-density/successors/water-nonideality-v1/independent_check.py": {
+      "bytes": 39261,
+      "mtime_ns": "1794903479873624959",
+      "sha256": "2c890b7689d662e95476c32fbcb74015b86fb9e8f662f8609416e45bfdd7123b"
+    },
+    "storage-density/successors/water-nonideality-v1/matrix.json": {
+      "bytes": 885,
+      "mtime_ns": "1794902960929874659",
+      "sha256": "5d6d4e686e8c1247977e3c75fe3048bd944c017bcab1b7abc4851056ee1ee239"
+    },
+    "storage-density/successors/water-nonideality-v1/protocol.json": {
+      "bytes": 3684,
+      "mtime_ns": "1794903170043533154",
+      "sha256": "1b951eb4f800ec4ff1d146f150ff55c3bd9054465120e18c87570c2e22f118e6"
+    },
+    "storage-density/successors/water-nonideality-v1/reference.md": {
+      "bytes": 3412,
+      "mtime_ns": "1794902961012246861",
+      "sha256": "a427f709ece2823ee8eb50f21ff23be7b43033b67a6bb3add22fde7d57a0b5ef"
+    },
+    "storage-density/successors/water-nonideality-v1/results/capture-claim.json": {
+      "bytes": 1759,
+      "mtime_ns": "1794903670660072076",
+      "sha256": "a06a81b29a16431a88653bc4340a052086f1dceb57c62d70d19361ebcc332037"
+    },
+    "storage-density/successors/water-nonideality-v1/results/independent-claim.json": {
+      "bytes": 484,
+      "mtime_ns": "1794903682574736993",
+      "sha256": "177f9d2c5ade478de5ac44f4bb9d86d113956dd9bcc8cee6321a4bac12cec6e5"
+    },
+    "storage-density/successors/water-nonideality-v1/results/independent.json": {
+      "bytes": 56089,
+      "mtime_ns": "1794903682666440427",
+      "sha256": "f2fd72b861a28a001934c407f5ffd6c62bcc7c3951c993e73662d893dacf1e01"
+    },
+    "storage-density/successors/water-nonideality-v1/results/study.json": {
+      "bytes": 39960,
+      "mtime_ns": "1794903670667539654",
+      "sha256": "690c82630c4db05e8de00f1481df31e3301230f05cbeb84211d64a9760af0071"
+    },
+    "storage-density/successors/water-nonideality-v1/results/study.json.artifact.json": {
+      "bytes": 1580,
+      "mtime_ns": "1794903744537739179",
+      "sha256": "0da4b4892a06f4b4d4fdcb1aa310917e4230134ba62ca758f24aea03bfd7b2ae"
+    },
+    "storage-density/successors/water-nonideality-v1/source-contract.json": {
+      "bytes": 3589,
+      "mtime_ns": "1794902989570238040",
+      "sha256": "5fb0c9c125248a32bbc3a290398c0c49d46fc12603a5c6b4a2135c9cf38676a9"
+    },
+    "storage-density/successors/water-nonideality-v1/sources/IF97-Rev.pdf": {
+      "bytes": 406950,
+      "mtime_ns": "1794902960073021124",
+      "sha256": "c92f887e989cbf074af1fa982083dc54195d57691eab4fbc950ef6098d4cf1f4"
+    },
+    "storage-density/successors/water-nonideality-v1/study.py": {
+      "bytes": 27104,
+      "mtime_ns": "1794903445268613502",
+      "sha256": "b96ca4bfa4c6817bcebcaca841106c7ef2b2d4479265771b5cc871d2993e0ffc"
+    },
+    "storage-density/successors/water-nonideality-v1/tests/test_thermodynamics.py": {
+      "bytes": 8215,
+      "mtime_ns": "1794903161414445443",
+      "sha256": "28c44f0c46d83d2f15487cc27c9c70a6ebacf64c294eb857122bd1e3c3ae2dfc"
+    },
+    "storage-density/successors/water-nonideality-v1/thermodynamics.py": {
+      "bytes": 9049,
+      "mtime_ns": "1794903028448610240",
+      "sha256": "906555abd9e4d0eaa7486861433e4bd2a685430749468f98db702bd2241c301e"
+    },
+    "storage-density/tests/unit/test_comparison.py": {
+      "bytes": 4046,
+      "mtime_ns": "1793746851329301557",
+      "sha256": "b24f4025a193a6c302ee7720dca6ce12143c7d5ef9497bed980c9b6d48aa01b5"
+    },
+    "storage-density/tests/unit/test_model.py": {
+      "bytes": 9255,
+      "mtime_ns": "1793746851329581349",
+      "sha256": "05e43280489d93518b7630025f16607730cb9d3c417c9097d2b88336e87a632d"
+    }
+  },
+  "files_sha256": {
+    "research-contracts/src/research_contracts/__init__.py": "bc1a9cf71ab0503b2932fd316280877e982161b54762091266c8cb7a3951a89a",
+    "research-contracts/src/research_contracts/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "research-contracts/src/research_contracts/cli.py": "dc0bea44f6537735a8bfdd564c674736609a212d3ccc16e2633650b9bc912a07",
+    "research-contracts/src/research_contracts/schemas/artifact.schema.json": "529222f78c2e1d3d7ad97aac744f76381a9936810ad8e61789c09ee7b9e12986",
+    "research-contracts/src/research_contracts/schemas/common.schema.json": "b075858254a8a19207b18a48d5c6879a8b779a39eaf5aa52d0c550dd7005985b",
+    "research-contracts/src/research_contracts/schemas/dataset.schema.json": "f60816219ef12fab43da9af1baf555f04b0e387e00efd404a54f13ddfd0dd197",
+    "research-contracts/src/research_contracts/schemas/decision-request.schema.json": "9e6219d64b237e3bfe29ae849554c0be64c38fc3c4cc9f655bebed8c8e31392c",
+    "research-contracts/src/research_contracts/schemas/decision-response.schema.json": "bdfcccc1ae3450f0edd341453d02df5a52a7d7a9f586655ec9cb8f80a3da711e",
+    "research-contracts/src/research_contracts/schemas/experiment.schema.json": "40e5e502f853bd038ccf568271bd5860fbef5d344e34414aa02a4da0542adc3f",
+    "research-contracts/src/research_contracts/schemas/result.schema.json": "ea643f98d2f7012d2ea306d208ac071060fdae766673a7b75b50559c937ad51b",
+    "research-contracts/src/research_contracts/schemas/trace-event.schema.json": "d47ad25bc6cdb82fcec7331c235b05fb8a1d5a8a2909c6b7e5734d61ef930436",
+    "research-contracts/src/research_contracts/validator.py": "d4ea2e97d3104d800ae55299f56425086a97dd0418731ed63eeb6645edb7c8be",
+    "storage-density/.gitignore": "d7c806104e08a8a2d262337aef9a6911f3cb6137e556966b34e34e79f03fcecc",
+    "storage-density/AGENTS.md": "bccf778f7d13a18353974094284aa1652724e09b64b3405ef0c765a31c04d87e",
+    "storage-density/README.md": "b1bb63dd3fe0ac807fd0b70f231cf4d544e79fb7acb7a5f38660dc26ebe20688",
+    "storage-density/configs/catalog.json": "ef9d8ee6bfa0c26e3b20ca4bd0bc6ae62870ac1724f1bdceb0e7f4c811e0be8f",
+    "storage-density/configs/development.json": "3e776928af3cb63bba6b608788110c580918bbd92a6db77dab785b6c9bf8f162",
+    "storage-density/configs/holdout.json": "50acc6d4070b618db5ac0cc19924ac5979c39ea825e7c97172aa5bbccbb56186",
+    "storage-density/configs/pilot.json": "573bb31bf70fb14b71d1e9d7fed632af1323c6f476789219901c5d4d374eee8a",
+    "storage-density/data/manifests/catalog.json": "81ea48bd146f91d33a3a6599ea16502e94c19c05bfd9f2e6ed97bca78eb9aa18",
+    "storage-density/docs/references/acceptance.md": "9bd05521cc92f8b1f11867789db4dc303cd793f0f36ce0cfa54108e98e675140",
+    "storage-density/docs/references/commands.md": "a77edef31bc9e89b8f95f671c315d9fea6dd89d6566af7fe53cc454cdde9f163",
+    "storage-density/docs/references/model.md": "acad2805512cba62c77d5697477c5be8d6f3a445d7c54dbee25f66f297485294",
+    "storage-density/docs/references/pilot.md": "36d9809eff11e98efdb525742b4ee2669997993089c3f02ca49985a73390978c",
+    "storage-density/docs/release-status.json": "b2ab5cc0725890526dd25f00ff2096e1595b39f53e4cebb764b23b228a8db985",
+    "storage-density/docs/results/2026/11-02/contract-verifier-failure.json": "d1ce8c29e4e64a169c067bba789f88318d14e802a8e99114fa9313e1d86c3283",
+    "storage-density/docs/results/2026/11-02/execution.md": "aa8e86b747619a904c5caf81f84d9ac160e173ffe5bd99cee976f2e6af6a1f4a",
+    "storage-density/docs/results/2026/11-02/initial-check.json": "cfc08a077bcee0beeeb5c55faf330ba3d8393bb122e3aa2f1559b5c6c2a6d48d",
+    "storage-density/docs/results/2026/11-02/protocol-count-failure.json": "e1738be0db4bd34b75d6111a68edffd98533c8708758146a602b50bf8d69885f",
+    "storage-density/docs/results/2026/11-02/runtime.json": "5e9c45c4747a5c67db5f7be9fa99cb54f573cfe780d7bb3191490e4d9f19fc43",
+    "storage-density/docs/results/2026/11-02/source-export.json": "68503e4f47cac46a821f20e4af36537dffb095b72aa73b212e0fa4f5e4de22d0",
+    "storage-density/docs/results/2026/11-02/verification.json": "5326d30c6637f39269ad8b5c43fbb025f9c366eb71df884d7625616f228563ac",
+    "storage-density/docs/results/2026/11-03/cli.json": "0eb17f4cb36be847e9a5921fabdfbdaff7f93fc3c16db571c3be4fa79bb309a0",
+    "storage-density/docs/results/2026/11-03/source-export.json": "7350aaa66f82099d4274e4deb41bce13396d99127b5016097e236bcda1736f0a",
+    "storage-density/docs/results/2026/11-03/step-size.json": "cdbb5a980018b4aee9bd419b6edfde132311c139db1d58e0f9d0e3e6145e96ff",
+    "storage-density/docs/results/2026/11-04/completion-audit.json": "e2cb431525371c339156194a0a542de6cde31047d595f8c48d5eceda13120633",
+    "storage-density/docs/results/2026/11-17/water-nonideality-artifact-check.py": "7b9ebf172b75b0789bc42880778acd5054c55808e263a66fa2623d4ed34bb605",
+    "storage-density/docs/results/2026/11-17/water-nonideality-derived-summary.json": "2bd288d7922a7f85cd29a3c991abed78a7da33b4dcd2f98790a608f7df4afad8",
+    "storage-density/docs/results/2026/11-17/water-nonideality-driver-checks-v1.0.1.json": "5fa68b9e8f45476046b3f3e0f6d0f2d5eb5f3b91296e06a93b49f7e318d4b21a",
+    "storage-density/docs/results/2026/11-17/water-nonideality-driver-checks.json": "87d3541d94f8aac374b6e41f0a2f5fa7a61369ef5b2d9f7648b5b852ce4a2518",
+    "storage-density/docs/results/2026/11-17/water-nonideality-fnd-checks.json": "b8afc499a39d8f0590f91b7d1ef6e1d54568b3e0689227d17649e892c2ef5211",
+    "storage-density/docs/results/2026/11-17/water-nonideality-independent-development.json": "9c69390cd5716711998f9288602fab146f5f0701c59736f1869d4fc5eb71ea39",
+    "storage-density/docs/results/2026/11-17/water-nonideality-native-baseline.json": "cfa63175507bf42815f14c3c71885636fb583a8c5d2128dc2f9bb97b538a24b1",
+    "storage-density/docs/results/2026/11-17/water-nonideality-official-peer-crosscheck.json": "871e4bb0943ddd749e77f2d60d7f5bc442cdeebdb5540a5ecdb96b609e6bb39f",
+    "storage-density/docs/results/2026/11-17/water-nonideality-optional-environment.json": "24f783ce5e6a14bcf76d536fb0cbb58d1b34ceedab486480091e8507024d1378",
+    "storage-density/docs/results/2026/11-17/water-nonideality-prefreeze-peer-review.json": "f3373993050f3f6ea4278802e07fe5d4c291bd23639e4c96da16c536014d3008",
+    "storage-density/docs/results/2026/11-17/water-nonideality-primary-development.json": "77a6bbfb607c7e9ac33dee3ef5025ada02be7fd2ef11d0ea5350bb5e43e34171",
+    "storage-density/docs/results/2026/11-17/water-nonideality-replay-checks.json": "df4665c9cacc2809d34000a8aef71bb989a43c059622a1ddbe50a9dfefef5a28",
+    "storage-density/docs/results/2026/11-17/water-nonideality-seal.json": "4e8e0ac2ab5f78204c985223a9f157d60e741ca3dc48173330ca0099ef2ab9ec",
+    "storage-density/docs/results/2026/11-17/water-nonideality-v1-findings.md": "e1e5e5e7fe617f221021a2031de33522a01a6fd63f079106abc8fc45cc5e6721",
+    "storage-density/docs/sources/01-research-method.md": "4b81599ed7548e9200e8efd3319737c00a8a6ad8f9478b28cfb0787c1cd59d8e",
+    "storage-density/docs/sources/02-interface-contracts.md": "0f63455ea2dc622dcb3ea37f90b3dc419acb79120f09c9a920577dc908d68499",
+    "storage-density/docs/sources/03-execution-plan.md": "53847ec5dfab0ce285f18b45ec6d4ddf0dfa150ff4a448a9abf910d7a1d08945",
+    "storage-density/docs/sources/EN-02-storage-density.md": "735fff24a05820b5fae6cc264c772207dc534555c632d9332b55684b561dc973",
+    "storage-density/docs/sources/README.md": "fb67b5d97cfcf20adcccabde5f8b6874a6bcb646d4abf96bfacd58389d4d9164",
+    "storage-density/docs/sources/package-provenance.json": "ca45d3afe4304b188dc1af9f74ee57a155e64a205419109339d5b3a9ff93fffb",
+    "storage-density/environment.json": "0a292d1d0deabd600219cbf7bfeb227f322f0758020a1756c5be531227015207",
+    "storage-density/examples/comparison.json": "bd063c7af894ada6bbb1c285820c089625364cfc0517572ecdb313202bd40558",
+    "storage-density/examples/design.json": "62d6044546a768c79dbda198a1ea3c4c991d2db8270149623321b2eeaa93dbac",
+    "storage-density/examples/duty.csv": "d77697baf94892c8a126510f51b59b85a577db3a7506548137c3580dfbe28f28",
+    "storage-density/examples/duty.json": "eb25c1be5aa443220be79296173bc5b259f7e9a3bdf86281ee2c05b8a6b297da",
+    "storage-density/examples/requirements.json": "78b33e8eed06b3c7d8b60ca2598226fae3039a1ce436d9c91795be12955f845d",
+    "storage-density/examples/state.json": "f45168c4d54973befee46d9fc239f689b6dc24e1aeac97e1a6397ef7b01af081",
+    "storage-density/examples/trace.json": "77688f930236fe4be598aa870f01c21fc08f83db55cdcc933793e9531599a13d",
+    "storage-density/protocols/archive/v1/freeze.json": "e9714ca88ca6b02a54700aa46656ed60d185ee09d63381100ddee70d4f0bf3a4",
+    "storage-density/protocols/archive/v1/study.json": "f9bcba9b299224f64563fd85e4e8e4d3df3077505049bbd0879c3882dc1953b3",
+    "storage-density/protocols/archive/v2/freeze.json": "a22b479a7e3c21dfed34eff15786da82b970672a2cc1210cad41587fc52ca528",
+    "storage-density/protocols/archive/v2/study.json": "6e4f1377847846f0a6cb2c21bb743562d7cde2822b52bfa0b773873a471e6f59",
+    "storage-density/protocols/freeze.json": "363ebd3ffc080c96aef0c34f90e889f4479244227f97aa92bb506fac7f2a52a1",
+    "storage-density/protocols/study.json": "b54b3ef4526b3372aca5adc83c0da20663f273d9303fe2782606cd32367587a0",
+    "storage-density/reports/archive/v1/comparison.csv": "ac807b7bad15847eaf43483fb0e3143471a4b4a6956dc23de380bdf3d3f2da5d",
+    "storage-density/reports/archive/v1/pareto.svg": "a7baae04afa3ac987bab3ee09c7117f7b5288a3fd24ec9db5e2f28720f12679b",
+    "storage-density/reports/comparison.csv": "ac807b7bad15847eaf43483fb0e3143471a4b4a6956dc23de380bdf3d3f2da5d",
+    "storage-density/reports/pareto.svg": "a7baae04afa3ac987bab3ee09c7117f7b5288a3fd24ec9db5e2f28720f12679b",
+    "storage-density/reports/thesis.md": "108858222f2b87455b7cf64fcc1ec18e2438975d747d6362a47405daba78a31a",
+    "storage-density/results/archive/v1/contracts/A-p12-cool0-window0-result.json": "7db5b59093c1d0509044292ae5117181b78d06456adf7cc73bf04bfae0123a3b",
+    "storage-density/results/archive/v1/contracts/A-p12-cool0-window1-result.json": "792657c6457434e995fc0e5618dfa6503f92f1ac1e53e5445d65b0fedbb9bc57",
+    "storage-density/results/archive/v1/contracts/A-p12-cool1-window0-result.json": "3aa8a0a32283525c7c5a24084c86c9f765978e0f5ea0e7faa2fd6b7af666be6f",
+    "storage-density/results/archive/v1/contracts/A-p12-cool1-window1-result.json": "3e039f5cc039e1b06716fe8ab4d1aaa4991aa521619e1ae51bea520cb319157d",
+    "storage-density/results/archive/v1/contracts/A-p16-cool0-window0-result.json": "33b1eba1fc5bad09258ab98201be05352495233161119aba99aaeb128cbd5c63",
+    "storage-density/results/archive/v1/contracts/A-p16-cool0-window1-result.json": "b38d1e559ebceb59f2befc15131a525f5f8bc8b49b6a6b8bbec473e67d042402",
+    "storage-density/results/archive/v1/contracts/A-p16-cool1-window0-result.json": "c292a907fb22e018eccd86b6a2f1ececaf84c56c144d48f434a48d3a82b78541",
+    "storage-density/results/archive/v1/contracts/A-p16-cool1-window1-result.json": "cc6733edf4382286805acc6691e213d95b9d80d7bac213498fd1f696f59595c2",
+    "storage-density/results/archive/v1/contracts/A-p8-cool0-window0-result.json": "5a2cbe4ff23f4b1b25ed6bc1dca3097374e53d999ff5a4596a6fb8c91aaf06cd",
+    "storage-density/results/archive/v1/contracts/A-p8-cool0-window1-result.json": "f770b7a9a2ba00c959e95094ca6a36d32cf17fae1c1c049b4f744f48c528e252",
+    "storage-density/results/archive/v1/contracts/A-p8-cool1-window0-result.json": "7e59d3e80667653a4b4e52d8cc63b22ffeeac08f4e26b9fbc3e0fb4e9eec1c7a",
+    "storage-density/results/archive/v1/contracts/A-p8-cool1-window1-result.json": "98ba09db9aeb0e808fa0a027b590aa6ec78086df2bb97d2f06bb28c70ccf6143",
+    "storage-density/results/archive/v1/contracts/B-p12-cool0-window0-result.json": "4ed39f3baf864144381ba77ac47a3dc9cadf5550bb7077f7fd36c31744d69673",
+    "storage-density/results/archive/v1/contracts/B-p12-cool0-window1-result.json": "868f620b09b611da241d1a26edb0a0e3b0fe8720bf039e6a90be67a38b7eafca",
+    "storage-density/results/archive/v1/contracts/B-p12-cool1-window0-result.json": "3a2272c3529287bede0f3fa44d84d56935f4138e5cc6339c172ee4b48462a078",
+    "storage-density/results/archive/v1/contracts/B-p12-cool1-window1-result.json": "ebab2053bda467dd738abc0192c6068d1c96f6def32833940137a6ac00b89d94",
+    "storage-density/results/archive/v1/contracts/B-p16-cool0-window0-result.json": "256c8e760f2e3aa30a27938f4dd390ce58947298462bf2e4f784260db6f8a638",
+    "storage-density/results/archive/v1/contracts/B-p16-cool0-window1-result.json": "fb2bebc9923166c4835127dac6b3db8c90400f8295ec236378df9ee406a9e55d",
+    "storage-density/results/archive/v1/contracts/B-p16-cool1-window0-result.json": "b7ab43534de5109a2ca448ca71c787067470c89c8ec36434a5e0eebea5c1ca3d",
+    "storage-density/results/archive/v1/contracts/B-p16-cool1-window1-result.json": "9cd7d1ae09e7ae4f7a8a3d1b43222cff6b7bb08361448cd35de01b2df1a179af",
+    "storage-density/results/archive/v1/contracts/B-p8-cool0-window0-result.json": "2413c25949b40dc5251f034b078cbb2cfd7c976ee821d23e7f59f345a8d15fbf",
+    "storage-density/results/archive/v1/contracts/B-p8-cool0-window1-result.json": "cb528ff84714c2552bb61c2bc1db22fada89f47ab55a5e15f9508412c4dfdfdc",
+    "storage-density/results/archive/v1/contracts/B-p8-cool1-window0-result.json": "2ada6683f58e5b8ed17a954691e2ce9d467a1e3ec2173574cbae427668d06347",
+    "storage-density/results/archive/v1/contracts/B-p8-cool1-window1-result.json": "2d67909d0b99969b7b70b437233bd63a7e8de14b2b32405ceb76c29520e58fcf",
+    "storage-density/results/archive/v1/contracts/dataset.json": "520c65cf971df605c7453c5ed1f8c400f84bbe0182b5b7778752a1c6f21955d3",
+    "storage-density/results/archive/v1/contracts/en02-catalog-artifact.json": "4037fa2c8cc2155ff3d720e8f92524bace8df24b9f47ce517b54b37e114d99f7",
+    "storage-density/results/archive/v1/contracts/en02-envelope-artifact.json": "26ed20318bdf6da7831d34e91f0cefac3916a679350a76f3988dfa86dddedc5f",
+    "storage-density/results/archive/v1/contracts/en02-holdout-artifact.json": "723e057026f4555f42168c55ef9e33357edba7388efc451d43df7daf06b8b6d4",
+    "storage-density/results/archive/v1/contracts/en02-study-artifact.json": "23e0f3058d7b191ae4f7fd5f025ff17f9312516e42fae7165bc36be909813b76",
+    "storage-density/results/archive/v1/contracts/en02-trace-artifact.json": "cb241e5f7461340352c15bdbdfbfdbd61f9b49c1f94f577804291db2ba13798c",
+    "storage-density/results/archive/v1/contracts/experiment.json": "299d7137ef9ae57938f147befa5d8ef6f0656e93dd3f020f269e5376b2bb421d",
+    "storage-density/results/archive/v1/envelope.json": "eff55660dbd2b9d16f4cfe85361a3cddf7d1efbe2827d419bcde05dfd48ab832",
+    "storage-density/results/archive/v1/main/resources.json": "1e366767a96d919b03931bdae3458ed69e38fa26c7de26d47b0d1dd9ab7bbfcf",
+    "storage-density/results/archive/v1/main/study.json": "7b453e049f812e42a53cca1eb53050e866b8de9e021385950b75e98de3427394",
+    "storage-density/results/archive/v2/contracts/A-p12-cool0-window0-result.json": "4b9d25a67703633dcdf96e0a7d03ec54087a37010acd5f73be2c19e6195948b6",
+    "storage-density/results/archive/v2/contracts/A-p12-cool0-window1-result.json": "6ffd6903138c6ec4e65c06c880776d40595b22809cea6f29b4dd859e91a18d29",
+    "storage-density/results/archive/v2/contracts/A-p12-cool1-window0-result.json": "7e1dd054aafe2f79fb6058d41971ad48806395b4cf524410ef9d49025e8b2da3",
+    "storage-density/results/archive/v2/contracts/A-p12-cool1-window1-result.json": "f306366684c84143cab4b2b2c6152f1d60bc322a4e2b72840ddb242a63c8f752",
+    "storage-density/results/archive/v2/contracts/A-p16-cool0-window0-result.json": "4f5f553ae6be9899e790ac65a6b4b916847ae9508ed79853210b5de247768f38",
+    "storage-density/results/archive/v2/contracts/A-p16-cool0-window1-result.json": "c3d3e228f32bc21d4b04aa07a92c2bc38417c805112ed0de0cbe12f66e97be9e",
+    "storage-density/results/archive/v2/contracts/A-p16-cool1-window0-result.json": "2eb3c7db3ea2524e2594bc17f3f77bdf552072e925c31625f6c004689442c046",
+    "storage-density/results/archive/v2/contracts/A-p16-cool1-window1-result.json": "761c9780806b502e5b8861b7e68594e4c63b4b89e9ec120fc4c74d911eb48f6e",
+    "storage-density/results/archive/v2/contracts/A-p8-cool0-window0-result.json": "6a324cf1aa9ca2162fd0d2bef8d7a32b29ab10b5b32581b8e683c22678161710",
+    "storage-density/results/archive/v2/contracts/A-p8-cool0-window1-result.json": "7125d39b7ce5d38e70db36729b3e29bb6d1011ad2d64ff94b18f0315fbefb24a",
+    "storage-density/results/archive/v2/contracts/A-p8-cool1-window0-result.json": "57be90a63aab4dacad697b177fbff3d0e0221eaa446eb5b7bf7c44aae5ce8825",
+    "storage-density/results/archive/v2/contracts/A-p8-cool1-window1-result.json": "6d993a1da4f155a5b90388ab3e9d0a00774cf1b51a88059ec8e82591dbf69462",
+    "storage-density/results/archive/v2/contracts/B-p12-cool0-window0-result.json": "c7488ec4c46c724516f8ceae70012701414a9ad0d55c05504c405a5dfa17ad17",
+    "storage-density/results/archive/v2/contracts/B-p12-cool0-window1-result.json": "bc4a597cfd0c955611d8b82a36f416cf1d38f1a5534990a1ff3df06cebfc429f",
+    "storage-density/results/archive/v2/contracts/B-p12-cool1-window0-result.json": "923739e89da489e88e5e301241bcca2617e915bc365e7a836cbae08e5528aba9",
+    "storage-density/results/archive/v2/contracts/B-p12-cool1-window1-result.json": "2007d959ac9e6c7224b2a0cf3c887c662289e9f887f99bd73c5dd8092bd5fc72",
+    "storage-density/results/archive/v2/contracts/B-p16-cool0-window0-result.json": "a374b33e4aaa29a98cec5569e96b4d3a58c780f115bab33fca21727032f1107d",
+    "storage-density/results/archive/v2/contracts/B-p16-cool0-window1-result.json": "f30ed44b93758a4d225a62a64b55607cab76d3391e477a87685a9a9ff95585d3",
+    "storage-density/results/archive/v2/contracts/B-p16-cool1-window0-result.json": "d9fbab363599c3b0f34a3b24ea779ae8fccfd90fb140794451806ee20aec38df",
+    "storage-density/results/archive/v2/contracts/B-p16-cool1-window1-result.json": "55d182e7d4daed0d2d68ea6fd82c04f281a9509f1aa06510862f25717717ee70",
+    "storage-density/results/archive/v2/contracts/B-p8-cool0-window0-result.json": "e7525a9d27ceb2e4722cd30f25667488841622b6871919969c4fee71537dadca",
+    "storage-density/results/archive/v2/contracts/B-p8-cool0-window1-result.json": "9c5442af40d3f3566fc19a1eea50acd2950b1a658da3476f4c00869fe70ca5e7",
+    "storage-density/results/archive/v2/contracts/B-p8-cool1-window0-result.json": "9d94226560dd84fd03bdccc33947492364a289c23563ac6ff2530d793b35ba3b",
+    "storage-density/results/archive/v2/contracts/B-p8-cool1-window1-result.json": "ea20eaa90da5330d75c8b98afbae7f187823e476783739095652a0689df169a8",
+    "storage-density/results/archive/v2/contracts/dataset.json": "5c8bd6a0a240bdcc0aa915327fdd35ccea52e0bdc5bd8e8dc2e1d5c5e2c6a8d5",
+    "storage-density/results/archive/v2/contracts/en02-catalog-artifact.json": "173967b5032ca49f9b118ce00793159714ecd6585b36caaf07e82104daed1657",
+    "storage-density/results/archive/v2/contracts/en02-envelope-artifact.json": "1fe433e91d8a22ee87f4ff67d624f3d47fd9d8873c6d7d5e7b75e1c2de4c3f56",
+    "storage-density/results/archive/v2/contracts/en02-holdout-artifact.json": "30480e96fa1a6558561b0bec76ecc6a84e1d2c1dab3ecf4214f52619c55fddd2",
+    "storage-density/results/archive/v2/contracts/en02-study-artifact.json": "e83feb29ceb06d2f8e4cee4063e86b0450e282069ec964f3de783c298ae0f228",
+    "storage-density/results/archive/v2/contracts/en02-trace-artifact.json": "5ce07faa0206a53cf54f1cf6c210766cd19c315b28829a70d65d9e3ab6019555",
+    "storage-density/results/archive/v2/contracts/experiment.json": "d1b44ecacd072d9222e3d56c8c1e32861696b0372fc92a31a0ac325dace5acf9",
+    "storage-density/results/archive/v2/envelope.json": "7cf8bbfa7d7b3009b33bfb11f7f1adafa90717d5f8dfae72640afb2f1e910c7e",
+    "storage-density/results/archive/v2/main/resources.json": "14d36ea29597d430cf7c4ec5e51b604a76439d80d84be6d277529b81b99a24d9",
+    "storage-density/results/archive/v2/main/study.json": "35b8bb2910b3c7ca974e9436a615fd9eef07cbd600694dadd307fce157358a7e",
+    "storage-density/results/contracts/A-p12-cool0-window0-result.json": "27d712c839e00b4930a761c8500c57e93225261d08566ee57432bd3a6a25effa",
+    "storage-density/results/contracts/A-p12-cool0-window1-result.json": "00ecbf334cd4702af6649279c5ff442a5830d8bc7bb5a1a3db7824a3905f3190",
+    "storage-density/results/contracts/A-p12-cool1-window0-result.json": "9ffe0c2e88e81e674498d9b208a703f529f62e3544fa13c87e7a3082388b3e23",
+    "storage-density/results/contracts/A-p12-cool1-window1-result.json": "f69da23191b76d4ea54bc0b410b4afdb39574adff3d744fc2ca9405449471d6d",
+    "storage-density/results/contracts/A-p16-cool0-window0-result.json": "12562bdc6af03bc7bdd6f9971c5468fe7b52794ab2a2275b6fc9ce17291938a8",
+    "storage-density/results/contracts/A-p16-cool0-window1-result.json": "c8cb498184bed88c944e239eed85265fe295867938e871fd3db9a9c74afb69aa",
+    "storage-density/results/contracts/A-p16-cool1-window0-result.json": "11ba0a2edf167bc142b4862aef76092995ad476c6da957cc6861d192439a4458",
+    "storage-density/results/contracts/A-p16-cool1-window1-result.json": "6f4925bfad775797636fb616e8b05f2acba6b502d8e89f6aecb4629c07a57f75",
+    "storage-density/results/contracts/A-p8-cool0-window0-result.json": "b7880225aaa10d204f267c248e1dd43d6e8f55238f67217b99e725b6e5344e6b",
+    "storage-density/results/contracts/A-p8-cool0-window1-result.json": "33689ce288d6ac75ebb8431530bc76495b337e76efacad331e22f008aad9ecd6",
+    "storage-density/results/contracts/A-p8-cool1-window0-result.json": "4dd6a99cfbd73ed0d9e0c66c42d60f06cd95a995702f5a25b44394b673bd1ce9",
+    "storage-density/results/contracts/A-p8-cool1-window1-result.json": "23cad54c49b8c5b155cc9a4028d2c30b1cab5b4fd40694d709dc72b840bec7cb",
+    "storage-density/results/contracts/B-p12-cool0-window0-result.json": "e404ac5998e01e12a72df5e1d52852fc4c0c24688d32fc46efca000b0b41b38a",
+    "storage-density/results/contracts/B-p12-cool0-window1-result.json": "9194bf103277aa0c5fa188152d1480a2585ec86531985e3cd0f7e3c3cf4462f7",
+    "storage-density/results/contracts/B-p12-cool1-window0-result.json": "8164c2814ef8eb55e2b2ce874a5002b12b31e14506f20edfdabe72370a941eef",
+    "storage-density/results/contracts/B-p12-cool1-window1-result.json": "3f427e322bea655ac610f7be63e805798593b5ed45d0e8759aa2a5ea3b16ba5c",
+    "storage-density/results/contracts/B-p16-cool0-window0-result.json": "14f774dbbbed74787be870f96bbc702b98f1cde84e965d8876acb393b2c66e8e",
+    "storage-density/results/contracts/B-p16-cool0-window1-result.json": "7ed4bdf560891b0153eddaa55fa9d972ea552d8bdfb6469dc7de31f113737851",
+    "storage-density/results/contracts/B-p16-cool1-window0-result.json": "0c104944fd867ca4e349743e73ff378347abe257637249bd224dfce7db7cbc0b",
+    "storage-density/results/contracts/B-p16-cool1-window1-result.json": "3e05a4d864dad410dd1a6d6697376b44ca8dd77187df5cb30b4a3bebcaca9dea",
+    "storage-density/results/contracts/B-p8-cool0-window0-result.json": "04367fcde7f330692d92a5dd87d781bf1e504298dbc6b7e9eddf8ea37bb4f371",
+    "storage-density/results/contracts/B-p8-cool0-window1-result.json": "17b234ebd3ec7fbf92138bffd5d0ddc5925f28b9d4bbe019a68aa4d506faf13c",
+    "storage-density/results/contracts/B-p8-cool1-window0-result.json": "ef77467be752dd0b8d5354ff860cc31691639a5517392132f12086d571346a97",
+    "storage-density/results/contracts/B-p8-cool1-window1-result.json": "95c5278966ed32684fc54b4a461b9663c894bf78f84c1395484792b9129c0ad6",
+    "storage-density/results/contracts/dataset.json": "a2c0f598e03c16f7678d37e64b88540e014d6d3eaeab135979475e85675d56ed",
+    "storage-density/results/contracts/en02-catalog-artifact.json": "8403ed9326b1b4458b4e5ad0d92032e56d556447630ac91fcff1cf02e81e3f3d",
+    "storage-density/results/contracts/en02-envelope-artifact.json": "4de128630d0cc52a0d04deb77479ebaf7ee7e8345004ecdcf55d4fb947d673bf",
+    "storage-density/results/contracts/en02-holdout-artifact.json": "258cefdf813ee938cfe49efdeeffbee0c788412405cae7a93bbc861e6aa1ad2b",
+    "storage-density/results/contracts/en02-study-artifact.json": "133e8ec3f8c3917f9040e73b1ef6f90a3569684de59a24c90c8038d2346268ef",
+    "storage-density/results/contracts/en02-trace-artifact.json": "27830990491e2e77a0d285b1662e89d9821ff656e137a3e65a28d6d3e1bd10e6",
+    "storage-density/results/contracts/experiment.json": "4158a1be4e1a537b5697cdac86907e7b91cdc5ef0deab2cb4468ed28c0168732",
+    "storage-density/results/envelope.json": "bc4443111c858e128f10a5ee8720fb898e8183fb3b3a3ce2d7e2dcf79e378b6b",
+    "storage-density/results/main/resources.json": "4cf6e0fe02e47b6cfd496b5a4574e04bfb567fdaa8f99c4b435f408f76033dc7",
+    "storage-density/results/main/study.json": "8e7c7b5440d7c7fde4fc8256124b468d34568a425d4074fa4b3c48109a1c9aea",
+    "storage-density/results/pilot/resources.json": "46c540bc97c3ce30d0217a8c6aadf876c572d0419a709c9f67f1179908023cf3",
+    "storage-density/results/pilot/study.json": "ca14e25b7f7fb4d3bfba884a11e4a60ea29a98d9e3cd5ebfe7dd35a413d1d29b",
+    "storage-density/scripts/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "storage-density/scripts/check_source_export.py": "08fa387de3d228277a6e84d6c3576d359f51caccec24aa03561e8e820ee2782d",
+    "storage-density/scripts/export_contracts.py": "c1fa1752925112eadd14b23b542cfc29dd2aa384866c01833d90b860fbc10d18",
+    "storage-density/scripts/isolated.py": "4ec9b676168158583b4477cc4a7f91d5797ed2f9e5d3f639aa289b45cd85ee35",
+    "storage-density/scripts/render_report.py": "f60e662b6c75f7e6d11c0636fe036a7226186b75cab3deb4c7646c93f93b8069",
+    "storage-density/scripts/study.py": "96597447ce669148b0478afa82e5b26f64bd96c08c89066df394ebc93103f383",
+    "storage-density/scripts/verify.py": "d3ae5a76a3b36ae8739104eeb1070af19bc277b177a473153c8b22e74aa079e3",
+    "storage-density/src/storage_density/__init__.py": "5f5be5d575542b8f8785360c3f0710f2ba3682576b663fcbf73206db6f10f5d4",
+    "storage-density/src/storage_density/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "storage-density/src/storage_density/cli.py": "038d19cef297281d38131769d9a55c25627aae7131597b4ec48c5b3d59096e2c",
+    "storage-density/src/storage_density/comparison.py": "35b114335054ebd4eaa0a948c1f81f9ed3a78f10657b7079d8887f4025e369a8",
+    "storage-density/src/storage_density/fixtures.py": "e96bb4655a68ae291f144d005da627edb1b2e76e7b435f7199dd6e96254a8aa7",
+    "storage-density/src/storage_density/model.py": "29b909d29a4d2358fc8dba1f969ed53c2ca0e32aa534474319c4e4d0b13d2cbf",
+    "storage-density/successors/chemistry-screening-v1/README.md": "f7ffd82410f5ef10341d51549260ded192c5844ed6cb225d3919578ac1d4b8a3",
+    "storage-density/successors/chemistry-screening-v1/examples/chemistry-screening-v1.json": "d292a80cf01dccff4b48008a8f2e7515bb3dbe3572480f47a456565beadaded2",
+    "storage-density/successors/chemistry-screening-v1/results/example-result.json": "09747aad5a6f2d8a46ea7ee09e68b257b83029452d3697264e70a86e07c9cdca",
+    "storage-density/successors/chemistry-screening-v1/src/storage_chemistry_v1.py": "f7c420b071aefc8020a789a5770ecc28a9aea79cbe2dd1911e5eb81c42455d21",
+    "storage-density/successors/chemistry-screening-v1/tests/test_chemistry_v1.py": "30c583277ba8bb5777b5b52612e8bb525ca655e205e00accf3b022949c621981",
+    "storage-density/successors/gas-thermodynamics-v1/README.md": "954430c6ab195c72182a7b8f5da73043e71896f717a9b0898644c6faf87b8358",
+    "storage-density/successors/gas-thermodynamics-v1/development-checks-v1.0.1.json": "355a51a3b4facff3906e3e1a47c13e2200b41aa194553a23ca2d2a95a7fdb0bf",
+    "storage-density/successors/gas-thermodynamics-v1/development-checks.json": "d18e4ace3bd3202666b57c4ead7a2edb775ceec82a0f5e2fda3527b7898b3f91",
+    "storage-density/successors/gas-thermodynamics-v1/examples/T500-reference.unit.json": "e9d29581153024ca43b2fa49250f457db690913e41790ebea075bc87314dad48",
+    "storage-density/successors/gas-thermodynamics-v1/examples/T700-all_high.unit.json": "d8ede6449c1bed6263003509482475064fea9956764b4b609f711b4f5bd64dfc",
+    "storage-density/successors/gas-thermodynamics-v1/examples/unit-fixtures.json": "24d9def1d3966afc0fa365bfd4510bd6efa83a86dea5e51c08448adcc299f7b5",
+    "storage-density/successors/gas-thermodynamics-v1/freeze.json": "76d8ffc88a7c5f430545ab65192a67ee38e3513abbd842d69417ac5fbca80fc2",
+    "storage-density/successors/gas-thermodynamics-v1/protocol.json": "bdc957d61488718bb3e48bf7b23ad834fec38fc4aae2be2f5de3fb54af15b9a6",
+    "storage-density/successors/gas-thermodynamics-v1/reference.json": "b7572fcab0ab06146c669eac1f6fd7bdfbb74d172fc54546f2e048381052379e",
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-all_high.json": "cf27d86c2a641ea539dba3608d744a834ab478d54fe65b985842cf1653189c3f",
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-all_high.json.artifact.json": "705428692bd46bf02a4c09b3cee825ea469a5d779c12edf9f4e731632905d7c1",
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-all_low.json": "f72e57cef7d78db2859404e65df7aa37d1b9222d2578f6b877792d1bf05c19a0",
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-all_low.json.artifact.json": "f150d8d171f9d8be0ccdfd0c41b5a39d35a2abd2917d85baf959e81969d11bd6",
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-hydrogen_high.json": "5b430d0a228c383e78c6842f72d10e7007e63c00ffbf8449a8ad0463d9444bb2",
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-hydrogen_high.json.artifact.json": "ad54a1095c8d6ea0f94c3c423f0027eb5ffee656ce6d9aa47cb2140f70201962",
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-oxygen_high.json": "9fad889bfc3d401faa2fbee487703586d362f161bc4ec1dff67b5b8655d9d011",
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-oxygen_high.json.artifact.json": "e226aff992db9710f7135e13fbe40dd3914f118cec8d816a3d8ab031087257b1",
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-reference.json": "b33f3c51daa6894c782085c27143440a0471bb84a843a3d5e47e79deda86d102",
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-reference.json.artifact.json": "6aedaf7b65f3e63e740511baef3ef14a1f4898bdeac8dc64d37939584373865e",
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-water_high.json": "a369d5c651ecdc6ad10650a6d1d4d1687754fe03ceddd1182631389644813eff",
+    "storage-density/successors/gas-thermodynamics-v1/results/T1000-water_high.json.artifact.json": "00fd0175352e675ade097b94c6dceeb280c1ff076ab5f441fc7f2bed7c4564b1",
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-all_high.json": "c5d4117352a89bf78ccdbaaa5edf7e62e976eeda4a8863e62eb01b6201e6851f",
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-all_high.json.artifact.json": "a2d7e76995a1a8aff48b2bf48b766266c8311ebe8172dc14b0315972e8f044c2",
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-all_low.json": "e70b3614f8d489e1adfaa24440d2e36be3b11f96826c45c58e17f793e44dc723",
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-all_low.json.artifact.json": "0b698bee187271c7e30984825c6511458f42803eace5cd6731db89cff4a82484",
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-hydrogen_high.json": "5ab07a04442e07ce8ca98cd822d10e38b0c6407cb0c3e70ae9d0c250fcfd8589",
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-hydrogen_high.json.artifact.json": "0b7a5446517d58dc1f6cb34f081fa604eb54ddb6b67e4fcf23969aa8a81d4734",
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-oxygen_high.json": "90db441b069934203ca1a0a43d3e5f1c8878bf13ed46a20e108a88f1f90cc2c3",
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-oxygen_high.json.artifact.json": "c47ae0fc73c5dfaace117eb1c5a06a2bf6b22d964fa97b8f143a5b78f2461e16",
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-reference.json": "e9d29581153024ca43b2fa49250f457db690913e41790ebea075bc87314dad48",
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-reference.json.artifact.json": "f3733dd4c5b97f7eed810ebad7047c71872f1531620876915acc5eb9baec6422",
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-water_high.json": "39227e038b2929b63fac2ec8bd1379123ec0e3bb71fac166c05c30c7d44d6b40",
+    "storage-density/successors/gas-thermodynamics-v1/results/T500-water_high.json.artifact.json": "bd84834349928093cd0ed0727123751c15d247b580c0eed5fd98ec5d7e7d9df5",
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-all_high.json": "d8ede6449c1bed6263003509482475064fea9956764b4b609f711b4f5bd64dfc",
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-all_high.json.artifact.json": "57dc69cbf6398d1c117f3995caddbcbbdba8fd3e4626a895a7bee0b7f9e2b722",
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-all_low.json": "84421f750a99e4973cd11482d11e78691a17b67cad6109c7f3e2f798e65a7fc6",
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-all_low.json.artifact.json": "c7239d016ecf73d6c7869fd0cd38a0249c9e86a2bf573b24d4005d6974a4b1d6",
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-hydrogen_high.json": "f50a2605a8c04a306e8c5f58b94a9da9758ab8f1e2da27db5a22a9c46f551155",
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-hydrogen_high.json.artifact.json": "1f984df74730b3d3f28d552e3a32cc38f820aaec17c32aa1d54d4dcb73a71afc",
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-oxygen_high.json": "b1485a9f4c462d3091dde023e6ecd14a3dd5ce6046a9d123551f86965088f044",
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-oxygen_high.json.artifact.json": "fac66ed371fc8fd70753aad9b4f15fd6cc4ac5e25fb257e2db49c081d04b3865",
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-reference.json": "83d7a1565ac46f3d13c545ff5621d15bfba3a746f7b19a1edf85dc2e8898828a",
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-reference.json.artifact.json": "825b40565f304eea81581f69f3b251a939f3f03d6ca7e31e00c05bd5cddafa9c",
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-water_high.json": "2885099b2336486bdd48f5208259b362c35853f50eb68d6031aa3a1c94a618cb",
+    "storage-density/successors/gas-thermodynamics-v1/results/T700-water_high.json.artifact.json": "777b4e38547243784db4240698c65800fcb13a255e178e00a8b1f4f07309cca9",
+    "storage-density/successors/gas-thermodynamics-v1/results/first-capture.json": "254f5967c40a2eea1796de3792ffff122836dc1d3bf4794d7f4a487bef3945bc",
+    "storage-density/successors/gas-thermodynamics-v1/results/fit-boundary.json": "336decb9172794633b0574b556ddda13aa78c366d84e61582267bbcd96b6ea63",
+    "storage-density/successors/gas-thermodynamics-v1/results/receipt.json": "bfcba605a938abad4f4a0142b18fcf5caad9def54d5f644fd7bed7af7aaf0f8c",
+    "storage-density/successors/gas-thermodynamics-v1/results/replay-verification.json": "37efa9973743bbed8cd414408518a212be4b22de9674059acb1753f73d28b93a",
+    "storage-density/successors/gas-thermodynamics-v1/schema.json": "38975ea29e33e47c53c62da77135ea3c8c50f5a5863b98ebcf52425358a95d6f",
+    "storage-density/successors/gas-thermodynamics-v1/scripts/study.py": "ee91c433173ff9f5b5627b9fee69eef895026f3b85e0d19d7e1f5872070a3888",
+    "storage-density/successors/gas-thermodynamics-v1/source-audit.json": "c94609226b9e6d8171d0d2aa19103c30f2f85f39c90d3e14a14a01a3f65088bc",
+    "storage-density/successors/gas-thermodynamics-v1/src/gas_thermodynamics_v1.py": "c859428df77d5fccc6bcbe887b8fd2346e99d93f893505db5ee1450b4de12b6b",
+    "storage-density/successors/gas-thermodynamics-v1/tests/test_gas_thermodynamics_v1.py": "c638ea4cd14de52b0741d3988e83c2a6241b4af1fcaf555294de311c415c163c",
+    "storage-density/successors/measured-voltage-intake-v1/README.md": "4c55d23f017b6c0e05d2526df1aa57434c025171df8cdc612114aa5490c48da5",
+    "storage-density/successors/measured-voltage-intake-v1/acquisition.json": "b8b64e23f09b9e8fb7da0febbfbbae2c332a6b7493b724b607a6b7634e7aa9c3",
+    "storage-density/successors/measured-voltage-intake-v1/protocol-initial.json": "a3905d864378497c1629afbb7b1f58091e5ac462d18aacd6f83b392afce77363",
+    "storage-density/successors/measured-voltage-intake-v1/protocol.json": "5cb7dfd355636a7a72de4f62b394205ae7d5a62548f376a3753959ebd525a802",
+    "storage-density/successors/measured-voltage-intake-v1/results/cross-cell-duplicate-audit.json": "5e7ce8896814aedec7ffbaefd8f3b187079d4404cca64cae007880384d3c1953",
+    "storage-density/successors/measured-voltage-intake-v1/results/initial-chronology-only-audit.json": "75772e88e87bb1807c2a6d4ff92a785cc06a5de6d70dc3b77628f8cce42feb3f",
+    "storage-density/successors/measured-voltage-intake-v1/results/intake-audit.json": "ce4a2d4e2b01282357c031690b4a16f84174433d033dfc4bc6befc303cadfcdb",
+    "storage-density/successors/measured-voltage-intake-v1/source/SOURCE-LICENSE.txt": "39a6c6bae7fa41b0391153c681381c22799350eec6816621b5256f434545edd3",
+    "storage-density/successors/measured-voltage-intake-v1/source/SOURCE-README.md": "df4ffbf17177a72d98e2acd6ee9b1d2f6811a17f40d157a7501d0bf156ab1750",
+    "storage-density/successors/measured-voltage-intake-v1/source/charge_discharge_voltage_curves__dchg_apreh171000701957.csv": "da720079824b33f1bceb7b18399f3a9396c6d2ee0124aa3cb8892b00e71f3e50",
+    "storage-density/successors/measured-voltage-intake-v1/source/charge_discharge_voltage_curves__dchg_apreh171000707901.csv": "ce5d8daef7738fcd81fe83f34a243aeaff217e114bf2cf7725207870d585b8f7",
+    "storage-density/successors/measured-voltage-intake-v1/src/measured_voltage_intake_v1.py": "e14193ac9424adb0e3786e4fdc43566ef3a453cf30bcd17d0a8bd97b034aaf6e",
+    "storage-density/successors/measured-voltage-intake-v1/tests/test_intake.py": "3ae985217bdb28869ea21b9ea810441dcd4c234b724724273c791cc63f3c6cbd",
+    "storage-density/successors/standard-thermodynamics-v1/README.md": "db2282c96c26736104011ba5c429be494ef8c57b8f3211d38d40b24e0d60e8fc",
+    "storage-density/successors/standard-thermodynamics-v1/freeze.json": "190e2f225e66fa284ae0cf6a1b13ae70f790048ef5774558a989e70f481c3f25",
+    "storage-density/successors/standard-thermodynamics-v1/protocol.json": "bbc470742398c0ac46b6f6044647c25eb5b847b45aa48586f2d50c048038ffc8",
+    "storage-density/successors/standard-thermodynamics-v1/receipt.json": "afbeb7da3488e1107835492d8cc3ea4e8d256920978380442ab360672167a564",
+    "storage-density/successors/standard-thermodynamics-v1/reference.json": "73905059084b61a8cd8efb12e612a6d01ab31200f50094316b8f25df2cbdbc19",
+    "storage-density/successors/standard-thermodynamics-v1/results/diagnostics.json": "37057360b7b29864bf7b6e32c1667ed93f90ea5a6572fb8bcfb08846f3e5ab68",
+    "storage-density/successors/standard-thermodynamics-v1/results/ideal_gas-oxygen-external.json": "095aba5efdba25945d83532b440ff62f407a53d0d01ae7cf57af65a1c6181b78",
+    "storage-density/successors/standard-thermodynamics-v1/results/ideal_gas-oxygen-onboard.json": "c67754acfd50df802f8fdb6f8d0a61b3e33e5d0cdad26fa00b73bbd889891189",
+    "storage-density/successors/standard-thermodynamics-v1/results/liquid-oxygen-external.json": "bbc63d7813ba0f82a522e6ee71911bb3059146243b8a985d64f5f87bd047d7c2",
+    "storage-density/successors/standard-thermodynamics-v1/results/liquid-oxygen-onboard.json": "dbcd4a0fd605a22b46227bef1a6d4385f916901dfc8e722a64455399a9d19c5f",
+    "storage-density/successors/standard-thermodynamics-v1/schema.json": "73021abe16fafd3c1dcf0f3325cb557492043f7f6bff85bf5c3b514186fb1704",
+    "storage-density/successors/standard-thermodynamics-v1/scripts/study.py": "361602ba17a68d8a705e2afbc2d9f744c1cc0e7059cd0d32d4587c00cf12c18d",
+    "storage-density/successors/standard-thermodynamics-v1/src/standard_thermodynamics_v1.py": "4efcfda54707625ecceed19d1586bc4c44456b5799604a75f41b36410ff06d63",
+    "storage-density/successors/standard-thermodynamics-v1/tests/test_standard_thermodynamics_v1.py": "4e82f1de2a63de870a26d927a5b0f1d9a1ce106f35ff917190b8b8b98119c691",
+    "storage-density/successors/standard-thermodynamics-v1/verification.json": "53a0a461cea1794f33ea8f7a79e394ca26b3bc0924d1f3dfa181978bc509f6e6",
+    "storage-density/successors/water-nonideality-v1/README.md": "c6b9b149b7774455d63caa85baca554ac8a0bc7c5a9d217a9024e6df984559e5",
+    "storage-density/successors/water-nonideality-v1/benchmarks.json": "782399e9866c4492ad1db2faa3b4818b31a6148a196b6462ba62d9a35728bd35",
+    "storage-density/successors/water-nonideality-v1/coefficients.json": "0e5e2e4f9e1abc1ab3b2ad6f1124e2cd3e89f7e2416f524d6a748e7d999a01b2",
+    "storage-density/successors/water-nonideality-v1/freeze.json": "a1cbebcddbfa04f59998a045ac0d78a5f0eafe536cf69488e5c0b637dba8c58b",
+    "storage-density/successors/water-nonideality-v1/independent_check.py": "2c890b7689d662e95476c32fbcb74015b86fb9e8f662f8609416e45bfdd7123b",
+    "storage-density/successors/water-nonideality-v1/matrix.json": "5d6d4e686e8c1247977e3c75fe3048bd944c017bcab1b7abc4851056ee1ee239",
+    "storage-density/successors/water-nonideality-v1/protocol.json": "1b951eb4f800ec4ff1d146f150ff55c3bd9054465120e18c87570c2e22f118e6",
+    "storage-density/successors/water-nonideality-v1/reference.md": "a427f709ece2823ee8eb50f21ff23be7b43033b67a6bb3add22fde7d57a0b5ef",
+    "storage-density/successors/water-nonideality-v1/results/capture-claim.json": "a06a81b29a16431a88653bc4340a052086f1dceb57c62d70d19361ebcc332037",
+    "storage-density/successors/water-nonideality-v1/results/independent-claim.json": "177f9d2c5ade478de5ac44f4bb9d86d113956dd9bcc8cee6321a4bac12cec6e5",
+    "storage-density/successors/water-nonideality-v1/results/independent.json": "f2fd72b861a28a001934c407f5ffd6c62bcc7c3951c993e73662d893dacf1e01",
+    "storage-density/successors/water-nonideality-v1/results/study.json": "690c82630c4db05e8de00f1481df31e3301230f05cbeb84211d64a9760af0071",
+    "storage-density/successors/water-nonideality-v1/results/study.json.artifact.json": "0da4b4892a06f4b4d4fdcb1aa310917e4230134ba62ca758f24aea03bfd7b2ae",
+    "storage-density/successors/water-nonideality-v1/source-contract.json": "5fb0c9c125248a32bbc3a290398c0c49d46fc12603a5c6b4a2135c9cf38676a9",
+    "storage-density/successors/water-nonideality-v1/sources/IF97-Rev.pdf": "c92f887e989cbf074af1fa982083dc54195d57691eab4fbc950ef6098d4cf1f4",
+    "storage-density/successors/water-nonideality-v1/study.py": "b96ca4bfa4c6817bcebcaca841106c7ef2b2d4479265771b5cc871d2993e0ffc",
+    "storage-density/successors/water-nonideality-v1/tests/test_thermodynamics.py": "28c44f0c46d83d2f15487cc27c9c70a6ebacf64c294eb857122bd1e3c3ae2dfc",
+    "storage-density/successors/water-nonideality-v1/thermodynamics.py": "906555abd9e4d0eaa7486861433e4bd2a685430749468f98db702bd2241c301e",
+    "storage-density/tests/unit/test_comparison.py": "b24f4025a193a6c302ee7720dca6ce12143c7d5ef9497bed980c9b6d48aa01b5",
+    "storage-density/tests/unit/test_model.py": "05e43280489d93518b7630025f16607730cb9d3c417c9097d2b88336e87a632d"
+  },
+  "first_independent": {
+    "bytes": 56089,
+    "cases": 9,
+    "comparisons": 509,
+    "errors": 0,
+    "maximum_absolute_numerical_difference": "4.470469477209127419558256896550425190658252869402101990315263E-66",
+    "sha256": "f2fd72b861a28a001934c407f5ffd6c62bcc7c3951c993e73662d893dacf1e01"
+  },
+  "first_primary": {
+    "bytes": 39960,
+    "cases": 9,
+    "failed": 0,
+    "sha256": "690c82630c4db05e8de00f1481df31e3301230f05cbeb84211d64a9760af0071"
+  },
+  "freeze_sha256": "a1cbebcddbfa04f59998a045ac0d78a5f0eafe536cf69488e5c0b637dba8c58b",
+  "goal_status": "active",
+  "limits": [
+    "FND validation passed only in the existing compatible3.12 environment; base3.11 currently has neither jsonschema nor referencing.",
+    "IF97 source gas constant and mass-specific reference remain distinct from earlier NIST molar chemical values; no full reaction correction follows.",
+    "Program-check rounding and arithmetic tolerances are not empirical uncertainties or physical validation.",
+    "The new FND artifact and derived summary have current raw hashes/bytes/timestamps; historical ns equality is claimed only for12sealedfiles and17replay-snapshottedfiles.",
+    "No Git commit/branch/push/PR, large source export, fresh install or recovered-laptop data integration."
+  ],
+  "native_preservation": {
+    "bytes": 9328828,
+    "files": 254,
+    "hash_bytes_string_ns_drift": [],
+    "old_freeze_bindings": [
+      {
+        "bindings": 23,
+        "drift": [],
+        "freeze_path": "protocols/freeze.json",
+        "map": "files_sha256"
+      },
+      {
+        "bindings": 6,
+        "drift": [],
+        "freeze_path": "successors/standard-thermodynamics-v1/freeze.json",
+        "map": "source"
+      },
+      {
+        "bindings": 143,
+        "drift": [],
+        "freeze_path": "successors/standard-thermodynamics-v1/freeze.json",
+        "map": "prior_work"
+      },
+      {
+        "bindings": 13,
+        "drift": [],
+        "freeze_path": "successors/gas-thermodynamics-v1/freeze.json",
+        "map": "files"
+      },
+      {
+        "bindings": 157,
+        "drift": [],
+        "freeze_path": "successors/gas-thermodynamics-v1/freeze.json",
+        "map": "prior_work"
+      }
+    ]
+  },
+  "recorded_at": "2026-11-17T08:25:27.958564+00:00",
+  "replay": {
+    "all4_commands_passed": true,
+    "artifact_exact_bytes_replayed_in_existing_3_12": true,
+    "exact_first_primary_and_independent_bytes_both_runtimes": true,
+    "first17_files_hash_bytes_and_string_ns_unchanged": true
+  },
+  "schema": "en02-water-nonideality-verification-v1",
+  "scientific_result": {
+    "H2_O2_nonideality": false,
+    "chemical_reference_harmonized": false,
+    "device_performance_or_operating_authority": false,
+    "maximum_absolute_Z_departure_case": {
+      "Z": "0.9560749656114817172332095115000468851874459372683359587106235128792353",
+      "Z_minus_1": "-0.04392503438851828276679048849995311481255406273166404128937648712076473",
+      "case_id": "T500-p1",
+      "cp_residual_kJ_kg_K": "0.3263983616501275176005298977507953842534146945373922920668769403140499",
+      "g_residual_kJ_kg": "-9.761378602026192371552886522512396788262156337723208382513768645579182",
+      "h_residual_kJ_kg": "-41.06273338362201251687482837905983779126641357263955313733311946724330",
+      "pressure_MPa": "1",
+      "s_residual_kJ_kg_K": "-0.06260270956319164029064388371309488200600851446983268950963870164332822",
+      "specific_volume_departure_percent": "-4.39250343885182827667904884999531148125540627316640412893764871207647300",
+      "temperature_K": "500"
+    },
+    "new_measurements": 0,
+    "physical_validation": false,
+    "volume_departure_is_reaction_energy_error": false
+  },
+  "scope": "EN02 water-only IF97 Region2 own-ideal departures; local evidence, whole portfolio goal remains active.",
+  "source_seal": {
+    "before_registered_evaluation": true,
+    "hash_bytes_string_ns_unchanged": true,
+    "scientific_files": 12
+  },
+  "status": "PASS_COMPUTATIONAL_WITH_EXPLICIT_OPTIONAL_ENVIRONMENT_LIMIT",
+  "storage": {
+    "bounded_source_PDF_bytes": 406950,
+    "first_reports_combined_bytes": 96049,
+    "free_GiB_at_preflight": 2.1,
+    "guard_exit_code": 2,
+    "installations": 0,
+    "new_environments": 0,
+    "required_GiB_with_4_GiB_estimate": 34.0
+  }
+}

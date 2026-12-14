@@ -1,0 +1,14 @@
+{
+  "schema_version":"henry-comparison-development/1",
+  "performed_before_seal_and_registered_comparisons":true,
+  "registered_PR_states_or_IAPWS_benchmark_outputs_evaluated_in_development":false,
+  "published_coefficients_and_program_values_exposed":true,
+  "pseudo_fluid":{"T_K":"560","P_Pa":"850000","identical_Tc_K":"800","different_Tc_K":["100","200","800"],"pc_Pa":"5000000","acentric":"0.1"},
+  "pseudo_correlation":{"Tc_K":"800","pc_Pa":"5000000","zero_coefficients_limit":"kH=p_sat=pc","nonzero_test_coefficients":{"saturation_a1":"-1.2","saturation_a2":"0.3","A":"-2","B":"1.5","C":"0.7"}},
+  "coverage":["Synthetic Henry pressure identity and distinct fractional-power/Horner arithmetic","Identical-fluid trace phi equals solvent phi","Closed trace coefficient versus extensive Helmholtz derivative","Inactive interaction pairs and pure-solvent root invariance","Domain refusal,private precision context,strict JSON and8/21/42/126 count assertions"],
+  "initial_runtime_tests":{"3.12":{"tests":7,"failures":0},"3.11":{"tests":7,"failures":0}},
+  "final_preseal_runtime_tests":{"3.12":{"tests":9,"failures":0},"3.11":{"tests":9,"failures":0}},
+  "official_PDF_visually_checked_pages":[2,3,6,8],
+  "new_dependencies_or_environments":0,
+  "empirical_validation":false
+}

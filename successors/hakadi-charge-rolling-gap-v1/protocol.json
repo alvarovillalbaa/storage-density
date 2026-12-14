@@ -1,0 +1,14 @@
+{
+  "study": "en02/hakadi-charge-rolling-gap/1.0.0",
+  "instantaneous_gap_verification_sha256": "3e06d23e2014c132b7ff983c59d77483b718e328d85700854d1d58829a37cc56",
+  "rolling_spans_ms": [1000, 2500],
+  "target_bracket_width_A": "1/100000",
+  "outer_current_units_per_A": 1000000,
+  "maximum_subdivisions_per_case": 8192,
+  "relative_probe_step_ms": 500,
+  "case_counts": [80, 81, 82],
+  "question": "At the selected original caps and with the same power and fixed-quarter feasibility requirements, what is the least possible worst-case current gap when the comparison uses every elapsed-time-aligned moving window of one second or 2.5 seconds?",
+  "method": "Keep the inherited uncertainty bounds and fixed-quarter tests. At given starts integrate the exact piecewise-quadratic rolling mean difference, splitting when either stream enters or leaves a native current interval. Check each segment's endpoints and any interior root of the derivative. Lower-bound the peak across pairs of start pieces with exact rolling-mean intervals at fixed relative probes and at the midpoint pair's peak time. Subdivide competitive boxes. Add twice the independent current-bias radius to the nominal peak envelope.",
+  "audit": "Reparse the observed traces and repeat with exact quadrature, the reverse joint sweep and direct current integration at each moving-mean extremum. Check the power, voltage and quarter-current constraints in each attaining pair.",
+  "scope": "A per-window comparison across averaging conventions in independent charge records. Instrument bandwidth and synchronous pack behavior require separate evidence."
+}

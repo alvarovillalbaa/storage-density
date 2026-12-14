@@ -1,0 +1,85 @@
+{
+  "certified_cases": 0,
+  "checks": 73720,
+  "empirical_validation": false,
+  "errors": [],
+  "freeze_sha256": "687b5fdbd5a8fa9979e62e9289a5898803c1691a2e3019a1b677b9e39ff04e65",
+  "reference_cases": [
+    {
+      "accepted_leaves": 4093,
+      "candidate_endpoint_upper_exact": "99562789946770038619641/2500000000000000000000000000000000000000000000000000000000000000",
+      "certified": false,
+      "checks": 12288,
+      "errors": [],
+      "kij": "-0.05",
+      "minimum_recomputed_leaf_lower_exact": "-15375684555824813365388119680101768507248900852159507369575349/15625000000000000000000000000000000000000000000000000000000000000000",
+      "observation_id": "Cramer1982-water-25",
+      "scope": "Complete domain partition plus analytic tails and both algebraic functional bounds.Shared directed Decimal/interval jet trusted kernel is disclosed;not independent physical validation.",
+      "unresolved_cells": 6
+    },
+    {
+      "accepted_leaves": 4091,
+      "candidate_endpoint_upper_exact": "1713955204767640864927407/100000000000000000000000000000000000000000000000000000000000000000",
+      "certified": false,
+      "checks": 12282,
+      "errors": [],
+      "kij": "0",
+      "minimum_recomputed_leaf_lower_exact": "-91917736040910161210211717732387069429245709067104893205696043/100000000000000000000000000000000000000000000000000000000000000000000",
+      "observation_id": "Cramer1982-water-25",
+      "scope": "Complete domain partition plus analytic tails and both algebraic functional bounds.Shared directed Decimal/interval jet trusted kernel is disclosed;not independent physical validation.",
+      "unresolved_cells": 10
+    },
+    {
+      "accepted_leaves": 4092,
+      "candidate_endpoint_upper_exact": "-34337893389098571083669/5000000000000000000000000000000000000000000000000000000000000000",
+      "certified": false,
+      "checks": 12285,
+      "errors": [],
+      "kij": "0.05",
+      "minimum_recomputed_leaf_lower_exact": "-97273728711760059822120166475086959940168877262915248648244737/100000000000000000000000000000000000000000000000000000000000000000000",
+      "observation_id": "Cramer1982-water-25",
+      "scope": "Complete domain partition plus analytic tails and both algebraic functional bounds.Shared directed Decimal/interval jet trusted kernel is disclosed;not independent physical validation.",
+      "unresolved_cells": 8
+    },
+    {
+      "accepted_leaves": 4092,
+      "candidate_endpoint_upper_exact": "-2528600463405670756187597/100000000000000000000000000000000000000000000000000000000000000000",
+      "certified": false,
+      "checks": 12285,
+      "errors": [],
+      "kij": "-0.05",
+      "minimum_recomputed_leaf_lower_exact": "-490138001127358685065280434699345148064325470918142781101775049/500000000000000000000000000000000000000000000000000000000000000000000",
+      "observation_id": "Cramer1982-water-26",
+      "scope": "Complete domain partition plus analytic tails and both algebraic functional bounds.Shared directed Decimal/interval jet trusted kernel is disclosed;not independent physical validation.",
+      "unresolved_cells": 8
+    },
+    {
+      "accepted_leaves": 4093,
+      "candidate_endpoint_upper_exact": "278726560891577380032019/10000000000000000000000000000000000000000000000000000000000000000",
+      "certified": false,
+      "checks": 12288,
+      "errors": [],
+      "kij": "0",
+      "minimum_recomputed_leaf_lower_exact": "-97825260585477489866272068012183477821247053674818984275871911/100000000000000000000000000000000000000000000000000000000000000000000",
+      "observation_id": "Cramer1982-water-26",
+      "scope": "Complete domain partition plus analytic tails and both algebraic functional bounds.Shared directed Decimal/interval jet trusted kernel is disclosed;not independent physical validation.",
+      "unresolved_cells": 6
+    },
+    {
+      "accepted_leaves": 4093,
+      "candidate_endpoint_upper_exact": "780897287678921748221559/100000000000000000000000000000000000000000000000000000000000000000",
+      "certified": false,
+      "checks": 12288,
+      "errors": [],
+      "kij": "0.05",
+      "minimum_recomputed_leaf_lower_exact": "-246128223139686938398745921079996508053608646295434644034523943/250000000000000000000000000000000000000000000000000000000000000000000",
+      "observation_id": "Cramer1982-water-26",
+      "scope": "Complete domain partition plus analytic tails and both algebraic functional bounds.Shared directed Decimal/interval jet trusted kernel is disclosed;not independent physical validation.",
+      "unresolved_cells": 6
+    }
+  ],
+  "status": "PASS",
+  "study_sha256": "9edb3df7089021c441ee11dae3a372eb499f1c7a3e840837e9e84b8dcd6cd7df",
+  "trust_boundary": "Directed Decimal elementary arithmetic and interval jets shared by both expressions;complete-leaf readback and analytic-tail proofs,not a second independent interval library.",
+  "version": "en02/binary-global/1.0.0"
+}

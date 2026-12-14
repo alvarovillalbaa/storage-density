@@ -1,0 +1,19 @@
+{
+  "recorded_at": "2026-11-21T16:39:35.982Z",
+  "status": "REFUSED",
+  "transport": "existing_Node_tool_fetch",
+  "plan_path": "acquisition-transport-v1.0.1.json",
+  "url": "https://data.mendeley.com/public-files/datasets/98thdkgp8z/files/8f1c2470-88ef-46af-9b9f-a806248b3a06/file_downloaded",
+  "raw_path": "raw/nmc-complete-node.zip",
+  "HTTP_status_chain": [],
+  "selected_headers": {},
+  "body_bytes": 0,
+  "body_sha256": null,
+  "retries": 0,
+  "signed_redirect_queries_or_cookies_retained": false,
+  "error": {
+    "name": "TypeError",
+    "code": "ENOTFOUND",
+    "message": "fetch failed"
+  }
+}

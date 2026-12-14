@@ -1,0 +1,13 @@
+{
+  "study": "en02/lfp-entropy-retuning/1.0.0",
+  "quartic_entropy_receipt_sha256": "aeb2f74c6769ba65ab98e1008d4ce7274d0b9f46797e4abfcd1b5a0781572006",
+  "li_poor_partition_x": "0.33",
+  "upper_apex_exclusion_cells": 128,
+  "test_warming_at_x": "0.53",
+  "test_li_rich_closure_at_x": "0.762",
+  "li_poor_apex_cells": 96,
+  "contact_cells_per_axis": 24,
+  "bound_rounding_denominator": 1000000000000,
+  "audit_subdivisions_per_apex_cell": 2,
+  "lineage": "The midpoint-coefficient reconnaissance motivated the partition, the curvature witnesses and the tangent-gap test at the lower end of the inherited upper-contact band. The full-domain proof is evaluated after sealing."
+}

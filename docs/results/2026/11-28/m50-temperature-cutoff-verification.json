@@ -1,0 +1,175 @@
+{
+  "status": "PASS",
+  "study": "en02/m50-temperature-cutoff/1.0.0",
+  "date": "2026-11-28",
+  "checkout_head": "1c5ff09917a07c2445f23d378ee9869cae766311",
+  "freeze_sha256": "0fb827bd78e371cfd94857618904ad974341a9bdae32c673f155c35a3b9e02f9",
+  "study_sha256": "f2028220cc63b8fb16618769b2983e4436af9cb53fc3f5b58a881f61e82716f6",
+  "source": {
+    "doi": "10.5281/zenodo.4032561",
+    "cells": [
+      "02",
+      "03",
+      "04"
+    ],
+    "anchor_currents_A": [
+      0.5,
+      7.5
+    ],
+    "query_currents_A": [
+      2.5,
+      5
+    ],
+    "cutoff_band_V": [
+      3,
+      3.2
+    ]
+  },
+  "results": {
+    "full_band_improvements": 12,
+    "no_censored_roles": true,
+    "positive_energy_bias_throughout": true,
+    "channels": {
+      "cell_over_chamber": {
+        "count": 6,
+        "error_Wh": {
+          "donor": {
+            "arg_supremum": [
+              "03",
+              "5/2",
+              3,
+              "point"
+            ],
+            "range": [
+              0.098025193,
+              0.205750936
+            ]
+          },
+          "zero": {
+            "arg_supremum": [
+              "03",
+              "5",
+              3.1979901789425322,
+              "point"
+            ],
+            "range": [
+              0.163356921,
+              0.342930586
+            ]
+          }
+        },
+        "gain_Wh": [
+          0.064231795,
+          0.161361413
+        ],
+        "landmark_mae_Wh": {
+          "3": {
+            "donor": 0.149145462,
+            "zero": 0.220491223
+          },
+          "16/5": {
+            "donor": 0.14210749,
+            "zero": 0.277794776
+          },
+          "31/10": {
+            "donor": 0.125813159,
+            "zero": 0.211280261
+          }
+        },
+        "points_or_limits": 4971
+      },
+      "cell_temperature": {
+        "count": 6,
+        "error_Wh": {
+          "donor": {
+            "arg_supremum": [
+              "03",
+              "5/2",
+              3,
+              "point"
+            ],
+            "range": [
+              0.092498838,
+              0.198685854
+            ]
+          },
+          "zero": {
+            "arg_supremum": [
+              "03",
+              "5",
+              3.1979901789425322,
+              "point"
+            ],
+            "range": [
+              0.163356921,
+              0.342930586
+            ]
+          }
+        },
+        "gain_Wh": [
+          0.068371663,
+          0.171450397
+        ],
+        "landmark_mae_Wh": {
+          "3": {
+            "donor": 0.143566811,
+            "zero": 0.220491223
+          },
+          "16/5": {
+            "donor": 0.132100545,
+            "zero": 0.277794776
+          },
+          "31/10": {
+            "donor": 0.119174981,
+            "zero": 0.211280261
+          }
+        },
+        "points_or_limits": 4983
+      }
+    },
+    "surface_temperature_worst_case": {
+      "cell": "03",
+      "query_A": 2.5,
+      "cutoff_V": 3,
+      "observed_Ah": 4.644410283,
+      "predicted_Ah": 4.694908682,
+      "voltage_mismatch_Wh": 0.046215787,
+      "charge_reach_Wh": 0.152470066
+    }
+  },
+  "checks": {
+    "owner_unit_tests_passed": 25,
+    "workspace_unit_tests_passed": 23,
+    "focused_tests_per_interpreter": 2,
+    "rebound_and_censor_audit": "PASS",
+    "independent_audit": {
+      "breakpoints_checked": 3326,
+      "cell_current_channel_cases": 12,
+      "measured_cells": 3,
+      "open_intervals_checked": 3314,
+      "source_discharge_traces": 12,
+      "status": "PASS",
+      "study_sha256": "f2028220cc63b8fb16618769b2983e4436af9cb53fc3f5b58a881f61e82716f6",
+      "work_order_subintervals": 3314
+    },
+    "export_files": 78,
+    "replay_python": "Python 3.11.16",
+    "audit_python": "Python 3.12.14",
+    "incorrect_pin_refusals": 2
+  },
+  "evidence_scope": "Exact first-contact comparisons on piecewise-linear measured and conditional prediction traces. Uses recorded query temperatures and all three previously exposed cells. Prospective estimation, physical thermal calibration and pack transfer remain open.",
+  "files_sha256": {
+    "successors/m50-temperature-cutoff-v1/README.md": "34fe6428f894bc88adb989c74371b41852d4b5d20138e4a63eb26f2ac7fd64dc",
+    "successors/m50-temperature-cutoff-v1/audit_cutoff.py": "6923acc58f5385dbb36b62129f2a5641652676add8cb757791cc8c6bbef35400",
+    "successors/m50-temperature-cutoff-v1/cutoff_band.py": "b7362ec48a9de9f1b9a114552d5bddb0bc677029c1dd5d164dcc593a807fca9f",
+    "successors/m50-temperature-cutoff-v1/freeze.json": "0fb827bd78e371cfd94857618904ad974341a9bdae32c673f155c35a3b9e02f9",
+    "successors/m50-temperature-cutoff-v1/protocol.json": "52a721dd20311945a180b2b5b01b0c42d2a7796bcd22a8cfa754e13020e7bed4",
+    "successors/m50-temperature-cutoff-v1/results/audit.json": "6c437493643190c93b3e28b82ba848ba895dd4796aa213087aaa013b5050c821",
+    "successors/m50-temperature-cutoff-v1/results/export-manifest.json": "3957f1f13ec3d5282d341bf466299938ef8fa6e023286259b1803b708e385032",
+    "successors/m50-temperature-cutoff-v1/results/first-attempt.json": "a6fcd1feb8d4f6777a02280102fddd3e76d4d478fe3457631ea18c53d5b01faf",
+    "successors/m50-temperature-cutoff-v1/results/study.json": "f2028220cc63b8fb16618769b2983e4436af9cb53fc3f5b58a881f61e82716f6",
+    "successors/m50-temperature-cutoff-v1/run_cutoff.py": "3fe8dc0460b8b5a31ccfb74676a404a2a40e0407eebc0a088d4a017483fc8b31",
+    "successors/m50-temperature-cutoff-v1/tests/test_cutoff_band.py": "09f82e8ca2a9526dc3bf8d80993f03d4d948a1716404f15f430bfef8dff92842",
+    "docs/results/2026/11-28/m50-temperature-cutoff-findings.md": "b5a313d79c57aea638a589d289e234bddfcd968e473f31a22396b6f495b1fc29"
+  }
+}

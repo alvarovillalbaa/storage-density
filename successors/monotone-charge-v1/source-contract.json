@@ -1,0 +1,318 @@
+{
+  "files": {
+    "docs/references/measured-voltage-intake-v1.md": {
+      "bytes": 8449,
+      "sha256": "3ec6548e97a3a3d8f566771f8f0379472e5cab604feebcc04627c42ff47627a5"
+    },
+    "docs/references/model.md": {
+      "bytes": 5820,
+      "sha256": "acad2805512cba62c77d5697477c5be8d6f3a445d7c54dbee25f66f297485294"
+    },
+    "docs/sources/EN-02-storage-density.md": {
+      "bytes": 14152,
+      "sha256": "735fff24a05820b5fae6cc264c772207dc534555c632d9332b55684b561dc973"
+    },
+    "protocols/freeze.json": {
+      "bytes": 2722,
+      "sha256": "363ebd3ffc080c96aef0c34f90e889f4479244227f97aa92bb506fac7f2a52a1"
+    },
+    "successors/continuous-rc-energy-v1/freeze.json": {
+      "bytes": 894,
+      "sha256": "2b1f2907e2cd34ae007ffee64801c4ddaa8afce8963e1f48b470e546e9accbba"
+    },
+    "successors/continuous-rc-energy-v1/protocol.json": {
+      "bytes": 2920,
+      "sha256": "9b2341b5bdf3abc31732e38bde2bc7097c8703ffc9758e00b4383afbe51ef03d"
+    },
+    "successors/continuous-rc-energy-v1/results/independent.json": {
+      "bytes": 31150,
+      "sha256": "099680a399947b88fd5ae449c86e2585a7de705d42acef98f49594342601f45d"
+    },
+    "successors/continuous-rc-energy-v1/results/study.json": {
+      "bytes": 284149,
+      "sha256": "3c517fc377ff62e9923cc16be68b088f1ad931012061e4c1e04518c4be13a728"
+    },
+    "successors/initial-polarization-v1/freeze.json": {
+      "bytes": 906,
+      "sha256": "53cbf2de65b4f9458e95ee4809b2db0c1d4cecb2ddb5f08177ba3bbcdb59c320"
+    },
+    "successors/initial-polarization-v1/protocol.json": {
+      "bytes": 3253,
+      "sha256": "1ff6345308b5036dbfa0477a70a55fe9d6e513d1a7c1737bf9dc478347434206"
+    },
+    "successors/initial-polarization-v1/results/independent.json": {
+      "bytes": 1140,
+      "sha256": "8cf04c9021588eb49080064ac0c79de221e0220f687e8874321ef00ca6359b18"
+    },
+    "successors/initial-polarization-v1/results/study.json": {
+      "bytes": 525735,
+      "sha256": "f9e21b6709056ab74d49022a3f8ac3c12439a560cd5d2152c9e860c0c371bb5a"
+    },
+    "successors/measured-voltage-intake-v1/README.md": {
+      "bytes": 1543,
+      "sha256": "4c55d23f017b6c0e05d2526df1aa57434c025171df8cdc612114aa5490c48da5"
+    },
+    "successors/measured-voltage-intake-v1/acquisition.json": {
+      "bytes": 3924,
+      "sha256": "b8b64e23f09b9e8fb7da0febbfbbae2c332a6b7493b724b607a6b7634e7aa9c3"
+    },
+    "successors/measured-voltage-intake-v1/protocol-initial.json": {
+      "bytes": 2182,
+      "sha256": "a3905d864378497c1629afbb7b1f58091e5ac462d18aacd6f83b392afce77363"
+    },
+    "successors/measured-voltage-intake-v1/protocol.json": {
+      "bytes": 2203,
+      "sha256": "5cb7dfd355636a7a72de4f62b394205ae7d5a62548f376a3753959ebd525a802"
+    },
+    "successors/measured-voltage-intake-v1/results/cross-cell-duplicate-audit.json": {
+      "bytes": 536,
+      "sha256": "5e7ce8896814aedec7ffbaefd8f3b187079d4404cca64cae007880384d3c1953"
+    },
+    "successors/measured-voltage-intake-v1/results/initial-chronology-only-audit.json": {
+      "bytes": 4527,
+      "sha256": "75772e88e87bb1807c2a6d4ff92a785cc06a5de6d70dc3b77628f8cce42feb3f"
+    },
+    "successors/measured-voltage-intake-v1/results/intake-audit.json": {
+      "bytes": 5594,
+      "sha256": "ce4a2d4e2b01282357c031690b4a16f84174433d033dfc4bc6befc303cadfcdb"
+    },
+    "successors/measured-voltage-intake-v1/source/SOURCE-LICENSE.txt": {
+      "bytes": 1529,
+      "sha256": "39a6c6bae7fa41b0391153c681381c22799350eec6816621b5256f434545edd3"
+    },
+    "successors/measured-voltage-intake-v1/source/SOURCE-README.md": {
+      "bytes": 9723,
+      "sha256": "df4ffbf17177a72d98e2acd6ee9b1d2f6811a17f40d157a7501d0bf156ab1750"
+    },
+    "successors/measured-voltage-intake-v1/source/charge_discharge_voltage_curves__dchg_apreh171000701957.csv": {
+      "bytes": 1215894,
+      "sha256": "da720079824b33f1bceb7b18399f3a9396c6d2ee0124aa3cb8892b00e71f3e50"
+    },
+    "successors/measured-voltage-intake-v1/source/charge_discharge_voltage_curves__dchg_apreh171000707901.csv": {
+      "bytes": 1276664,
+      "sha256": "ce5d8daef7738fcd81fe83f34a243aeaff217e114bf2cf7725207870d585b8f7"
+    },
+    "successors/measured-voltage-intake-v1/src/measured_voltage_intake_v1.py": {
+      "bytes": 12783,
+      "sha256": "e14193ac9424adb0e3786e4fdc43566ef3a453cf30bcd17d0a8bd97b034aaf6e"
+    },
+    "successors/measured-voltage-intake-v1/tests/test_intake.py": {
+      "bytes": 7555,
+      "sha256": "3ae985217bdb28869ea21b9ea810441dcd4c234b724724273c791cc63f3c6cbd"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/README.md": {
+      "bytes": 3304,
+      "sha256": "8c5d94ad1289245feb2da4962dde7d72af786964f0f5397e156c59a2b11fd23a"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/acquisition-plan.json": {
+      "bytes": 2861,
+      "sha256": "80b3f89ca1bbaecf60d5ae0b34d4c96f99e56fa40f89c0697fc08028e83115a8"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/acquisition.json": {
+      "bytes": 2364,
+      "sha256": "442f281c9f0a4c1addf9afb6b315e6134e1f1dfb7ced57e79b2426821ba8b11e"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/audit.py": {
+      "bytes": 9446,
+      "sha256": "24875da374b2bcff4cc3abc909dd86562686ba14c0f77ac2822183be0e8cbcab"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/development.json": {
+      "bytes": 843,
+      "sha256": "a47ed4b61c6ae8e6a2af993c524e14b834238f2698b4e47daac38dc643a74154"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/deviation.json": {
+      "bytes": 984,
+      "sha256": "fba1416c6be33a8b4de1befd59c7805444ff36b36bd29a0125a364bafbd3458f"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/freeze.json": {
+      "bytes": 1689,
+      "sha256": "e9e1520209e36a007961a119950078ca01fe82fc59c5157f0beeb03acda78705"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/ledger.py": {
+      "bytes": 5160,
+      "sha256": "550424a5853ac89a28656e8daf2b71a01d40185350401989956b4219dd3b048d"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/mat5.py": {
+      "bytes": 5612,
+      "sha256": "218a2a5f4a40af7d4212d27fc36a6ca1dc675caf8683908f4808bfa59cf9a01f"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/protocol.json": {
+      "bytes": 2766,
+      "sha256": "429e13847ee7dcc9c87de00d028a97e6be9f17217fb15ccd03d8767fade4e3bc"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/reference.md": {
+      "bytes": 5149,
+      "sha256": "09c061d5cc40518667b898b20978ad11ce752968dee6d870608fc349f4fd36ca"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/reference.py": {
+      "bytes": 1444,
+      "sha256": "aa6e6d8c6b1a3090b7815f536db64fb398778aacc47d2fa3fc891fa6bcb14463"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/results/first-attempt.json": {
+      "bytes": 124,
+      "sha256": "6c897faa1c349bd240f441190c2ca474426fd19673c547ed7b57925ba5a30443"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/results/first-audit-attempt.json": {
+      "bytes": 184,
+      "sha256": "93fe77e568603bab0d5099f44c26ea53a3790ce9b9d5193e07fda08c51108418"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/results/independent.json": {
+      "bytes": 1126,
+      "sha256": "b239c47cafd4f8509c5bd0561059f7a587a655a535c7ac96074521abbe0dd228"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/results/study.json": {
+      "bytes": 334904,
+      "sha256": "691bb7ead8830452c3d41522c8d6bee7e1676fefd3dabe35e794b47f3a2bc565"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/schema-probe-discharge.json": {
+      "bytes": 743,
+      "sha256": "c9ca74d30f94051018c0f501f8b23d04b827e7b73f7855358313ddee1a0cb57a"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/schema-probe.json": {
+      "bytes": 1575,
+      "sha256": "0ab8882bb049faea28f73c196e89bfd1099af534421a1cea7e0fffc0423c153d"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/source-audit.json": {
+      "bytes": 1909,
+      "sha256": "55102a1b8b38ecc25bf3086615365743a4be7eba8844b88d7d4ae8ad026b7f54"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/source-contract.json": {
+      "bytes": 3952,
+      "sha256": "7462e6f9180e67d2613c9d45720c6dcdaae0d977da2a3f930308d9ee7e80c487"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/source/SOURCE-README.txt": {
+      "bytes": 2421,
+      "sha256": "57bbfaac92684314304e4b49b7055458c6a82c03f3634e7fee502427a576e079"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/source/selected-package.zip": {
+      "bytes": 11123439,
+      "sha256": "7fa159be0c4e78d97233ef777587f46270d1389b5d8a21d33c6e7573a8c8e3b8"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/study.py": {
+      "bytes": 7733,
+      "sha256": "63eefb512e8ef73a3647d16e18d903058f85fc163417f4c7b2b041c680f0aa06"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/tests/unit/test_intake.py": {
+      "bytes": 6522,
+      "sha256": "f1ab587ab0993d67025a6a870cbac3845fc5bf5b5ce0c1de494e6bd0f56df208"
+    },
+    "successors/nasa-discharge-intake-v1/README.md": {
+      "bytes": 827,
+      "sha256": "02465a90fb60b84c06e6491ce874f1512b41525c9114fbf88d88ab7d7b511374"
+    },
+    "successors/nasa-discharge-intake-v1/acquisition-outcome.json": {
+      "bytes": 281,
+      "sha256": "8413db840fff288a82696a052dd97812040f072bed8cb3c68f376231789cda25"
+    },
+    "successors/nasa-discharge-intake-v1/acquisition-plan.json": {
+      "bytes": 2357,
+      "sha256": "def75edf333e05364d5cd413b38759f6b1c5a22c20220e51094172860aef5c5f"
+    },
+    "successors/nasa-discharge-intake-v1/outer-directory.json": {
+      "bytes": 1909,
+      "sha256": "128fcfc9b3b90bc456a25940a29600182c8d3ce428f5938344d75ff2dd13adba"
+    },
+    "successors/nasa-discharge-intake-v1/source/outer-central-directory.bin": {
+      "bytes": 910,
+      "sha256": "67a2603c036cb530f5e1d7c27a5c981fa2178586ffde5e738aebcb80d5393017"
+    },
+    "successors/nasa-voltage-model-v1/README.md": {
+      "bytes": 3035,
+      "sha256": "6a878c4d076f9957342f63b8c9cd01a6d17458e6fedfdd3e8adaa7fbf524cbb9"
+    },
+    "successors/nasa-voltage-model-v1/audit.py": {
+      "bytes": 10137,
+      "sha256": "4216aeba67c6ae545e7306e69a21944efbbb3f1815ee457a3428ee38bf8fef17"
+    },
+    "successors/nasa-voltage-model-v1/data.py": {
+      "bytes": 2759,
+      "sha256": "ed759b8debaca46ff44910b6935cbdcb424a6f5ba373afc53a71981cf7bdc490"
+    },
+    "successors/nasa-voltage-model-v1/design.json": {
+      "bytes": 2321,
+      "sha256": "d7fafd7cd62732484e0f48d4192148b331837a9171aeef31f3b643277ca04e4c"
+    },
+    "successors/nasa-voltage-model-v1/development.json": {
+      "bytes": 821,
+      "sha256": "6353e217a6ae3c4d6d967e3c1184af3d8ff7588949bb55a29fd2db61cb35f869"
+    },
+    "successors/nasa-voltage-model-v1/deviation.json": {
+      "bytes": 796,
+      "sha256": "784ec663234bff7da1b2e98bbe7c62206647ecc4884673c9b8c6e995bf8133d0"
+    },
+    "successors/nasa-voltage-model-v1/fit.py": {
+      "bytes": 3023,
+      "sha256": "af2011042fe54d55b5d552440449e9420bb3b5d21d17c7084a5271134dd0d7ee"
+    },
+    "successors/nasa-voltage-model-v1/freeze.json": {
+      "bytes": 1291,
+      "sha256": "b94f803ee701cd8a46fab4f2c7a63193d5fc9f582e6c7824ac44a9d9884480a9"
+    },
+    "successors/nasa-voltage-model-v1/model.py": {
+      "bytes": 2668,
+      "sha256": "49a921fc86eed955e2de84dd4be1342b567eb7f2cbd6213046f9e7de44ee3885"
+    },
+    "successors/nasa-voltage-model-v1/protocol.json": {
+      "bytes": 4849,
+      "sha256": "ed39fe1bea4a7be6b72aa3aa5495edcbfa3f1b3b1501a13fa8615d6f2033b8a4"
+    },
+    "successors/nasa-voltage-model-v1/reference.md": {
+      "bytes": 6051,
+      "sha256": "9def7bbfc17e4b6a915d990db1b1f8cfdd20de6a28779bf0f27f3333d5e1372e"
+    },
+    "successors/nasa-voltage-model-v1/reference.py": {
+      "bytes": 4332,
+      "sha256": "f6677c745bce4bb55e0954dea7fcc22d207aee207ea861cf6809b796abf3c0de"
+    },
+    "successors/nasa-voltage-model-v1/results/evaluation-audit.json": {
+      "bytes": 1286,
+      "sha256": "8c88930c0b0d21b97e4225a71d8cdefc2ced84a3f26eef92c67c8e188769ee1d"
+    },
+    "successors/nasa-voltage-model-v1/results/evaluation.json": {
+      "bytes": 68592,
+      "sha256": "addef2df6ae816f5fb21ea69e6ed3947e39394ef63bbac49df9bc8372f297b17"
+    },
+    "successors/nasa-voltage-model-v1/results/first-evaluate-attempt.json": {
+      "bytes": 296,
+      "sha256": "d934cf4fabb3d30eed7bb8fb0b4062efca0d46868ccdb8410f7bdb2695b8ce8d"
+    },
+    "successors/nasa-voltage-model-v1/results/first-evaluation-audit-attempt.json": {
+      "bytes": 366,
+      "sha256": "90eeeefe4194b2039ec98667d1a2f5729b40b9943a814208dfd5f542d50e244d"
+    },
+    "successors/nasa-voltage-model-v1/results/first-fit-attempt.json": {
+      "bytes": 167,
+      "sha256": "3e24577979cd649d4f2fff2e0975bab9baab19edde45931901f8db01ee61eaea"
+    },
+    "successors/nasa-voltage-model-v1/results/first-fit-audit-attempt.json": {
+      "bytes": 235,
+      "sha256": "6b919d1cdb47ed16c2507b89260fe24ee1eebc586f8902154bd54272d3d64ab2"
+    },
+    "successors/nasa-voltage-model-v1/results/fit-audit.json": {
+      "bytes": 2454,
+      "sha256": "91ba2c21b1c697548f57ab930a75b11751d980f1214c5628514cc6867d537306"
+    },
+    "successors/nasa-voltage-model-v1/results/fit.json": {
+      "bytes": 87113,
+      "sha256": "80e2bb56e3676e41552c117c557f623f3e7be0c682e9111b29900afcc2bf48b1"
+    },
+    "successors/nasa-voltage-model-v1/source-audit.json": {
+      "bytes": 1185,
+      "sha256": "51cea4791cab227fec93f384ce966a2c012e546cb3bc3d343a3c5e9128d711d6"
+    },
+    "successors/nasa-voltage-model-v1/source-contract.json": {
+      "bytes": 8180,
+      "sha256": "c46d692f7938602a4cadef5ed2ae94a4b6cad9e68f95ff3863dc0ff19e6036a7"
+    },
+    "successors/nasa-voltage-model-v1/study.py": {
+      "bytes": 10930,
+      "sha256": "f4016beae539a981aefab708ae4d2456ec5e7577386261ebe5ca981f4c682158"
+    },
+    "successors/nasa-voltage-model-v1/tests/unit/test_voltage.py": {
+      "bytes": 5339,
+      "sha256": "79190e1886ecdbd057e4167923449961260cf999db9b07fab8e05b741a58bcf8"
+    }
+  },
+  "schema_version": "monotone-charge-source-contract/1.0.0",
+  "scope": "Pinned native/source decoder and full frozen quadratic-voltage producer,plus exposed prior diagnostic artifacts;no mutable navigation or copied environment"
+}

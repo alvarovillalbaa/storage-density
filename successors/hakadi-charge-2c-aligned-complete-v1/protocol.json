@@ -1,0 +1,10 @@
+{
+  "study": "en02/hakadi-charge-2c-aligned-complete/1.0.0",
+  "bounded_study_sha256": "38263532776675cc75c71a044eb609097518b4eebdf7c91892f00fb47d5ef6cc",
+  "caps_ticks_descending": [40760, 40400],
+  "maximum_subdivisions": 8192,
+  "inverse_bisections": 18,
+  "question": "Can any finite count satisfy the nominal common-origin charge screen if every voltage-eligible start is included?",
+  "method": "Cover all voltage-eligible start boxes without a power floor. First require a shared nominal charge range and a compatible full-window mean, then require compatibility of each quarter on the quarter-knot partition. If this leaves boxes, use the existing exact count solver with a ceiling derived from a uniform positive power lower bound over all voltage-eligible starts.",
+  "scope": "The nominal net charge is measured from the first observed 2C discharge sample. Fixed starts and nominal channel alignment use the inherited worst static bias corners for power, voltage and quarter-current differences. Use the already frozen bounded study through 128 as a separate crossed check."
+}

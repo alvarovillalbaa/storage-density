@@ -1,0 +1,18 @@
+{
+  "study": "en02/hakadi-charge-instantaneous-gap/1.0.0",
+  "bias_limit_verification_sha256": "7cffd0894ab5926591814e0e95b3108c1ccc8f19f4e225f151972e6be42bfcfe",
+  "current_bias_bound_A": "1/100000",
+  "target_bracket_width_A": "1/100000",
+  "outer_current_units_per_A": 1000000,
+  "maximum_subdivisions_per_case": 8192,
+  "relative_probe_step_ms": 500,
+  "cases": [
+    {"count": 80, "cap_ticks": 40760},
+    {"count": 81, "cap_ticks": 40400},
+    {"count": 82, "cap_ticks": 40400}
+  ],
+  "question": "Among windows meeting the 1 W reserve and worst-case quarter-current tolerance at the selected caps, what is the least possible worst-case instantaneous current difference when their ten-second intervals are aligned by elapsed time?",
+  "method": "Use the inherited voltage bias and independent current offsets. At fixed starts, evaluate the exact peak of the piecewise-linear current difference at the union of both streams' relative knots and the endpoints. Filter pairs of start pieces by the exact rolling power upper bounds and quarter-current intervals. Bound their peak discrepancy using current ranges at fixed relative times and at native knots present in every window in a piece. Retain the best rational-start pair and subdivide boxes with competitive lower bounds. Add twice the independent current-bias radius to the nominal peak envelope.",
+  "audit": "Reparse the observed traces and repeat with exact quadrature, independent current interpolation, the reverse joint sweep and a merged traversal of relative event times. Check the positive-offset peak voltage and quarter difference in each attaining pair.",
+  "scope": "A test of how much instantaneous mismatch can remain after matching the quarter means in disjoint archive windows. Instrument calibration, time synchronization and physically connected series cells require separate evidence."
+}

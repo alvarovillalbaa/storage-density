@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "3e4aec69f1ddda0a235f5f3aaf3dc8c70e07b33aab9c039a30eb5e2755f4a727",
+    "independent.py": "ac481098998e349ea21f9002643534ff4207175b0dda34c6000a7254132650ef",
+    "kernel.py": "cde72f41f5eb05389a2add26123f7aebb3d09bcb14c87009a8961b30f7e9a080",
+    "protocol.json": "f31537386fd44369d323827ba6c443a8de7ebca6d24a51df727302e759c17dc1",
+    "record.py": "09cc6f69d0dcec56dc03de2bedca4bcf678d34829d56e2005496974894905a22",
+    "reference.md": "ead7006ac91fd2a98a7e666b3e5a496c1cdfd6bc75ec197847c8106447197c38",
+    "source-binding.json": "4cdbd863bb7eaa67247e15ac2ab2460635bd258029c29a41760739e4f2812d15",
+    "study.py": "85d175e234bcea1044e546ae2e33af3568e71599ad9635aed9960905ae17c5ea",
+    "tests/unit/test_projection_defect.py": "2f272db2ab5196f12f35030e2318fdd8cb1a38b97b92a4ed15616fe24d0521de"
+  },
+  "recorded_at": "2026-11-22T12:07:51.994653+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "en02/projection-defect/1.0.0"
+}

@@ -1,0 +1,9 @@
+{
+  "study": "en02/yuan-gitt-work-depth/1.0.0",
+  "parent_receipt_sha256": "771a6d3c9a49da1c11a6d0301fe3ac2a2ece5c27549ffdaf2c3745a52d49db86",
+  "bias_mV_per_branch": 5,
+  "alignment": "From the recorded reversal take the last q Ah of charging and first q Ah of discharging, up to each type's inherited common support.",
+  "interpolation": "Piecewise-linear cumulative logged work as a function of logged charge. The knot set is the union of the four oriented branch knots, parent depths, origin and common endpoint.",
+  "primary": "Bound both mean terminal work gaps and the short-minus-long mean gap at every positive matched depth. Classify depth lengths by strict gap sign in the nominal and independent fixed-bias cases. Retain the exact full-depth signed gap and bias budget.",
+  "evidence": "Same ten archival runs, pulse clocks and 40 depth anchors as the parent. No reuse as an independent experiment. Voltage bias is a modeled sensitivity with capacity fixed."
+}

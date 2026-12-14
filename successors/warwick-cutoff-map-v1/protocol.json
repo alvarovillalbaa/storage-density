@@ -1,0 +1,15 @@
+{
+  "version": "en02/warwick-cutoff-map/1.0.0",
+  "question": "Over what cutoff ranges does the measured Warwick cold-retention transfer error have a certified sign, and how does that range change with shared versus independent cutoff offsets?",
+  "parent_receipt_sha256": "fd46173c731cffc11129d35e03aace4e069552ec6c52713ec7976b49b06294af",
+  "cold_C": [0, 10],
+  "start_mV": 2700,
+  "end_mV": 3200,
+  "step_mV": 1,
+  "offset_mV": 25,
+  "modes": ["nominal", "shared_offset", "independent_offsets", "independent_offsets_and_repeats"],
+  "model": "Reuse the parent archive, chronological first crossing with piecewise linear current and voltage, and the exact target-warm times donor-cold divided by donor-warm energy forecast. Retain all four 1C donors and four 2C targets at each cold temperature. Preserve original sample order, zero-duration ties and missing repeat.",
+  "bounds": "Compute exact energies at every millivolt including the offset extensions. In a closed bin, monotonic first-crossing energy supplies bounds at its edges even if the trace voltage is not monotone. A positive or negative bin has that strict error sign at every cutoff and permitted offset or repeat choice. Both signs means each cutoff admits choices of both signs. Shared offset uses a common shift across all four roles and the union of nominal bins it can reach. Independent shifts use energy extrema of all four roles with their correct signs. Either-repeat extrema reuse only observed repeats. Unsupported bins retain censoring or undefined reference energy. Unresolved bins leave the sign open at this resolution.",
+  "primary": "Require at least one millivolt of common negative and common positive nominal ranges among all 16 pairings at each cold temperature. Report all such ranges and ranges under each offset and repeat model, including the width over which every pairing admits both signs. Report the complete 2.7 to 3.2 V domain. No crossing uniqueness inference or independent-specimen replication claim.",
+  "limits": "Retrospective sensitivity in the same eight LG M50 cells. Temperature is a recorded chamber setpoint. Offset magnitudes are modeled. Distinct rate cohorts, coupled protocol effects, cell chemistry transport parameters and pack service remain unverified."
+}

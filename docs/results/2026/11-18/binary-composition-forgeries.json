@@ -1,0 +1,93 @@
+{
+  "all_refusals_structured": true,
+  "canonical_outputs_modified": false,
+  "checks": [
+    {
+      "denied": true,
+      "forgery": "leaf_erased",
+      "structured_errors": [
+        "partition_refused:incomplete or mixed-axis partition"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "inherited_bound_forged",
+      "structured_errors": [
+        "cell_lower_readback"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "fresh_bound_forged",
+      "structured_errors": [
+        "cell_lower_readback"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "core_curvature_forged",
+      "structured_errors": [
+        "core_curvature_readback"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "core_geometry_widened",
+      "structured_errors": [
+        "source_core_geometry"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "global_lower_forged",
+      "structured_errors": [
+        "independent_exact_phase_theorem"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "proxy_interval_shrunk",
+      "structured_errors": [
+        "independent_exact_phase_theorem"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "physical_Henry_promoted",
+      "structured_errors": [
+        "independent_exact_phase_theorem"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "support_line_bound_forged",
+      "structured_errors": [
+        "independent_exact_phase_theorem"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "fresh_claim_relabelled_inherited",
+      "structured_errors": [
+        "inherited_scope",
+        "cell_lower_readback",
+        "cell_derivation_readback",
+        "strict_sublevel_exterior",
+        "inherited_count",
+        "fresh_visit_count"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "incomplete_pair_promotion",
+      "structured_errors": [
+        "inherited_count",
+        "no_theorem_on_incomplete_partition",
+        "incomplete_status"
+      ]
+    }
+  ],
+  "negative_payloads": 11,
+  "pristine_first_case_checks": 2556,
+  "status": "PASS"
+}

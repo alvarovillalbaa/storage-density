@@ -1,0 +1,112 @@
+{
+  "denial_probes_per_execution": 5,
+  "exact_replays": [
+    "26d1b6ed46ae49879748dad43e31487024c46ac3445b8317176b4efcfb320b6c",
+    "a24088152df99e98f04c3d70deab5a6e2727c4fea75d912bafd0c565228992c0"
+  ],
+  "files_sha256": {
+    "docs/results/2026/11-28/hakadi-sodium-coupled-cutoff-findings.md": "6ea459ac593337449383736f916544c747cdce5a938be93b97d2a52127732c72",
+    "docs/results/2026/11-28/hakadi-sodium-coupled-cutoff-verification.json": "c643d8e110d20af691daaddec9a5cc11f8c445c7e8d9ad5fb0b6c36ecf8edebb",
+    "docs/results/2026/11-28/hakadi-sodium-voltage-window-verification.json": "e54d08e1876c55ea97dc9a1d023b19c2952eb7e74555c50423069c818e0b2719",
+    "successors/hakadi-initial-charge-v1.1/README.md": "7e3929dfdb4bb3970af6789fb94fd969670470536c5415ad219471cdc884e8af",
+    "successors/hakadi-initial-charge-v1.1/freeze.json": "21db207905e3a4c7a47bfa27ee0bc6b4cb5289b34d6a459cf0b757ab87c182ec",
+    "successors/hakadi-initial-charge-v1.1/protocol.json": "245c3926b4511ae6e614fa56a7009a22c778a90487092b0186b1f0d848711405",
+    "successors/hakadi-initial-charge-v1.1/results/first-attempt.json": "adb9cf732d41af121e09dd086027c488d279ad9a92e00a16c548405e19fc3594",
+    "successors/hakadi-initial-charge-v1.1/results/study.json": "a24088152df99e98f04c3d70deab5a6e2727c4fea75d912bafd0c565228992c0",
+    "successors/hakadi-initial-charge-v1.1/run_uniform.py": "6ab2759dd31929c2a929205121d26eace8d39f5b05acaacdf9e42573fbabb3e7",
+    "successors/hakadi-initial-charge-v1/README.md": "14dbd159956c160c2d5a71634d6b526ae0b303889e9e05a6070fe184da9b7a46",
+    "successors/hakadi-initial-charge-v1/audit_alignment.py": "56509bd8fba66e54a917ce2673771ea4f798e7ed52e72be24f7431b8e6d958ee",
+    "successors/hakadi-initial-charge-v1/freeze.json": "8d9d0865433210c389fcc673efb980ad0ac0ab3ecc8dbe73fa1df35714d29725",
+    "successors/hakadi-initial-charge-v1/protocol.json": "95bb610acf3edbcd30a965d164db3caecdad1a89120ae9ed0eb7f9e54c79810b",
+    "successors/hakadi-initial-charge-v1/results/first-attempt.json": "3f27f2c3046de2a661df44bece4eafbbf817257b13409d4d8ddf98efe7b10cd0",
+    "successors/hakadi-initial-charge-v1/results/study.json": "26d1b6ed46ae49879748dad43e31487024c46ac3445b8317176b4efcfb320b6c",
+    "successors/hakadi-initial-charge-v1/run_alignment.py": "9588f90e893f6831d61c3444a12e43bafb85ef7c8a7f9953491d7a35838c68af",
+    "successors/hakadi-sodium-coupled-cutoff-v1/README.md": "77481282166c9d9916a5ffc4c89397c4e907c30bb6009ae9d67b12bf13a35bff",
+    "successors/hakadi-sodium-coupled-cutoff-v1/audit_cutoff.py": "77ce19bba574b94972ae3d369dc9fdb9998a5f7367293ba01b913fe92d4a0d21",
+    "successors/hakadi-sodium-coupled-cutoff-v1/freeze.json": "a76bfcd7683dec886a50e234593401812121dacb9a3daa9791a22fd7c0bbe496",
+    "successors/hakadi-sodium-coupled-cutoff-v1/protocol.json": "d689fe5f6503fd9989388864d9f7c5eb779dadf3a24bd6a87468a3f24fed93b7",
+    "successors/hakadi-sodium-coupled-cutoff-v1/results/audit.json": "06e99ff035d29f45eb0d171ca03b93f6860ea600c2f33db989ffb5a76f44671f",
+    "successors/hakadi-sodium-coupled-cutoff-v1/results/first-attempt.json": "1814e3bca81da87c5372b933d166436872734d4c8c5f7086dd2c182ad726d782",
+    "successors/hakadi-sodium-coupled-cutoff-v1/results/study.json": "c33f2b19597eccf057abdfcb0685c3a0af9dea246ea251114953a6aac22a6487",
+    "successors/hakadi-sodium-coupled-cutoff-v1/run_cutoff.py": "0181401c864520579718782bca72f9530e1cfd12761e013b03052ae6bd7672ef",
+    "successors/hakadi-sodium-coupled-cutoff-v1/sweep.py": "9a1a9145b3cba53bcb01d4bb4b264d1c6fca9184c8b92bb739722a6dc28bef58",
+    "successors/hakadi-sodium-coupled-cutoff-v1/tests/test_sweep.py": "e31d416f4cd9a4a27cdd8538e1ff1d0d98bcdd970dc37dccdf11a535a6b6e29a",
+    "successors/hakadi-sodium-cutoff-skew-v1/README.md": "f974d35b96e5581b5dc894a865c7817f20f32ebdc9ff48842d135f859cbb46e8",
+    "successors/hakadi-sodium-cutoff-skew-v1/audit_skew.py": "b2c17cd84d5954b8bf7c8afcfe6f7297e11af908e6805e305bb0d850c447e021",
+    "successors/hakadi-sodium-cutoff-skew-v1/freeze.json": "5ccc836174c9e641f0ff3808efbcfdafc68a7117650f055ab7c52a18ed7cfb90",
+    "successors/hakadi-sodium-cutoff-skew-v1/protocol.json": "81e5b1bcef8618c9cc221b42cfb3f41af0a694fe438e513879c7cbf4ae657865",
+    "successors/hakadi-sodium-cutoff-skew-v1/results/audit.json": "3e295d99f7da152eafe957675628ff5d225024653ee8183e3fec120f5c09b955",
+    "successors/hakadi-sodium-cutoff-skew-v1/results/export-manifest.json": "d69e4c6809e999adfb753d1c73b6867d575037eaf027b199bc6d8f3012adb85b",
+    "successors/hakadi-sodium-cutoff-skew-v1/results/first-attempt.json": "47924dc2c628b047815d8f2b1bba16261b8f8450ff73369bd1d1c8b51c0c7b02",
+    "successors/hakadi-sodium-cutoff-skew-v1/results/study.json": "b50d570d31dd63710380b02a4bc1d0afdc1c8f6a49780628c696223b20b9bbfb",
+    "successors/hakadi-sodium-cutoff-skew-v1/run_skew.py": "ca7ce493a06a1c14d932615daba9a0aa4862c8e8b74fe7064721457e93164e77",
+    "successors/hakadi-sodium-cutoff-skew-v1/tests/test_skew.py": "3e41f0aa6fa7bf3847d12ae5ed9ad0a701865e39bfd348cf8371797b5c2ebb53",
+    "successors/hakadi-sodium-voltage-window-v1/README.md": "ffe4789dfda5e34317676616d1b29e7ca40a29ab8312a2dff97a0c57ec9cf326",
+    "successors/hakadi-sodium-voltage-window-v1/audit.py": "9320157be2c170fdef9de9980945b510c3fd8137f2f72fa73f2a63f71c572c87",
+    "successors/hakadi-sodium-voltage-window-v1/discharges.csv.gz": "1e9ccc32b988a1c479cdd7c813b02f216af3c46ad02ada2189085ce5f0e1cf77",
+    "successors/hakadi-sodium-voltage-window-v1/freeze.json": "85357fd10a56fd24728e77c03ec0e4e8faa3f73a797edbdc8d4a80633fda3035",
+    "successors/hakadi-sodium-voltage-window-v1/protocol.json": "9079aead806ca801110391fc567eab52beba716a1ee4b4459885cb7e5e90a298",
+    "successors/hakadi-sodium-voltage-window-v1/results/audit.json": "c587a2cd789552876304aa55bdc71553859f5558ddedafea81235efb7bbb868f",
+    "successors/hakadi-sodium-voltage-window-v1/results/export-manifest.json": "234f007ccf673a123e45e816cac98b6941ef6ee131466609168937ffe4840b65",
+    "successors/hakadi-sodium-voltage-window-v1/results/first-attempt.json": "27fff342751f1d0b3ead5c8a7389888dd1015bcb6f7dd11292bba513642a020a",
+    "successors/hakadi-sodium-voltage-window-v1/results/study.json": "1598bfca5a5cf9e686960a7f9ed952d717d954ceddc286f09b53c1fba4a1b12d",
+    "successors/hakadi-sodium-voltage-window-v1/retention-floor/README.md": "bc460e35e7f13b849a0fe06d7c11f77b91f2fe85f121db10ced44c9854d911ec",
+    "successors/hakadi-sodium-voltage-window-v1/retention-floor/audit.json": "521eb300456dad876066b91d66ee3612fa103f587892217ffc1d201834419054",
+    "successors/hakadi-sodium-voltage-window-v1/retention-floor/first-attempt.json": "ebda2691ce23cf10f26144de2d3b00f0bdeaf107196d986ba7af23bf9c07ae71",
+    "successors/hakadi-sodium-voltage-window-v1/retention-floor/floor.py": "1013ab92de8b938dbad283a172fd0c9d0e6be77b9e97598785cd1b807fa7afbc",
+    "successors/hakadi-sodium-voltage-window-v1/retention-floor/freeze.json": "382fb54f325759f8bef1eced36621dc21f5719f198399d07531d8b616577d635",
+    "successors/hakadi-sodium-voltage-window-v1/retention-floor/result.json": "71bef895c19113833cf633ee98d8f531c523ac4c2613a209a83b35e7c5e022a6",
+    "successors/hakadi-sodium-voltage-window-v1/source.json": "00516a19dfb574aa40aec6dee68a66c43103994224190e03b2b75b8bb7782e3b",
+    "successors/hakadi-sodium-voltage-window-v1/source.py": "1037b3e7be9260bddf10cb773dd531fb6901a6422793c14a0b9a501e084717a2",
+    "successors/hakadi-sodium-voltage-window-v1/study.py": "408de274857fc8e4842c89b23060a3ed4a6b4260ded0a493e9ce2c313c64cb3d",
+    "successors/stanford-matched-charge-v1/charge.py": "2eb34e2add79f239b43922da6928c7ad6d6334487e46e5aaebfa46606d5ced31"
+  },
+  "gitless": true,
+  "independent_audits": [
+    {
+      "certified_lower_endpoints": 29,
+      "checked_alignment_limits": 40,
+      "failure_witnesses": 40,
+      "freeze_sha256": "8d9d0865433210c389fcc673efb980ad0ac0ab3ecc8dbe73fa1df35714d29725",
+      "source_samples": 106363,
+      "status": "PASS",
+      "study_sha256": "26d1b6ed46ae49879748dad43e31487024c46ac3445b8317176b4efcfb320b6c",
+      "top_endpoints": 30,
+      "verified_interval_roles": 345000
+    },
+    {
+      "effective_or_nominal_cutoff_roles_checked": 47004,
+      "freeze_sha256": "21db207905e3a4c7a47bfa27ee0bc6b4cb5289b34d6a459cf0b757ab87c182ec",
+      "source_samples": 106363,
+      "status": "PASS",
+      "study_sha256": "a24088152df99e98f04c3d70deab5a6e2727c4fea75d912bafd0c565228992c0",
+      "uniform_limits_checked": 4
+    }
+  ],
+  "logical_bytes": 936670,
+  "payload_bytes_copied": 0,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "status": "PASS",
+  "temporary_tree_removed": true,
+  "wrong_pin_controls": [
+    {
+      "refused": "freeze",
+      "study_sha256": "26d1b6ed46ae49879748dad43e31487024c46ac3445b8317176b4efcfb320b6c"
+    },
+    {
+      "refused": "study",
+      "study_sha256": "26d1b6ed46ae49879748dad43e31487024c46ac3445b8317176b4efcfb320b6c"
+    },
+    {
+      "refused": "freeze",
+      "study_sha256": "a24088152df99e98f04c3d70deab5a6e2727c4fea75d912bafd0c565228992c0"
+    },
+    {
+      "refused": "study",
+      "study_sha256": "a24088152df99e98f04c3d70deab5a6e2727c4fea75d912bafd0c565228992c0"
+    }
+  ]
+}

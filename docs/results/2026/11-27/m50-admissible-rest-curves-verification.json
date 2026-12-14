@@ -1,0 +1,160 @@
+{
+  "study": "en02/m50-admissible-rest-curves/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "73a5c058298edc0de87952959b6ca34b933d9b4bb29a01e446be8a2059b51e63",
+  "source": {
+    "dataset": "https://zenodo.org/records/4032561",
+    "doi": "10.5281/zenodo.4032561",
+    "landmarks": 24,
+    "parent_receipt": "docs/results/2026/11-27/m50-fixed-curve-transfer-verification.json",
+    "parent_receipt_sha256": "dffcf1e8db685c7cc1f208561980360b4112bd7fe4fb6b0f08f48b0be56a0bde"
+  },
+  "primary": {
+    "phase": "retrospective conditional compatibility over the full registered curve family",
+    "gitt_voltage_halfwidth_mV": "5319877059831375/562949953421312",
+    "cell_02_exact_minimum_test_halfwidth_mV": "41/4",
+    "cell_02_training_minimum_mV": "21/20",
+    "cell_02_minimum_training_halfwidth_at_gitt_reference_mV": "5207287069147253/2814749767106560",
+    "cell_02_minimum_sum_of_training_and_test_halfwidths_mV": "113/10",
+    "all_brackets_mV": {
+      "02": {
+        "all_training_coordinates": {
+          "minimum_test_halfwidth": [
+            "41/4",
+            "41/4"
+          ],
+          "minimum_training_halfwidth_at_gitt_reference": [
+            "5207287069147253/2814749767106560",
+            "5207287069147253/2814749767106560"
+          ]
+        },
+        "fixed_training_coordinates": {
+          "minimum_test_halfwidth": [
+            "41/4",
+            "41/4"
+          ],
+          "minimum_training_halfwidth_at_gitt_reference": [
+            "5207287069147253/2814749767106560",
+            "5207287069147253/2814749767106560"
+          ]
+        }
+      },
+      "03": {
+        "all_training_coordinates": {
+          "minimum_test_halfwidth": [
+            "137625/131072",
+            "68875/65536"
+          ],
+          "minimum_training_halfwidth_at_gitt_reference": [
+            "0",
+            "0"
+          ]
+        },
+        "fixed_training_coordinates": {
+          "minimum_test_halfwidth": [
+            "137625/131072",
+            "68875/65536"
+          ],
+          "minimum_training_halfwidth_at_gitt_reference": [
+            "0",
+            "0"
+          ]
+        }
+      },
+      "04": {
+        "all_training_coordinates": {
+          "minimum_test_halfwidth": [
+            "0",
+            "0"
+          ],
+          "minimum_training_halfwidth_at_gitt_reference": [
+            "21/20",
+            "21/20"
+          ]
+        },
+        "fixed_training_coordinates": {
+          "minimum_test_halfwidth": [
+            "9625/4096",
+            "308125/131072"
+          ],
+          "minimum_training_halfwidth_at_gitt_reference": [
+            "21/20",
+            "21/20"
+          ]
+        }
+      }
+    },
+    "fit_at_unrelaxed_training_and_reference": {
+      "02": {
+        "all_training_coordinates": false,
+        "fixed_training_coordinates": false
+      },
+      "03": {
+        "all_training_coordinates": true,
+        "fixed_training_coordinates": true
+      },
+      "04": {
+        "all_training_coordinates": true,
+        "fixed_training_coordinates": true
+      }
+    }
+  },
+  "checks": {
+    "reconstructed_source_rows": 18935,
+    "independent_lower_certificates": 12,
+    "brackets_verified": 12,
+    "literal_voltage_witnesses": 288,
+    "focused_tests_per_runtime": 5,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "capture_runtime": "3.12.14",
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 145,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 9126662,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "false training voltage range",
+        "false fixed training alignment",
+        "false reference decision",
+        "impossible test charge"
+      ]
+    },
+    "native_unit_tests": 25,
+    "native_exact_replay_rows": {
+      "pilot": 8,
+      "main": 816
+    },
+    "native_decimal_replay_and_fnd01_python": "3.14.7",
+    "native_fnd01_envelopes": 31,
+    "fresh_installation": false,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/m50-admissible-rest-curves-v1/freeze.json": "73a5c058298edc0de87952959b6ca34b933d9b4bb29a01e446be8a2059b51e63",
+    "successors/m50-admissible-rest-curves-v1/results/first-attempt.json": "985d360ed7061fd0981a4d1d476b466e9d2732b16e447452ccba6b5f2283712f",
+    "successors/m50-admissible-rest-curves-v1/results/study.json": "acc18c8f24684fa8ee53908cf074cd3a48a5390efb4048ecc162bc56f4cb59a3",
+    "successors/m50-admissible-rest-curves-v1/results/audit.json": "abcb9f4b29c7fbf1ecf8f65257d81e5463ba4150c915b2d4e250ebd3e4f2a8a0",
+    "successors/m50-admissible-rest-curves-v1/results/export-manifest.json": "320b9a90868c7d3b2d9c857fca0e27667947d1c2d11778ff518ec5fa074a320a",
+    "docs/results/2026/11-27/m50-admissible-rest-curves-findings.md": "43ac103385523fb9824f9779b582cc83f19f49617a3e52bcb93d427499f4ee40"
+  },
+  "evidence_boundary": "The bounds quantify the best compatible curves and charge alignments under the inherited source and model constraints. The attaining fits condition on test voltages. Matched independent GITT transfer and direct starting-SOC evidence remain open."
+}

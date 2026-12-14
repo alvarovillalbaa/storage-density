@@ -1,0 +1,14 @@
+{
+  "before_new_numeric_MAT_decode_or_scientific_capture": true,
+  "files_sha256": {
+    "README.md": "a43056e340dcb799a6598748064f5e811a7d1b968087936375aadea1411f2df2",
+    "protocol.json": "931cb9a0a61509b71681d804a20d7072c3c568010bb12e60b8f8983698dcb42c",
+    "run.py": "57de40b82ac2ea7c40eb407be2b6ae7797b1fd6e925b8d7e1f29890b8ec3f110",
+    "source-binding.json": "e1093ad470fee666d6a88afff5159605f82c5f8b367e210e5a5031a75f38d2f4",
+    "tests/test_document.py": "5a057ea8b2656c07e2521a5a95f4f2cd4fc007a7f83d1645634500df2acbe0a1"
+  },
+  "prior_source_directory_and_README_exposed": true,
+  "recorded_at": "2026-11-19T05:12:48.695809+00:00",
+  "scientific_model_coefficients_thresholds_and_source_group_unchanged": true,
+  "version": "en02/new-cell-transfer-source-boundary/1.0.2"
+}

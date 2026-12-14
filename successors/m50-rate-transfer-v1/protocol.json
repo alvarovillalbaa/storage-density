@@ -1,0 +1,21 @@
+{
+  "version": "en02/m50-rate-transfer/1.0.0",
+  "question": "Can two discharge curves of a cell predict its delivery at intermediate and higher unmeasured currents, and does borrowing a rate correction from other cells improve transfer?",
+  "registration": "Retrospective study of previously published and reused LG M50 logs. Freeze the new predictors, comparisons and thresholds before calculating transfer outcomes. Earlier work exposed whole-trace and cutoff energies.",
+  "source_doi": "10.5281/zenodo.4032561",
+  "parent_receipt_sha256": "a5809399c3977aa97332082f51b4994c27c22a3bbe4ca879d454c41ed1444826",
+  "source_freeze_sha256": "0c2e39b2a3fd08eb7d16c2b8b9ef6f2c2d701c62050c004ec5c1319a886f1b17",
+  "parser_freeze_sha256": "1d4fae580a73677ee6de910e94484330997fd06f412f1b682b618930dad20f77",
+  "cells": ["02", "03", "04"],
+  "step_by_ampere": {"1/2": 7, "5/2": 12, "5": 17, "15/2": 22},
+  "anchor_A": ["1/2", "5"],
+  "query_A": ["5/2", "15/2"],
+  "cutoffs_V": ["16/5", "3"],
+  "primary_cutoff_V": "16/5",
+  "coordinate": "Integrate logged discharge current on the test clock from the first positive sample of each constant-current discharge. Reconstruct voltage linearly between the resulting charge knots. This is an extracted-charge coordinate, without rescaling to each trace's final charge.",
+  "predictors": "For each held-out cell and query current, predict its curve using its own 5 A curve, a local affine-in-current curve through the two anchors, the equal mean of the other cells' observed query curves, and the local affine curve plus the other cells' mean residual from their own affine curves. Never use the query curve of the held-out cell while fitting or choosing the prediction horizon.",
+  "score_support": "Use the same prediction horizon for all four arms, the minimum charge extent of the six anchor traces and the two donor query traces. The error integral uses the common observed and predicted domain. Score first crossings of each diagnostic cutoff in separate observed and prediction domains. Retain any initially below and right-censored outcomes. If both cross, split signed energy error into work error on common charge and the signed remainder through the longer crossing charge.",
+  "primary": "Report absolute Wh error at 3.2 V for every cell and query. Count strict paired improvements and losses for the corrected model relative to the local affine predictor. Report mean absolute error only on cells where all arms and the observation cross, with denominators. Record whether errors at each query are within 0.25 Wh and 0.10 Ah, as diagnostic tolerances rather than qualification.",
+  "secondary": "Report charge-weighted voltage MAE, maximum absolute voltage error, and signed work on the common domain. Report 3.0 V cutoff results and the energy-error breakdown at both cutoffs. Distinguish the intermediate current from extrapolation.",
+  "limits": "Three cells in a single fixed-sequence campaign. Cell-specific anchor tests are available at prediction time. The comparisons are retrospective within the same source. Current and test order covary. No assertions about equilibrium, identifiable resistance, absolute SOC, other cells or pack performance."
+}

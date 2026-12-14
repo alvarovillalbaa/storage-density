@@ -1,0 +1,10 @@
+{
+  "study": "en02/peak-composition/1.0.0",
+  "periodic_verification_sha256": "79e902df77b3e5e90361be013c3dda68c818d862d02ea0fc03eefa647869a044",
+  "elementary_bounds_sha256": "acf41ade9819bacec6f8722f9ba00f6cf7f4c4bd8c3132ee564432ea3ca04bf0",
+  "upper_cut_search_steps": 26,
+  "maximum_peak_cuts_per_proof": 24,
+  "peak_lattice_denominator": 16777216,
+  "log_interval_decimal_places": 26,
+  "pi_upper": "3.14159265359"
+}

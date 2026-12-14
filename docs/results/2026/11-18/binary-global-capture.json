@@ -1,0 +1,17 @@
+{
+  "candidate_global_gap_claims": 0,
+  "capture_seconds_from_first_claim_to_output": 860.411,
+  "certified_cases": 0,
+  "exit_code": 0,
+  "freeze_sha256": "687b5fdbd5a8fa9979e62e9289a5898803c1691a2e3019a1b677b9e39ff04e65",
+  "outcome_driven_budget_expansion": false,
+  "registered_cases": 6,
+  "remaining_report_bytes": 117527,
+  "report_budget_bytes": 8388608,
+  "report_bytes": 8271081,
+  "reported_accepted_leaves_pending_audit": 24554,
+  "status": "COMPLETED_INDETERMINATE",
+  "study_sha256": "9edb3df7089021c441ee11dae3a372eb499f1c7a3e840837e9e84b8dcd6cd7df",
+  "unresolved_cells": 44,
+  "visited_cells": 49146
+}

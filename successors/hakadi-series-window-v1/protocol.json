@@ -1,0 +1,11 @@
+{
+  "study": "en02/hakadi-series-window/1.0.0",
+  "source_receipt_sha256": "e54d08e1876c55ea97dc9a1d023b19c2952eb7e74555c50423069c818e0b2719",
+  "cutoffs_mV": [2050, 3725, 5],
+  "cutoff_offset_halfwidth_mV": 25,
+  "maximum_initial_advance_mAh": 50,
+  "rate_labels_C": [1, 2],
+  "charge_inversion_bits": 52,
+  "work_quantum_Wh": "0.000000001",
+  "scope": "Two separately measured Hakadi specimens per nominal rate. Common extracted charge, independent threshold offsets, and advance of at most one observed trace. No balancing, BMS, heat exchange, charging or pack validation."
+}

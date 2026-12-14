@@ -1,0 +1,13 @@
+{
+  "version": "en02/global-energy/1.0.1",
+  "deviation": "Additive analytic refinement after inspecting all valid but sometimes broad v1 block lower bounds. Parent frozen code,controls,57rows,19profiles and first study/audit remain unchanged. This is exposed-model refinement,not new empirical confirmation or repair of a false bound.",
+  "parent_freeze_sha256": "004ff4de4b00c213108c15a3483a985a367faa90cbd0a5b6d84e18c18ac0bfa7",
+  "parent_study_sha256": "dd467f5a48baec607494ea05e7ad2d945deb1f6207b80dcb571ac89494140025",
+  "parent_audit_sha256": "500b3cd586323922fd696767f763dd2aa567deda702cc5f26d3db30f5eb91260",
+  "degrees_in_variance": [2,8,32],
+  "root_bisections": 80,
+  "variance_domain": ["0","1/4"],
+  "bound": "For u=c-1/2 and s=integral u^2,W(u)=-(w-2)u^2+sum_n>=2 a_n*u^(2n),a_n=4^n/[2n(2n-1)]>0. Poincare and Jensen imply E>=P_M(s)=(b_lower/2+2-w)*s+sum_n=2..M a_n*s^n. Minimize the convex polynomial exactly by endpoint tests or a rational derivative-root bracket. This bounds all admissible fields,without identifying a field attaining every inequality.",
+  "lower_certificate": "For root bracket[l,h],P'(l)<=0<=P'(h),use P(l)+P'(l)*(h-l)as a lower support value;min(P(l),P(h))is an upper value for the polynomial minimum only. Endpoint cases are exact. Take maximum across three polynomial lower bounds and the accepted v1block bound.",
+  "limits": {"physical_validation":false,"exact_global_minimizer_identified":false,"global_stationary_profile_minimality_proven":false,"polynomial_minimizing_variance_is_a_physical_profile":false,"new_measurements":0,"all_parent_outputs_reused_not_refitted":true,"operating_authority":"none"}
+}

@@ -1,0 +1,7 @@
+{
+  "study": "en02/hakadi-initial-charge/1.1.0",
+  "parent_freeze_sha256": "8d9d0865433210c389fcc673efb980ad0ac0ab3ecc8dbe73fa1df35714d29725",
+  "parent_study_sha256": "26d1b6ed46ae49879748dad43e31487024c46ac3445b8317176b4efcfb320b6c",
+  "primary": "Uniform positive total work loss for each specimen and both specimens over the full 2.05 to 3.2 V cutoff domain.",
+  "registration": "After the initial alignment capture; inherit the same four traces, 1 microampere-hour grid, 100 mAh search cap and cutoff domain."
+}

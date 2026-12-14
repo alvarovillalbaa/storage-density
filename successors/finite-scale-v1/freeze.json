@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "b5af898f2989b2690344ff66f580662eb4f2687f062c7fe20b80af881bfaa7b5",
+    "independent.py": "dbb7acd853e042cf8366e7fc19b2b6fec5fe38dd3cbc1638182dade6fb1e9749",
+    "kernel.py": "dce680462d8be85b19a2a32c58cd1e598ca4311f4b97ccc8e9c95d1a1875bd5f",
+    "protocol.json": "ea0343115edc140bb67e012bc32e8f604a22f95738bab26289f4d7de96b88279",
+    "record.py": "6dd18003a75b70d07188dad6ab8e7270731a48b33402e4ddf365724407985289",
+    "reference.md": "9d1d60a4b835dfaf54273f0ff0f2e215f8d809e19a52b0c7412d7cd5d9dfd480",
+    "source-binding.json": "afb15d8969a5a3a19e93bfe0f5bf80b6fa619790e6ccaeb12713c65d5e33f531",
+    "study.py": "78ab862d9fd6ff48418e1cf00f5766aec423b0739b78896ab69b17a8aea1a8de",
+    "tests/unit/test_finite_scale.py": "61b4c7204c52968332c56c7ae3501fd6a38222449af6a845df5a52b17c433a78"
+  },
+  "recorded_at": "2026-11-22T09:52:52.249620+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "en02/finite-scale/1.0.0"
+}

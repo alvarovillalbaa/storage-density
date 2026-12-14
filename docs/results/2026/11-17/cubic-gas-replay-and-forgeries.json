@@ -1,0 +1,142 @@
+{
+  "exact_replays": {
+    "Python3.11.16": [
+      "primary",
+      "independent"
+    ],
+    "Python3.12.14": [
+      "primary",
+      "independent"
+    ]
+  },
+  "first_audit_sha256": "862baedfe2335c7926deba6079f8954a852bd8066b3cd43a26a379c4b1238789",
+  "first_outputs_overwritten": false,
+  "first_primary_sha256": "c01658f6fa88016467d201f9c3cdba7717e4826e0b282a0c34816972b39ac66e",
+  "frozen_source_files": 13,
+  "immutable_files_after_replay": {
+    "README.md": {
+      "bytes": 1972,
+      "mtime_ns": "1794936087082741461",
+      "sha256": "2f23283afa09340265d6ec5be75183a6d67babd3ecc201eab63e15801ef8f3dd"
+    },
+    "development.json": {
+      "bytes": 1544,
+      "mtime_ns": "1794936315699222288",
+      "sha256": "130d97e15f393c83527372205d1a2d796279adff10785e466d6d8a9c791f892f"
+    },
+    "eos.py": {
+      "bytes": 5755,
+      "mtime_ns": "1794935984306176061",
+      "sha256": "5b2dc088467ade337a351e6524b273d438487c52f5baf9160e314e9272ba3851"
+    },
+    "freeze.json": {
+      "bytes": 1276,
+      "mtime_ns": "1794936315943326159",
+      "sha256": "5438d530ae4357ff95c96558484ef118c29cdb9bb23c2c604d13a28955fb2d0d"
+    },
+    "independent.py": {
+      "bytes": 10912,
+      "mtime_ns": "1794936275454284201",
+      "sha256": "7db635c7d72cfa35ac6715f86bdd75c386ee827c7e1b1b4c2a92b552f198fff2"
+    },
+    "parameters.json": {
+      "bytes": 1032,
+      "mtime_ns": "1794936275434783453",
+      "sha256": "4e6b6d692242d1008fc36224ced85f6a08d2d2b0c1bc1fe15432c88b08afe5e1"
+    },
+    "protocol.json": {
+      "bytes": 4338,
+      "mtime_ns": "1794936315681153001",
+      "sha256": "a1a7dc4a0afb0259ea31fc0cf2da7139ec60043f9c8b10faf640fbe6fd19eb3e"
+    },
+    "reference.md": {
+      "bytes": 3891,
+      "mtime_ns": "1794936228721455857",
+      "sha256": "f2717f0443627ccd8efd1d6ff314aa2618d64a3ee0fcb1feb26640ec00d7f5bb"
+    },
+    "results/first-attempt.json": {
+      "bytes": 207,
+      "mtime_ns": "1794936329150526683",
+      "sha256": "ab3ed1e94c2c30bda51e5c76993ed16b04e45b9df69476ab0cbf76c875891e12"
+    },
+    "results/first-audit-attempt.json": {
+      "bytes": 176,
+      "mtime_ns": "1794936338370984612",
+      "sha256": "bcb7f220263976785f0b3ac46928b574ce2f81433512c855fbdc50d0a8d67dea"
+    },
+    "results/independent.json": {
+      "bytes": 2685,
+      "mtime_ns": "1794936338482247755",
+      "sha256": "862baedfe2335c7926deba6079f8954a852bd8066b3cd43a26a379c4b1238789"
+    },
+    "results/study.json": {
+      "bytes": 118583,
+      "mtime_ns": "1794936329186431839",
+      "sha256": "c01658f6fa88016467d201f9c3cdba7717e4826e0b282a0c34816972b39ac66e"
+    },
+    "source-contract.json": {
+      "bytes": 5740,
+      "mtime_ns": "1794936105170766773",
+      "sha256": "7e37ef725d21a43cf2457edb9180cf5bdd7d75490a52aeb32ef2dcd21c8122ba"
+    },
+    "sources/CoolProp-LICENSE": {
+      "bytes": 1103,
+      "mtime_ns": "1794935790830150118",
+      "sha256": "9bf835333ef602af4cb19338b9f9d43671e174fa029b00280e9bdba6ea4719b2"
+    },
+    "sources/GeneralizedCubic.cpp": {
+      "bytes": 34594,
+      "mtime_ns": "1794936228643584157",
+      "sha256": "43879b30a5c9c635c2de88df5fb229915b95b93ce042bc9b3aaa4b2c2ed09e7f"
+    },
+    "sources/all_cubic_fluids.json": {
+      "bytes": 115014,
+      "mtime_ns": "1794935790743545652",
+      "sha256": "8aac1bc9d41d64e2847a6776a3a6bcad0275b4c39d951a62325db3143f3c29ef"
+    },
+    "study.py": {
+      "bytes": 9714,
+      "mtime_ns": "1794936315660707252",
+      "sha256": "1b67b1b4898eeaf98e5cadd70e119b743bc5ff0c854ca6fc7a858a5833f696e4"
+    },
+    "tests/unit/test_eos.py": {
+      "bytes": 4152,
+      "mtime_ns": "1794936139169390121",
+      "sha256": "ae4d5e86d7ed1f693d0ff9d14bdd5e152c4457e2ce28f3c1c0cddcfd2188f883"
+    }
+  },
+  "prospectively_registered_forgeries": [
+    {
+      "case": "reaction_work_plus_1J",
+      "denied": true,
+      "reason": [
+        "T500-reference/reversible_work_J"
+      ]
+    },
+    {
+      "case": "root_omitted",
+      "denied": true,
+      "reason": [
+        "T500-reference/H2_g/root_count"
+      ]
+    },
+    {
+      "case": "water_Z_plus_1",
+      "denied": true,
+      "reason": [
+        "T500-p0.01/PR_Z"
+      ]
+    },
+    {
+      "case": "empirical_header_forged",
+      "denied": true,
+      "reason": "report evidence boundary differs"
+    },
+    {
+      "case": "case_authority_forged",
+      "denied": true,
+      "reason": "scope metadata differs"
+    }
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,7 @@
+{
+  "status": "FAIL",
+  "scope": "Post-capture FND artifact preparation,not scientific runner or new data computation",
+  "reason": "FileNotFoundError:parent results/evaluation.artifact.json does not exist;look up actual parent artifact name before retry",
+  "frozen_sources_or_scientific_outputs_changed": false,
+  "new_artifacts_written_before_error": 0
+}

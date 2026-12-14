@@ -1,0 +1,10 @@
+{
+  "constant_bounds_checked": 6,
+  "continuous_tolerance_lengths_checked": 12,
+  "discharge_intervals_checked": 5450,
+  "discharge_profiles_checked": 12,
+  "merged_charge_knots_checked": 10715,
+  "pointwise_bounds_checked": 6,
+  "status": "PASS",
+  "study_sha256": "239a97c3617fd93333c64fc962c75870fe830e25c6488eb6294f72594c2c714a"
+}

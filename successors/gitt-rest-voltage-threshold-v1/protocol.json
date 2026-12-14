@@ -1,0 +1,10 @@
+{
+  "study": "en02/gitt-rest-voltage-threshold/1.0.0",
+  "alignment_receipt_sha256": "e0fd9354ad78f12ae18599064d6eb06d8ea9d897525dda682296d51ed49ad5cf",
+  "initial_feasible_halfwidth_mV": "10",
+  "bisection_steps": 12,
+  "maximum_cycle_steps": 24,
+  "terminal_pulse": 38,
+  "cohorts": ["all_landmarks", "preterminal_control"],
+  "model_roles": ["order_relaxation", "finite_droop"]
+}

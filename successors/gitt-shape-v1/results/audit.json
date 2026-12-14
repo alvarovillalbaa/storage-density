@@ -1,0 +1,40 @@
+{
+  "counts": {
+    "additional_spectrum_exclusions_beyond_shape": 0,
+    "clock_unavailable_candidates": 426,
+    "eligible_quartets": 876210,
+    "lag_roles": 1140,
+    "quartet_budget_decisions": 3504840,
+    "quartet_candidates": 876636,
+    "refuted_quartets_by_budget": [
+      544053,
+      389652,
+      101769,
+      14950
+    ],
+    "rest_runs": 190,
+    "rest_samples": 159596,
+    "screen_roles": 1520,
+    "screen_statuses": {
+      "REFUTED_BY_GLOBAL_SHAPE": 1140,
+      "SHAPE_COMPATIBLE_SPECTRUM_UNRESOLVED": 380
+    },
+    "shape_roles": 380,
+    "shape_sample_checks": 319192,
+    "source_rows": 176320
+  },
+  "every_candidate_mask_rebuilt": 876636,
+  "exact_shape_dual_equalities": 380,
+  "formal_proof_checker": false,
+  "freeze_sha256": "91870f44923e184858e4a2bfdd037e6f2ef443f7f5a0753b93f3207f989b84d7",
+  "independently_parsed_source_numeric_cells": 528960,
+  "inherited_distinct_local_closure_engines_reused": true,
+  "new_measurements": 0,
+  "physical_validation": false,
+  "primary_imported": false,
+  "source_hex_parser_and_shape_hull_shared": false,
+  "status": "PASS",
+  "study_sha256": "528bb47139f52624659ebd74e8c4f3b5b5dcbdb4c6e3e64f559e12b694364181",
+  "version": "en02/gitt-shape/1.0.0",
+  "whole_point_shape_primal_checks": 319192
+}

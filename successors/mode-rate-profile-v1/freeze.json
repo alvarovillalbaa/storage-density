@@ -1,0 +1,20 @@
+{
+  "all_prior_results_exposed": true,
+  "before_first_complete_profile_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "98d63e47abef1dbaeda06bf783e5829a0c34635898aac424bcc84f83528c93ac",
+    "audit.py": "232ae98ffe6478f8040b45adbc3dfaec159b72784655442b6e5df529a73c6f60",
+    "kernel.py": "9a52b3120639766804d90eb185367b3660ec6d8021df628ce3d0f4767cd3d65a",
+    "protocol.json": "e2207bc0504cbf2d131a4eecde9a08b3a2dc3ab3d8c4150838f8b912b998b553",
+    "record.py": "3422d09a03c3adcc05673731a6d61f5d5838e52471006fa40402359519c214fd",
+    "reference.md": "c66ff09669f8b912e995b2d58ee34ba588c40e787ed43d5842403dc906a651a6",
+    "source-binding.json": "31ad4603e44e4875fe71128114226466e2764d037b6528feff0e5d1b495a5ba8",
+    "source-review.md": "2cec15a4ea98fa1800a6c372180acc05cbd7a28f54fcda3e62727d04f12ab22b",
+    "sources.py": "74da8f022bdec9be1f97f06a30cb934e30a0a6bd34d7248fa40d26554929806a",
+    "study.py": "73896d906752f62bb8196e2762310159533a72336981ec883ef07ea91845f21e",
+    "tests/unit/test_profiles.py": "95db761cd459e87473d371966333e59e909e4426af1283b194a191c09471507b"
+  },
+  "recorded_at": "2026-11-20T22:14:36.456699+00:00",
+  "version": "en02/mode-rate-profile/1.0.0"
+}

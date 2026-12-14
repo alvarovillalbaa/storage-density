@@ -1,0 +1,25 @@
+{
+  "new_model_future_current_prefix_invariance_checks": 224,
+  "new_model_future_voltage_label_mutations": 224,
+  "new_observations_or_fit": false,
+  "source_access": [
+    {
+      "cell_id": "B0025",
+      "member_sha256": "38894747a9c79d719e95a2e6c42be18017e29c522b760056b680a65105d1a15f"
+    },
+    {
+      "cell_id": "B0026",
+      "member_sha256": "ca5eee0b33d8070e3a6c254696444a0c65a12f40587fcfc8db858640b2e6e36c"
+    },
+    {
+      "cell_id": "B0027",
+      "member_sha256": "de2b4045ef20a6900885e169f3540664bb637f5f94b41fb4333c31d759237209"
+    },
+    {
+      "cell_id": "B0028",
+      "member_sha256": "050c377e85a2c41165f2e2e0d22bf9575385dd8c835a713c27edb65af6bb25e8"
+    }
+  ],
+  "source_records": 112,
+  "status": "PASS"
+}

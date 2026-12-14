@@ -1,0 +1,150 @@
+{
+  "checks": 1411,
+  "empirical_validation": false,
+  "errors": [],
+  "finite_dilution_controls": [
+    {
+      "epsilon": "0.00001",
+      "finite_dilution_log": "1.590353938947844622427509250825909971772458188715527195642389E-1",
+      "infinite_dilution_log": "1.591245994271635555282271173844616659219457430725794959605199E-1",
+      "observation_id": "Cramer1982-water-25"
+    },
+    {
+      "epsilon": "0.0000001",
+      "finite_dilution_log": "1.591237073729096756057970207683246980170539026292274376524200E-1",
+      "infinite_dilution_log": "1.591245994271635555282271173844616659219457430725794959605199E-1",
+      "observation_id": "Cramer1982-water-25"
+    },
+    {
+      "epsilon": "0.000000001",
+      "finite_dilution_log": "1.591245905066211237077041993837463205467258535712295850684183E-1",
+      "infinite_dilution_log": "1.591245994271635555282271173844616659219457430725794959605199E-1",
+      "observation_id": "Cramer1982-water-25"
+    },
+    {
+      "epsilon": "0.00001",
+      "finite_dilution_log": "-4.107923759804707545022566475737203617609041790393200039547469E-1",
+      "infinite_dilution_log": "-4.107002437809180488078798456491512760773040237368399301264821E-1",
+      "observation_id": "Cramer1982-water-26"
+    },
+    {
+      "epsilon": "0.0000001",
+      "finite_dilution_log": "-4.107011650961301917122587029827857500297436955570920446338642E-1",
+      "infinite_dilution_log": "-4.107002437809180488078798456491512760773040237368399301264821E-1",
+      "observation_id": "Cramer1982-water-26"
+    },
+    {
+      "epsilon": "0.000000001",
+      "finite_dilution_log": "-4.107002529940694919397661643154677490937738076381054037935804E-1",
+      "infinite_dilution_log": "-4.107002437809180488078798456491512760773040237368399301264821E-1",
+      "observation_id": "Cramer1982-water-26"
+    }
+  ],
+  "freeze_sha256": "fb6d182ecced30bb8faedd87abed3f6bebbe1d2743b073617c0b2a72c5a52a2a",
+  "independence": "Exact source-unit selection and logarithmic ratios;physical-volume root isolation and extensive residual Helmholtz derivatives differ from closed Z-root Henry limit. Shared frozen EOS and source coefficients disclosed.",
+  "maximum_scaled_gaps": {
+    "PR_pressure_effect": "4.742206581690265277681490144784511725117502285019652519116854E-61",
+    "PR_reference_corner": "3.998578757529669124174978383384931679932288727522031554113440E-61",
+    "PR_reference_mean_pressure": "2.918833013784936297800464534697296698856769851253682168262284E-61",
+    "PR_reference_saturation": "9.517388583034920328599239066615135420112950226396643720329231E-62",
+    "comparison_mean_pressure_binding": "2.918833013784936297800464534697296698856769851253682168262284E-61",
+    "corner_summary": "3.231728648365443509299987341425248707976233235713002028672834E-61",
+    "correlation_reference": "1.501138640518860764901988749717435565050104048335494534193370E-61",
+    "independent_root_Z": "4.646149823328113099098787197608649559978958548945000000000000E-62",
+    "independent_volume": "1.558277575574934957100723613508918663414096645478000000000000E-64",
+    "published_mean_binding": "0",
+    "reported_mean_ratio": "3.545187381911389058514160001346537490859811485303000000000000E-62",
+    "reported_to_correlation_distinct_boundaries": "2.132120213262034754836091455253249722474763725778236422339012E-61",
+    "source_sat_pressure": "1.178279315101767743886401731226381303464767638051099666760219E-61"
+  },
+  "raw_measurement_holdout": false,
+  "reference_comparisons": [
+    {
+      "PR_kH_Pa": "1.172484028417977575720458343203349236411532670669695377332304E+9",
+      "interaction_id": "zero",
+      "nominal_relative_difference": "-6.011959087013681715236536247607655658464174589558859260774477E-1",
+      "observation_id": "Cramer1982-water-25"
+    },
+    {
+      "PR_kH_Pa": "1.172484028417977575720458343203349236411532670669695377332304E+9",
+      "interaction_id": "H2-O2-minus",
+      "nominal_relative_difference": "-6.011959087013681715236536247607655658464174589558859260774477E-1",
+      "observation_id": "Cramer1982-water-25"
+    },
+    {
+      "PR_kH_Pa": "1.172484028417977575720458343203349236411532670669695377332304E+9",
+      "interaction_id": "H2-O2-plus",
+      "nominal_relative_difference": "-6.011959087013681715236536247607655658464174589558859260774477E-1",
+      "observation_id": "Cramer1982-water-25"
+    },
+    {
+      "PR_kH_Pa": "1.172484028417977575720458343203349236411532670669695377332304E+9",
+      "interaction_id": "H2-H2O-minus",
+      "nominal_relative_difference": "-6.011959087013681715236536247607655658464174589558859260774477E-1",
+      "observation_id": "Cramer1982-water-25"
+    },
+    {
+      "PR_kH_Pa": "1.172484028417977575720458343203349236411532670669695377332304E+9",
+      "interaction_id": "H2-H2O-plus",
+      "nominal_relative_difference": "-6.011959087013681715236536247607655658464174589558859260774477E-1",
+      "observation_id": "Cramer1982-water-25"
+    },
+    {
+      "PR_kH_Pa": "1.033866307316050117463864879494814352685085280632004884185308E+9",
+      "interaction_id": "O2-H2O-minus",
+      "nominal_relative_difference": "-6.483447934299149260326990205799951181343247344789099033383306E-1",
+      "observation_id": "Cramer1982-water-25"
+    },
+    {
+      "PR_kH_Pa": "1.329687201495193953680848056507755481262356121965357616011248E+9",
+      "interaction_id": "O2-H2O-plus",
+      "nominal_relative_difference": "-5.477254416683013762990312732966818090944366932090620353703239E-1",
+      "observation_id": "Cramer1982-water-25"
+    },
+    {
+      "PR_kH_Pa": "6.631856958455657151104469537634682269895477998134219118302899E+8",
+      "interaction_id": "zero",
+      "nominal_relative_difference": "-5.087513364106920628811504046196531651929275556937615467923779E-1",
+      "observation_id": "Cramer1982-water-26"
+    },
+    {
+      "PR_kH_Pa": "6.631856958455657151104469537634682269895477998134219118302899E+8",
+      "interaction_id": "H2-O2-minus",
+      "nominal_relative_difference": "-5.087513364106920628811504046196531651929275556937615467923779E-1",
+      "observation_id": "Cramer1982-water-26"
+    },
+    {
+      "PR_kH_Pa": "6.631856958455657151104469537634682269895477998134219118302899E+8",
+      "interaction_id": "H2-O2-plus",
+      "nominal_relative_difference": "-5.087513364106920628811504046196531651929275556937615467923779E-1",
+      "observation_id": "Cramer1982-water-26"
+    },
+    {
+      "PR_kH_Pa": "6.631856958455657151104469537634682269895477998134219118302899E+8",
+      "interaction_id": "H2-H2O-minus",
+      "nominal_relative_difference": "-5.087513364106920628811504046196531651929275556937615467923779E-1",
+      "observation_id": "Cramer1982-water-26"
+    },
+    {
+      "PR_kH_Pa": "6.631856958455657151104469537634682269895477998134219118302899E+8",
+      "interaction_id": "H2-H2O-plus",
+      "nominal_relative_difference": "-5.087513364106920628811504046196531651929275556937615467923779E-1",
+      "observation_id": "Cramer1982-water-26"
+    },
+    {
+      "PR_kH_Pa": "6.020572466939604046709849502925120076789242790624372380416834E+8",
+      "interaction_id": "O2-H2O-minus",
+      "nominal_relative_difference": "-5.540316691155848854289000368203614757933894229167131570061604E-1",
+      "observation_id": "Cramer1982-water-26"
+    },
+    {
+      "PR_kH_Pa": "7.305206765457894252901844058890799825882246850948699034251200E+8",
+      "interaction_id": "O2-H2O-plus",
+      "nominal_relative_difference": "-4.588735729290448701554189586006814943790928258556519233888000E-1",
+      "observation_id": "Cramer1982-water-26"
+    }
+  ],
+  "status": "PASS",
+  "study_sha256": "11a99258575dc40d6fbe4a354f08d27e212b4578c5788fa1d5a0ff6dd4a55d13",
+  "version": "en02/oxygen-observation/1.0.0"
+}

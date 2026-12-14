@@ -1,0 +1,28 @@
+{
+  "all_source_bodies_already_captured_and_format_exposed": true,
+  "before_first_complete_numeric_analysis": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "31981078389579c023f9bff8fe8c3d4c3a129b2ba36a5fc36a51bd9f0a48df48",
+    "acquisition.json": "35517c297452e8f293bdd20f9a6adf1827e441531d13fbceb012ee7348f9b59a",
+    "audit.py": "fe68697af0dfe76c2811410311169b21626070aaf41cbfa5de9428401abdfb08",
+    "inputs.json": "ded68e96d9d2fe164417bc252a9b0e73d886be3094f3cc8ccb13580cb9b3a0a8",
+    "model.py": "62aa29a323695b951c1ae4290da8006bdef7701ce358158d90e7f2c03c0f3056",
+    "protocol.json": "6fe0d85194c59a149df2c6c73624663ad65f14e620f251b5420aa2f82329dc30",
+    "raw/CITATION.cff": "845ed3bab884d3c6915fd2aaa2d9b103ed280f21591071812afa88279a9cece9",
+    "raw/LICENSE": "39a6c6bae7fa41b0391153c681381c22799350eec6816621b5256f434545edd3",
+    "raw/ocv-relaxation-24h__README.md": "f98bb69be08d8b9f22c12aadbe645982673e7ca798143fdd3462de8fd47bfd75",
+    "raw/ocv-relaxation-24h__csv__ocv_relaxation_24h__24h_charge_apr.csv": "4030f5a6c66ad94b8188d058e6be30dc913131352b2a06e08f2d19b4aaf9d955",
+    "raw/ocv-relaxation-24h__csv__ocv_relaxation_24h__24h_charge_bse.csv": "af03e1c72d3fbfa825bbfc450f8f68b7fd6aed2ef118339a625b17f400c2425e",
+    "raw/ocv-relaxation-24h__csv__ocv_relaxation_24h__24h_discharge_apr.csv": "636ac5b309ec5b21eda8e27749e07fd77a468c6b4905448f5775b9845b626352",
+    "raw/ocv-relaxation-24h__csv__ocv_relaxation_24h__24h_discharge_bse.csv": "57e678888fbf1ec33fc865973fbd1ee251f2629656c59fa44c385bfd4a16aef4",
+    "record.py": "278893529664211d5eed62418fb742f5176f8baece604e39082efce3d13ac05d",
+    "reference.md": "9aa54e87cd06729ad87af4e558454ada4ce8ffbb09a14cb2c7d51f482974cb37",
+    "source-binding.json": "ff225cfa070ac881c3c43b5e74f9fa9b1e4fe31d4d030be6be80608128e56401",
+    "source-discovery.json": "fe080d9f4c31c686777fbea175be2c9b838033905cb03aa96789e48dc47102c9",
+    "study.py": "69b9b4e995cd98c7939f43c0e73c1c07f0360e95c657126594e02c4aad73b0f5",
+    "tests/test_relaxation.py": "7fc8221ede8372440e04313185cd86df0f6c9cf3a9729957b6ac79b10276caed"
+  },
+  "recorded_at": "2026-11-19T08:36:39.453547+00:00",
+  "version": "en02/ocv-relaxation/1.0.0"
+}

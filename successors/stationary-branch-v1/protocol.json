@@ -1,0 +1,10 @@
+{
+  "version": "en02/stationary-branch/1.0.0",
+  "question": "At half mean in the same closed regular-solution gradient functional, which authored amplitudes construct symmetric zero-mu stationary profiles, how do their energies compare with uniform composition, and which replicated profiles can be excluded from global minimality?",
+  "registration": "Freeze source pins, theory, algorithms, inputs and authored T2 controls before the first complete 42-card matrix. Known variational model mathematics; no novelty priority or untouched holdout claim.",
+  "model": "E[c]=integral_0^1(f_w(c)+b/(2*pi^2)*c_s^2)ds, f_w(c)=c*ln(c)+(1-c)*ln(1-c)+w*c*(1-c), b>0; mu=f'_w(c)-b/pi^2*c_ss; closed c_s=mu_s=0; fixed mean1/2.",
+  "primary": {"precision": 60, "entropy_terms": 128, "Darboux_intervals": 2048, "pi": "Machin16atan(1/5)-4atan(1/239),40alternating terms with rational next-term enclosure", "sin": "30alternating terms with interval Horner and next-term enclosure", "b_width_gate": "1/128", "reported_outward_dyadic_bits": 60},
+  "audit": {"precision": 100, "Darboux_intervals": 4096, "pi": "4[atan(1/2)+atan(1/3)],140alternating terms", "sin": "45Taylor terms", "potential": "Decimal100 logarithms instead of primary entropy polynomial", "absolute_point_pad": "1e-50", "scope": "Independent finer numerical consistency check, not a second formal interval proof. Shares the functional, first integral, monotonicity/Darboux argument, stdlib Decimal backend and frozen source records."},
+  "limits": {"evidence_class": "authored_dimensionless_model", "physical_validation": false, "global_fundamental_minimum_proven": false, "full_miscibility_map": false, "dynamical_stability_of_stationary_profiles": false, "physical_size_temperature_mobility_or_time": false, "electrode_OCV_or_pack_energy": false, "new_measurements": 0, "operating_authority": "none"},
+  "deviation": "New version extends finite-gradient-v1 without changing its frozen model, source, trials, spectra or first outcomes. Parameterize by amplitude and compute b; do not invert near-binodal b cards or silently replace the earlier b grid."
+}

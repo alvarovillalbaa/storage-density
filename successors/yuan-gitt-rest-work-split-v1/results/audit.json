@@ -1,0 +1,10 @@
+{
+  "inherited_terminal_windows_checked": 40,
+  "matched_depths_checked": 20,
+  "pulse_reference_pairs_checked": 400,
+  "raw_source_records_checked": 3938544,
+  "reference_intervals_checked": 377,
+  "status": "PASS",
+  "study_sha256": "8eef8db28cc4f85cfbed49b9493e19850af48085df7c5954268f50d55c5bd45a",
+  "zero_current_landmarks_checked": 600
+}

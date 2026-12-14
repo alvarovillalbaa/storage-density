@@ -1,0 +1,20 @@
+{
+  "protocol_id": "en02-measured-voltage-intake-v1",
+  "stage": "Intake and data-quality audit only; no model calibration or physical validation",
+  "selection_rule": "Before downloading measured CSV values, select the first two APR serials in the author README. Retain each complete discharge CSV, containing all three runs for its physical cell.",
+  "source_repository": "BulyK47/battery-datasets",
+  "source_revision": "ec8f3f3bc0898bb440432cb11a434250d6bcbb0c",
+  "dataset_doi": "10.21227/cm0f-jg66",
+  "license": "CC-BY-4.0",
+  "cells": [
+    {"cell_id": "APREH171000701957", "source_column_id": "BATT_001", "partition": "development", "file": "charge_discharge_voltage_curves__dchg_apreh171000701957.csv", "expected_bytes": 1215894, "git_blob_sha1": "3dd10b5624fe2a7fdb409cfbb8d878d8edb3b291"},
+    {"cell_id": "APREH171000707901", "source_column_id": "BATT_002", "partition": "reserved_validation", "file": "charge_discharge_voltage_curves__dchg_apreh171000707901.csv", "expected_bytes": 1276664, "git_blob_sha1": "8ede443892f69af904f1c3a313c62adb52f61d24"}
+  ],
+  "expected_trace_count_per_cell": 3,
+  "declared_units": {"time": "h", "voltage": "V"},
+  "declared_sampling_s": 1.0,
+  "intake_numeric_support": {"time_min_h": 0, "time_max_h": 10000, "voltage_min_V": 0, "voltage_max_V": 10, "maximum_gap_s": 1.5},
+  "quality_rule": "Reject malformed units/header, unpaired missing time/voltage, nonfinite values, duplicate/reversing time, internal missing rows and gaps above 1.5 s. Independent trailing blank pairs are permitted for unequal run lengths. Never interpolate, trim anomalies, sort time or merge runs.",
+  "partition_rule": "Whole physical cells stay in one partition across every run/file. Validation partition is quality-audited and visible during intake, not blinded. No fit or model comparison is run; future calibration needs a separately preregistered protocol and independent tolerances.",
+  "forbidden_inferences": ["No current channel or numerical profile is inferred from voltage timestamps.", "No Ah, Wh, Rint, thermal calibration, degradation trajectory or lifetime is calculated.", "No chemistry ranking, pack feasibility or hardware operating envelope is inferred."]
+}

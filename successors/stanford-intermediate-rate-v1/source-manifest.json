@@ -1,0 +1,297 @@
+{
+  "doi": "10.17632/kxsbr4x3j2.2",
+  "files": [
+    {
+      "file_id": "f2547aac-523e-4dbf-a6ac-64cac4fcd188",
+      "filename": "LFP_k1_2C_05degC.xlsx",
+      "folder_id": "643c0a6f-5396-44dd-8525-51b4839f87f8",
+      "sha256": "c3dde53739bc26d15295e57894ee6ebc89388d740a3b41cf09126f9a7f2c6fd8",
+      "size": 872901,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/f2547aac-523e-4dbf-a6ac-64cac4fcd188/file_downloaded"
+    },
+    {
+      "file_id": "0b06dd0a-a02b-4855-8f34-89de615435c8",
+      "filename": "LFP_k1_2C_25degC.xlsx",
+      "folder_id": "8bf667b2-dfd5-459b-949b-97c43fb02d5e",
+      "sha256": "929e14793b96435637fe34c059bdd0bb8cbb5bf192fd455d1ac289fa6f585b22",
+      "size": 987599,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/0b06dd0a-a02b-4855-8f34-89de615435c8/file_downloaded"
+    },
+    {
+      "file_id": "7a990e01-d40f-4aca-ab3c-be34e912d9cc",
+      "filename": "LFP_k2_2C_05degC.xlsx",
+      "folder_id": "643c0a6f-5396-44dd-8525-51b4839f87f8",
+      "sha256": "cf7ffe1215d365ba4a396a49908da94b69f2ede3ecaf64dfa1e6d4a92783a793",
+      "size": 976488,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/7a990e01-d40f-4aca-ab3c-be34e912d9cc/file_downloaded"
+    },
+    {
+      "file_id": "f5a7609a-3f16-4dc9-acaa-07a5b7966c4f",
+      "filename": "LFP_k2_2C_25degC.xlsx",
+      "folder_id": "8bf667b2-dfd5-459b-949b-97c43fb02d5e",
+      "sha256": "61b4447831b6e5b2cadd6dc76a834d94051852573225a423f14bbe00b5d39781",
+      "size": 974040,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/f5a7609a-3f16-4dc9-acaa-07a5b7966c4f/file_downloaded"
+    },
+    {
+      "file_id": "0965086c-10a0-4ec8-9e5d-1eb72920303c",
+      "filename": "LFP_k3_2C_05degC.xlsx",
+      "folder_id": "643c0a6f-5396-44dd-8525-51b4839f87f8",
+      "sha256": "7d7027ff318b1cbe30057b2ca3662caa9400e2c453ced0ad531b37fe03b3143d",
+      "size": 879234,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/0965086c-10a0-4ec8-9e5d-1eb72920303c/file_downloaded"
+    },
+    {
+      "file_id": "c439a005-712f-41bc-a2d8-d19e2578bc26",
+      "filename": "LFP_k3_2C_25degC.xlsx",
+      "folder_id": "8bf667b2-dfd5-459b-949b-97c43fb02d5e",
+      "sha256": "3915b4967a91c690b44cc0bff279ff43676e2d7d356f8874cd25784bad8d1c4d",
+      "size": 1009333,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/c439a005-712f-41bc-a2d8-d19e2578bc26/file_downloaded"
+    },
+    {
+      "file_id": "cfe33a3d-cb2f-4da2-a6ea-e4f68b3b3267",
+      "filename": "LFP_k4_2C_05degC.xlsx",
+      "folder_id": "643c0a6f-5396-44dd-8525-51b4839f87f8",
+      "sha256": "ff1802eac270a1957d31d9020355ac7ea59164c7ed365e78ff50b9efd29c7402",
+      "size": 942011,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/cfe33a3d-cb2f-4da2-a6ea-e4f68b3b3267/file_downloaded"
+    },
+    {
+      "file_id": "9014a135-6075-4edc-ba6c-02732faa4aec",
+      "filename": "LFP_k4_2C_25degC.xlsx",
+      "folder_id": "8bf667b2-dfd5-459b-949b-97c43fb02d5e",
+      "sha256": "2f294d4a00e87ddbcc0ddf7244dadb6cfcf5241d551503717c8e39b3185ed63c",
+      "size": 999395,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/9014a135-6075-4edc-ba6c-02732faa4aec/file_downloaded"
+    },
+    {
+      "file_id": "a004753d-445c-4104-87f0-16ea75340e22",
+      "filename": "LFP_k5_2C_05degC.xlsx",
+      "folder_id": "643c0a6f-5396-44dd-8525-51b4839f87f8",
+      "sha256": "952749c96b083ab089819e9dab24524209efaca05f0a40cefee4e50e0417ed08",
+      "size": 969212,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/a004753d-445c-4104-87f0-16ea75340e22/file_downloaded"
+    },
+    {
+      "file_id": "204f27bf-f4c1-44a8-9516-f9a062c3dbee",
+      "filename": "LFP_k5_2C_25degC.xlsx",
+      "folder_id": "8bf667b2-dfd5-459b-949b-97c43fb02d5e",
+      "sha256": "0ccd4b5856a9562de8bd8a1a40c7260ed79357ecaab35d444d47d3b597f6905d",
+      "size": 963835,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/204f27bf-f4c1-44a8-9516-f9a062c3dbee/file_downloaded"
+    },
+    {
+      "file_id": "4d47c7da-00a3-4307-a79d-c49c6dca8638",
+      "filename": "LFP_k6_2C_05degC.xlsx",
+      "folder_id": "643c0a6f-5396-44dd-8525-51b4839f87f8",
+      "sha256": "52f79e9d393fb822ce05ed52e4c8fe1bd2e683f206044557eaa7533a65778d1c",
+      "size": 936430,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/4d47c7da-00a3-4307-a79d-c49c6dca8638/file_downloaded"
+    },
+    {
+      "file_id": "995f0401-e843-431f-9e48-6f8b10aeefe5",
+      "filename": "LFP_k6_2C_25degC.xlsx",
+      "folder_id": "8bf667b2-dfd5-459b-949b-97c43fb02d5e",
+      "sha256": "1b6473206bbecf4628d42649ccd6b5afb713d7ae2172ebce4814d79759e2e460",
+      "size": 882706,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/995f0401-e843-431f-9e48-6f8b10aeefe5/file_downloaded"
+    },
+    {
+      "file_id": "f73ad953-73d8-4924-ba04-d3cd5a00ba8f",
+      "filename": "NCA_k1_2C_05degC.xlsx",
+      "folder_id": "d16b747e-1369-4f1c-9beb-da56452b3130",
+      "sha256": "65b2b51c552b38b8d787c06b3bfb3684a8b36a7b7f86549e5b8e7edaa0764e95",
+      "size": 1791984,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/f73ad953-73d8-4924-ba04-d3cd5a00ba8f/file_downloaded"
+    },
+    {
+      "file_id": "ee70ffd8-1c8e-4255-918c-09bdd8ee9466",
+      "filename": "NCA_k1_2C_25degC.xlsx",
+      "folder_id": "df10443d-a82e-405c-98c8-cfb8a53ad6c4",
+      "sha256": "8722642e195961c0945bd18229b334833486f2069e6fe35c3c35cceac9476219",
+      "size": 1455940,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/ee70ffd8-1c8e-4255-918c-09bdd8ee9466/file_downloaded"
+    },
+    {
+      "file_id": "2727b495-c87f-45a7-89e7-edc24a0cacd7",
+      "filename": "NCA_k2_2C_05degC.xlsx",
+      "folder_id": "d16b747e-1369-4f1c-9beb-da56452b3130",
+      "sha256": "4feb72c5c7c433ddf03e1148a2a8b495049a2cd372b2d5819bdff577fc14791d",
+      "size": 1791482,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/2727b495-c87f-45a7-89e7-edc24a0cacd7/file_downloaded"
+    },
+    {
+      "file_id": "858cc24e-9d34-470e-a619-aef4e51bf2c2",
+      "filename": "NCA_k2_2C_25degC.xlsx",
+      "folder_id": "df10443d-a82e-405c-98c8-cfb8a53ad6c4",
+      "sha256": "6bf5bb680b4a499303c00e8b3f023ee1b61a847a295111765c1bfb651fb30a16",
+      "size": 1409945,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/858cc24e-9d34-470e-a619-aef4e51bf2c2/file_downloaded"
+    },
+    {
+      "file_id": "fc7a3c69-48a6-44e1-9698-64a0f9f0f6e7",
+      "filename": "NCA_k3_2C_05degC.xlsx",
+      "folder_id": "d16b747e-1369-4f1c-9beb-da56452b3130",
+      "sha256": "4b6e96ec52d5d237df186ba255af0a0eaed999cbd5778b7a6f4e29b5fee3f22e",
+      "size": 1765960,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/fc7a3c69-48a6-44e1-9698-64a0f9f0f6e7/file_downloaded"
+    },
+    {
+      "file_id": "2dd640df-3375-485f-abe9-ab54074becf2",
+      "filename": "NCA_k3_2C_25degC.xlsx",
+      "folder_id": "df10443d-a82e-405c-98c8-cfb8a53ad6c4",
+      "sha256": "52f8a5af97cf0b959a803c2014c0d4761533edc4c42a663003c7076a260a83b1",
+      "size": 1443917,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/2dd640df-3375-485f-abe9-ab54074becf2/file_downloaded"
+    },
+    {
+      "file_id": "5dbd0d46-1bff-4abc-ab41-4e521abace5e",
+      "filename": "NCA_k4_2C_05degC.xlsx",
+      "folder_id": "d16b747e-1369-4f1c-9beb-da56452b3130",
+      "sha256": "98a02d1cb280723fada30621081959d8d92f99192f0ea2a480df6c689b3ba2b7",
+      "size": 1875965,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/5dbd0d46-1bff-4abc-ab41-4e521abace5e/file_downloaded"
+    },
+    {
+      "file_id": "c067819f-3c67-4aae-8aad-6e544d8e4e1d",
+      "filename": "NCA_k4_2C_25degC.xlsx",
+      "folder_id": "df10443d-a82e-405c-98c8-cfb8a53ad6c4",
+      "sha256": "381ad6cee2bb15bfa825ddb7ac6cf147a0c446e752389f82973e7af6ce274698",
+      "size": 1468053,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/c067819f-3c67-4aae-8aad-6e544d8e4e1d/file_downloaded"
+    },
+    {
+      "file_id": "5e4e324e-2555-449c-b7d6-2eab047dd38e",
+      "filename": "NCA_k5_2C_05degC.xlsx",
+      "folder_id": "d16b747e-1369-4f1c-9beb-da56452b3130",
+      "sha256": "7dffe3653533d9567519d0555bff21bf8b79bac1484f0d592c3ad57aee70f856",
+      "size": 1843145,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/5e4e324e-2555-449c-b7d6-2eab047dd38e/file_downloaded"
+    },
+    {
+      "file_id": "0c2c4709-adf5-4ff3-abba-d71098e99b62",
+      "filename": "NCA_k5_2C_25degC.xlsx",
+      "folder_id": "df10443d-a82e-405c-98c8-cfb8a53ad6c4",
+      "sha256": "162488ba4ef887c8be142d502345837b8244af06fd4384a451399e5bd36b9ac9",
+      "size": 1422002,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/0c2c4709-adf5-4ff3-abba-d71098e99b62/file_downloaded"
+    },
+    {
+      "file_id": "0d1ee610-9046-4bcf-830b-1a090b2fcf96",
+      "filename": "NCA_k6_2C_05degC.xlsx",
+      "folder_id": "d16b747e-1369-4f1c-9beb-da56452b3130",
+      "sha256": "08a68fd7ddc307c48d08f80a2a6dbe7abe6fcd324f3bc3e006c83facfba9ad07",
+      "size": 1858724,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/0d1ee610-9046-4bcf-830b-1a090b2fcf96/file_downloaded"
+    },
+    {
+      "file_id": "33231a0f-04ef-41ef-8a5e-428d71e01fbd",
+      "filename": "NCA_k6_2C_25degC.xlsx",
+      "folder_id": "df10443d-a82e-405c-98c8-cfb8a53ad6c4",
+      "sha256": "52a5a1fbd2f3044ab54b293b694efccca8a35148d4ed2cf758f6b8fe10cdc719",
+      "size": 1433634,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/33231a0f-04ef-41ef-8a5e-428d71e01fbd/file_downloaded"
+    },
+    {
+      "file_id": "bedf4404-4e54-40ec-87df-4d59179dbdda",
+      "filename": "NMC_k1_2C_05degC.xlsx",
+      "folder_id": "65692330-4047-49db-9825-693fc067d1e5",
+      "sha256": "8f3c24b5000b746c045b48ba25f9d98b955772c37bfa3516207449fefc83c00c",
+      "size": 1320944,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/bedf4404-4e54-40ec-87df-4d59179dbdda/file_downloaded"
+    },
+    {
+      "file_id": "8ed1784a-39cb-428e-81b9-0831f6ab382a",
+      "filename": "NMC_k1_2C_25degC.xlsx",
+      "folder_id": "63c23156-0f46-4522-87bb-cbfc6b1b0ee9",
+      "sha256": "d4b766f4b3b98405c56b7846872052a79ee8ad666503b33f02083f1666da0b1d",
+      "size": 1435703,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/8ed1784a-39cb-428e-81b9-0831f6ab382a/file_downloaded"
+    },
+    {
+      "file_id": "9cd5ce81-a761-4d87-ad4f-40607445dfb4",
+      "filename": "NMC_k2_2C_05degC.xlsx",
+      "folder_id": "65692330-4047-49db-9825-693fc067d1e5",
+      "sha256": "afc210772d304007ba78dd595b5cd1e26ba02b135ddd2d26aa2ec37923b1609b",
+      "size": 1391287,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/9cd5ce81-a761-4d87-ad4f-40607445dfb4/file_downloaded"
+    },
+    {
+      "file_id": "089ff0ef-a4e3-46be-b076-fcceb3e81d0c",
+      "filename": "NMC_k2_2C_25degC.xlsx",
+      "folder_id": "63c23156-0f46-4522-87bb-cbfc6b1b0ee9",
+      "sha256": "70f93e2e49bb2fd901b5a33352d5ab68bc1e40c8471e1d2dc674470250197b55",
+      "size": 799534,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/089ff0ef-a4e3-46be-b076-fcceb3e81d0c/file_downloaded"
+    },
+    {
+      "file_id": "071e8113-eaa5-41ca-870f-192056c073b0",
+      "filename": "NMC_k3_2C_05degC.xlsx",
+      "folder_id": "65692330-4047-49db-9825-693fc067d1e5",
+      "sha256": "4be50332ce7b972983f3aa9600c3d0e783fac19b3d94b72a859c4b45b2e78682",
+      "size": 1375538,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/071e8113-eaa5-41ca-870f-192056c073b0/file_downloaded"
+    },
+    {
+      "file_id": "91c59489-ba22-457f-9c4d-15f78e0298c5",
+      "filename": "NMC_k3_2C_25degC.xlsx",
+      "folder_id": "63c23156-0f46-4522-87bb-cbfc6b1b0ee9",
+      "sha256": "6d0a3c6e0455690e84c32dabcc2ebb8912ac1445967506f08ca5a813e6481827",
+      "size": 1205325,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/91c59489-ba22-457f-9c4d-15f78e0298c5/file_downloaded"
+    },
+    {
+      "file_id": "da83427d-e6b2-491c-a650-155bf6ce9de7",
+      "filename": "NMC_k4_2C_05degC.xlsx",
+      "folder_id": "65692330-4047-49db-9825-693fc067d1e5",
+      "sha256": "2e370553f0ffde8ed880a6c1fae25693c79fc31731ee60791ce46ff9feb809e5",
+      "size": 1337449,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/da83427d-e6b2-491c-a650-155bf6ce9de7/file_downloaded"
+    },
+    {
+      "file_id": "a311f35a-c82c-4769-ac6c-6c3edf29d27d",
+      "filename": "NMC_k4_2C_25degC.xlsx",
+      "folder_id": "63c23156-0f46-4522-87bb-cbfc6b1b0ee9",
+      "sha256": "e78a841eb5c117b13b5fbbb8fe4a88ffb89fdb2f7223e2f7baa2c6bee5f31f02",
+      "size": 1573889,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/a311f35a-c82c-4769-ac6c-6c3edf29d27d/file_downloaded"
+    },
+    {
+      "file_id": "b7ce13b1-a2a3-47d0-a3f6-a23bb53f5720",
+      "filename": "NMC_k5_2C_05degC.xlsx",
+      "folder_id": "65692330-4047-49db-9825-693fc067d1e5",
+      "sha256": "ddb0ff73fdffceb99863dddbefe1471bf2e4806f2dea4583853a3443eeaa7338",
+      "size": 1586183,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/b7ce13b1-a2a3-47d0-a3f6-a23bb53f5720/file_downloaded"
+    },
+    {
+      "file_id": "a2b19d85-f29a-4699-9520-a0e0a993f20f",
+      "filename": "NMC_k5_2C_25degC.xlsx",
+      "folder_id": "63c23156-0f46-4522-87bb-cbfc6b1b0ee9",
+      "sha256": "0734cb4709b3c9e22ecfd6d0f2c8a51bc2ad247e1e0f0b0844c4873b3680239e",
+      "size": 1466005,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/a2b19d85-f29a-4699-9520-a0e0a993f20f/file_downloaded"
+    },
+    {
+      "file_id": "3bb5737c-fae4-4e21-af69-3ee1ec29820b",
+      "filename": "NMC_k6_2C_05degC.xlsx",
+      "folder_id": "65692330-4047-49db-9825-693fc067d1e5",
+      "sha256": "7d80f5f5ab0971bfec7d56f34174043a016d63b3089061981c13e154ce00a896",
+      "size": 1571887,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/3bb5737c-fae4-4e21-af69-3ee1ec29820b/file_downloaded"
+    },
+    {
+      "file_id": "ac8f2362-314b-4aa2-9537-881638dc90c0",
+      "filename": "NMC_k6_2C_25degC.xlsx",
+      "folder_id": "63c23156-0f46-4522-87bb-cbfc6b1b0ee9",
+      "sha256": "4f3e9b4b2ad2a8a812a7b327db40bb1801148b0503026f1bb8e13ccb843f5019",
+      "size": 718232,
+      "url": "https://data.mendeley.com/public-files/datasets/kxsbr4x3j2/files/ac8f2362-314b-4aa2-9537-881638dc90c0/file_downloaded"
+    }
+  ],
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "snapshot_url": "https://data.mendeley.com/public-api/datasets/kxsbr4x3j2/snapshot/2",
+  "version": 2
+}

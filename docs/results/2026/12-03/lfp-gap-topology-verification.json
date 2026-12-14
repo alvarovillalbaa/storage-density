@@ -1,0 +1,83 @@
+{
+  "denial_probes_per_process": 5,
+  "exact_replay": true,
+  "files_sha256": {
+    "successors/lfp-gap-topology-v1/README.md": "5781219859b46e878b4853f340beb3ed6716a1b9bc3b3063eaebaef61d17094e",
+    "successors/lfp-gap-topology-v1/audit.py": "eb23d5d12a91610b06fdfa9eef17ee2805d9ee60b2163722e8362fc439a475dc",
+    "successors/lfp-gap-topology-v1/freeze.json": "56acf68da91f8d6493cff9ca8ffd98012c974bb17bd32e0185896fd1aacaf77a",
+    "successors/lfp-gap-topology-v1/protocol.json": "e7f1756e889d4c9c4a202ed9510f623c00e9faf036b5d51c49c7542fb7b5c1ad",
+    "successors/lfp-gap-topology-v1/results/first-attempt.json": "15680b014fda08c90c681ce275cd315923218e90c1bb56ba650abff8e26e3599",
+    "successors/lfp-gap-topology-v1/results/study.json": "1a9181975152fc698cca881a5561a88cbf2ebd6841f89893a5c0663111e998af",
+    "successors/lfp-gap-topology-v1/study.py": "f5a1f2cbfd653bc714a7737d3b9307bf5b9d74194bdc7e18e7fdf5c2b52671e8",
+    "tools/verify_hakadi_alignment_export.py": "8e3cef24d35f82cbbb90fe7f797673a2dc20e8da007f8217fa0cab8676238707",
+    "tools/verify_lfp_gap_topology.py": "17794ea2ca3034cf29fcf5f17e953aeb2f2ea11c68e572baa7f431e7811e837f"
+  },
+  "freeze_sha256": "56acf68da91f8d6493cff9ca8ffd98012c974bb17bd32e0185896fd1aacaf77a",
+  "gitless": true,
+  "independent_audit": {
+    "quartic_boxes": {
+      "0.01": {
+        "excluded_leaves": 812,
+        "unresolved_leaves": 14760
+      },
+      "0.02": {
+        "excluded_leaves": 0,
+        "unresolved_leaves": 16384
+      }
+    },
+    "quintic_curvature_signs": [
+      1,
+      -1,
+      1,
+      1,
+      -1,
+      1
+    ],
+    "status": "PASS",
+    "study_sha256": "1a9181975152fc698cca881a5561a88cbf2ebd6841f89893a5c0663111e998af"
+  },
+  "logical_bytes": 1004535,
+  "native_EN02": {
+    "contract_payload_tamper_rejected": true,
+    "fnd01_envelopes": 31,
+    "fresh_installation": false,
+    "main_rows_independently_accounted": 816,
+    "main_status_counts": {
+      "feasible": 632,
+      "infeasible": 184,
+      "invalid_input": 0
+    },
+    "maximum_normalized_decimal_residual": 4.092728e-13,
+    "provider_calls": 0,
+    "replay": [
+      {
+        "scheduled_count": 8,
+        "stage": "pilot",
+        "status": "PASS"
+      },
+      {
+        "scheduled_count": 816,
+        "stage": "main",
+        "status": "PASS"
+      }
+    ],
+    "report_table_figure_exact": true,
+    "status": "PASS",
+    "unit_tests": 25,
+    "v1_to_current_numerical_outcomes_unchanged": true
+  },
+  "payload_bytes_copied": 0,
+  "publisher_pdf_digest_verified": true,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 9,
+  "status": "PASS",
+  "study_sha256": "1a9181975152fc698cca881a5561a88cbf2ebd6841f89893a5c0663111e998af",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "study",
+    "replay": "freeze"
+  }
+}

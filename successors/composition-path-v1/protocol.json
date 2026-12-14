@@ -1,0 +1,15 @@
+{
+  "study": "en02/composition-path/1.0.0",
+  "peak_verification_sha256": "97af8d528e45e326778123c82bf94fcc484970be6b39254d62514073af060726",
+  "expected_views": 147,
+  "expected_grid_rows": 1470,
+  "expected_complementary_pairs": 10,
+  "regular_lattice_denominator": 256,
+  "dyadic_endpoint_refinement": 14,
+  "lower_potential_units": 1000000000000000000,
+  "stiffness_units": 1000000000000,
+  "slope_denominator": 8,
+  "slope_min_ticks": -48,
+  "slope_max_ticks": 48,
+  "pi_upper": "3.14159265359"
+}

@@ -1,0 +1,26 @@
+{
+  "first_recovered_run": {
+    "command": "python -B -m unittest discover -s tests/unit",
+    "error": "ValueError: reciprocal crosses zero in mixture b interval over x=[0,1]",
+    "errors": 1,
+    "failure": "entropy comparison expected used ambient 28-digit unary minus",
+    "failures": 1,
+    "runtime": "Python 3.12.14",
+    "tests": 13
+  },
+  "planned_corrections": [
+    "Use affine expression bw+(bo-bw)*x to preserve positive b interval",
+    "Use exact copy_negate in test expectation"
+  ],
+  "previous_tool_output": "truncated; original status not recovered; no active unittest process observed on process inventory",
+  "registered_fluid_cases_evaluated": false,
+  "scientific_output": null,
+  "source_hashes": {
+    "bounds.py": "caca1304027f96f38d7e5b8f8a4e63eab38259209895e82db6d828b6676da9df",
+    "interval.py": "825d4657ac205d7e41bfd2f81268d8d40db0fce455f91cf1fca40f9c6150aaed",
+    "reference.py": "19fb89f2a0260b77cc5554dfafd3085f893168a07543dee5ea22c2692dc727e5",
+    "study.py": "39b361bdad9d77480db676b25ec3edbab41b66382c0f9fc1cec0552f3d079189",
+    "tests/unit/test_bounds.py": "e8afbae1bd84b45a2a0790165c59c8f129a2217a78bf120511004bda8562d1bf"
+  },
+  "stage": "preseal_only"
+}

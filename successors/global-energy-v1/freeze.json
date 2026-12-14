@@ -1,0 +1,17 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "4fe2554219bfba4498ff6c129fbc587a968b167c52b9d09a445810141468e7c8",
+    "audit.py": "7d59566c94441465f45951390324c8254cd3582a64c0ea7b2dcc7c7302f5c8e7",
+    "bounds.py": "acf41ade9819bacec6f8722f9ba00f6cf7f4c4bd8c3132ee564432ea3ca04bf0",
+    "protocol.json": "ad4d8aec97a3f4fefcdcd0e6954531bc39c9564ef043e5ccdd7b1917c97e0315",
+    "record.py": "35116b0bcbd9cad18cc94e833b5aa8be6642ebef8da572fd2316997b2a6dec9a",
+    "reference.md": "6894603adf13659492765e63910a05ee836205a79c07f838901dd4e0dd0f5273",
+    "source-binding.json": "aed810c4768f2742f5ce8dada0be4d2ea2242ed5bca24437caae85eae4a1fdac",
+    "study.py": "094019aa48c9d9379d063dc05760e49fcc1f1ab6095decd13179fa7acafa0391",
+    "tests/unit/test_lower.py": "b56807ee077369cd78bcaa19146cd288aedd77e62248772089af622b52663a18"
+  },
+  "recorded_at": "2026-11-19T16:22:32.412333+00:00",
+  "version": "en02/global-energy/1.0.0"
+}

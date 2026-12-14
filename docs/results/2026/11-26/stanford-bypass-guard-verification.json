@@ -1,0 +1,67 @@
+{
+  "study": "en02/stanford-bypass-guard/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset_doi": "10.17632/kxsbr4x3j2.2",
+    "parent_receipt_sha256": "7ba2b0c6cd1ae46221c2488920562c615f09a69e5975986f95b69b60c0dba9ef",
+    "cell_discharge_traces": 72,
+    "raw_projection_samples": 154170,
+    "reconstructed_string_conditions": 12,
+    "observed_latest_cutoffs": 72
+  },
+  "primary": {
+    "per_cell_bias_halfwidth_V": 0.025,
+    "guarded_decision_threshold_V": 3.025,
+    "effective_true_cutoff_range_V": [3, 3.05],
+    "bus_floor_V": {
+      "12": {
+        "counts_at_both_losses": {"guaranteed_gain": 10, "unresolved": 1, "zero_gain": 1},
+        "mean_gain_Wh_outward_rounded": {"ideal": [2.537, 9.281], "0.10_V_drop": [2.508, 8.941]}
+      },
+      "15": {
+        "counts_at_both_losses": {"guaranteed_gain": 3, "unresolved": 8, "zero_gain": 1},
+        "mean_gain_Wh_outward_rounded": {"ideal": [1.084, 7.132], "0.10_V_drop": [1.078, 7.115]}
+      },
+      "18": {
+        "counts_at_both_losses": {"guaranteed_gain": 0, "unresolved": 0, "zero_gain": 12},
+        "mean_gain_Wh_outward_rounded": {"ideal": [0, 0], "0.10_V_drop": [0, 0]}
+      }
+    },
+    "remaining_unresolved_at_12V": {"model": "NCA", "ambient_C": 25, "labeled_rate_C": 3},
+    "zero_gain_at_18V_for_all_bias_widths_and_drops": true,
+    "first_post_bypass_voltage_maximum_upper_bound_at_50mV_ideal_V_rounded_up": 17.311
+  },
+  "checks": {
+    "arms": 288,
+    "nonzero_bias_arms": 216,
+    "exact_parent_zero_error_score_replays": 72,
+    "independent_decimal_precision_digits": 72,
+    "independent_absolute_tolerance_V_Ah_Wh": "1E-48",
+    "independent_arm_endpoints": 288,
+    "independent_alternating_bias_witnesses": 24,
+    "nested_gain_envelopes_across_all_four_widths": 72,
+    "successor_unit_tests_per_interpreter": 3,
+    "owner_unit_tests": 25,
+    "native_pilot_rows_replayed": 8,
+    "native_main_rows_replayed": 816,
+    "git_diff_check": "PASS",
+    "gitless_source_replay": {
+      "python": "3.11.16",
+      "verified_files": 62,
+      "bytes": 9386295,
+      "socket_and_dns_denial_probes_per_command": 2,
+      "commands": 8,
+      "exact_replay": true,
+      "independent_audit": true,
+      "expected_refusals": ["wrong external pin", "changed method", "changed parent result", "changed archive", "changed attempt marker"],
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/stanford-bypass-guard-v1/freeze.json": "95cec8f2cecb56420c1eee8de7db8f21d5380738e22f8e269ef92426ccefb55f",
+    "successors/stanford-bypass-guard-v1/results/first-attempt.json": "e9367f561473ef41ca3f1784294576e85201bc773391e8b1afc90683223e172d",
+    "successors/stanford-bypass-guard-v1/results/study.json": "4aea0622fbb16414efbdf47ea5433f518afb9aa02248feb29275e9f96cdde2c9",
+    "docs/results/2026/11-26/stanford-bypass-guard-findings.md": "0ce108c6fb48567107d61694886aa29636565bb1f9e632f771162c5ab8a98601"
+  },
+  "scope": "Deterministic readout bias on stand-alone archived charge-voltage curves, no bus bias or actuation delay. Each policy has attained work extrema. The interval on paired gain can be conservative. Connected-pack behavior remains unverified."
+}

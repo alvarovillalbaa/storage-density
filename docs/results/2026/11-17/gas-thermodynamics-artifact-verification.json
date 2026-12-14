@@ -1,0 +1,202 @@
+{
+  "artifacts": [
+    {
+      "FND01_errors": [],
+      "artifact_sha256": "f3733dd4c5b97f7eed810ebad7047c71872f1531620876915acc5eb9baec6422",
+      "case_id": "T500-reference",
+      "domain_schema_errors": [],
+      "payload_path": "successors/gas-thermodynamics-v1/results/T500-reference.json",
+      "payload_sha256": "e9d29581153024ca43b2fa49250f457db690913e41790ebea075bc87314dad48"
+    },
+    {
+      "FND01_errors": [],
+      "artifact_sha256": "0b698bee187271c7e30984825c6511458f42803eace5cd6731db89cff4a82484",
+      "case_id": "T500-all_low",
+      "domain_schema_errors": [],
+      "payload_path": "successors/gas-thermodynamics-v1/results/T500-all_low.json",
+      "payload_sha256": "e70b3614f8d489e1adfaa24440d2e36be3b11f96826c45c58e17f793e44dc723"
+    },
+    {
+      "FND01_errors": [],
+      "artifact_sha256": "a2d7e76995a1a8aff48b2bf48b766266c8311ebe8172dc14b0315972e8f044c2",
+      "case_id": "T500-all_high",
+      "domain_schema_errors": [],
+      "payload_path": "successors/gas-thermodynamics-v1/results/T500-all_high.json",
+      "payload_sha256": "c5d4117352a89bf78ccdbaaa5edf7e62e976eeda4a8863e62eb01b6201e6851f"
+    },
+    {
+      "FND01_errors": [],
+      "artifact_sha256": "0b7a5446517d58dc1f6cb34f081fa604eb54ddb6b67e4fcf23969aa8a81d4734",
+      "case_id": "T500-hydrogen_high",
+      "domain_schema_errors": [],
+      "payload_path": "successors/gas-thermodynamics-v1/results/T500-hydrogen_high.json",
+      "payload_sha256": "5ab07a04442e07ce8ca98cd822d10e38b0c6407cb0c3e70ae9d0c250fcfd8589"
+    },
+    {
+      "FND01_errors": [],
+      "artifact_sha256": "c47ae0fc73c5dfaace117eb1c5a06a2bf6b22d964fa97b8f143a5b78f2461e16",
+      "case_id": "T500-oxygen_high",
+      "domain_schema_errors": [],
+      "payload_path": "successors/gas-thermodynamics-v1/results/T500-oxygen_high.json",
+      "payload_sha256": "90db441b069934203ca1a0a43d3e5f1c8878bf13ed46a20e108a88f1f90cc2c3"
+    },
+    {
+      "FND01_errors": [],
+      "artifact_sha256": "bd84834349928093cd0ed0727123751c15d247b580c0eed5fd98ec5d7e7d9df5",
+      "case_id": "T500-water_high",
+      "domain_schema_errors": [],
+      "payload_path": "successors/gas-thermodynamics-v1/results/T500-water_high.json",
+      "payload_sha256": "39227e038b2929b63fac2ec8bd1379123ec0e3bb71fac166c05c30c7d44d6b40"
+    },
+    {
+      "FND01_errors": [],
+      "artifact_sha256": "825b40565f304eea81581f69f3b251a939f3f03d6ca7e31e00c05bd5cddafa9c",
+      "case_id": "T700-reference",
+      "domain_schema_errors": [],
+      "payload_path": "successors/gas-thermodynamics-v1/results/T700-reference.json",
+      "payload_sha256": "83d7a1565ac46f3d13c545ff5621d15bfba3a746f7b19a1edf85dc2e8898828a"
+    },
+    {
+      "FND01_errors": [],
+      "artifact_sha256": "c7239d016ecf73d6c7869fd0cd38a0249c9e86a2bf573b24d4005d6974a4b1d6",
+      "case_id": "T700-all_low",
+      "domain_schema_errors": [],
+      "payload_path": "successors/gas-thermodynamics-v1/results/T700-all_low.json",
+      "payload_sha256": "84421f750a99e4973cd11482d11e78691a17b67cad6109c7f3e2f798e65a7fc6"
+    },
+    {
+      "FND01_errors": [],
+      "artifact_sha256": "57dc69cbf6398d1c117f3995caddbcbbdba8fd3e4626a895a7bee0b7f9e2b722",
+      "case_id": "T700-all_high",
+      "domain_schema_errors": [],
+      "payload_path": "successors/gas-thermodynamics-v1/results/T700-all_high.json",
+      "payload_sha256": "d8ede6449c1bed6263003509482475064fea9956764b4b609f711b4f5bd64dfc"
+    },
+    {
+      "FND01_errors": [],
+      "artifact_sha256": "1f984df74730b3d3f28d552e3a32cc38f820aaec17c32aa1d54d4dcb73a71afc",
+      "case_id": "T700-hydrogen_high",
+      "domain_schema_errors": [],
+      "payload_path": "successors/gas-thermodynamics-v1/results/T700-hydrogen_high.json",
+      "payload_sha256": "f50a2605a8c04a306e8c5f58b94a9da9758ab8f1e2da27db5a22a9c46f551155"
+    },
+    {
+      "FND01_errors": [],
+      "artifact_sha256": "fac66ed371fc8fd70753aad9b4f15fd6cc4ac5e25fb257e2db49c081d04b3865",
+      "case_id": "T700-oxygen_high",
+      "domain_schema_errors": [],
+      "payload_path": "successors/gas-thermodynamics-v1/results/T700-oxygen_high.json",
+      "payload_sha256": "b1485a9f4c462d3091dde023e6ecd14a3dd5ce6046a9d123551f86965088f044"
+    },
+    {
+      "FND01_errors": [],
+      "artifact_sha256": "777b4e38547243784db4240698c65800fcb13a255e178e00a8b1f4f07309cca9",
+      "case_id": "T700-water_high",
+      "domain_schema_errors": [],
+      "payload_path": "successors/gas-thermodynamics-v1/results/T700-water_high.json",
+      "payload_sha256": "2885099b2336486bdd48f5208259b362c35853f50eb68d6031aa3a1c94a618cb"
+    },
+    {
+      "FND01_errors": [],
+      "artifact_sha256": "6aedaf7b65f3e63e740511baef3ef14a1f4898bdeac8dc64d37939584373865e",
+      "case_id": "T1000-reference",
+      "domain_schema_errors": [],
+      "payload_path": "successors/gas-thermodynamics-v1/results/T1000-reference.json",
+      "payload_sha256": "b33f3c51daa6894c782085c27143440a0471bb84a843a3d5e47e79deda86d102"
+    },
+    {
+      "FND01_errors": [],
+      "artifact_sha256": "f150d8d171f9d8be0ccdfd0c41b5a39d35a2abd2917d85baf959e81969d11bd6",
+      "case_id": "T1000-all_low",
+      "domain_schema_errors": [],
+      "payload_path": "successors/gas-thermodynamics-v1/results/T1000-all_low.json",
+      "payload_sha256": "f72e57cef7d78db2859404e65df7aa37d1b9222d2578f6b877792d1bf05c19a0"
+    },
+    {
+      "FND01_errors": [],
+      "artifact_sha256": "705428692bd46bf02a4c09b3cee825ea469a5d779c12edf9f4e731632905d7c1",
+      "case_id": "T1000-all_high",
+      "domain_schema_errors": [],
+      "payload_path": "successors/gas-thermodynamics-v1/results/T1000-all_high.json",
+      "payload_sha256": "cf27d86c2a641ea539dba3608d744a834ab478d54fe65b985842cf1653189c3f"
+    },
+    {
+      "FND01_errors": [],
+      "artifact_sha256": "ad54a1095c8d6ea0f94c3c423f0027eb5ffee656ce6d9aa47cb2140f70201962",
+      "case_id": "T1000-hydrogen_high",
+      "domain_schema_errors": [],
+      "payload_path": "successors/gas-thermodynamics-v1/results/T1000-hydrogen_high.json",
+      "payload_sha256": "5b430d0a228c383e78c6842f72d10e7007e63c00ffbf8449a8ad0463d9444bb2"
+    },
+    {
+      "FND01_errors": [],
+      "artifact_sha256": "e226aff992db9710f7135e13fbe40dd3914f118cec8d816a3d8ab031087257b1",
+      "case_id": "T1000-oxygen_high",
+      "domain_schema_errors": [],
+      "payload_path": "successors/gas-thermodynamics-v1/results/T1000-oxygen_high.json",
+      "payload_sha256": "9fad889bfc3d401faa2fbee487703586d362f161bc4ec1dff67b5b8655d9d011"
+    },
+    {
+      "FND01_errors": [],
+      "artifact_sha256": "00fd0175352e675ade097b94c6dceeb280c1ff076ab5f441fc7f2bed7c4564b1",
+      "case_id": "T1000-water_high",
+      "domain_schema_errors": [],
+      "payload_path": "successors/gas-thermodynamics-v1/results/T1000-water_high.json",
+      "payload_sha256": "a369d5c651ecdc6ad10650a6d1d4d1687754fe03ceddd1182631389644813eff"
+    }
+  ],
+  "environment": "Existing compatible read-only interpreter; no dependency or environment change",
+  "fit_boundary_sha256": "336decb9172794633b0574b556ddda13aa78c366d84e61582267bbcd96b6ea63",
+  "receipt_sha256": "bfcba605a938abad4f4a0142b18fcf5caad9def54d5f644fd7bed7af7aaf0f8c",
+  "recorded_at": "2026-11-17T01:34:55.541956+00:00",
+  "schema_sha256": "38975ea29e33e47c53c62da77135ea3c8c50f5a5863b98ebcf52425358a95d6f",
+  "scope": "Domain structure and FND format/semantics/raw integrity only; independent thermophysical verification remains separate.",
+  "status": "PASS_18_DOMAIN_SCHEMAS_AND_FND01_ACTUAL_PAYLOADS",
+  "tamper_rejections": [
+    {
+      "errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "kind": "payload",
+      "refused": true
+    },
+    {
+      "errors": [
+        {
+          "code": "schema.enum",
+          "message": "'unsupported' is not one of ['synthetic_fixture', 'simulated', 'measured', 'derived', 'literature']",
+          "path": "/evidence_class"
+        }
+      ],
+      "kind": "evidence",
+      "refused": true
+    },
+    {
+      "errors": [
+        {
+          "code": "schema.const",
+          "message": "'0.1.0' was expected",
+          "path": "/schema_version"
+        }
+      ],
+      "kind": "schema",
+      "refused": true
+    },
+    {
+      "errors": [
+        {
+          "code": "schema.required",
+          "message": "'artifact_id' is a required property",
+          "path": ""
+        }
+      ],
+      "kind": "identity",
+      "refused": true
+    }
+  ],
+  "validator_sha256": "d4ea2e97d3104d800ae55299f56425086a97dd0418731ed63eeb6645edb7c8be"
+}

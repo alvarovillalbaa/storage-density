@@ -1,0 +1,7 @@
+{
+  "exact_rational_predicates": 175,
+  "nominal_comparisons": 14,
+  "scope": "Exact source unit identities and consistency intervals at serialized decimal resolution for ratios/corner summaries;not a numerical-solver or empirical-uncertainty certificate.",
+  "source_rows": 26,
+  "status": "PASS"
+}

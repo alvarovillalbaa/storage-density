@@ -1,0 +1,56 @@
+{
+  "execution_limits": {
+    "driver_model_or_mock_suites_run_by_reviewer": 0,
+    "physical_validation": false,
+    "registered_cases_evaluated": 0,
+    "registered_matrix_read_for_model_evaluation": false,
+    "source_edits_by_reviewer": false
+  },
+  "files_sha256": {
+    "independent_check.py": "2c890b7689d662e95476c32fbcb74015b86fb9e8f662f8609416e45bfdd7123b",
+    "study.py": "b96ca4bfa4c6817bcebcaca841106c7ef2b2d4479265771b5cc871d2993e0ffc",
+    "tests/test_thermodynamics.py": "28c44f0c46d83d2f15487cc27c9c70a6ebacf64c294eb857122bd1e3c3ae2dfc",
+    "thermodynamics.py": "906555abd9e4d0eaa7486861433e4bd2a685430749468f98db702bd2241c301e"
+  },
+  "limits": [
+    "Static control-flow review supplements exposed official-point numerical crosschecks; no runtime race or full9case capture is claimed.",
+    "Retained JSON-safe failed proposals remain unverified. A serialization/budget interruption is a typed incomplete-output failure, not a complete science result."
+  ],
+  "official_crosscheck_receipt": {
+    "absolute_and_relative_tolerances": "1e-55",
+    "comparisons_per_runtime": 162,
+    "maximum_absolute_difference": "4.248719268980334030122199990757782336453399490503929164119387e-66",
+    "path": "docs/results/2026/11-17/water-nonideality-official-peer-crosscheck.json",
+    "raw_sha256": "871e4bb0943ddd749e77f2d60d7f5bc442cdeebdb5540a5ecdb96b609e6bb39f",
+    "stdout_identical_both_runtimes": true
+  },
+  "recorded_at_utc": "2026-11-17T08:19:45.170691+00:00",
+  "reported_prefreeze_gaps": [
+    {
+      "closure": "Current validate_output requires exact four keys including coefficients.source_url.",
+      "gap": "Driver originally expected only3source keys while primary returns source_url as fourth.",
+      "observation": "Read-only current-source contradiction; no registered evaluation was executed. Root/storage had independently already found it."
+    },
+    {
+      "closure": "Current build_report strict-JSON-checks then stores row.output before validation; failed slots retain that proposal plus typed cause. Independent accepts optional unverified output without promoting it.",
+      "gap": "Returned JSON-safe outputs originally attached after validation, discarding actual returned proposals on metadata/numeric validation failure.",
+      "observation": "Read-only control-flow finding, not a fabricated executed failure."
+    }
+  ],
+  "review": [
+    {
+      "area": "independent physical-coordinate numerical model",
+      "conclusion": "Generic exact Fraction second-order Taylor products/reciprocals differentiate physical g(T,p); reduced derivative conversions, cv and acoustic relations, SI-to-kJ units and own IF97 gas constant agree with thermodynamics.130digit logarithm/square-root centers are numerical approximations, not rigorous physical uncertainty intervals."
+    },
+    {
+      "area": "exact scientific metadata",
+      "conclusion": "Independent state admission checks complete property/derivative leaf sets, source four-key identity, raw coefficient pin, exact units, original input tokens/digest, private70 precision and no empirical/operating/formation-reference promotion."
+    },
+    {
+      "area": "first-attempt and freeze refusal",
+      "conclusion": "Driver verifies exact12-file closure and previous ideal provenance as data, creates exclusive xb claim before loading/evaluating primary, retains all9 slots, and replay requires full first report/claim bindings and exact bytes. Interrupted or budget failures cannot automatically restart or overwrite."
+    }
+  ],
+  "schema": "en02-water-nonideality-prefreeze-peer-review/1.0.0",
+  "status": "READ_ONLY_REVIEW_PASS_REPORTED_GAPS_CLOSED"
+}

@@ -1,0 +1,11 @@
+{
+  "before_scoring": true,
+  "files_sha256": {
+    "README.md": "7404fef700906c2d13a814ddfa9c65b586318a4e99bcfad17bfaa31a33af4d8f",
+    "forecast.py": "c1ec5af2a9a166218bf77e9ffd905df2f662ae98ae7756b7d3f78e71470cd5e4",
+    "protocol.json": "8b23a91f90f8cf930596b61735c9fccc5d5991ab90086ac84aa6d4ccf79b2a43",
+    "run.py": "8af627cdf2012d1037ca031b5e67fc0494843d63c6b08d1d207a6409da7d0c9c",
+    "tests/test_forecast.py": "1ef875979083881d3d75c3fbe69978a98ba633f85052b2e4b2dd39ac3820d3ad"
+  },
+  "version": "en02/m50-rest-forecast/1.0.0"
+}

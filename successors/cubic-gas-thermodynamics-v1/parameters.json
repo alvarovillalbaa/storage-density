@@ -1,0 +1,19 @@
+{
+  "schema_id": "en02/pr-parameters/1.0.0",
+  "model": "original Peng-Robinson 1976, pure fluids, constant volume translation zero",
+  "R_J_mol_K": "8.31446261815324",
+  "volume_translation_m3_mol": "0",
+  "source_repository": "CoolProp/CoolProp",
+  "source_tag": "v7.2.0",
+  "source_commit": "98b3523d5daa98454618d381d2ae53f7471d216b",
+  "source_path": "dev/cubics/all_cubic_fluids.json",
+  "source_git_blob": "293c2aa8194976d4dbb0bcf4a84f4dcd101440ef",
+  "source_sha256": "8aac1bc9d41d64e2847a6776a3a6bcad0275b4c39d951a62325db3143f3c29ef",
+  "source_license": "MIT; retained sources/CoolProp-LICENSE",
+  "selection": "Tc, pc, acentric only. Alpha0, molemass, critical density and reference offsets are unused.",
+  "species": {
+    "H2_g": {"CAS":"1333-74-0", "Tc_K":"33.145", "pc_Pa":"1296400.0", "acentric":"-0.219"},
+    "O2_g": {"CAS":"7782-44-7", "Tc_K":"154.58100000000002", "pc_Pa":"5043000.0", "acentric":"0.0222"},
+    "H2O_g": {"CAS":"7732-18-5", "Tc_K":"647.096", "pc_Pa":"22064000.0", "acentric":"0.3442920843"}
+  }
+}

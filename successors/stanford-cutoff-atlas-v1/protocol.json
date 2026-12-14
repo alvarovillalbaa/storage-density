@@ -1,0 +1,17 @@
+{
+  "version": "en02/stanford-cutoff-atlas/1.0.0",
+  "question": "Over the complete common cutoff interval, when are cell-level specific-energy orderings supported despite the stopping bracket and an authored cutoff offset?",
+  "producer_freeze_sha256": "592d25e97e58d1dcc6621825fd5a6b8115013dcc23867c9edcd15164effafbdd",
+  "producer_result_sha256": "ca3620e209de1c765fa4b96184674210a2d1b6b5b9c538fae9dcd9735a809851",
+  "source_doi": "10.17632/kxsbr4x3j2.2",
+  "interval_V": ["2.7", "3.2"],
+  "nominal_threshold_radius_V": ["0", "0.010", "0.025"],
+  "relative_margin": "11/10",
+  "cohort": "Reconstruct all 72 admissible archived step-5 discharges from the same decimal projection, sign convention, listed masses and run-level quality gates. Reconcile all 216 cutoff rows with the original report.",
+  "stopping": "For the first sample at or below the effective threshold, bracket energy between the predecessor and the sample. An immediate stop has a zero interval. A right-censored discharge has a known lower bound and unavailable upper bound. Exclude a model pair from ranking where either model has any right-censored cell.",
+  "threshold_offset": "Treat each cell's effective cutoff as independently within the selected radius of the same nominal voltage. The energy lower endpoint comes from the earliest eligible stop at the upper voltage, and the energy upper endpoint from the latest eligible stop at the lower voltage. This is a sensitivity, not measured voltage error.",
+  "partition": "Enumerate all running-minimum thresholds of each trace in a condition, shifted by both signs of the offset. Evaluate the exact rational bounds on every resulting left-closed and right-open interval, and at the upper endpoint. No interpolation grid or assumed monotone voltage trace is required.",
+  "comparisons": "For each pair report strict all-cell separation, strict ordering of the six-cell median intervals, and the stronger all-cell condition that the worst ahead is more than 1.10 times the best behind. Include ties, overlapping estimates and right censoring. Equal zero does not provide a margin. Summarize exact spans and their widths.",
+  "verification": "Integrate linearly reconstructed current and voltage in exact rational arithmetic. Audit cumulative prefix energy by Simpson quadrature and check the original interpolated stop, brackets and time at all registered thresholds. Independently probe the resulting atlas against uncached first-crossing scans.",
+  "scope": "Cell-terminal Wh per published listed kg for one campaign and three commercial cell models, with six specimens per model. Sample extremes and stopping brackets are conditional on the digitized observations and declared offset. Model and chemistry are confounded. Cell-level separation does not establish a population, physical cutoff recommendation or installed-pack gain."
+}

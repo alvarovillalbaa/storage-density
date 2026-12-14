@@ -1,0 +1,11 @@
+{
+  "study": "en02/hakadi-charge-quarter-frontier/1.0.0",
+  "predecessor_receipt_sha256": "e6846324e674316e2474067d3a996b49e6806dd617493d5e628582726eb3d5df",
+  "largest_string_count": 120,
+  "outer_current_units_per_A": 1000000,
+  "low_rank_subdivisions_per_clipped_pair": 128,
+  "question": "Can any counts from the verified lower bounds through 120 parallel two-cell strings meet the fixed TalTech terminal power floor with exact agreement of the four 2.5-second means at each registered charge cap?",
+  "coverage": "Cover all start pieces at the highest registered cap and the weakest required pair power. Reject only disjoint exact current ranges or insufficient upper power. Every isolated exact current match is evaluated for both window voltage eligibility and power at its algebraic starts. A lower-rank pair is clipped to each cap and resolved by the bounded predecessor search; unresolved cases preserve a bracket.",
+  "audit": "Recompute from literal CSV rows using independent current and power interpolation, sweep the opposite quarter and endpoint direction, and use the alternate exact elimination pivot. The complete result must agree byte for byte.",
+  "scope": "A finite power screen over the archived piecewise-linear traces for the fixed 100-run TalTech dispatch. A witness describes two independently recorded ten-second windows. Pack operation and recharge availability throughout the stock trajectory require separate evidence."
+}

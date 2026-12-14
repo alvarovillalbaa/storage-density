@@ -1,0 +1,18 @@
+{
+  "postseal_deviations": [],
+  "preseal_review": [
+    "Aligned the parent theorem status string with the actual frozen VERIFIED_MODEL_PHASE_PAIR_CONDITIONS value before executing any registered inverse calculation."
+  ],
+  "preserved_outcomes": [
+    "Measured voltage duplicate denies independent cell validation",
+    "Henry comparison and Cramer nominal discrepancies",
+    "Phase-equilibrium initial seed failures",
+    "Binary-global-v1 six budget failures",
+    "Binary-global-v2 epsilon bounds",
+    "Binary-composition model enclosures and proxy boundaries"
+  ],
+  "registered_cases_executed": 0,
+  "scope": "The inspected source states and means are exposed. This is not a confirmatory replication or a physical model calibration.",
+  "stage": "before_first_seal",
+  "version": "en02/reduction-inversion/1.0.0"
+}

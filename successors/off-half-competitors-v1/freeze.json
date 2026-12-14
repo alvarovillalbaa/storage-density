@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "1d6aff171c3185d6697f50ba3b339d2a0855e6606baa32e7824722dcd65908a5",
+    "audit.py": "b4d0969124786644eaa83e9140cc31b654802d526cf29f450b3a2f81a8d24826",
+    "protocol.json": "64c35de79d3199ec83b41c24bec35906015b6241482d6be7542a332de37322d1",
+    "reference.md": "9f3ed85a904b96eabb33836e9018b62bb54617b56fe8e3a43a3a27269945e25d",
+    "source-binding.json": "0da6b20c72e1dec8fa0b04814ddfe8607c5d11b64090d69202129bfc49ba237e",
+    "study.py": "2262cac081b55f5f7a2e6c8ab35d2568022babe42c5e02e9051f4e0a508798e4",
+    "tests/unit/test_competitors.py": "4c201a81b850ec4046f54a98d474219084288bf37e317f7908db0b08c95356dd",
+    "trial_audit.py": "2e8483e7087c1f714ccd1469b0dfa940ff74bc7aad6a9982fe71338dca134057",
+    "trial_inputs.py": "457df229bbc706f2d197e3ace6fdb8a99f5263e6690cf931040f13cdacbab5fe",
+    "trial_math.py": "ff6a77df3c692400548017186b975792a79d4b8c2ce0781f193b2f8175b9f758",
+    "trial_records.py": "771a39973c88ad0cb986a8bf5405c787243c4cd71a98529277b31c79abf3f8b0"
+  },
+  "recorded_at": "2026-11-19T20:07:23.138228+00:00",
+  "version": "en02/off-half-competitors/1.0.0"
+}

@@ -1,0 +1,6 @@
+{
+  "study": "en02/hakadi-cutoff-limits/1.0.0",
+  "predecessor_receipt_sha256": "5b011ab75919e98a9421a267ea1615f9199a9ee108e070050d2ca263d921e96c",
+  "sample_voltage_quantum_V": "1/10000",
+  "scope": "Follow-up at the original 1C and 2C witnessed TalTech counts. Select at most one sample voltage level per certified derating bracket and compare equality and strict-below first-contact work. Retain unresolved results."
+}

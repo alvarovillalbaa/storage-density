@@ -1,0 +1,10 @@
+{
+  "status": "FAIL",
+  "accepted": false,
+  "freeze_sha256": "6d1d6a46f2cce7df0b17c7931073691a655823fae6c4b6d6a8d39f1366057c72",
+  "study_sha256": "a4b70fa109da6fcfd98bdff3fae40bdbb9de100108e639d92f4bee2796f348db",
+  "terminal_phase_record": "../../../docs/results/2026/11-20/zero-gradient-first.json",
+  "failure": "ValueError: independent inventory cap differs",
+  "diagnosis": "w5:x10,w=4,mean=1/2: Decimal80 division produced0.50000000000000000000000000000000000000000000000000000000000000000000000000000001,while the exact source lever interval is[1/2,1/2]and cap is1. Exact analytic symmetry was omitted by the audit.",
+  "correction_policy": "Preserve frozen audit and primary bytes/outcome. Register a separately frozen audit correction using the exact mean-half lever identity;do not weaken tolerances or relabel this failed audit as a pass."
+}

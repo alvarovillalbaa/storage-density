@@ -1,0 +1,13 @@
+{
+  "status": "FAILED_INHERITED_WINDOW_PARITY",
+  "study": "en02/m50-temperature-voltage-envelope/1.0.0",
+  "freeze_sha256": "c0e8322bd0adca2b024788fe57905ca44e4d29335ae4df4edc20a934b1a98d38",
+  "first_attempt_sha256": "b4e28b916774c7297602de044e8572ed6c4bab8f53709d3fc95f7026bf53392f",
+  "python": "3.12.14",
+  "exit_code": 1,
+  "exception": "ValueError: inherited full-window model and support parity",
+  "first_failed_arm": {"cell": "02", "alignment": "end", "support": "full", "expected_knots": 1791, "observed_knots": 1779},
+  "diagnosis": "The end-alignment loop kept lazy generators closing over the same final total for all four profiles. The start alignment matched the inherited exact grid. The corrected method materializes each reflected axis before moving to the next total.",
+  "outcome": "The capture aborted before writing study.json.",
+  "successor": "en02/m50-temperature-voltage-envelope/1.0.1"
+}

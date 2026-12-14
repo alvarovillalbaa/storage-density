@@ -1,0 +1,33 @@
+{
+  "artifact_id": "EN-02:matched-current-design:1.0.0:freeze",
+  "artifact_type": "MatchedCurrentFreeze",
+  "evidence_class": "derived",
+  "limitations": [
+    "Authored exact finite current library and four known-retention cards with an anchored quadratic-charge oneRCfamily;no observed voltage fit,new cells or physical experiment.",
+    "Unconstrained nuisance profiles quantify deterministic model separation,not measured parameter confidence,noise coverage or a hardware optimum.",
+    "Matched charge,peak and integralI^2 do not establish equal actual energy,heat,temperature or aging.",
+    "Postcapture alternating-input identity explains a model null direction;it is not an additional preregistered result or general unknown-tau identification claim.",
+    "Producer version is the exact source-freeze SHA;the human release name inside the payload contains the physical term current,which legacy FND-01 treats as a mutable token.",
+    "FND checks metadata and raw integrity,not physics or authenticity. New-cell source acquisition,physical qualification,source export and fresh install remain separate gates."
+  ],
+  "payload_path": "successors/matched-current-design-v1/freeze.json",
+  "payload_schema": "en02/pulse-profile-freeze/1.0.0",
+  "payload_sha256": "c567104bcdf23636aecc78d4c01ca3834ff42a9b03b2f9895f21a4fac40d0ffd",
+  "producer_version": "sha256:c567104bcdf23636aecc78d4c01ca3834ff42a9b03b2f9895f21a4fac40d0ffd",
+  "project_id": "EN-02",
+  "provenance": {
+    "created_at": "2026-11-19T00:04:05.150928+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:c567104bcdf23636aecc78d4c01ca3834ff42a9b03b2f9895f21a4fac40d0ffd",
+    "source_refs": [
+      "urn:sha256:6a8e1003b0f7a7887c340c9ccaa2a0bfc2c1ae47cb399d2ac12c52bb7ce2ad0b"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "charge": "A*s",
+    "current": "A",
+    "profile_squared_gain": "A^2",
+    "time": "s"
+  }
+}

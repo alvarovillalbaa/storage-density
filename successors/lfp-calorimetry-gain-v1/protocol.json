@@ -1,0 +1,10 @@
+{
+  "study": "en02/lfp-calorimetry-gain/1.0.0",
+  "pair_receipt_sha256": "b06f4bdc76089827d53730c1344248c5219c25cd47f2c704c473cafc628fb0ab",
+  "composition_halfwidths": ["0", "0.001", "0.00145"],
+  "nominal_witness_pair": ["0.225", "0.4175"],
+  "independent_heat_error_per_read_J_mol": "1",
+  "gain_halfwidth_grid_step": "0.005",
+  "maximum_examined_boxes": 3001,
+  "scope": "Unknown shared additive offset and one common nonnegative gain per hypothetical measurement pair. Gain is centered at one, allowed independently across competing hypotheses, and the per-read error is additive after gain."
+}

@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "exit_code": 0,
+      "runtime": "3.12.14",
+      "seconds": 19.585,
+      "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 19.417s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "runtime": "3.11.16",
+      "seconds": 19.358,
+      "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 19.209s\n\nOK\n",
+      "stdout": ""
+    }
+  ],
+  "correction": "Retained AD differentiates simplified primary identity,with separate alternate scalar value intersection. Original failing fixture and tolerance remain unchanged.",
+  "negative_controls": "Raised approximate plane produces a bounded negative witness;strict shape,physical promotion,forged bound and incomplete certificate are rejected.",
+  "new_dependencies_or_environments": 0,
+  "positive_global_controls": [
+    "Ideal excluded-volume model:global minimum atx=.5,w=0",
+    "Attractive model a=.5,b=RT=1,P=13/14;Fw sign from (e-1)*(13e^2+51e+28). Entire-domain certificate exercises subdivisions."
+  ],
+  "preseal_failure_preserved": "docs/results/2026/11-18/binary-global-v2-development-failure-01.json",
+  "registered_case_evaluations_before_freeze": 0,
+  "source_export_or_fresh_install": false,
+  "stage": "preseal",
+  "status": "PASS",
+  "tests_per_runtime": 20,
+  "tiers": "T1 exact rational polynomial/geometry;T2 invented ideal and attractive/nonideal PR controls distinct from registered fluids.",
+  "version": "en02/binary-global/2.0.0"
+}

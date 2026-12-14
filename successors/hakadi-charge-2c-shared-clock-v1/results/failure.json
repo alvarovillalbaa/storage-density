@@ -1,0 +1,9 @@
+{
+  "status": "FAILED",
+  "action": "capture",
+  "freeze_sha256": "f76265e6ea83114311affa08cccadc1b14ffda190ff8e079fae68561bdb2ca0e",
+  "first_attempt_sha256": "8e86c18029f407ce744dcd39098ee2ff6d03804a694c833f3b078fd7f136c6f6",
+  "exception": "AttributeError: 'Rolling' object has no attribute 'mean'",
+  "location": "run_shared_clock.py:201, checking the first independent anchor",
+  "outcome": "No study artifact was emitted."
+}

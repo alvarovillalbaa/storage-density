@@ -1,0 +1,26 @@
+{
+  "schema_version": "0.1.0",
+  "artifact_id": "en02-hakadi-terminal-window-exchange-v1",
+  "project_id": "EN-02",
+  "artifact_type": "cell-terminal-discharge-windows",
+  "producer_version": "1.0.0",
+  "payload_path": "successors/hakadi-terminal-window-exchange-v1/results/terminal-windows.json",
+  "payload_sha256": "59a8d07863a07af7f6854b1cf95db097a262355f18f9c1d1917f08402018aa28",
+  "payload_schema": "en02/hakadi-terminal-window-exchange/1.0.0",
+  "evidence_class": "derived",
+  "units": {"cutoff": "mV", "work": "Wh", "power": "W"},
+  "provenance": {
+    "source_refs": [
+      "successors/hakadi-sodium-voltage-window-v1/source.json",
+      "docs/results/2026/11-28/hakadi-sodium-voltage-window-verification.json"
+    ],
+    "created_at": "2026-12-02T15:44:54Z",
+    "producer_revision": "9ce9a77c121fb8542af9352cba79d691ea274cb7e727a93d0199fd5d554e5f82",
+    "parent_artifact_ids": []
+  },
+  "limitations": [
+    "Four standalone discharges on two archived specimens.",
+    "Within-archive interpolation and adjacent-sample cutoff sensitivity.",
+    "Charge acceptance, variable duty, converter losses and pack behavior require additional evidence."
+  ]
+}

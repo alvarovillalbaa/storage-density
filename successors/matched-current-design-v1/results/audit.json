@@ -1,0 +1,45 @@
+{
+  "counts": {
+    "Decimal80_order_comparisons": 7392,
+    "designs": 924,
+    "gain_profiles": 7392,
+    "global_maximin_inequalities": 1848,
+    "rank_deficient_profiles": 0,
+    "resource_equalities": 2772,
+    "retentions": 4,
+    "zero_worst_free_initial": 1,
+    "zero_worst_known_initial": 0
+  },
+  "freeze_sha256": "c567104bcdf23636aecc78d4c01ca3834ff42a9b03b2f9895f21a4fac40d0ffd",
+  "new_measurements": 0,
+  "no_observed_voltage_or_new_cell_data_used": true,
+  "operating_authority": "none",
+  "optima": {
+    "free_initial": {
+      "all_maximizing_patterns": [
+        "001111110000"
+      ],
+      "gain_A2": {
+        "$q": "5459834139467764106404437400/12663113033035201967158021765901"
+      }
+    },
+    "known_initial": {
+      "all_maximizing_patterns": [
+        "111111000000"
+      ],
+      "gain_A2": {
+        "$q": "2992524028834554326838817447875/1485211134492399272528574892998656"
+      }
+    }
+  },
+  "physical_validation": false,
+  "primary_modules_imported": false,
+  "rank_counts": {
+    "free_initial:4": 3696,
+    "known_initial:3": 3696
+  },
+  "shared_written_model_and_projection_objective": true,
+  "status": "PASS",
+  "study_sha256": "6904906b1a4b0ae5af62df08eadf05e7cbe63e1778f6f38dba46d605555571f3",
+  "version": "en02/matched-current-design/1.0.0"
+}

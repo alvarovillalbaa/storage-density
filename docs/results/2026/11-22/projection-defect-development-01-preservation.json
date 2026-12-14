@@ -1,0 +1,23 @@
+{
+  "complete_new_matrix_executed": false,
+  "diagnosis": "Secondary log ratio missed division by two:atanh(2a)/a=log((1+2a)/(1-2a))/(2a). No frozen source or full outcome existed.",
+  "receipt": "projection-defect-development-01.json",
+  "source_snapshots": {
+    "independent.py": {
+      "bytes": 3546,
+      "sha256": "0a8f3988cd78fdd962eb46fd671ab23e962c8d76889dd40a65d583e081aa1490",
+      "snapshot": "projection-defect-development-01-independent.py.txt"
+    },
+    "kernel.py": {
+      "bytes": 3978,
+      "sha256": "cde72f41f5eb05389a2add26123f7aebb3d09bcb14c87009a8961b30f7e9a080",
+      "snapshot": "projection-defect-development-01-kernel.py.txt"
+    },
+    "tests/unit/test_projection_defect.py": {
+      "bytes": 5440,
+      "sha256": "3744548ba56aa910f8249e74a70498898909ebaa28611a9e7fbacbc3e61036d8",
+      "snapshot": "projection-defect-development-01-test_projection_defect.py.txt"
+    }
+  },
+  "status": "PRESERVED_PRE_FREEZE_CONTROL_FAILURE"
+}

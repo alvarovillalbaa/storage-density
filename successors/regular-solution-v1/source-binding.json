@@ -1,0 +1,13 @@
+{
+  "owner_files": {
+    "AGENTS.md": "bccf778f7d13a18353974094284aa1652724e09b64b3405ef0c765a31c04d87e",
+    "docs/references/model.md": "acad2805512cba62c77d5697477c5be8d6f3a445d7c54dbee25f66f297485294",
+    "docs/references/standard-thermodynamics-v1.md": "417d54c6792491ab8b023c311e691edaba3e2afaf7b2dbe167cc3b8794ccd933",
+    "docs/results/2026/11-19/new-cell-recovery-findings.md": "e34a52ca48895bc0af491f36ccde5a34f5645d91a0de547cae74f00fa4b21263",
+    "docs/sources/EN-02-storage-density.md": "735fff24a05820b5fae6cc264c772207dc534555c632d9332b55684b561dc973",
+    "src/storage_density/model.py": "29b909d29a4d2358fc8dba1f969ed53c2ca0e32aa534474319c4e4d0b13d2cbf",
+    "successors/monotone-charge-v1/protocol.json": "0491a1e5ed628193d1fe9912f7205c0d76e03f0971d123e8435730c9a365b556",
+    "successors/new-cell-transfer-v1.0.2/protocol.json": "931cb9a0a61509b71681d804a20d7072c3c568010bb12e60b8f8983698dcb42c"
+  },
+  "scope": "Pack-accounting and exposed voltage-model boundaries;no discharge data,cell identity,material coefficient or SOC mapping is imported into the new bulk thermodynamic model."
+}

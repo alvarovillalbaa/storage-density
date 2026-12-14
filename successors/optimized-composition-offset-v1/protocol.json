@@ -1,0 +1,10 @@
+{
+  "study": "en02/optimized-composition-offset/1.0.0",
+  "parent_verification_sha256": "5d5cc775effb561d051ff19d78cba8b1b9e1e00f6f0a18c4f31dfea7ef671ab2",
+  "expected_canonical_targets": 6,
+  "expected_open_grid_cases": 16,
+  "slope_subdivisions": 8,
+  "slope_margin_predecessor_ticks": 3,
+  "maximum_rectangle_splits_per_path": 5,
+  "offset_search_steps": 16
+}

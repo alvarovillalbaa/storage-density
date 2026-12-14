@@ -1,0 +1,24 @@
+{
+  "version":"en02/binary-global/1.0.0",
+  "question":"Can the six exposed binary O2/water PR candidates admit an epsilon supporting plane over all compositions and physical volumes under the unchanged PR model?",
+  "registration":"Parent conditions, means and solutions are exposed. Freeze this successor before registered-case evaluation. This is reused-case model mathematics, not a new physical observation or holdout.",
+  "domain":["0","1","-32","12"],
+  "domain_coordinates":["x_O2","w=ln(v/b-1)"],
+  "epsilon_G_over_RT":"0.000001",
+  "maximum_boxes":8191,
+  "maximum_depth":40,
+  "maximum_report_bytes":8388608,
+  "decimal_precision":64,
+  "plane_decimal_places":40,
+  "counts":"2 exposed parent conditions * 3 unchanged O2/water interaction cards = 6 cases; H2 absent. Every accepted compact cell must pass both functional expressions and analytic tails cover all remaining volumes.",
+  "resource_rule":"Fixed deterministic partition with at most 8191 visited cells per case and depth40. Exhaustion remains INDETERMINATE with explicit unresolved paths and no candidate global-gap claim. No outcome-driven budget expansion.",
+  "trusted_components":["PR Helmholtz derivation and original parameter/mixing-card applicability","64-digit directed Decimal arithmetic and outward adjacent rounding of correctly rounded elementary functions","Shared two-variable interval automatic-differentiation implementation; both algebraic expressions use this same kernel"],
+  "proof_limits":[
+    "Model-only epsilon supporting-plane and candidate-gap bounds conditional on full partition, tail gates and trusted interval implementation; not exact coexistence or a machine-checked formal proof.",
+    "No empirical validation, parameter fit, independent measurement holdout, physical uncertainty interval, recovered source reduction or corrected temperature scale.",
+    "Only the six reused nonreacting binary O2/water PR cases, with H2 absent, and arbitrarily many binary phases at fixed T/P/species totals. No reaction, other species, kinetics, adiabatic trajectory or device inference.",
+    "Partition guidance uses exposed parent phase solutions. Directed evaluation encloses serialized candidate states; it does not infer observed bulk composition or phase amounts.",
+    "Frozen parent code, protocols, first outcomes, finite-grid diagnostic scope, empirical discrepancies and earlier failures remain immutable.",
+    "Storage Guard fails. Use bounded stdlib computation in existing runtimes; no installation, source export, fresh-installation, provider, publication or hardware authority."
+  ]
+}

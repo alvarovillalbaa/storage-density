@@ -1,0 +1,17 @@
+{
+  "version": "en02/stanford-temperature-rate/1.0.0",
+  "question": "Can separate cold and rate measurements predict the combined cold high-rate energy of the same cell at a required terminal voltage?",
+  "registration": "The archived four operating conditions and prior cutoff results are known. Freeze predictors, error decomposition and offset rule before calculating the combined-condition scores.",
+  "dataset_doi": "10.17632/kxsbr4x3j2.2",
+  "matched_charge_receipt_sha256": "0af120f3aea9abc2627d044d09ecb82905abb01b7a1b504a0149e11003c890dc",
+  "profile_kernel_freeze_sha256": "9cb5082b4ba5249b56f620fdc1ecf178b30c9fcbb6565595e897d9e375e6c829",
+  "roles": {"reference": [25, 1], "cold": [5, 1], "high_rate": [25, 3], "combined_target": [5, 3]},
+  "cutoffs_V": ["2.7", "3.0", "3.2"],
+  "primary_cutoff_V": "3.0",
+  "cutoff_offset_V": "0.025",
+  "cohort": "Use all 72 original admitted discharges from six each of the published NCA, NMC and LFP models. Match by original label within each model. Use only the three non-target conditions of each cell to form predictions. Reconstruct exact extracted-charge knots by integrating measured current over the sampled step. Use charge-linear voltage chords for every new energy comparison and retain source energy agreement under the prior time-linear method separately.",
+  "predictors": "Compare the clipped additive energy E_cold+E_high-E_reference, the multiplicative energy E_cold*E_high/E_reference when the reference is positive, and the cutoff energy of the pointwise voltage sum V_cold(q)+V_high(q)-V_reference(q). Construct the voltage sum on the common observed support of the three donors. Mark any missing crossing as censored and retain energy through support without substituting a prediction of zero.",
+  "primary": "At 3.0 V compare cellwise absolute energy errors and mean errors on complete matched roles. Report status and counts by model and sign of target-minus-unclipped-additive energy. If both voltage curves reach the cutoff, split predicted-minus-observed energy into their work difference on common charge and the signed remainder through the longer crossing charge. Retain both signs.",
+  "offset": "At each nominal cutoff independently vary the effective cutoff of each observed condition over ±0.025 V. Compute the exact endpoint energy ranges on each reconstructed trace. Propagate the rectangle through target-minus-unclipped-additive and target-minus-multiplicative predictions without refitting. Censor ranges where their lower threshold is unobserved, and preserve undefined ratios. The declared offsets vary thresholds, not the traces or probabilistic sensor uncertainty.",
+  "limits": "Retrospective same-model archived-cell comparisons. Label rate, chamber temperature, protocol order, resistive and polarization effects and cell history can covary. Extracted charge starts at the first sample. Absolute SOC, causal effects, electrochemical parameter identification, pack performance and new-specimen validation remain outside the study."
+}

@@ -1,0 +1,12 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "bb9c4d02f405759aaffcf8fb720ff17e6335dd5bdcf8b5033716fbdc2f153b0b",
+    "geometry.py": "eef6d975c30184afeadb3903d9d9e2d6c8960b6cce2a60ada38f4f9ca2be5c81",
+    "inputs.py": "9c500eab1bf9e8fad0a123a089fa110465ea7a4cd3d5cde7e61808af9f5bac39",
+    "protocol.json": "b391bb6d32833bff3cbe1121751dca174592889568f24a5ad871ae8c28eaf990",
+    "run.py": "03fabc3bf348c31d4cdf8ad0cb0dcd7ffeb6c644600397c811e7ac1550b23715",
+    "tests/test_geometry.py": "608ea8ebf7aa8e59031c1a499cd0a2e9d5eb703f5c3310d8cfc79b59e7c29e5c"
+  },
+  "version": "en02/nasa-cutoff-throughput/1.0.0"
+}

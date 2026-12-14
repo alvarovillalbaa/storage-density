@@ -1,0 +1,5 @@
+{
+  "selection": "Official version2folder list has exactly one GITT_data folder,id37c0e8dc-15a4-4ff5-985f-58fed174596d. Request its full first1000file metadata rows using the public client's observed pagination contract. If1000rows return,do not claim completeness without a successor request record.",
+  "request": {"id":"files-gitt-v2","url":"https://data.mendeley.com/public-api/datasets/68rs3d99zc/files?folder_id=37c0e8dc-15a4-4ff5-985f-58fed174596d&version=2&$start=0&$limit=1000","maximum_bytes":1048576},
+  "policy": "One public curl GET,HTTPS/TLS verified,no redirects/retries/authentication,30smaximum. Metadata only;check full cohort size against the8MiBsource cap before registering raw-data downloads."
+}
