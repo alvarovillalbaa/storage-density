@@ -1,0 +1,24 @@
+{
+  "command": [
+    "python3.12",
+    "-B",
+    "successors/gas-thermodynamics-v1/scripts/study.py",
+    "run",
+    "--out",
+    "successors/gas-thermodynamics-v1/results"
+  ],
+  "elapsed_seconds_metadata_only": 0.08974204200785607,
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "exit_code": 0,
+  "first_results_absent_before_run": true,
+  "new_environments": 0,
+  "registered_capture_attempt": 1,
+  "source_code_closure_copies": 0,
+  "source_freeze_raw_sha256": "76d8ffc88a7c5f430545ab65192a67ee38e3513abbd842d69417ac5fbca80fc2",
+  "started_at": "2026-11-17T01:32:48.620658+00:00",
+  "stderr": "",
+  "stdout": "{\"attempted\":18,\"failed\":0,\"fit_boundary_failed\":false,\"fit_boundary_status\":\"complete\",\"scheduled\":18,\"succeeded\":18}\n",
+  "working_directory": "storage-density"
+}

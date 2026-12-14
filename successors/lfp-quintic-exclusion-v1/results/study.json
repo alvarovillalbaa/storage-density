@@ -1,0 +1,103 @@
+{
+  "accepted_quintic_reference_witness": [
+    [
+      "93780839099/429496729600",
+      "4689085787/21474836480"
+    ],
+    [
+      "610389443/1342177280",
+      "305197641/671088640"
+    ]
+  ],
+  "cases": {
+    "quartic_reference": {
+      "certificate": {
+        "contact_subcells_tested": [
+          477,
+          28
+        ],
+        "excluded_fraction_of_apex_rectangle": "1",
+        "minimum_tangent_remainder": "75773029/25000000000000",
+        "minimum_upper_band_curvature": "231167198991/12500000000000",
+        "pruning_counts": {
+          "tangent": 28,
+          "warming": 40
+        },
+        "status": "excluded",
+        "unresolved": [],
+        "visits": 135
+      },
+      "contact_bands": [
+        [
+          "0.18",
+          "0.22"
+        ],
+        [
+          "0.455",
+          "0.50"
+        ]
+      ],
+      "reference": "quartic"
+    },
+    "quintic_reference": {
+      "certificate": {
+        "contact_subcells_tested": [
+          60149,
+          532
+        ],
+        "excluded_fraction_of_apex_rectangle": "1",
+        "minimum_tangent_remainder": "36807/100000000000000",
+        "minimum_upper_band_curvature": "421347634937/50000000000000",
+        "pruning_counts": {
+          "tangent": 532,
+          "warming": 275
+        },
+        "status": "excluded",
+        "unresolved": [],
+        "visits": 1613
+      },
+      "contact_bands": [
+        [
+          "0.18",
+          "0.22"
+        ],
+        [
+          "0.455",
+          "0.50"
+        ]
+      ],
+      "reference": "quintic"
+    },
+    "quintic_reference_lowered_floor": {
+      "certificate": {
+        "contact_subcells_tested": [
+          207305,
+          950
+        ],
+        "excluded_fraction_of_apex_rectangle": "1",
+        "minimum_tangent_remainder": "7411/100000000000000",
+        "minimum_upper_band_curvature": "389786508461/50000000000000",
+        "pruning_counts": {
+          "tangent": 950,
+          "warming": 595
+        },
+        "status": "excluded",
+        "unresolved": [],
+        "visits": 3089
+      },
+      "contact_bands": [
+        [
+          "0.18",
+          "0.22"
+        ],
+        [
+          "0.45485",
+          "0.50"
+        ]
+      ],
+      "reference": "quintic"
+    }
+  },
+  "freeze_sha256": "c6d896f4b6b538f6729de518a4e9f5bf28bc6df7ad1e7ae459c0d884c4043a11",
+  "study": "en02/lfp-quintic-exclusion/1.0.0"
+}

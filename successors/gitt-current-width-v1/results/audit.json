@@ -1,0 +1,12 @@
+{
+  "excluded_directed_fits": 30,
+  "feasible_directed_minima": 54,
+  "independent_current_samples": 176320,
+  "independent_pulse_start_charge_intervals": 190,
+  "joint_endpoint_checks": 84,
+  "matrix_states": 270,
+  "status": "PASS",
+  "strict_positive_minima": 24,
+  "study_sha256": "5af8954ef0134d159e6eebb38e644c7026b509afa2c51b946983829cba3b9890",
+  "trapezoidal_endpoint_checks": 84
+}

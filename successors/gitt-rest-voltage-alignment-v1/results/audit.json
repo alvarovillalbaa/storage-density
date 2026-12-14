@@ -1,0 +1,12 @@
+{
+  "cases": 24,
+  "finite_voltage_witness_values": 3040,
+  "independently_parsed_current_rows": 176320,
+  "landmarks": 380,
+  "pair_certificate_paths": 300,
+  "positive_cycles": 12,
+  "potential_edge_checks": 1375150,
+  "status": "PASS",
+  "study_sha256": "40d54c349d6cbc428c6243b9ab5f4c4f049bd8abfeb83413b0b6ed88c52f2b35",
+  "unavailable": 0
+}

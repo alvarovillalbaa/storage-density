@@ -1,0 +1,10 @@
+{
+  "status": "INTERRUPTED",
+  "freeze_sha256": "7052f38be0b8f330aa65ea098f661b195dd9cc736242979b2d29ba7cc2160f63",
+  "exit_code": 130,
+  "last_observed_stage": "Exact slice evaluation between adjacent line intersections",
+  "study_result_written": false,
+  "reason": "The original arrangement run was stopped after the exact boundary-sweep successor completed both cohort optimizations and direct first-crossing verification.",
+  "successor": "../nasa-cutoff-throughput-v1.1.0",
+  "successor_freeze_sha256": "f8012ab480feac3e054644a99336d821dfdc9fc1d48793941567c51175dc8d07"
+}

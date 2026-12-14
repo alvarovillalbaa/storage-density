@@ -1,0 +1,41 @@
+{
+  "claim_limit": "Stoichiometric screening with assumed mean voltage and utilization; no pathway, reversibility, kinetics, measured performance or pack feasibility established.",
+  "complete_reactant_mass_kg": 0.036,
+  "conditional_diluted_energy_Wh_kg": [
+    992.6474498282923,
+    1985.2948996565847
+  ],
+  "conditional_specific_energy_Wh_kg": [
+    2977.942349484877,
+    5955.884698969754
+  ],
+  "electron_moles_per_reaction": 4,
+  "energy_denominator": "all net reactants including external supply; diluted adds declared inactive mass",
+  "evidence_class": "authored_sensitivity",
+  "external_reactant_mass_kg": 0.032,
+  "faraday_C_mol_exact": "96485.3321233100184",
+  "input_sha256": "2884e2f7f4d5b042cc23cb1cab5c88d079962c1accaf63aa518d2c9c87bf43cb",
+  "net_coefficients": {
+    "H2": -2,
+    "H2O": 2,
+    "O2": -1
+  },
+  "reactant_mass_ledger": [
+    {
+      "mass_kg": 0.004,
+      "moles": 2,
+      "species_id": "H2",
+      "supply": "carried"
+    },
+    {
+      "mass_kg": 0.032,
+      "moles": 1,
+      "species_id": "O2",
+      "supply": "external"
+    }
+  ],
+  "schema_version": "chemistry-screening/1.0.0",
+  "screen_id": "water-formation-formal-sensitivity-v1",
+  "theoretical_charge_Ah_per_reaction": 107.20592458145558,
+  "theoretical_specific_capacity_Ah_kg": 2977.942349484877
+}

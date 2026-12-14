@@ -1,0 +1,44 @@
+{
+  "audit_runtime": "Python 3.12.14",
+  "byte_identical_replay": true,
+  "denial_probes": [
+    "socket creation",
+    "DNS",
+    "original checkout read",
+    "file write",
+    "directory creation"
+  ],
+  "file_count": 19,
+  "files_sha256": {
+    "docs/results/2026/11-27/warwick-core-surface-verification.json": "3636a598a5c7adee75d47bd84266c0dfa6f0d6cd0ef3e3815a5510b4314ca457",
+    "successors/warwick-core-surface-v1/README.md": "eb8fdfbd9504094af336ac226d0342bcaee7557e2a9c0e235cb202d87aa1d720",
+    "successors/warwick-core-surface-v1/audit_core.py": "3cf0e5f24b7ad01ba48474a625a5a8c60371c902f105acd7e6cbb3b4a6eb985a",
+    "successors/warwick-core-surface-v1/figure.py": "0572648e82afdc4d0cb87527cc8d5bba287894ad060a42376c9d2a61a42cd196",
+    "successors/warwick-core-surface-v1/figure17.ppm.gz": "4f18b5223c9e97c6c0b132da9b6f78fd9f25049f4f38e635d874df86bb04ecde",
+    "successors/warwick-core-surface-v1/freeze.json": "e0ad8814e420c4835f580a2ce885de41f219a68f1f5c61fbe8dcfb65bcd67a3f",
+    "successors/warwick-core-surface-v1/protocol.json": "5c4b44a11a411acd3d0b62044f2a96b1be8cc4ebd381f4b6c2ab1008a24e4782",
+    "successors/warwick-core-surface-v1/results/study.json": "1c436ada12b81d45a12efbd86e93a533ec32948c2c0aaa6f5a29bc75c438b925",
+    "successors/warwick-core-surface-v1/run_core.py": "ca373fb8c197a53469cfe7ccc4ad8bdb5f16678ad93ae8368b65177cc3707a42",
+    "successors/warwick-core-surface-v1/source.json": "2e79b6b07c357e83785ab6a36a84a1521629c1c44ed3c86cd7fe3385ebcd04f8",
+    "successors/warwick-core-surface-v1/surface-alarm-v1/README.md": "3133d0331da8df022b7698385423b40f5de2791860d2c880029c5d72324c1f28",
+    "successors/warwick-core-surface-v1/surface-alarm-v1/alarm.py": "da79b9aa0aba0bfc8aa07c1f4680435600df1d510bcd15e9b2e42c750d05641e",
+    "successors/warwick-core-surface-v1/surface-alarm-v1/audit_alarm.py": "95776b89efa94f03dc48ddfc4b3063fb0db8a14804effb70dab29413e1531ea5",
+    "successors/warwick-core-surface-v1/surface-alarm-v1/freeze.json": "9552f491798855479b5ab31dc4075d55ef69ad9fdd551103cbca9bdb7f554935",
+    "successors/warwick-core-surface-v1/surface-alarm-v1/protocol.json": "4f9ab2989f127b79fc556b45ecdefa338b12efff93cae4d8c7bd35e8dabf940f",
+    "successors/warwick-core-surface-v1/surface-alarm-v1/results/first-attempt.json": "581baadfdb02901da7ae18932d0c4bff9b1ad7100937dd8a3bf225d25968cc8d",
+    "successors/warwick-core-surface-v1/surface-alarm-v1/results/study.json": "e47824280469a227af46945ee767793e8636eb7321b4216185bdadcd2f04603a",
+    "successors/warwick-core-surface-v1/surface-alarm-v1/test_alarm.py": "3025567b11ba639c86a9632ea5f2c67d5b5075f9f559e188d02f189893d8efd8",
+    "successors/warwick-core-surface-v1/tests/test_figure.py": "d6b03470cef867fbe36bcb8f14a9cc715e3587b3e796d55b591e15f4c4db87a1"
+  },
+  "gitless": true,
+  "logical_bytes": 756657,
+  "replay_runtime": "Python 3.11.16",
+  "source_and_staged_sha256_verified": true,
+  "status": "PASS",
+  "tamper_refusals": [
+    "wrong freeze pin",
+    "changed study",
+    "false count with updated study pin",
+    "changed figure"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "cases": 16,
+  "cycle_edges": 48,
+  "exact_thresholds": 16,
+  "potential_edges": 14948,
+  "raw_rows": 18935,
+  "rest_landmarks": 24,
+  "status": "PASS",
+  "study_sha256": "2bbab94d5b9d733bfc1cd49a55ccd2902cd4934f987c954e49151f5fe3e6ec0f",
+  "tight_paths": 768,
+  "voltage_witness_values": 192
+}

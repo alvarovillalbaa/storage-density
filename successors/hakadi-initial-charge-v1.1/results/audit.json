@@ -1,0 +1,8 @@
+{
+  "effective_or_nominal_cutoff_roles_checked": 47004,
+  "freeze_sha256": "21db207905e3a4c7a47bfa27ee0bc6b4cb5289b34d6a459cf0b757ab87c182ec",
+  "source_samples": 106363,
+  "status": "PASS",
+  "study_sha256": "a24088152df99e98f04c3d70deab5a6e2727c4fea75d912bafd0c565228992c0",
+  "uniform_limits_checked": 4
+}

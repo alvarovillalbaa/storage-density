@@ -1,0 +1,21 @@
+{
+  "byte_identical_audit": true,
+  "byte_identical_replay": true,
+  "files_sha256": {
+    "README.md": "49d46158adff5d6357b5f2a580ec5fdea68c0f93299dd912b24d7ea561ab7245",
+    "audit.py": "378158b6a7f4a626b0d9cf2f25414827c2aa9625226180ffc4a39a2dc9bf9859",
+    "freeze.json": "273038bc9a8f935964b1fb1b092b47bf7b84fab9823d6aebd2a9f7e88c816d76",
+    "protocol.json": "bd01bc909bfb5f22878421c8632856e5b87ea6534e1d966685dfa3b200448995",
+    "results/audit.json": "b13294b86abbc255e65e7fb56a668d5f7e0ddef621d2b46e3828c51c7b8dbacb",
+    "results/first-attempt.json": "72d23e5993645f3469d4fbc3a1e836ad374e47e3d2002c861ac3f721baa5fe99",
+    "results/study.json": "602dcb2eee3b452eb6e21c89849d3ac06259f60af3f47dcb6ca5bba07b16d6f6",
+    "source.json": "2b0f0d1aac84b1b55e4f1374f530e19dba1cf87fc2801e8483d948ded66a1248",
+    "study.py": "ddf5ddac527cbf04e96c3679ed945949babadf0e93e3456b6d49f16666e273e3"
+  },
+  "filesystem": "Gitless temporary hardlink stage, network and mutation denied by Python audit hook",
+  "first_study_hash": "602dcb2eee3b452eb6e21c89849d3ac06259f60af3f47dcb6ca5bba07b16d6f6",
+  "probes_per_run": 5,
+  "python": "Python 3.11.16",
+  "scope": "Exact analysis and mathematical audit of published summary inputs",
+  "status": "PASS"
+}

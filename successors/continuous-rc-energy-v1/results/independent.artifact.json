@@ -1,0 +1,36 @@
+{
+  "artifact_id": "EN-02:continuous-rc-energy-audit:099680a399947b88fd5ae449c86e2585a7de705d42acef98f49594342601f45d",
+  "artifact_type": "IndependentContinuousProxyCircuitEnergyAudit",
+  "evidence_class": "derived",
+  "limitations": [
+    "Numerical reanalysis of all112already-exposed discharges with two frozen proxy models; no new observations,holdout,refit or physical parameter identification.",
+    "Effective charge-trend source work and RC storage/dissipation are mathematical circuit functionals,not identified chemical energy,calorimetry or capacitance.",
+    "Current remains piecewise linear; physical between-sample waveform,source rights,sensor uncertainty,temperature,aging,pack and operating validity unresolved.",
+    "Original voltage improvement target remains NOT_MET. Independent closed moments share source decoding; no copied export or fresh installation."
+  ],
+  "payload_path": "independent.json",
+  "payload_schema": "en02/continuous-rc-energy/1.0.0",
+  "payload_sha256": "099680a399947b88fd5ae449c86e2585a7de705d42acef98f49594342601f45d",
+  "producer_version": "en02/continuous-rc-energy/1.0.0",
+  "project_id": "EN-02",
+  "provenance": {
+    "created_at": "2026-11-18T10:29:14.553014Z",
+    "parent_artifact_ids": [
+      "EN-02:continuous-rc-energy:3c517fc377ff62e9923cc16be68b088f1ad931012061e4c1e04518c4be13a728"
+    ],
+    "producer_revision": "6a26ff0fba01103ee652c122ee9ed5ae0b843df975f2b78ca15817d3e1f341bb",
+    "source_refs": [
+      "freeze.json SHA256 2b1f2907e2cd34ae007ffee64801c4ddaa8afce8963e1f48b470e546e9accbba",
+      "parent fit SHA256 80e2bb56e3676e41552c117c557f623f3e7be0c682e9111b29900afcc2bf48b1",
+      "source-contract.json SHA256 8d6145b3155a0a18b6b276bc922dec416150ce6913502a654c58fe19c4183154"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "branch_state": "A",
+    "energy": "Wh",
+    "incremental_charge": "Ah",
+    "time": "s",
+    "voltage": "V"
+  }
+}
