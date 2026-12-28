@@ -1,0 +1,14 @@
+{
+  "version": "en02/stanford-bypass-work/1.0.0",
+  "dataset_doi": "10.17632/kxsbr4x3j2.2",
+  "parent_receipt_sha256": "f7486897cc45db9f2157f715d58b3fcfb9a37b13bd84a95c9bc5edbe1cd2d212",
+  "question": "What is the sharp upper bound on paired incremental converter-input work over all independent guarded voltage biases?",
+  "cell_floor_V": "3",
+  "bias_halfwidths_V": ["0", "0.01", "0.025", "0.05"],
+  "bus_floors_V": ["12", "15", "18"],
+  "bypass_drops_V": ["0", "0.10"],
+  "cohort": "All 12 headroom string conditions, each using its six archived cell curves. Preserve all 288 arms and the parent first-passage and service conventions.",
+  "primary": "At 25 mV halfwidth and 0.10 V drop, report mean sharp upper bound and reduction against the earlier paired upper enclosure at 12 and 15 V. Report width and corner comparisons and any unattained upper bounds on all arms.",
+  "proof": "Condition on the first cutoff charge. Before the earliest latest cutoff, a singleton first removal and all other removals delayed to their latest charges dominates each multiremovals schedule. At the earliest latest cutoff, keep exactly the forced removals. Within a strict-above-floor run of a fixed continuation, net added work decreases with first charge. Include strict, limiting and simultaneous endpoints explicitly.",
+  "limits": "Best-case work over the modeled biases on the recorded stand-alone charge trajectories. A value approached from the right can exceed the work exactly at the limiting cut. Minimum positive work, real switching, fixed-power loads and connected pack validation remain open."
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:en02:gas-thermodynamics:1.0.0",
+  "title": "Pure ideal-gas reaction thermodynamics; semantic domains require producer/consumer checks",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "case_id", "conditions", "units", "reaction_basis", "species_ledger", "reaction", "constants", "mass_ledger", "source", "evidence_class", "empirical_validation", "control_authority", "limits", "payload_id"],
+  "properties": {
+    "schema_version": {"const": "en02/gas-thermodynamics/1.0.0"},
+    "case_id": {"type": "string", "pattern": "^[A-Za-z0-9_.-]{1,80}$"},
+    "conditions": {"type": "object", "additionalProperties": false, "required": ["temperature_K", "standard_pressure_Pa", "species_pressures_Pa", "gas_model", "water_product_phase"], "properties": {
+      "temperature_K": {"$ref": "#/$defs/decimal"}, "standard_pressure_Pa": {"$ref": "#/$defs/decimal"},
+      "species_pressures_Pa": {"type": "object", "additionalProperties": false, "required": ["H2_g", "O2_g", "H2O_g"], "properties": {"H2_g": {"$ref": "#/$defs/decimal"}, "O2_g": {"$ref": "#/$defs/decimal"}, "H2O_g": {"$ref": "#/$defs/decimal"}}},
+      "gas_model": {"const": "pure_ideal_gas_reservoirs"}, "water_product_phase": {"const": "ideal_gas"}}},
+    "units": {"const": {"temperature": "K", "pressure": "Pa", "molar_energy": "J/mol", "molar_entropy": "J/(mol K)", "molar_mass": "g/mol", "voltage": "V"}},
+    "reaction_basis": {"const": {"H2_consumed_mol": "1", "O2_consumed_mol": "0.5", "H2O_produced_mol": "1", "electron_mol": "2"}},
+    "species_ledger": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"$ref": "#/$defs/species"}},
+    "reaction": {"type": "object", "additionalProperties": false,
+      "required": ["delta_h_J_mol", "delta_s_standard_J_mol_K", "delta_s_actual_J_mol_K", "delta_g_standard_J_mol", "delta_g_J_mol", "reversible_electrical_work_J_mol", "reversible_heat_rejected_J_mol", "enthalpy_release_J_mol", "reversible_voltage_V", "thermoneutral_voltage_V", "ln_reaction_quotient", "pressure_gibbs_correction_J_mol", "stoichiometric_mu_sum_J_mol"],
+      "properties": {
+        "delta_h_J_mol": {"$ref": "#/$defs/decimal"}, "delta_s_standard_J_mol_K": {"$ref": "#/$defs/decimal"}, "delta_s_actual_J_mol_K": {"$ref": "#/$defs/decimal"},
+        "delta_g_standard_J_mol": {"$ref": "#/$defs/decimal"}, "delta_g_J_mol": {"$ref": "#/$defs/decimal"}, "reversible_electrical_work_J_mol": {"$ref": "#/$defs/decimal"},
+        "reversible_heat_rejected_J_mol": {"$ref": "#/$defs/decimal"}, "enthalpy_release_J_mol": {"$ref": "#/$defs/decimal"}, "reversible_voltage_V": {"$ref": "#/$defs/decimal"},
+        "thermoneutral_voltage_V": {"$ref": "#/$defs/decimal"}, "ln_reaction_quotient": {"$ref": "#/$defs/decimal"}, "pressure_gibbs_correction_J_mol": {"$ref": "#/$defs/decimal"}, "stoichiometric_mu_sum_J_mol": {"$ref": "#/$defs/decimal"}}},
+    "constants": {"const": {"F_C_mol": "96485.3321233100184", "R_J_mol_K": "8.31446261815324", "electron_mol": "2"}},
+    "mass_ledger": {"type": "object", "additionalProperties": false, "required": ["H2_consumed_g", "O2_consumed_g", "all_consumed_reactants_g", "H2O_product_g", "mass_residual_g", "mass_convention"], "properties": {
+      "H2_consumed_g": {"$ref": "#/$defs/decimal"}, "O2_consumed_g": {"$ref": "#/$defs/decimal"}, "all_consumed_reactants_g": {"$ref": "#/$defs/decimal"}, "H2O_product_g": {"$ref": "#/$defs/decimal"}, "mass_residual_g": {"$ref": "#/$defs/decimal"}, "mass_convention": {"type": "string", "minLength": 1}}},
+    "source": {"type": "object", "additionalProperties": false, "required": ["dataset_id", "reference_card_sha256", "implementation_sha256"], "properties": {"dataset_id": {"const": "nist-webbook-shomate-h2-o2-h2ogas-500-1000K-v1"}, "reference_card_sha256": {"const": "b7572fcab0ab06146c669eac1f6fd7bdfbb74d172fc54546f2e048381052379e"}, "implementation_sha256": {"$ref": "#/$defs/sha256"}}},
+    "evidence_class": {"const": "sourced_ideal_gas_calculation"}, "empirical_validation": {"const": false}, "control_authority": {"const": "none"},
+    "limits": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "payload_id": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {
+    "decimal": {"type": "string", "maxLength": 160, "pattern": "^-?(0|[1-9][0-9]*)(\\.[0-9]+)?$"},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "coefficients": {"type": "object", "additionalProperties": false, "required": ["A", "B", "C", "D", "E", "F", "G", "H"], "properties": {"A": {"$ref": "#/$defs/decimal"}, "B": {"$ref": "#/$defs/decimal"}, "C": {"$ref": "#/$defs/decimal"}, "D": {"$ref": "#/$defs/decimal"}, "E": {"$ref": "#/$defs/decimal"}, "F": {"$ref": "#/$defs/decimal"}, "G": {"$ref": "#/$defs/decimal"}, "H": {"$ref": "#/$defs/decimal"}}},
+    "species": {"type": "object", "additionalProperties": false,
+      "required": ["species_id", "stoichiometric_coefficient", "phase", "moles_per_mol_reaction", "molar_mass_g_mol", "coefficient_branch_id", "source_temperature_range_K", "shomate_coefficients", "cp_J_mol_K", "h_reference_298_J_mol", "h_increment_J_mol", "h_J_mol", "s_standard_J_mol_K", "s_actual_J_mol_K", "chemical_potential_J_mol", "activity", "ln_activity", "coefficient_source_sha256", "source_url"],
+      "properties": {
+        "species_id": {"enum": ["H2_g", "O2_g", "H2O_g"]}, "stoichiometric_coefficient": {"$ref": "#/$defs/decimal"}, "phase": {"const": "ideal_gas"}, "moles_per_mol_reaction": {"$ref": "#/$defs/decimal"}, "molar_mass_g_mol": {"$ref": "#/$defs/decimal"},
+        "coefficient_branch_id": {"enum": ["H2-298-1000", "O2-100-700", "O2-700-2000", "H2O-500-1700"]},
+        "source_temperature_range_K": {"type": "object", "additionalProperties": false, "required": ["minimum", "maximum"], "properties": {"minimum": {"$ref": "#/$defs/decimal"}, "maximum": {"$ref": "#/$defs/decimal"}}},
+        "shomate_coefficients": {"$ref": "#/$defs/coefficients"}, "cp_J_mol_K": {"$ref": "#/$defs/decimal"}, "h_reference_298_J_mol": {"$ref": "#/$defs/decimal"}, "h_increment_J_mol": {"$ref": "#/$defs/decimal"}, "h_J_mol": {"$ref": "#/$defs/decimal"},
+        "s_standard_J_mol_K": {"$ref": "#/$defs/decimal"}, "s_actual_J_mol_K": {"$ref": "#/$defs/decimal"}, "chemical_potential_J_mol": {"$ref": "#/$defs/decimal"}, "activity": {"$ref": "#/$defs/decimal"}, "ln_activity": {"$ref": "#/$defs/decimal"}, "coefficient_source_sha256": {"$ref": "#/$defs/sha256"}, "source_url": {"type": "string", "format": "uri"}
+      }}
+  }
+}

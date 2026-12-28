@@ -1,0 +1,34 @@
+{
+  "study": "en02/stanford-matched-charge/1.0.0",
+  "status": "PASS",
+  "artifacts_sha256": {
+    "successors/stanford-matched-charge-v1/freeze.json": "dde2143d22bcc1248f0bc520d305f22b724323e4f8185d0c7829892e55802e58",
+    "successors/stanford-matched-charge-v1/results/first-attempt.json": "d173050aae4f07c54e0288a5a2f27a4cc89ef798fdc0e6e883aa1f0f6629d7e7",
+    "successors/stanford-matched-charge-v1/results/study.json": "552d9895984bb436d05e83ba7984d86448543995169d8003b6a7767f2fa0e2c1",
+    "successors/stanford-cutoff-atlas-v1/freeze.json": "a8404a9f8a5b0f94e1ff90bf0dfe5ba0b1ffbd92199f2c7390d54c78486280d7",
+    "successors/stanford-cutoff-atlas-v1/results/study.json": "9e9bcf8584b1960777b18f2c57d69aaabba8edbe6b4dda56f1e50f8cac24e401"
+  },
+  "checks": {
+    "discharges": 72,
+    "source_samples": 154170,
+    "original_energy_rows_reconciled": 216,
+    "nominal_paired_comparisons": 216,
+    "retained_nominal_and_sensitivity_cases": 648,
+    "independent_decimal80_quadratic_inversions_nominal": 216,
+    "independent_decimal80_corner_reconstructions": 1728,
+    "independent_compared_quantities": ["common charge", "energy loss", "voltage contribution", "charge-reach contribution"],
+    "positive_loss_and_charge_dominance_at_3V_nominal": 70,
+    "positive_loss_and_charge_dominance_at_3V_with_25mV_radius": 65,
+    "focused_unit_tests": 4,
+    "owner_unit_tests": 25
+  },
+  "isolated_replay": {
+    "runtimes": ["Python 3.11", "Python 3.12"],
+    "files": 16,
+    "bytes": 5171719,
+    "denied_python_socket_and_dns_probes_per_runtime": 2,
+    "byte_identical_scientific_result": true,
+    "refusals": ["wrong freeze pin", "repeat capture", "changed cutoff atlas", "changed source projection", "changed first attempt"]
+  },
+  "scope": "Matched archived specimen labels under fixed diagnostic cutoffs and modeled uncertainty. The inversion verifies reconstructed voltage and delivered charge on measured traces. Absolute state of charge, irreversible capacity and pack-level service remain unverified."
+}

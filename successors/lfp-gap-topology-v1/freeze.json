@@ -1,0 +1,9 @@
+{
+  "files_sha256": {
+    "README.md": "5781219859b46e878b4853f340beb3ed6716a1b9bc3b3063eaebaef61d17094e",
+    "audit.py": "eb23d5d12a91610b06fdfa9eef17ee2805d9ee60b2163722e8362fc439a475dc",
+    "protocol.json": "e7f1756e889d4c9c4a202ed9510f623c00e9faf036b5d51c49c7542fb7b5c1ad",
+    "study.py": "f5a1f2cbfd653bc714a7737d3b9307bf5b9d74194bdc7e18e7fdf5c2b52671e8"
+  },
+  "study": "en02/lfp-gap-topology/1.0.0"
+}

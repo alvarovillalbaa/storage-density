@@ -1,0 +1,60 @@
+{
+  "schema_version": "en02/stanford-temperature-rate-verification/v1",
+  "study": "en02/stanford-temperature-rate/1.0.0",
+  "status": "PASS",
+  "source": {
+    "doi": "10.17632/kxsbr4x3j2.2",
+    "license": "CC BY 4.0",
+    "matched_charge_receipt_sha256": "0af120f3aea9abc2627d044d09ecb82905abb01b7a1b504a0149e11003c890dc",
+    "cells": 18,
+    "traces": 72,
+    "samples": 154170,
+    "reconciled_prior_cutoff_rows": 216
+  },
+  "capture": {
+    "python": "3.12.14",
+    "freeze_sha256": "74a09b0d404761a3b4a1e6b151a545c8f461e01081eacfc9b20d67e387969b12",
+    "frozen_files": 5
+  },
+  "independent_decimal68_audit": {
+    "status": "PASS",
+    "source_rows": 154170,
+    "nominal_source_corners": 216,
+    "curve_decompositions": 54,
+    "voltage_first_crossings": 54,
+    "offset_realization_vertices": 864,
+    "comparisons": 54
+  },
+  "gitless_replay": {
+    "python": "3.11.16",
+    "files": 27,
+    "bytes": 5632865,
+    "denied_socket_and_dns_probes": 2,
+    "byte_identical_result": true,
+    "focused_tests_per_interpreter": 4
+  },
+  "native": {
+    "unit_tests": 25,
+    "pilot_rows": 8,
+    "main_rows": 816,
+    "main_status_counts": {
+      "feasible": 632,
+      "infeasible": 184,
+      "invalid_input": 0
+    },
+    "archived_report_exact": true,
+    "fnd01_envelopes": 31,
+    "contract_payload_tamper_rejected": true
+  },
+  "integrity": {
+    "negative_controls": 2,
+    "git_diff_check": "PASS"
+  },
+  "scope": "Retrospective prediction of the fourth operating corner within an original cell label, exact under the two sampled trace interpretations and authored cutoff offsets. New cells, installation service and causal interpretation remain unverified.",
+  "sha256": {
+    "successors/stanford-temperature-rate-v1/freeze.json": "74a09b0d404761a3b4a1e6b151a545c8f461e01081eacfc9b20d67e387969b12",
+    "successors/stanford-temperature-rate-v1/results/first-attempt.json": "4f139a0ebf2a2402812b9adf9d456186f37d163e5b745a9cf446e9bb140d107a",
+    "successors/stanford-temperature-rate-v1/results/study.json": "af53e417f7afe6b5a95f226288e238290da7c33feb704add8b9021ab0cb140e4",
+    "docs/results/2026/11-25/stanford-temperature-rate-findings.md": "3543037ca331f9dd8fa9fd948f4c3870213b46ad677775614914b8e0dbe6fb98"
+  }
+}

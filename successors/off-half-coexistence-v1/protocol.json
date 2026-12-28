@@ -1,0 +1,22 @@
+{
+  "version": "en02/off-half-coexistence/1.0.0",
+  "parameter_views": 147,
+  "inherited_states": 1470,
+  "open_off_half_views": 56,
+  "root_bisections": 48,
+  "ramp_rule": "Use reflected lower mean, derivative lower bound from the inherited entropy upper, two plateaus and a linear ramp. Use the shortest of the two plateau weights and the bulk-saving width.",
+  "primary_outcome": "Certify positive stiffness and coexistence above the local Hessian boundary, with explicit lower bounds on the composition excursion and variance at the critical point.",
+  "failure_policy": "Retain all views and state labels. Leave threshold attainment unresolved when the strict comparison with the local boundary is unavailable. Preserve first frozen attempts.",
+  "units": {"composition": "1", "interaction": "1", "stiffness": "1", "energy": "1", "composition_variance": "1"},
+  "limits": [
+    "Dimensionless closed regular-solution energy on a free-endpoint unit interval, with fixed mean and constant positive stiffness.",
+    "Existence of distinct reflected monotone minimizers at certified critical points, with the total number of nonuniform minimizers open.",
+    "The exact critical stiffness and stationary composition profile generally remain unknown.",
+    "The accepted numerical upper and catalog lower bounds are reused as premises.",
+    "The reused cohort is exposed. Fresh calculations were frozen before full application.",
+    "No physical temperature or length calibration, kinetic transition, material ranking, or prediction of battery performance."
+  ],
+  "physical_validation": false,
+  "new_measurements": 0,
+  "operating_authority": "none"
+}

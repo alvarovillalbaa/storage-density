@@ -1,0 +1,49 @@
+{
+  "new_dependencies_or_environments": 0,
+  "runtimes": [
+    {
+      "modules": {
+        "directed_interval": {
+          "path": "successors/binary-global-v1/interval.py",
+          "sha256": "825d4657ac205d7e41bfd2f81268d8d40db0fce455f91cf1fca40f9c6150aaed"
+        },
+        "v1_bounds": {
+          "path": "successors/binary-global-v1/bounds.py",
+          "sha256": "96f94a54fff303bebc66366de9d6903fe2b91b25091e1d35afe9da18fd820960"
+        },
+        "v2_IO": {
+          "path": "successors/binary-global-v2/study.py",
+          "sha256": "8ba6011d44c8dad7821b277cd3d3c1ef96906a5cd882647b3d85be6b8091a91b"
+        },
+        "v2_bounds": {
+          "path": "successors/binary-global-v2/bounds.py",
+          "sha256": "f564b0b464eab6e0d38360123f5c55a6895334ba73e59ca75858235ad650fc94"
+        }
+      },
+      "runtime": "3.12.14"
+    },
+    {
+      "modules": {
+        "directed_interval": {
+          "path": "successors/binary-global-v1/interval.py",
+          "sha256": "825d4657ac205d7e41bfd2f81268d8d40db0fce455f91cf1fca40f9c6150aaed"
+        },
+        "v1_bounds": {
+          "path": "successors/binary-global-v1/bounds.py",
+          "sha256": "96f94a54fff303bebc66366de9d6903fe2b91b25091e1d35afe9da18fd820960"
+        },
+        "v2_IO": {
+          "path": "successors/binary-global-v2/study.py",
+          "sha256": "8ba6011d44c8dad7821b277cd3d3c1ef96906a5cd882647b3d85be6b8091a91b"
+        },
+        "v2_bounds": {
+          "path": "successors/binary-global-v2/bounds.py",
+          "sha256": "f564b0b464eab6e0d38360123f5c55a6895334ba73e59ca75858235ad650fc94"
+        }
+      },
+      "runtime": "3.11.16"
+    }
+  ],
+  "same_retained_module_origins_and_hashes": true,
+  "status": "PASS"
+}

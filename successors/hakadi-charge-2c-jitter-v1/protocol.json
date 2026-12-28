@@ -1,0 +1,13 @@
+{
+  "study": "en02/hakadi-charge-2c-jitter/1.0.0",
+  "count_verification_sha256": "63131002d97b8a1e065cb896ad6ba81a70db83011251ef58ad088697a9c23a54",
+  "cases": [
+    {"count": 83, "cap_ticks": "80731/2", "seed_cap_ticks": 40400},
+    {"count": 83, "cap_ticks": "40400", "seed_cap_ticks": 40400},
+    {"count": 83, "cap_ticks": "40760", "seed_cap_ticks": 40760},
+    {"count": 84, "cap_ticks": "40400", "seed_cap_ticks": 40400}
+  ],
+  "question": "How much independent window-start error does the minimum-count post-2C archive model tolerate across its certified voltage band, and how much does one additional string buy at 4.0400 V?",
+  "method": "Inherit the pinned independent-start solver, 0.1 ms radius grid and 100 ms ceiling. Keep the two post-2C trace roles, 10 s windows, quarter-current tolerance, static bias corners and 1 W terminal reserve. Seed at zero offset from a verified minimum-count witness. Compare the three caps for the minimum count and the next count at the middle cap.",
+  "scope": "Each radius bounds a constant offset per trace. Current averages, bias-adjusted voltage and mean terminal power must satisfy their constraints for every pair of shifts. The cap at 4.03655 V is the lower endpoint of the previously certified fixed-start count interval."
+}

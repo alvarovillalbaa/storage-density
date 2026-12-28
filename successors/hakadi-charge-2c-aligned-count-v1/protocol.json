@@ -1,0 +1,11 @@
+{
+  "study": "en02/hakadi-charge-2c-aligned-count/1.0.0",
+  "cycle_origin_verification_sha256": "38d4bc450ebe574b5fed4e79dafd85c98bd84d8bef48d10c2ca94b944b8154d3",
+  "caps_ticks": [40400, 40760],
+  "count_ceiling": 128,
+  "maximum_subdivisions": 8192,
+  "inverse_bisections": 18,
+  "question": "What count is required for a post-2C 10 s recharge window when both starts carry equal nominal net charge since their recorded 2C discharge origins?",
+  "method": "Sweep intersections of monotone nominal charge-coordinate intervals on the voltage-eligible partition. Bound pair power and quarter-current differences on each start box. Refine in descending order of the power upper bound. Certify attaining windows by bracketing both inverse starts for an identical nominal charge coordinate, then proving all starts in the small brackets meet the current and power thresholds. Where the nominal count closes, test whether the next smaller count can also be excluded by outer intervals that admit the inherited transition-current and current-bias uncertainties in the charge coordinate.",
+  "scope": "A fixed-start sensitivity at nominal channel alignment. Power, voltage and quarter-current criteria retain the inherited static sensor bias corners and 1 W reserve. The primary equality is equal nominal net terminal ampere-hours at window start, with the archived 2C discharge phase as origin. This single coordinate does not establish a common series current throughout the trajectory."
+}

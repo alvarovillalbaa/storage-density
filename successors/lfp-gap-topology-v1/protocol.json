@@ -1,0 +1,20 @@
+{
+  "study": "en02/lfp-gap-topology/1.0.0",
+  "source": {
+    "doi": "10.1149/1.2164548",
+    "pdf_url": "https://authors.library.caltech.edu/records/366zs-pk669/files/DODessl06.pdf?download=1",
+    "sha256": "d7ce72cfbc496f571ee24c4898a8bb8969c96fae850b071eaa6e408a6315a580",
+    "repository_md5": "52e64d94392a927d5fe94b31871d1a2f",
+    "figure": 6,
+    "printed_page": "A154",
+    "pdf_page_one_based": 4,
+    "temperature_C": 260,
+    "reading_method": "Manual reading of the drawn phase boundaries and nearby lever-rule markers in the 144 dpi print. Plot x=0 and x=1 at about pixel 209 and 625. At 260 C the four crossings are around pixels 259, 442, 484 and 563. Retain the rounded composition reading and test both independent tolerances."
+  },
+  "nominal_x": ["0.12", "0.56", "0.66", "0.85"],
+  "composition_tolerances": ["0.01", "0.02"],
+  "log_terms": 88,
+  "log_decimal_places": 14,
+  "maximum_boxes_per_tolerance": 16383,
+  "maximum_box_depth": 16
+}

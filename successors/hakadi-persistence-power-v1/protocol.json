@@ -1,0 +1,11 @@
+{
+  "study": "en02/hakadi-persistence-power/1.0.0",
+  "parent_receipt_sha256": "67a6649d9ac4afcb2f490aa16ef7285de399de11c80651d1da0302c19d4c16aa",
+  "persistence_equivalent_ms": [0, 1, 50, 100, 200, 500, 1000, 2000],
+  "voltage_search_steps": 27,
+  "voltage_inversion_bits": 52,
+  "units": {"power": "terminal_nW_per_series_pair", "work": "terminal_nWh_per_series_pair", "voltage": "V"},
+  "primary": "Enclose minimum retained resource fraction over the continuous inherited nominal cutoff domain for all requested counts and persistence durations. Check joint power and stock at the two inherited nominal critical cutoffs with the inherited retention factors.",
+  "power": "Constant inherited reference current times the minimum summed terminal voltage attained through the first cell stop under every admitted advance and threshold offset.",
+  "scope": "Series reconstruction from four archived discharges and one fixed current per rate. Descriptive sweep over the registered durations. A new measured current-voltage response or operating envelope would need connected pack observations."
+}

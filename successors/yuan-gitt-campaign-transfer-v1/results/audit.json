@@ -1,0 +1,10 @@
+{
+  "exact_minimizers_verified": 10,
+  "matched_throughput_knots": 192,
+  "offset_intervals_checked": 258,
+  "raw_pulse_knots": 400,
+  "source_rows": 3938544,
+  "status": "PASS",
+  "study_sha256": "50e1045120d872495d874ee786d30e1710128233a4549dd958bf4d7a21e29293",
+  "uniformly_supported_shift_knots": 168
+}

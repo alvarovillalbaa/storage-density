@@ -1,0 +1,25 @@
+{
+  "artifact_envelopes": 2,
+  "existing_validator_read_only": true,
+  "files": [
+    "study.artifact.json",
+    "independent.artifact.json"
+  ],
+  "fresh_installation": false,
+  "scientific_validity_checked_by_generic_envelope": false,
+  "status": "PASS",
+  "tamper_rejections": [
+    {
+      "probe": "wrong_digest",
+      "rejected": true
+    },
+    {
+      "probe": "traversal",
+      "rejected": true
+    },
+    {
+      "probe": "missing_file",
+      "rejected": true
+    }
+  ]
+}

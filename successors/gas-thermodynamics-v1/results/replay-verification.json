@@ -1,0 +1,128 @@
+{
+  "schema_version": "en02-gas-thermodynamics-replay/1.0.0",
+  "classification": "Read-only exact replay and unchanged-byte verification of first eighteen producer payloads and required fit diagnostic; no new experiment",
+  "local_date": "2026-11-17",
+  "fit_boundary_raw_sha256": "336decb9172794633b0574b556ddda13aa78c366d84e61582267bbcd96b6ea63",
+  "freeze_raw_sha256": "76d8ffc88a7c5f430545ab65192a67ee38e3513abbd842d69417ac5fbca80fc2",
+  "prior_files_unchanged": 157,
+  "reference_values": [
+    {
+      "case_id": "T500-reference",
+      "delta_g_J_mol": "-219050.8619937267078509788988900756938957663176389250570146836529867764",
+      "delta_h_J_mol": "-243825.63971875",
+      "delta_s_actual_J_mol_K": "-49.5495554500465842980422022198486122084673647221498859706326940264473",
+      "payload_id": "bbb923bf0c60453f590bf96a762125eb92b48a02436b56859f2d23942560b330",
+      "payload_raw_sha256": "e9d29581153024ca43b2fa49250f457db690913e41790ebea075bc87314dad48",
+      "reversible_electrical_work_J_mol": "219050.8619937267078509788988900756938957663176389250570146836529867764",
+      "reversible_heat_rejected_J_mol": "24774.77772502329214902110110992430610423368236107494298531634701322365",
+      "reversible_voltage_V": "1.135151101069827388538070993833387686304295835215101722072369147123551",
+      "thermoneutral_voltage_V": "1.263537339577876846685514413758510346691587027890104834439185633805717"
+    },
+    {
+      "case_id": "T700-reference",
+      "delta_g_J_mol": "-208812.4658824139850607986409846381647800663203361713015852022599996913",
+      "delta_h_J_mol": "-245633.1597721339285714285714285714285714285714285714285714285714285714",
+      "delta_s_actual_J_mol_K": "-52.6009912710284907294713292056189482733746444177144671231804448984001",
+      "payload_id": "dd9b6e7500cdd7f4779701afeffe454395ddece94252e40e190f481f072b6f9f",
+      "payload_raw_sha256": "83d7a1565ac46f3d13c545ff5621d15bfba3a746f7b19a1edf85dc2e8898828a",
+      "reversible_electrical_work_J_mol": "208812.4658824139850607986409846381647800663203361713015852022599996913",
+      "reversible_heat_rejected_J_mol": "36820.69388971994351062993044393326379136225109240012698622631142888007",
+      "reversible_voltage_V": "1.082094351997191843368373521668920882761389341611370402590718763419591",
+      "thermoneutral_voltage_V": "1.272904152199063064390050694768694772557281033828681596393621111395947"
+    },
+    {
+      "case_id": "T1000-reference",
+      "delta_g_J_mol": "-192590.3967916666666666666666666666666666666666666666666666666666666666",
+      "delta_h_J_mol": "-247855.702125",
+      "delta_s_actual_J_mol_K": "-55.2653053333333333333333333333333333333333333333333333333333333333334",
+      "payload_id": "328c04856afc6101fedf12141c5648eacb5f5e78e2fc4eaec85bbcfe9cc129cc",
+      "payload_raw_sha256": "b33f3c51daa6894c782085c27143440a0471bb84a843a3d5e47e79deda86d102",
+      "reversible_electrical_work_J_mol": "192590.3967916666666666666666666666666666666666666666666666666666666666",
+      "reversible_heat_rejected_J_mol": "55265.3053333333333333333333333333333333333333333333333333333333333334",
+      "reversible_voltage_V": "0.9980294027776813714345350681117372295410639443377747283023885513635458",
+      "thermoneutral_voltage_V": "1.284421666332846744945003737526150421885697828102066727820287903600233"
+    }
+  ],
+  "retained_raw_sha256": {
+    "T1000-all_high.json": "cf27d86c2a641ea539dba3608d744a834ab478d54fe65b985842cf1653189c3f",
+    "T1000-all_high.json.artifact.json": "705428692bd46bf02a4c09b3cee825ea469a5d779c12edf9f4e731632905d7c1",
+    "T1000-all_low.json": "f72e57cef7d78db2859404e65df7aa37d1b9222d2578f6b877792d1bf05c19a0",
+    "T1000-all_low.json.artifact.json": "f150d8d171f9d8be0ccdfd0c41b5a39d35a2abd2917d85baf959e81969d11bd6",
+    "T1000-hydrogen_high.json": "5b430d0a228c383e78c6842f72d10e7007e63c00ffbf8449a8ad0463d9444bb2",
+    "T1000-hydrogen_high.json.artifact.json": "ad54a1095c8d6ea0f94c3c423f0027eb5ffee656ce6d9aa47cb2140f70201962",
+    "T1000-oxygen_high.json": "9fad889bfc3d401faa2fbee487703586d362f161bc4ec1dff67b5b8655d9d011",
+    "T1000-oxygen_high.json.artifact.json": "e226aff992db9710f7135e13fbe40dd3914f118cec8d816a3d8ab031087257b1",
+    "T1000-reference.json": "b33f3c51daa6894c782085c27143440a0471bb84a843a3d5e47e79deda86d102",
+    "T1000-reference.json.artifact.json": "6aedaf7b65f3e63e740511baef3ef14a1f4898bdeac8dc64d37939584373865e",
+    "T1000-water_high.json": "a369d5c651ecdc6ad10650a6d1d4d1687754fe03ceddd1182631389644813eff",
+    "T1000-water_high.json.artifact.json": "00fd0175352e675ade097b94c6dceeb280c1ff076ab5f441fc7f2bed7c4564b1",
+    "T500-all_high.json": "c5d4117352a89bf78ccdbaaa5edf7e62e976eeda4a8863e62eb01b6201e6851f",
+    "T500-all_high.json.artifact.json": "a2d7e76995a1a8aff48b2bf48b766266c8311ebe8172dc14b0315972e8f044c2",
+    "T500-all_low.json": "e70b3614f8d489e1adfaa24440d2e36be3b11f96826c45c58e17f793e44dc723",
+    "T500-all_low.json.artifact.json": "0b698bee187271c7e30984825c6511458f42803eace5cd6731db89cff4a82484",
+    "T500-hydrogen_high.json": "5ab07a04442e07ce8ca98cd822d10e38b0c6407cb0c3e70ae9d0c250fcfd8589",
+    "T500-hydrogen_high.json.artifact.json": "0b7a5446517d58dc1f6cb34f081fa604eb54ddb6b67e4fcf23969aa8a81d4734",
+    "T500-oxygen_high.json": "90db441b069934203ca1a0a43d3e5f1c8878bf13ed46a20e108a88f1f90cc2c3",
+    "T500-oxygen_high.json.artifact.json": "c47ae0fc73c5dfaace117eb1c5a06a2bf6b22d964fa97b8f143a5b78f2461e16",
+    "T500-reference.json": "e9d29581153024ca43b2fa49250f457db690913e41790ebea075bc87314dad48",
+    "T500-reference.json.artifact.json": "f3733dd4c5b97f7eed810ebad7047c71872f1531620876915acc5eb9baec6422",
+    "T500-water_high.json": "39227e038b2929b63fac2ec8bd1379123ec0e3bb71fac166c05c30c7d44d6b40",
+    "T500-water_high.json.artifact.json": "bd84834349928093cd0ed0727123751c15d247b580c0eed5fd98ec5d7e7d9df5",
+    "T700-all_high.json": "d8ede6449c1bed6263003509482475064fea9956764b4b609f711b4f5bd64dfc",
+    "T700-all_high.json.artifact.json": "57dc69cbf6398d1c117f3995caddbcbbdba8fd3e4626a895a7bee0b7f9e2b722",
+    "T700-all_low.json": "84421f750a99e4973cd11482d11e78691a17b67cad6109c7f3e2f798e65a7fc6",
+    "T700-all_low.json.artifact.json": "c7239d016ecf73d6c7869fd0cd38a0249c9e86a2bf573b24d4005d6974a4b1d6",
+    "T700-hydrogen_high.json": "f50a2605a8c04a306e8c5f58b94a9da9758ab8f1e2da27db5a22a9c46f551155",
+    "T700-hydrogen_high.json.artifact.json": "1f984df74730b3d3f28d552e3a32cc38f820aaec17c32aa1d54d4dcb73a71afc",
+    "T700-oxygen_high.json": "b1485a9f4c462d3091dde023e6ecd14a3dd5ce6046a9d123551f86965088f044",
+    "T700-oxygen_high.json.artifact.json": "fac66ed371fc8fd70753aad9b4f15fd6cc4ac5e25fb257e2db49c081d04b3865",
+    "T700-reference.json": "83d7a1565ac46f3d13c545ff5621d15bfba3a746f7b19a1edf85dc2e8898828a",
+    "T700-reference.json.artifact.json": "825b40565f304eea81581f69f3b251a939f3f03d6ca7e31e00c05bd5cddafa9c",
+    "T700-water_high.json": "2885099b2336486bdd48f5208259b362c35853f50eb68d6031aa3a1c94a618cb",
+    "T700-water_high.json.artifact.json": "777b4e38547243784db4240698c65800fcb13a255e178e00a8b1f4f07309cca9",
+    "fit-boundary.json": "336decb9172794633b0574b556ddda13aa78c366d84e61582267bbcd96b6ea63",
+    "receipt.json": "bfcba605a938abad4f4a0142b18fcf5caad9def54d5f644fd7bed7af7aaf0f8c"
+  },
+  "stage_files_unchanged": 13,
+  "replays": [
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.12/bin/python3.12",
+        "-B",
+        "successors/gas-thermodynamics-v1/scripts/study.py",
+        "replay"
+      ],
+      "python": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+      "started_at_utc": "2026-11-17T01:37:06.066566Z",
+      "finished_at_utc": "2026-11-17T01:37:06.161623Z",
+      "exit_code": 0,
+      "stdout": "{\"outputs\":18,\"source_files_unchanged\":true,\"status\":\"PASS_EXACT18PAYLOAD_REPLAY\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.11/bin/python3.11",
+        "-B",
+        "successors/gas-thermodynamics-v1/scripts/study.py",
+        "replay"
+      ],
+      "python": "3.11.16 (main, Aug 12 2026, 23:03:19) [Clang 21.0.0 (clang-2100.1.1.101)]",
+      "started_at_utc": "2026-11-17T01:37:06.099418Z",
+      "finished_at_utc": "2026-11-17T01:37:06.172742Z",
+      "exit_code": 0,
+      "stdout": "{\"outputs\":18,\"source_files_unchanged\":true,\"status\":\"PASS_EXACT18PAYLOAD_REPLAY\"}\n",
+      "stderr": ""
+    }
+  ],
+  "full_output_replays": 18,
+  "fit_boundary_exact_replay": true,
+  "status": "PASS_EXACT_FIRST_OUTPUTS_BOTH_INTERPRETERS",
+  "native_25_tests_repeated": false,
+  "old_study_repeated": false,
+  "source_files_changed": false,
+  "installations_or_source_exports": 0,
+  "limits": [
+    "Pure ideal-gas reference arithmetic and exact file replay only; no device, phase-stability, real-gas, efficiency, power, installed-density or physical authority claim.",
+    "Cross-interpreter producer replay is verified here only for the declared private Decimal70 model, selected coefficients, eighteen requests and these exact first bytes."
+  ]
+}

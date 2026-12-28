@@ -1,0 +1,18 @@
+# Historical CSV files have byte-bound CRLF digests.
+/docs/results/2026/11-17/phase-witness-screens.csv -text
+/docs/results/2026/11-17/phase-witness-splits.csv -text
+/docs/results/2026/11-17/reactive-mixture-equilibria.csv -text
+/docs/results/2026/11-17/reactive-mixture-fixed-states.csv -text
+/docs/results/2026/11-18/binary-composition-results-draft-01.csv -text
+/docs/results/2026/11-18/binary-composition-results.csv -text
+/docs/results/2026/11-18/binary-global-results.csv -text
+/docs/results/2026/11-18/binary-global-v2-results.csv -text
+/docs/results/2026/11-18/monotone-charge-records.csv -text
+/docs/results/2026/11-18/nasa-discharge-ledgers.csv -text
+/docs/results/2026/11-18/nasa-voltage-cells.csv -text
+/docs/results/2026/11-18/nasa-voltage-records.csv -text
+/docs/results/2026/11-18/reduction-inversion-cases.csv -text
+/docs/results/2026/11-18/reduction-inversion-tradeoff.csv -text
+/docs/results/2026/11-19/relaxation-differences-budgets.csv -text
+/docs/results/2026/11-19/relaxation-differences-groups.csv -text
+/docs/results/2026/11-19/relaxation-differences-windows.csv -text

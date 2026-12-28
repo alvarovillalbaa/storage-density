@@ -1,0 +1,15 @@
+{
+  "version": "en02/gitt-step-intake/1.0.0",
+  "dataset": "10.17632/68rs3d99zc.2",
+  "purpose": "Inspect explicit source/version/rights/file metadata before selecting complete registered GITT traces. No numerical outcome has been acquired by this workstream.",
+  "initial_requests": [
+    {"id":"snapshot-v2","url":"https://data.mendeley.com/public-api/datasets/68rs3d99zc/snapshot/2","maximum_bytes":1048576},
+    {"id":"files-root-v2","url":"https://data.mendeley.com/public-api/datasets/68rs3d99zc/files?folder_id=root&version=2","maximum_bytes":1048576}
+  ],
+  "policy": "Existing curl transport only after earlier work established local urllib DNS failure. One public HTTPSGET per URL,TLS verified,no retries/authentication,30smaximum,metadata cap1MiB,no redirects for these canonical metadata routes. Retain all bodies/status/headers and failures.",
+  "selection_before_values": "Inspect README/cell properties and enumerate the complete GITT cohort labelled C/6,C/3,C/2,1C. Do not select favourable SOCs,pulses or voltage outcomes. Driving-profile and constant-current families are separate experiments,not implied by this question.",
+  "maximum_new_source_bytes": 8388608,
+  "rights_boundary": "Landing page declares CCBY-NC3.0. Restrict this work to local noncommercial research with attribution. Record restrictions;no publication,commercial consumer or native SDK admission is authorized or implied.",
+  "scientific_boundary": "Source landing describes one49AhLFP/graphite opposed-tab pouch cell at25C. Current/voltage channels,sampling semantics,physical serial/metrology and pulse/rest structure are not yet admitted. A nominal C-rate never substitutes for measured current.",
+  "alternative_deferred": "Zenodo15519543anode GITT+EIS has321-332MBraw CSVs,plus intermittent EIS floating-signal notes. No such large source was downloaded under the storage reserve."
+}

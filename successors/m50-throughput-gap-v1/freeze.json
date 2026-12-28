@@ -1,0 +1,11 @@
+{
+  "before_first_paired_throughput_scoring": true,
+  "files_sha256": {
+    "README.md": "0164e4a2fca71dad209442b6713324995f8d34d84fbb97759ebeb8be7d14c7a2",
+    "protocol.json": "a72de48c82b2acbd60b1abead9bf7d7cd150e95b245be3a3cf03e20cfc8a174f",
+    "run.py": "182d6cc24e231941fe03e1778a2b2d50c1c03e9e185da916dc1155d14daf0a5c",
+    "tests/test_work.py": "8476be121087eccdcac84f8461a27e548b8acb7d57329bc210fef78bd71562b5",
+    "work.py": "482300ec78ee3ec5befb0d0d3951eac14107f322b1a7f3b15e83c1b15f12d1ca"
+  },
+  "version": "en02/m50-throughput-gap/1.0.0"
+}

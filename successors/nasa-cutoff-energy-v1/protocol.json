@@ -1,0 +1,25 @@
+{
+  "version": "en02/nasa-cutoff-energy/1.0.0",
+  "question": "Do the frozen voltage proxies predict the first cutoff and associated terminal work on the archived current paths?",
+  "registration": "Reuse all 400 previously exposed discharges from eight NASA cells. Freeze the crossing, integration, censoring and matched comparison rules before calculating cutoff outcomes. Keep the previous voltage models and coefficients.",
+  "source_files_sha256": {
+    "successors/new-cell-transfer-v1/models.json": "30150bc4f2ee7548cee3d87422946bb885599533653428c22c40bb55736c825c",
+    "successors/nasa-voltage-model-v1/model.py": "49a921fc86eed955e2de84dd4be1342b567eb7f2cbd6213046f9e7de44ee3885",
+    "successors/nasa-voltage-model-v1/reference.py": "f6677c745bce4bb55e0954dea7fcc22d207aee207ea861cf6809b796abf3c0de",
+    "successors/monotone-charge-v1/model.py": "bb580a068da448400921a14f96014d5952d6fc399012dc79744feefac089b045",
+    "successors/monotone-charge-v1/reference.py": "bd7acfbcda42bfd43f2e1ed387dcb7b717c4413712f91bc3851fbc823cf8b4f7",
+    "successors/nasa-thermal-transfer-v1/protocol.json": "25b7a60b44d538dfe520c271e3a721b09b63888da57594bf5c955c0580e40fed",
+    "successors/nasa-thermal-transfer-v1/source.py": "8d317b7b76d0ed8d95e9b282127034bf09cf583d9b67f47fbedb80ac80d1f73b",
+    "successors/nasa-thermal-transfer-v1/freeze.json": "720e550e9406b2a1a743137c836dadb44940d435a725d0bbd1fd0c59cd150909",
+    "successors/nasa-thermal-transfer-v1/results/study.json": "89b0e6c693333d523d6c5ec47b6e265a2da137a02eac6a781f3ade4eab5d1438",
+    "successors/nasa-thermal-transfer-v1/results/audit.json": "d1364d0a9de66a8106a4bbb2218d05cfade6b6803d8f3de99894cf6fa19427e3",
+    "docs/results/2026/11-25/nasa-thermal-transfer-verification.json": "d7c89286c6b0a000b17aa56f38da87e498d210b92de8f1d6a607503a622083d7"
+  },
+  "primary_cutoff_V": "2.7",
+  "sensitivity_cutoffs_V": ["3.0", "3.3"],
+  "audit_relative_and_absolute_tolerance": "1e-8",
+  "boundary": "Treat sampled voltage and measured current as affine between recorded points. Use the first location at or below the threshold, with no dwell requirement. The chosen thresholds are represented by the same binary64 values in both calculations. Distinguish a record that starts below or at cutoff, one with an in-record crossing, and one right-censored at the last sample. Never continue an archived current path beyond its support.",
+  "energy": "Integrate signed terminal voltage times discharge current, i = -Current_measured, from the first recorded timestamp. Retain negative current samples in the accounting. Compare full-record energy for every model, model energy at the observed stop for every observed interior crossing, and energies up to each curve's own stop for jointly observed interior crossings. Decompose the last error into the voltage-path error at the measured stop and the change from moving the stop along the modeled path.",
+  "scoring": "Retain all cell and cycle identities and crossing dispositions. Score event coverage with the whole cohort, and timing and energy errors conditionally on both curves crossing. Also compute errors on the common crossing subset of all four models. Summarize by 24 C pulsed cohort, 4 C constant-current cohort and cell. Use the independent Decimal voltage model and product-quadrature path to audit all crossing roles.",
+  "limits": "The voltage models are conditional on the initial measured voltage and the entire recorded current path. Measured experimental stops, threshold assignments, currents, cell histories and ambient regimes differ together. The 3.0 and 3.3 V thresholds are diagnostic screens. Battery energy under an unknown duty cycle, control settings, true between-sample behavior, pack output and life remain open."
+}

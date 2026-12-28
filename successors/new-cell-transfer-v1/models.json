@@ -1,0 +1,69 @@
+{
+  "models": {
+    "monotone_rc": {
+      "coefficients": [
+        "0.025443104565083873",
+        "0.53016751200114698",
+        "0.3194927269207577",
+        "0.29156261467190953",
+        "0.17567987863690315",
+        "0",
+        "1.6035828052915346",
+        "1.6332566851244577",
+        "0.1021976080278881",
+        "0.094895788453776442"
+      ],
+      "producer": "en02/monotone-charge/1.0.0",
+      "tau_s": 100,
+      "training_charge_domain_Ah": [
+        -7.33206721409646e-06,
+        1.9002429270946979
+      ]
+    },
+    "monotone_rint": {
+      "coefficients": [
+        "0.87191714654162167",
+        "0.36191508582565529",
+        "0.36741678493745844",
+        "0.27053760211397904",
+        "0.21179254200446751",
+        "0",
+        "1.3206813648467719",
+        "0.72013743895092819",
+        "0.10831689605809496"
+      ],
+      "producer": "en02/monotone-charge/1.0.0",
+      "tau_s": null,
+      "training_charge_domain_Ah": [
+        -7.33206721409646e-06,
+        1.9002429270946979
+      ]
+    },
+    "quadratic_rc": {
+      "coefficients": [
+        "-0.17759275725196941",
+        "-0.16419840113751569",
+        "0.10190638165130099",
+        "0.055649708224286103"
+      ],
+      "producer": "en02/nasa-voltage-model/1.0.0",
+      "tau_s": 100
+    },
+    "quadratic_rint": {
+      "coefficients": [
+        "-0.43120658673338591",
+        "-0.031079688538100867",
+        "0.10843711141714112"
+      ],
+      "producer": "en02/nasa-voltage-model/1.0.0",
+      "tau_s": null
+    }
+  },
+  "new_source_numeric_values_examined": false,
+  "producer_fit_sha256": {
+    "successors/monotone-charge-v1/results/fit.json": "7187afac8c7eba91dec4950a6ff991476540a19ca5d1045e81b847d01f0f381d",
+    "successors/nasa-voltage-model-v1/results/fit.json": "80e2bb56e3676e41552c117c557f623f3e7be0c682e9111b29900afcc2bf48b1"
+  },
+  "schema_version": "new-cell-transfer-models/1.0.0",
+  "selection": "All four models retained;no winner selected using new cells"
+}

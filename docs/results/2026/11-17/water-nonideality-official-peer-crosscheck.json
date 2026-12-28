@@ -1,0 +1,143 @@
+{
+  "checks": [
+    {
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "command": [
+        "python3.12",
+        "-B",
+        "-"
+      ],
+      "exit_code": 0,
+      "result": {
+        "comparisons": 162,
+        "independent_reference_calls": 3,
+        "maximum_absolute_numerical_difference": "4.248719268980334030122199990757782336453399490503929164119387E-66",
+        "primary_calls": 3,
+        "registered_cases_solved": 0,
+        "registered_matrix_read": false,
+        "source_sha256": {
+          "independent_check.py": "2c890b7689d662e95476c32fbcb74015b86fb9e8f662f8609416e45bfdd7123b",
+          "thermodynamics.py": "906555abd9e4d0eaa7486861433e4bd2a685430749468f98db702bd2241c301e"
+        },
+        "source_unchanged": true,
+        "states": [
+          {
+            "comparisons": 54,
+            "independent_reference_sha256": "6c8e217617ea776c44f1bad793d1615937f13febf3f2cc07e9687bd8fffce8b1",
+            "input": {
+              "pressure_MPa": "0.0035",
+              "temperature_K": "300"
+            },
+            "primary_payload_sha256": "cd6ace3954d973e4e022316c05c6687124ae2db0bd3829903a24609e5f5f0b6e"
+          },
+          {
+            "comparisons": 54,
+            "independent_reference_sha256": "03ad7048eec78f4b7a7e108ff2543cfd70279bb477ab70eb12fdd3c37d7d3fba",
+            "input": {
+              "pressure_MPa": "0.0035",
+              "temperature_K": "700"
+            },
+            "primary_payload_sha256": "5ee18e6bee0916aa6132985f9d75fdaaf98d1668930275a52804be1ed6568d09"
+          },
+          {
+            "comparisons": 54,
+            "independent_reference_sha256": "5fcb2a363d52c3d6b0f7c19dddf26c670096b2382f7a3ca2db131b2a31fb2b1d",
+            "input": {
+              "pressure_MPa": "30",
+              "temperature_K": "700"
+            },
+            "primary_payload_sha256": "6cb153688df6fd4b0fb4e2a5ec22dfede6ae7f79087a479d0f30c6354af6e6ef"
+          }
+        ],
+        "status": "OFFICIAL_THREE_POINT_CROSSCHECK_PASS",
+        "tolerance": {
+          "absolute": "1e-55",
+          "relative": "1e-55"
+        }
+      },
+      "stderr": "",
+      "stdout": "{\"comparisons\": 162, \"independent_reference_calls\": 3, \"maximum_absolute_numerical_difference\": \"4.248719268980334030122199990757782336453399490503929164119387E-66\", \"primary_calls\": 3, \"registered_cases_solved\": 0, \"registered_matrix_read\": false, \"source_sha256\": {\"independent_check.py\": \"2c890b7689d662e95476c32fbcb74015b86fb9e8f662f8609416e45bfdd7123b\", \"thermodynamics.py\": \"906555abd9e4d0eaa7486861433e4bd2a685430749468f98db702bd2241c301e\"}, \"source_unchanged\": true, \"states\": [{\"comparisons\": 54, \"independent_reference_sha256\": \"6c8e217617ea776c44f1bad793d1615937f13febf3f2cc07e9687bd8fffce8b1\", \"input\": {\"pressure_MPa\": \"0.0035\", \"temperature_K\": \"300\"}, \"primary_payload_sha256\": \"cd6ace3954d973e4e022316c05c6687124ae2db0bd3829903a24609e5f5f0b6e\"}, {\"comparisons\": 54, \"independent_reference_sha256\": \"03ad7048eec78f4b7a7e108ff2543cfd70279bb477ab70eb12fdd3c37d7d3fba\", \"input\": {\"pressure_MPa\": \"0.0035\", \"temperature_K\": \"700\"}, \"primary_payload_sha256\": \"5ee18e6bee0916aa6132985f9d75fdaaf98d1668930275a52804be1ed6568d09\"}, {\"comparisons\": 54, \"independent_reference_sha256\": \"5fcb2a363d52c3d6b0f7c19dddf26c670096b2382f7a3ca2db131b2a31fb2b1d\", \"input\": {\"pressure_MPa\": \"30\", \"temperature_K\": \"700\"}, \"primary_payload_sha256\": \"6cb153688df6fd4b0fb4e2a5ec22dfede6ae7f79087a479d0f30c6354af6e6ef\"}], \"status\": \"OFFICIAL_THREE_POINT_CROSSCHECK_PASS\", \"tolerance\": {\"absolute\": \"1e-55\", \"relative\": \"1e-55\"}}\n",
+      "stdout_sha256": "e38e4b262884faf2c7ad2f68d7f695f7cfc87ba43d00585f231b759079271450",
+      "working_directory": "storage-density"
+    },
+    {
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "command": [
+        "python3.11",
+        "-B",
+        "-"
+      ],
+      "exit_code": 0,
+      "result": {
+        "comparisons": 162,
+        "independent_reference_calls": 3,
+        "maximum_absolute_numerical_difference": "4.248719268980334030122199990757782336453399490503929164119387E-66",
+        "primary_calls": 3,
+        "registered_cases_solved": 0,
+        "registered_matrix_read": false,
+        "source_sha256": {
+          "independent_check.py": "2c890b7689d662e95476c32fbcb74015b86fb9e8f662f8609416e45bfdd7123b",
+          "thermodynamics.py": "906555abd9e4d0eaa7486861433e4bd2a685430749468f98db702bd2241c301e"
+        },
+        "source_unchanged": true,
+        "states": [
+          {
+            "comparisons": 54,
+            "independent_reference_sha256": "6c8e217617ea776c44f1bad793d1615937f13febf3f2cc07e9687bd8fffce8b1",
+            "input": {
+              "pressure_MPa": "0.0035",
+              "temperature_K": "300"
+            },
+            "primary_payload_sha256": "cd6ace3954d973e4e022316c05c6687124ae2db0bd3829903a24609e5f5f0b6e"
+          },
+          {
+            "comparisons": 54,
+            "independent_reference_sha256": "03ad7048eec78f4b7a7e108ff2543cfd70279bb477ab70eb12fdd3c37d7d3fba",
+            "input": {
+              "pressure_MPa": "0.0035",
+              "temperature_K": "700"
+            },
+            "primary_payload_sha256": "5ee18e6bee0916aa6132985f9d75fdaaf98d1668930275a52804be1ed6568d09"
+          },
+          {
+            "comparisons": 54,
+            "independent_reference_sha256": "5fcb2a363d52c3d6b0f7c19dddf26c670096b2382f7a3ca2db131b2a31fb2b1d",
+            "input": {
+              "pressure_MPa": "30",
+              "temperature_K": "700"
+            },
+            "primary_payload_sha256": "6cb153688df6fd4b0fb4e2a5ec22dfede6ae7f79087a479d0f30c6354af6e6ef"
+          }
+        ],
+        "status": "OFFICIAL_THREE_POINT_CROSSCHECK_PASS",
+        "tolerance": {
+          "absolute": "1e-55",
+          "relative": "1e-55"
+        }
+      },
+      "stderr": "",
+      "stdout": "{\"comparisons\": 162, \"independent_reference_calls\": 3, \"maximum_absolute_numerical_difference\": \"4.248719268980334030122199990757782336453399490503929164119387E-66\", \"primary_calls\": 3, \"registered_cases_solved\": 0, \"registered_matrix_read\": false, \"source_sha256\": {\"independent_check.py\": \"2c890b7689d662e95476c32fbcb74015b86fb9e8f662f8609416e45bfdd7123b\", \"thermodynamics.py\": \"906555abd9e4d0eaa7486861433e4bd2a685430749468f98db702bd2241c301e\"}, \"source_unchanged\": true, \"states\": [{\"comparisons\": 54, \"independent_reference_sha256\": \"6c8e217617ea776c44f1bad793d1615937f13febf3f2cc07e9687bd8fffce8b1\", \"input\": {\"pressure_MPa\": \"0.0035\", \"temperature_K\": \"300\"}, \"primary_payload_sha256\": \"cd6ace3954d973e4e022316c05c6687124ae2db0bd3829903a24609e5f5f0b6e\"}, {\"comparisons\": 54, \"independent_reference_sha256\": \"03ad7048eec78f4b7a7e108ff2543cfd70279bb477ab70eb12fdd3c37d7d3fba\", \"input\": {\"pressure_MPa\": \"0.0035\", \"temperature_K\": \"700\"}, \"primary_payload_sha256\": \"5ee18e6bee0916aa6132985f9d75fdaaf98d1668930275a52804be1ed6568d09\"}, {\"comparisons\": 54, \"independent_reference_sha256\": \"5fcb2a363d52c3d6b0f7c19dddf26c670096b2382f7a3ca2db131b2a31fb2b1d\", \"input\": {\"pressure_MPa\": \"30\", \"temperature_K\": \"700\"}, \"primary_payload_sha256\": \"6cb153688df6fd4b0fb4e2a5ec22dfede6ae7f79087a479d0f30c6354af6e6ef\"}], \"status\": \"OFFICIAL_THREE_POINT_CROSSCHECK_PASS\", \"tolerance\": {\"absolute\": \"1e-55\", \"relative\": \"1e-55\"}}\n",
+      "stdout_sha256": "e38e4b262884faf2c7ad2f68d7f695f7cfc87ba43d00585f231b759079271450",
+      "working_directory": "storage-density"
+    }
+  ],
+  "cross_runtime_stdout_identical": true,
+  "limits": [
+    "Only the3exposed official Table15 program-verification points were evaluated by each implementation.",
+    "Exact rational physical-coordinate Taylor differentiation plus130digit transcendental centers independently compares the primary70digit analytic reduced derivatives. This is not a rigorous physical uncertainty interval.",
+    "No9state study, seal, capture, overwrite, source edit, environment or new empirical observation."
+  ],
+  "physical_validation": false,
+  "recorded_at_utc": "2026-11-17T08:18:44.742157+00:00",
+  "registered_cases_solved": 0,
+  "registered_matrix_read": false,
+  "schema": "en02-water-nonideality-prefreeze-peer-crosscheck/1.0.0",
+  "source_sha256": {
+    "benchmarks.json": "782399e9866c4492ad1db2faa3b4818b31a6148a196b6462ba62d9a35728bd35",
+    "independent_check.py": "2c890b7689d662e95476c32fbcb74015b86fb9e8f662f8609416e45bfdd7123b",
+    "thermodynamics.py": "906555abd9e4d0eaa7486861433e4bd2a685430749468f98db702bd2241c301e"
+  },
+  "status": "OFFICIAL_ONLY_PASS",
+  "stdin_python": "from pathlib import Path\nimport hashlib,importlib.util,json\nstage=Path('successors/water-nonideality-v1')\nexpected={'thermodynamics.py':'906555abd9e4d0eaa7486861433e4bd2a685430749468f98db702bd2241c301e','independent_check.py':'2c890b7689d662e95476c32fbcb74015b86fb9e8f662f8609416e45bfdd7123b'}\ndef load(name,file):\n path=stage/file\n assert hashlib.sha256(path.read_bytes()).hexdigest()==expected[file]\n spec=importlib.util.spec_from_file_location(name,path);m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);return m\np=load('water_primary_official_crosscheck','thermodynamics.py');i=load('water_independent_official_crosscheck','independent_check.py')\nbench=json.loads((stage/'benchmarks.json').read_bytes());audit=i.Audit();rows=[]\nfor point in bench['states']:\n request={key:point[key]for key in('temperature_K','pressure_MPa')}\n actual=p.evaluate(**request);reference=i.reference(**request);before=audit.comparisons\n i.check_state(actual,request,expected['thermodynamics.py'],audit,expected=reference)\n rows.append({'input':request,'comparisons':audit.comparisons-before,'primary_payload_sha256':p.digest(actual),'independent_reference_sha256':i.digest(reference)})\nassert all(hashlib.sha256((stage/file).read_bytes()).hexdigest()==h for file,h in expected.items())\nprint(json.dumps({'status':'OFFICIAL_THREE_POINT_CROSSCHECK_PASS','source_sha256':expected,'states':rows,'comparisons':audit.comparisons,'maximum_absolute_numerical_difference':i.text(audit.maximum_absolute_difference),'tolerance':{'absolute':'1e-55','relative':'1e-55'},'registered_cases_solved':0,'primary_calls':3,'independent_reference_calls':3,'registered_matrix_read':False,'source_unchanged':True},sort_keys=True))\n",
+  "stdin_python_sha256": "6343b51fb19f2fdd45d48b1134b74631bf0b1e9fd84a3d631641456cc81ccd29"
+}

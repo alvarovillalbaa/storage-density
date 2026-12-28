@@ -1,0 +1,7 @@
+{
+  "study": "en02/hakadi-persistence-pair/1.0.0",
+  "predecessor_receipt_sha256": "67a6649d9ac4afcb2f490aa16ef7285de399de11c80651d1da0302c19d4c16aa",
+  "question": "On each exact persistence cell, does the voltage-side trigger difference survive in the worst series-pair work?",
+  "boundary": "Use the same recorded traces, two cutoff voltages, branch cells, first-cell stop, initial advance and energy conversion as the persistence study.",
+  "decision": "Certify the minimum work direction over each branch closure. If the same direction minimizes both work curves, compare their limiting common stop charges. Retain any unclassified branches. Enclose nonzero work jumps by voltage ranges over all intervening charge prefixes."
+}

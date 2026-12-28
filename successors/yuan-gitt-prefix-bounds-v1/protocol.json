@@ -1,0 +1,10 @@
+{
+  "study": "en02/yuan-gitt-prefix-bounds/1.0.0",
+  "parent_receipt_sha256": "113eba93afd52d411fa2ca107eccb908cae2b60fb29bc943202265122d1a7a94",
+  "reference_s": 10800,
+  "prefix_end_s": [60, 180, 600, 1800, 3600, 7200],
+  "reading_halfwidth_mV": [1, 5],
+  "maximum_midpoint_error_mV": 10,
+  "question": "What range of three-hour voltages is consistent with each recorded prefix under monotone concave relaxation, and does it cover the held-out observation?",
+  "scope": "All 200 previously admitted rests. The one-second prefix is complete, including time zero and the named delay. Charge voltage is expected to fall and discharge voltage to rise, at a nonincreasing absolute rate. The allowance applies independently to each reading, including the final observation only at evaluation. This is retrospective within-rest extrapolation."
+}

@@ -1,0 +1,43 @@
+{
+  "counts": {
+    "budget_decisions": 1800,
+    "evaluated_roles": 360,
+    "pulses": 190,
+    "roles": 380,
+    "source_rows": 176320,
+    "traces": 5
+  },
+  "diffusion_coefficient_identified": false,
+  "files_sha256": {
+    "storage-density/docs/results/2026/11-24/gitt-history-development.json": "4415c5bb96194f01a249bae872b425cee91c6a2eefbfe5a62f63903c9befe969",
+    "storage-density/docs/results/2026/11-24/gitt-history-findings.md": "466b5280c2ecf24edb549fe3da6c09011cc57717d22f7500129fb3d27552e545",
+    "storage-density/docs/results/2026/11-24/gitt-history-first.json": "055a25bf75dea59aa8a007a16da0fa7fb79b81d7d4781047080c943a6b7bf371",
+    "storage-density/docs/results/2026/11-24/gitt-history-native.json": "e2b0198524c2a097da14441859f2c53b624b30a4b989c1c3c4b0d657a4ab5b1d",
+    "storage-density/docs/results/2026/11-24/gitt-history-python311.json": "4ad3dfb1b2541ffefe133b0aeb91b1992f4a36ee8678b54da70ac0900d048db5",
+    "storage-density/docs/results/2026/11-24/gitt-history-python312.json": "31173056931ef42dcfd3ff929868f9fe27e35804f1d8f4af499dd7429c416a9a",
+    "storage-density/docs/results/2026/11-24/gitt-history-workspace.json": "60c562ade2291e750ea99e16fc06f93fa9c7f35ee0352a42323c86fd44d68d0d",
+    "storage-density/successors/gitt-history-v1/README.md": "0b3fd2e5eab6d6c8c78c1fc2c8947bf0dd73c29b613a3bf237ae6521ce7df593",
+    "storage-density/successors/gitt-history-v1/freeze.json": "7c0805576eb3b3a92b12dd043faef4cedba2fd7de4105c1824a20f8a3266d710",
+    "storage-density/successors/gitt-history-v1/history.py": "8dc9c0e8d6e768f537ee73e07bd07bccb20ec6c97d1f61e5c0c3dc50d115abb8",
+    "storage-density/successors/gitt-history-v1/protocol.json": "292b86543acd251ffc36bbedcc89a6fb46f22f36d4a95971b8ea0c45814fcb94",
+    "storage-density/successors/gitt-history-v1/reader.py": "c47f9da7d69a89e7013523d3c08cace9187a7b766dcdf7b019dccf6b48df71bd",
+    "storage-density/successors/gitt-history-v1/reference.md": "dbfd6ce3e6e67f56387f4583c2fa05b1ae8ccfe891963a0ce5fa4638c3e9fee7",
+    "storage-density/successors/gitt-history-v1/results/audit.json": "0405d1386c0848d36e4dba833cc7f8ddbc22675cd0aa8a20618f9f8e38bcf58d",
+    "storage-density/successors/gitt-history-v1/results/first-attempt.json": "4b673901cecf4d623228ec4aa7d7213a812f64dde46070c2494b05d126c537d9",
+    "storage-density/successors/gitt-history-v1/results/study.json": "9e02f7ba538bd4a7133e751a02df829147c6d37d7c3f28d4865c34f51721f96a",
+    "storage-density/successors/gitt-history-v1/run.py": "6f1608ed224e99e187c720d91a889801fd74630d651a242ae18b97227a886b38",
+    "storage-density/successors/gitt-history-v1/tests/test_history.py": "5e7bbf12143db5e2a57b7e8b426327dc8fefa9c8cf9b942736be24bed2e5297a",
+    "storage-density/successors/gitt-history-v1/verify_history.py": "c7ca519ebbe145c0b0e20671db056d8a082248e27f2ce51f6eb479a2ec3d847e"
+  },
+  "freeze_sha256": "7c0805576eb3b3a92b12dd043faef4cedba2fd7de4105c1824a20f8a3266d710",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 3034,
+  "scientific_sha256": {
+    "audit": "0405d1386c0848d36e4dba833cc7f8ddbc22675cd0aa8a20618f9f8e38bcf58d",
+    "study": "9e02f7ba538bd4a7133e751a02df829147c6d37d7c3f28d4865c34f51721f96a"
+  },
+  "status": "PASS"
+}

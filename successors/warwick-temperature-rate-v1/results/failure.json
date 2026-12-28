@@ -1,0 +1,12 @@
+{
+  "study": "en02/warwick-temperature-rate/1.0.0",
+  "status": "FAILED",
+  "stage": "input chronology",
+  "failure": "ValueError: ordered loaded step clock",
+  "archive_sha256": "3848d0eb1d70e4fc86cc77c272433053760b0bdfe25825ef652135edc43275b8",
+  "freeze_sha256": "03c9d6afa92293c36ac3b13c21e692d53e9e2709ca0f3582721d823c722503ef",
+  "first_attempt_sha256": "47a501e9e0eab8d786b0c44a59db4c7736e1a7c30985adf3c5eea2227595c00e",
+  "source_clock_diagnostic": {"discharge_rows": 124305, "tied_timestamps": 657, "tied_voltage_changes": 5, "maximum_tied_voltage_change_V": "0.00078", "descending_timestamps": 0},
+  "outcomes_scored": false,
+  "successor": "en02/warwick-temperature-rate/1.0.1"
+}

@@ -1,0 +1,65 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 1330,
+      "mtime_ns": "1795082614039024410",
+      "sha256": "3ae939294db6e068f0a30f821411c82c47f9e68687dcc0d5fec4e3b0fc9f3f93"
+    },
+    "audit.py": {
+      "bytes": 8633,
+      "mtime_ns": "1795082707382958549",
+      "sha256": "94a0321018ce337cecaf3e6d256802f87e652ea8edb66af2a0cc82f58e4771df"
+    },
+    "freeze.json": {
+      "bytes": 1173,
+      "mtime_ns": "1795082707767046112",
+      "sha256": "f7b16e9f865fd07ddf0d743e639b66b4aa3a9001bd45525e3d9b617803dca9da"
+    },
+    "inputs.json": {
+      "bytes": 770,
+      "mtime_ns": "1795082613965984295",
+      "sha256": "6413d360e7e361a01188d254e23aacde18053b534ac28b1b4cf04d651c2f0b6e"
+    },
+    "model.py": {
+      "bytes": 3267,
+      "mtime_ns": "1795082614075139133",
+      "sha256": "3fe03c6eb55a75204af968cbb1255b2280851e348788adbb28c52c140a8735fc"
+    },
+    "protocol.json": {
+      "bytes": 4692,
+      "mtime_ns": "1795082613985136700",
+      "sha256": "9748e374c7e465206384600d42a85661d0574c227cc94d69c92a4cd6bebaf232"
+    },
+    "record.py": {
+      "bytes": 1772,
+      "mtime_ns": "1795082614056421562",
+      "sha256": "8f6c9939015b971b10f06e875a6b1066e40f3288059968dc8127984ecc569d4e"
+    },
+    "reference.md": {
+      "bytes": 5827,
+      "mtime_ns": "1795082614020985757",
+      "sha256": "15fbac99bb021303eed77b1ffa32cfb8d4b06060490be2e4108c29f3ddfa4f8f"
+    },
+    "source-binding.json": {
+      "bytes": 1386,
+      "mtime_ns": "1795082707764946567",
+      "sha256": "6eab3ed1ddafc064785fd1be60e1a3e6bf89c162e998f04d0908173fef963a63"
+    },
+    "source-review.json": {
+      "bytes": 1035,
+      "mtime_ns": "1795082614003015312",
+      "sha256": "e85a2f39b5e1dc7cd62df17f9493ba601c3f62eeaf58c4842a68aa4a0441b3cf"
+    },
+    "study.py": {
+      "bytes": 3321,
+      "mtime_ns": "1795082614093208412",
+      "sha256": "fdf40895e93d561dc6ee9deb90ba6fc683cca832c9475f91624db2ac3379e224"
+    },
+    "tests/test_gradient.py": {
+      "bytes": 3298,
+      "mtime_ns": "1795082707450720656",
+      "sha256": "a1f0778d79711c26ef75ea9d343c9d793ed13ca59bac708f134ef332e62db913"
+    }
+  },
+  "freeze_sha256": "f7b16e9f865fd07ddf0d743e639b66b4aa3a9001bd45525e3d9b617803dca9da"
+}

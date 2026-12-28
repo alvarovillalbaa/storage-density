@@ -1,0 +1,23 @@
+{
+  "distinct_controls": "Exact rational signed arithmetic,domain/zero boundaries,inverse monotonicity,degenerate analytic identity,required fugacity minimum and invalid inputs. No registered source case is run in these fixtures.",
+  "new_environment_or_dependency": false,
+  "preseal_readthrough_corrections": [
+    "Use actual frozen parent theorem status string."
+  ],
+  "preseal_test_failures": [],
+  "registered_inverse_cases_executed": 0,
+  "runtimes": [
+    "Python 3.12.14",
+    "Python 3.11.16"
+  ],
+  "source_export_or_fresh_install": false,
+  "source_model_or_observation_changed": false,
+  "stage": "before_first_seal",
+  "test_outcomes": [
+    "PASS24",
+    "PASS24"
+  ],
+  "test_source_sha256": "5a46a54b024b2a7e2aeb845cdf001b4f48c88155bbc64a432dff8ffd696956c4",
+  "tests_per_runtime": 24,
+  "version": "en02/reduction-inversion/1.0.0"
+}

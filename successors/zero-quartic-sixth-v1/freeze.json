@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "4c9f79c26edad875eff95a2235938f1fc286034998a20f7e4521badbd42eda76",
+    "audit.py": "2651c114d89d845d6aa4efe9a2f35429f2ad238d6c79826a3878280bb67275a7",
+    "protocol.json": "673824f6a2006a0e7851c5014586a81c968a93d8c030e33fd825aee50a732d27",
+    "reference.md": "956d8fa7d46270c0b1369e3cbf2d933678269634e6450371c52280882dfac808",
+    "sixth_audit.py": "4921256f1f419288af98d48d36af6fb0de12ea7ba7f686a0bddac3ece2e6a9cc",
+    "sixth_interval.py": "de5e412b24ad6f08e8ef50dcf1b709c1c94e15920490e3261644652bf4cb9aa6",
+    "sixth_model.py": "335bdbb5e09dbb1a1a42cceb234fd277b8ab01536cad3fea458311ea4a7fd395",
+    "sixth_records.py": "52eee45230820f166bab2203b5f11e385def6385f42429e258125475945aeab7",
+    "source-binding.json": "ed6b8771a408fa44240b6d56c7330a93559d0efe23583ab807f241cb9451dfc5",
+    "study.py": "a86e0c66416efadd196db50196f98ca6dddb5da095821dcd799c715ac518c5b7",
+    "tests/unit/test_sixth.py": "577d9c0831eb287d8bc1f4402f51ef42fc9358a9209892efadc3567487dd9735"
+  },
+  "recorded_at": "2026-11-20T00:52:44.231483+00:00",
+  "version": "en02/zero-quartic-sixth/1.0.0"
+}

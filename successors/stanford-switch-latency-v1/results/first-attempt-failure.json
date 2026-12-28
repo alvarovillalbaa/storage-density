@@ -1,0 +1,10 @@
+{
+  "status": "FAILED_PRECONDITION",
+  "freeze_sha256": "1ad13f3df51ab4738b4d6db5c2a1d4762fd4f3d4fb9ce4e516d5b37e61093e61",
+  "first_attempt_sha256": "81b5360d199841c8e931005d7cb10f69540d6e05703174d8e08824e59fd532ec",
+  "exit_code": 1,
+  "error": "ValueError: all first touches supported after in-domain opening",
+  "study_emitted": false,
+  "diagnosis": "Five of 72 first step-5 samples are already strictly below the registered 3.0 V floor. The initial method aborts rather than retaining out-of-domain openings. No delay, threshold or energy outcomes were computed before the abort.",
+  "opening_below_floor_workbooks": ["LFP_k1_3C_05degC.xlsx", "LFP_k3_3C_05degC.xlsx", "LFP_k4_3C_05degC.xlsx", "LFP_k6_3C_05degC.xlsx", "NCA_k2_3C_05degC.xlsx"]
+}

@@ -1,0 +1,80 @@
+{
+  "checks": [
+    {
+      "control": "missing_design",
+      "error_type": "AssertionError",
+      "reason": "complete lexicographic design library",
+      "rejected": true
+    },
+    {
+      "control": "duplicated_pattern",
+      "error_type": "AssertionError",
+      "reason": "complete lexicographic design library",
+      "rejected": true
+    },
+    {
+      "control": "reordered_patterns",
+      "error_type": "AssertionError",
+      "reason": "complete lexicographic design library",
+      "rejected": true
+    },
+    {
+      "control": "retention",
+      "error_type": "AssertionError",
+      "reason": "four registered retention cards",
+      "rejected": true
+    },
+    {
+      "control": "known_score",
+      "error_type": "AssertionError",
+      "reason": "known-initial exact score/rank",
+      "rejected": true
+    },
+    {
+      "control": "free_score",
+      "error_type": "AssertionError",
+      "reason": "free-initial exact score/rank",
+      "rejected": true
+    },
+    {
+      "control": "rank",
+      "error_type": "AssertionError",
+      "reason": "free-initial exact score/rank",
+      "rejected": true
+    },
+    {
+      "control": "minimum",
+      "error_type": "AssertionError",
+      "reason": "finite-card minima",
+      "rejected": true
+    },
+    {
+      "control": "resources",
+      "error_type": "AssertionError",
+      "reason": "matched resource card",
+      "rejected": true
+    },
+    {
+      "control": "missing_winner",
+      "error_type": "AssertionError",
+      "reason": "global optimum and all exact ties",
+      "rejected": true
+    },
+    {
+      "control": "reference",
+      "error_type": "AssertionError",
+      "reason": "all prespecified comparisons",
+      "rejected": true
+    },
+    {
+      "control": "zero_direction",
+      "error_type": "AssertionError",
+      "reason": "free-initial exact score/rank",
+      "rejected": true
+    }
+  ],
+  "complete_report_tamper_rejections": 12,
+  "control_source_sha256": "b09ee73308e26dbb0e6389171a1e4781e875786ba392e7fa477e600b9c7b73a7",
+  "primary_modules_imported": false,
+  "status": "PASS"
+}

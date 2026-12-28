@@ -1,0 +1,12 @@
+{
+  "version": "en02/stanford-switch-cadence/1.0.0",
+  "latency_receipt_sha256": "a082222aa0acc2f6713fe4014d89349774841513c6d22c3347c671906ade4c5a",
+  "period_s": ["0.025", "0.1", "0.25", "0.5", "1", "2", "3"],
+  "delay_s": ["0", "0.1", "0.5", "1", "2"],
+  "primary_comparison": {"period_s": "0.5", "delay_s": "1"},
+  "cohort": "Keep all 72 opening classifications. On the fixed set of 67 opening-eligible observed-touch traces test every period and delay. Keep all cases with no feasible threshold.",
+  "sampler": "The first read is at an unknown phase phi in [0, period). Subsequent reads are at phi + k*period for integers k >= 0. A read at or below the threshold latches a command. At persistent +25 mV bias, a qualifying read must occur at or before the first 3.0 V touch minus the fixed response delay. Equality is allowed. No extra read occurs at time zero for positive phase.",
+  "threshold": "Find the smallest integer millivolt threshold that covers every phase. A deadline before a full period admits phases with no reads at any threshold. For a feasible case use the continuous guard as a lower bound and the maximum true voltage on the last full period plus bias, rounded up to the lattice, as a sufficient upper bound. Report a missing-phase witness at one millivolt below the exact minimum.",
+  "comparisons": "For every pair report the per-trace and common minimum, the common guard for a wholly qualifying last period, and the coverage of the inherited continuous common threshold. When the sampled common guard exists report mean worst-phase foregone work versus ideal stop work, using the earliest latch over all phases at the negative bias corner. Each trace may have its own unknown phase.",
+  "limits": "Between-sample voltage and current are piecewise linear as in the parent. Comparator cadence and switch delay are modeled. Scope is retrospective isolated discharge. It does not validate transient dynamics, a hardware voltage threshold, or a connected pack."
+}

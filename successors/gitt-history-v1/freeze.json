@@ -1,0 +1,37 @@
+{
+  "before_first_complete_matrix": true,
+  "files_sha256": {
+    "README.md": "0b3fd2e5eab6d6c8c78c1fc2c8947bf0dd73c29b613a3bf237ae6521ce7df593",
+    "history.py": "8dc9c0e8d6e768f537ee73e07bd07bccb20ec6c97d1f61e5c0c3dc50d115abb8",
+    "protocol.json": "292b86543acd251ffc36bbedcc89a6fb46f22f36d4a95971b8ea0c45814fcb94",
+    "reader.py": "c47f9da7d69a89e7013523d3c08cace9187a7b766dcdf7b019dccf6b48df71bd",
+    "reference.md": "dbfd6ce3e6e67f56387f4583c2fa05b1ae8ccfe891963a0ce5fa4638c3e9fee7",
+    "run.py": "6f1608ed224e99e187c720d91a889801fd74630d651a242ae18b97227a886b38",
+    "tests/test_history.py": "5e7bbf12143db5e2a57b7e8b426327dc8fefa9c8cf9b942736be24bed2e5297a",
+    "verify_history.py": "c7ca519ebbe145c0b0e20671db056d8a082248e27f2ce51f6eb479a2ec3d847e"
+  },
+  "recorded_at": "2026-11-24T22:34:04.901700+00:00",
+  "source_and_parent_exposed": true,
+  "source_files_sha256": {
+    "successors/coexistence-brackets-v1/record.py": "a838c33be93255f108815486e8979a5754fff51cbef187a780665091dc3c6e48",
+    "successors/finite-scale-v1/record.py": "6dd18003a75b70d07188dad6ab8e7270731a48b33402e4ddf365724407985289",
+    "successors/gitt-pulse-v1/protocol.json": "16ed17d77e6fa4babf34a3186728f55fa8ea6d11237773ac1d63d0e96d63c04c",
+    "successors/gitt-pulse-v1/record.py": "cc433ef20504bf18915bad88559ac640bd315e99e3786a95b47f3872b1b0397f",
+    "successors/gitt-pulse-v1/results/study.json": "795a8604942dec81fb27b0179b6bb98614561a00a6b390a1f81fd312663710ca",
+    "successors/gitt-recovery-v1/results/audit.json": "51f0093b9c6b8dad19162ec83cf271882658c401a67227b434a07bc00d444109",
+    "successors/gitt-recovery-v1/results/source-rows.csv.gz": "59b23dbb22723fda49c1cd347b3cdbad0b2c3f2ad1a3aa8f80d3e303f91f326c",
+    "successors/gitt-recovery-v1/results/study.json": "c6c0934eb21608356a8b9d35a43c97a79b0b7eed6179da284f954914ad1e2da7",
+    "successors/gitt-shared-slope-v1/audit.py": "97fd8a9ddfe21e1a82373e1d542ee5344084ac287659a7fe50b23e0a203aa173",
+    "successors/gitt-shared-slope-v1/data.py": "5b88bc7305270aa638fbb89f8246ac93ba8be74b4569fbcdb2d67cdbaee2000e",
+    "successors/gitt-shared-slope-v1/freeze.json": "08933bd14185b4227b12cf4b2b906c46f532e9eab0ccb4b70db6a312678e1a14",
+    "successors/gitt-shared-slope-v1/kernel.py": "163eef329c7b246be203d10b3a88ae6191b69f880822049fde21b0829e6abcff",
+    "successors/gitt-shared-slope-v1/protocol.json": "ddd133ad4ac47c19322cf191095101802438d76f5807953df720126ab5dfbcb8",
+    "successors/gitt-shared-slope-v1/results/audit.json": "754fce37e0dff4071b4c9e2c62d994598b98aefc06863ad054d34047fedf863a",
+    "successors/gitt-shared-slope-v1/results/study.json": "794ac3c30121245272acda1e33783b49d4db0f2c82b5fcbbfa84c20da8bca1cd",
+    "successors/half-mean-global-v1/record.py": "b6a60f1fe6eb10541d740bedd0aadd0977bfe55123f27c488b71f729e0b5fa36",
+    "successors/off-half-coexistence-v1/record.py": "db0442858155ca93a098c4010007fa040d57b46c59a491d56b99b06787aee20e",
+    "successors/off-half-global-v1/record.py": "b9b6f9f1feaafb0a2f8765c141408887ca0868a245aefc2f277e6eb9b3c105fe",
+    "successors/projection-defect-v1/record.py": "09cc6f69d0dcec56dc03de2bedca4bcf678d34829d56e2005496974894905a22"
+  },
+  "version": "en02/gitt-history/1.0.0"
+}

@@ -1,0 +1,13 @@
+{
+  "version":"en02/binary-composition/1.0.0",
+  "parent_version":"en02/binary-global/2.0.0",
+  "parent_freeze_sha256":"d5db6c00beb0347761fc06aed3591941f2d970fd25185567af2ff7b326e33343",
+  "parent_study_sha256":"e975361c31bf945ba4b81d0aa07111eda7fe4049e816c794c2ee170fe4ce0c2e",
+  "parent_audit_sha256":"50fe806c189373c5262adaa9a2fabd7ddf4b7273e494b2c2db3a79d284880811",
+  "parent_result":"Six complete epsilon supporting planes at1e-6 Gibbs/RT;3036 final leaves and no unresolved region. That result alone did not bound composition or Henry errors.",
+  "new_scope":"Enclose exact model equilibrium phase states within relative0.1% composition cores by proving strict exterior separation,compactness and a supporting-line/convexity argument. Derive a frozen-processing proxy ratio,not a physical Henry uncertainty interval.",
+  "changes":["Anchors may lie outside a target box when curvature is bounded on their convex hull","Box-constrained quadratic minimization retains gradient intervals","Reuse positive parent proof leaves with explicit inherited versus fresh counts","Carve small cores inside the two admitted convex guide leaves","Derive phase-pair existence/uniqueness from separately checked exact inequalities"],
+  "unchanged":["All prior code,protocols,first outcomes and failed evidence","Physical parameters,six T/P/interaction cases,exact decimal planes and candidate mappings","Full composition/physical-volume domain and original analytic tails","No parameter fit,new observation,independent measurement holdout,empirical calibration or operating authority"],
+  "registered_case_fresh_evaluations_before_freeze":0,
+  "confirmation_status":"New derived proof on exposed inputs and accepted parent proof artifacts. Not a new independent physical confirmation."
+}

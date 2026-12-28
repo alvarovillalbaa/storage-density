@@ -1,0 +1,10 @@
+{
+  "accessed_on": "2026-11-19",
+  "sources": [
+    {"url":"https://arxiv.org/html/0906.3869v1","inspected":"Burch/Bazant2009 model equations1,2,5 and surrounding text: regular-solution homogeneous free energy,chemical potential and finite-size/gradient/surface context. Only the dimensionless bulk functional is used;no authored paper's material parameter5,particle length,figure or empirical measurement is imported."},
+    {"url":"https://arxiv.org/abs/1108.2326","inspected":"Bai/Cogswell/Bazant2011 abstract: current-dependent phase behavior motivates excluding finite-current and hysteresis predictions from this bulk equilibrium study. Full dynamics and experimental data not imported."}
+  ],
+  "unavailable_source": {"url":"https://www.nature.com/articles/s41598-019-38635-2","result":"Full page redirected to inaccessible authorization endpoint;search excerpt only,not used as a read full-text source or data."},
+  "interpretation": "Known regular-solution theory supports the model form,not novelty,material calibration,physical validation,chemistry superiority or applicability to the exposed NASA cells.",
+  "new_measurements": 0
+}

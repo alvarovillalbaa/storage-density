@@ -1,0 +1,46 @@
+{
+  "changed_files_sha256": {
+    "scripts/study.py": "ee91c433173ff9f5b5627b9fee69eef895026f3b85e0d19d7e1f5872070a3888",
+    "tests/test_gas_thermodynamics_v1.py": "c638ea4cd14de52b0741d3988e83c2a6241b4af1fcaf555294de311c415c163c"
+  },
+  "classification": "Pre-freeze driver completion-gate correction; no scientific model or registered matrix change",
+  "correction": "Return fit_boundary_status and fit_boundary_failed in the run summary. The CLI exits1 if any case fails OR the required fit-boundary diagnostic fails. Payloads, sidecars, full receipt and original diagnostic exception remain retained.",
+  "focused_test": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 -m unittest discover -s successors/gas-thermodynamics-v1/tests -v",
+    "exit_code": 0,
+    "methods": 14,
+    "status": "PASS"
+  },
+  "freeze_inventory": "Now13 files: add this versioned development checkpoint while retaining development-checks.json; living owner/root navigation remains excluded",
+  "frozen_source_created": false,
+  "git_diff_check": "PASS",
+  "installations_or_copied_source_exports": 0,
+  "new_measurements": 0,
+  "original_native_unit_status": "Prior25-test pass retained; not repeated because native and scientific model bytes unchanged",
+  "predecessor_checkpoint": {
+    "path": "development-checks.json",
+    "preserved_unchanged": true,
+    "raw_sha256": "d18e4ace3bd3202666b57c4ead7a2edb775ceec82a0f5e2fda3527b7898b3f91"
+  },
+  "recorded_at_utc": "2026-11-17T01:19:31.844931Z",
+  "registered_main_outputs_created": false,
+  "review_finding": "The driver retained a failed required O2 fit-boundary diagnostic in its receipt but could exit0 when all18 payload calculations passed, because its returned summary exposed only case failures. No actual diagnostic or main capture had failed; this was a pre-freeze source review finding.",
+  "schema_version": "en02-gas-thermodynamics-development/1.0.1",
+  "targeted_manufactured_test": {
+    "actual_calculations_per_subcase": 0,
+    "failed_boundary": "exit1 with zero payload-calculation failures; one mocked payload+sidecar and receipt retained; exact manufactured ValueError cause retained; no fake fit-boundary file",
+    "mock_calculator_calls_per_subcase": 1,
+    "mode": "Temporary one-row software fixture with mocked calculator/cases/freeze boundary, not actual18case outputs",
+    "name": "StudyProtocol.test_required_boundary_failure_is_reported_and_cli_nonzero",
+    "registered_matrix_executed": false,
+    "successful_boundary": "exit0; statuscomplete and fit_boundary_failedfalse"
+  },
+  "unchanged_scientific_contract_and_fixtures_sha256": {
+    "examples/T500-reference.unit.json": "e9d29581153024ca43b2fa49250f457db690913e41790ebea075bc87314dad48",
+    "examples/T700-all_high.unit.json": "d8ede6449c1bed6263003509482475064fea9956764b4b609f711b4f5bd64dfc",
+    "protocol.json": "bdc957d61488718bb3e48bf7b23ad834fec38fc4aae2be2f5de3fb54af15b9a6",
+    "reference.json": "b7572fcab0ab06146c669eac1f6fd7bdfbb74d172fc54546f2e048381052379e",
+    "schema.json": "38975ea29e33e47c53c62da77135ea3c8c50f5a5863b98ebcf52425358a95d6f",
+    "src/gas_thermodynamics_v1.py": "c859428df77d5fccc6bcbe887b8fd2346e99d93f893505db5ee1450b4de12b6b"
+  }
+}

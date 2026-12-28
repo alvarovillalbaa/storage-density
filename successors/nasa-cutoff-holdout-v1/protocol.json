@@ -1,0 +1,26 @@
+{
+  "version": "en02/nasa-cutoff-holdout/1.0.0",
+  "question": "Do fixed gains learned on the eight historical cells improve 2.7 V cutoff prediction on four previously unused cells?",
+  "source": {
+    "url": "https://phm-datasets.s3.amazonaws.com/NASA/5.%20Battery%20Data%20Set.zip",
+    "etag": "\"d97c40652800c2cce87ad16b0ff15dff-13\"",
+    "outer_size": 209708670,
+    "directory_sha256": "128fcfc9b3b90bc456a25940a29600182c8d3ce428f5938344d75ff2dd13adba",
+    "nested_name": "5. Battery Data Set/5. BatteryAgingARC_49_50_51_52.zip",
+    "cells": ["B0049", "B0050", "B0051", "B0052"],
+    "transfer_cap_bytes": 16777216,
+    "rights": "Public NASA source for local research. The portal specifies no license. Retain attribution and infer no redistribution rights."
+  },
+  "selection": "Select the smallest archived NASA package with four cell labels disjoint from the eight earlier cells, using the pinned central directory. Retain all discharges in the four complete histories. Refuse malformed or incomplete histories and exact shared voltage-current-time traces. Never replace a cell or drop a discharge.",
+  "design": "Use the same four frozen voltage shapes. Compare gain one and the arithmetic mean of the four leave-one-cell-out gains for each combination of source condition and training objective. Retain both source condition groups and both objectives, giving five arms per voltage shape. Do not choose gains, coefficients, thresholds or a preferred arm from the holdout. Read only held-out first voltage and recorded current/time as prediction inputs.",
+  "source_groups": {
+    "pulsed_24C": ["B0025", "B0026", "B0027", "B0028"],
+    "constant_4C": ["B0045", "B0046", "B0047", "B0048"]
+  },
+  "gain_objectives": ["within_voltage", "within_cutoff"],
+  "threshold_V": "2.7",
+  "timely_s": 60,
+  "audit_abs_or_relative_tolerance": "1e-8",
+  "scoring": "Use the frozen affine first-crossing convention on finite support. Count paired, measured-only, predicted-only, both-censored and initial-at-or-below separately. Count absolute time error at most 60 seconds against all observed crossings. Keep paired signed timing and signed terminal-energy errors, conditional MAE and per-cell results. Record source ambient and discharge current means/ranges. Do not infer a specific chemistry, test profile or physical generalization from a cell label.",
+  "limits": "This is a cell holdout within the NASA program, conditional on the supplied recorded current, initial voltage and finite observation window. It is not an independently conducted campaign, prospective prediction of the current or record end, or pack validation."
+}

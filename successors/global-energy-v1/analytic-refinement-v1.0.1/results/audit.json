@@ -1,0 +1,19 @@
+{
+  "direct_convex_support_certificates_checked": 57,
+  "formal_proof_checker": false,
+  "freeze_sha256": "3a4e6e85a90090336f3f8d8fd0628bd3b8c91052ecabd6521e92749ccde57e55",
+  "physical_validation": false,
+  "root_finder_imported": false,
+  "shared_positive_entropy_and_Poincare_Jensen_theory": true,
+  "status": "PASS",
+  "study_sha256": "358c8e47184d4a4540fa77182be8451414036c6a9b7467b8bbc000b5559d3a4d",
+  "summary": {
+    "endpoint_polynomial_minima": 2,
+    "interior_polynomial_minima": 55,
+    "new_measurements": 0,
+    "polynomial_certificates": 57,
+    "profiles": 19,
+    "profiles_improved_over_block": 19
+  },
+  "version": "en02/global-energy/1.0.1"
+}

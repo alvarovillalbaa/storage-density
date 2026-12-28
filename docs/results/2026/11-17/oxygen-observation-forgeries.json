@@ -1,0 +1,58 @@
+{
+  "canonical_outputs_modified": false,
+  "denials": 7,
+  "first_harness_failure_preserved": "oxygen-observation-forgery-harness-first-failure.json",
+  "malformed_report_can_raise_refusal_exception": true,
+  "pristine_baseline_checks": 1411,
+  "reference_cache": "Actual84 pressure points and6 finite-dilution controls evaluated on pristine baseline,then memoized;all source identity,selection,conditions,roots,ratios and evidence-claim gates rerun.",
+  "registered_forgeries": [
+    {
+      "denied": true,
+      "errors": [
+        "exact_source_unit_conversion"
+      ],
+      "forgery": "MPa_conversion_forged"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "reported_total_pressure_and_temperature"
+      ],
+      "forgery": "total_pressure_replaced"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "no_validation_promotion"
+      ],
+      "forgery": "fit_family_holdout_promoted"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "reported_mean_ratio"
+      ],
+      "forgery": "nominal_difference_zeroed"
+    },
+    {
+      "denied": true,
+      "forgery": "comparison_omitted",
+      "refusal_exception": "KeyError:'Cramer1982-water-26/O2-H2O-plus/nominal'"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "complete_physical_roots"
+      ],
+      "forgery": "physical_root_omitted"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "unsupported_claim:empirical_validation"
+      ],
+      "forgery": "physical_validation_claimed"
+    }
+  ],
+  "status": "PASS"
+}

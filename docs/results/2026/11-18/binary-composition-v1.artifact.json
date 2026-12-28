@@ -1,0 +1,39 @@
+{
+  "artifact_id": "en02-binary-composition-v1",
+  "artifact_type": "BinaryModelPhaseCompositionEnclosure",
+  "evidence_class": "derived",
+  "limitations": [
+    "Only the six fixed serialized PR T/P/interaction cases and nonreacting binary O2/water under additive homogeneous-phase Gibbs minimization at fixed species totals,T and external P. No total-volume constraint,interfaces,reaction,H2,other species,kinetics or device inference.",
+    "Numerical premises and the documented compactness,reduction,support-line and strict-convexity argument determine model phase-pair enclosures. The derivation and shared Decimal/PR interval implementation remain trusted assumptions;no independent formal proof checker or physical validation is claimed.",
+    "Inherited parent proofs are acknowledged reused evidence,not freshly recalculated bounds or new confirmation. Fresh anchored bounds receive separate readback and independent exact rational quadratic/coercivity checks.",
+    "Model phase compositions and lever fractions are enclosures of exact minimizers under these assumptions,not exact point coordinates,observed phase amounts,confidence intervals or physical-parameter uncertainty.",
+    "The fixed-processing inverse-composition proxy does not bound physical Henry error,an infinite-dilution limit,the unknown original vapor chart or water-pressure reduction. Raw repeats,temperature scale,source-family overlap and independent mixture data remain unresolved.",
+    "All earlier frozen protocols,first outcomes,failed evidence and physical-model disagreements remain immutable. Cases are exposed;there is no parameter fit,new observation or measurement holdout.",
+    "Storage Guard fails. Use bounded stdlib computation and existing read-only runtimes;no environment/dependency installation,source export,fresh-installation,publication or physical operating authority.",
+    "FND checks structure and raw integrity only,not the mathematical derivation or physical truth."
+  ],
+  "payload_path": "successors/binary-composition-v1/results/study.json",
+  "payload_schema": "en02/binary-composition/1.0.0",
+  "payload_sha256": "891c2abfcc9fe933811040e92fd9db26c57437a40c8cc44edd2cd6554db16f82",
+  "producer_version": "1.0.0",
+  "project_id": "EN-02",
+  "provenance": {
+    "created_at": "2026-11-18T02:06:39.861771+00:00",
+    "parent_artifact_ids": [
+      "en02-binary-global-v2"
+    ],
+    "producer_revision": "sha256:cd8a85c9a41bd1d8d33278bb1377adb3797fffa40443aa606963ed7a36fecfa3",
+    "source_refs": [
+      "urn:sha256:bd0300b8bb840d9653bae509177501c55e8816d2b9bac23e440f20800c409afe",
+      "urn:sha256:eaea2b5f44c84a654d0c4e6554ab5151814aa37d8f6c358933e2616e80b1ed97"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "Gibbs_over_RT": "dimensionless",
+    "composition": "mol/mol",
+    "frozen_processing_proxy": "Pa",
+    "molar_volume": "m3/mol",
+    "phase_mole_weight": "mol/mol"
+  }
+}

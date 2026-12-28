@@ -1,0 +1,11 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "07b856fe79c473603cf1f0c385b443e8cafc1bd58a9e4510e7c746b850f5f287",
+    "audit.py": "72c2357c64deddb6b48958f317b004ce053514dd2f0a6441e2a77893648ca205",
+    "protocol.json": "2867220cd9e11c2514cdbb3e4ef36549c21fdf2a0dbbd96290db56b4a08ec51b",
+    "source-manifest.json": "7ed76527a938a257f6fab56745b13909e0f9358367cc774168a924bd429eb691",
+    "step5.csv.gz": "b0ad245b934f36bfb2184ec32f4d59eebf410c0873b0a348b47ab9a1df64490d",
+    "study.py": "487606204d78729c077eea9a4204c0bd740361e7650754d8c3785160ea2c4e5e"
+  }
+}

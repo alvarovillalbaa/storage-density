@@ -1,0 +1,18 @@
+{
+  "correction": "Differentiate the algebraically simplified primary expression using retained AD;intersect its value enclosure with a separate scalar alternate expression. Keep fixture and budget unchanged.",
+  "diagnosis": "AD of redundant logarithmic terms in the equivalent alternate expression inflates interval derivatives;the exact ideal model is convex.",
+  "errors": 0,
+  "failure": "test_boundary_convexity_supports_ideal_minimum: alternate-form bound at x=[0,1],w=[-1/8,1/8] is -0.674355916855459..., below the authored1e-4 fixture gate.",
+  "failures": 1,
+  "registered_case_evaluations_before_freeze": 0,
+  "runtime": "3.12.14",
+  "scientific_output": null,
+  "seconds": 5.31,
+  "source_hashes": {
+    "bounds.py": "e267a38a92d7f8ecc43fa4490a558056b88d888cb7a36807d77c5a78d4493181",
+    "parent.py": "479efaa541507972cb47d805f04e1afbf3d92858f94d3c21d3d38afcbf96b7c2",
+    "tests/unit/test_bounds.py": "4567d4af8477dcc3103139482e2c012f081ff31f77294cbe1cd1a68e52ab1a72"
+  },
+  "stage": "preseal",
+  "tests": 14
+}

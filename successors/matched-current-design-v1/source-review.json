@@ -1,0 +1,12 @@
+{
+  "reviewed_at": "2026-11-19",
+  "title": "Structural Identifiability of Equivalent Circuit Models for Li-Ion Batteries",
+  "authors": "Thomas R. B. Grandjean,Andrew McGordon,Paul A. Jennings",
+  "year": 2017,
+  "doi": "10.3390/en10010090",
+  "URL": "https://www.mdpi.com/1996-1073/10/1/90",
+  "inspected_scope": "Official article abstract,introduction and structural-identifiability section,including distinction between noise-free structural uniqueness and data-dependent parameter estimation.",
+  "use": "Context only. No parameter,measurement,ECM result table or experimental procedure imported. The authored finite projection/library claim is local,not a new general theorem.",
+  "source_numeric_values_imported": 0,
+  "NASA_new_cell_source_status": "Ordinary HEAD still failsDNS;registration retained and no new-cell bytes acquired."
+}

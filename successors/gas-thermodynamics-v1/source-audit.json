@@ -1,0 +1,14 @@
+{
+  "accessed_on": "2026-11-17",
+  "source_class": "Primary NIST WebBook Shomate tables and primary NIST CODATA constants listing",
+  "verified_species_urls": ["https://webbook.nist.gov/cgi/cbook.cgi?ID=C1333740&Type=JANAFG&Table=on", "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7782447&Type=JANAFG&Table=on", "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Type=JANAFG&Table=on"],
+  "verified_conventions": ["Shomate t=T/1000; Cp and entropy J/(mol K), enthalpy increment kJ/mol", "H2 branch298-1000 withOctober2001 refit", "O2 branches100-700/700-2000 withJanuary2009 refit", "H2Ogas500-1700 and H coefficient−241.8264kJ/mol", "Gas entropy explicitly labeled1bar; WebBook guide explains this convention", "NIST constants listing provides exactN_A,k_B,e,R,F and standard pressure100000Pa"],
+  "verified_pressure_urls": ["https://webbook.nist.gov/chemistry/guide/", "https://webbook.nist.gov/cgi/cbook.cgi?Name=water&cTG=on"],
+  "verified_constants_url": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt",
+  "bounded_access_failures": ["WebBook Mask=1&Units=SI URLs returned browser-tool internal errors; canonical Type=JANAFG&Table=on pages succeeded", "NIST direct constants CGI request was web-normalized into an ill-formed request; the primary allascii constants table succeeded", "IUPAC Nernst equation primary search-index content was inspected, but direct https://goldbook.iupac.org/terms/view/09068 returned403; no bypass attempted"],
+  "no_secondary_constants_authority": "No FEASST source or other secondary package is used as primary constants authority",
+  "reference_anchor_warning": "WebBook water summary lists rounded Chase−241.83kJ/mol and CODATA−241.826kJ/mol, while Shomate H is−241.8264kJ/mol. This producer uses the fitH parameter explicitly and does not silently mix those anchors or old JANAF values.",
+  "retained_material": "Selected factual transcriptions/citations; no raw HTML pages, PDFs, bulk tables, large downloads or database copies retained",
+  "rights": "NIST SRD69 compilation copyright retained; no blanket public-domain or open-license claim",
+  "empirical_measurements_acquired": 0
+}

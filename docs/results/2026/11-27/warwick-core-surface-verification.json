@@ -1,0 +1,66 @@
+{
+  "study": "en02/warwick-core-surface/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "e0ad8814e420c4835f580a2ce885de41f219a68f1f5c61fbe8dcfb65bcd67a3f",
+  "source": {
+    "article_doi": "10.1016/j.est.2022.105260",
+    "figure": "17(a-c), page 11",
+    "asset_type": "published raster derived from measured signals",
+    "license": "CC BY 4.0",
+    "pdf_sha256": "5b10a6fc09e766aa32984ef2204b58778e2bc48d00f720975b6386494c886965",
+    "instrumented_cells": 3,
+    "visible_display_cycles_per_cell": 14,
+    "newer_dataset_metadata_only_doi": "10.17632/bf6fksxpp2.2",
+    "newer_dataset_bytes_read_from_archive": 524320,
+    "newer_dataset_archive_sha256_verified": false,
+    "newer_dataset_raw_measurements_admitted": false
+  },
+  "primary": {
+    "absolute_threshold_C": 30,
+    "chamber_setpoint_C": 25,
+    "cell_cycles": 42,
+    "jointly_legible_columns": 2392,
+    "witness_cycles_with_graphical_bounds": 14,
+    "witness_cycles_with_extra_per_channel_0_25_K_error": 0,
+    "longest_lower_display_span_s_with_graphical_bounds": "250000/1093"
+  },
+  "exploratory_thresholds": {
+    "freeze_sha256": "1c28b321b2ae2e9142433bae1b771c92c6958829adaf1c853398b8ec6917b85b",
+    "primary_30_C_reproduced": true,
+    "witness_cycles_at_31_C_with_extra_per_channel_0_25_K_error": 12,
+    "largest_lower_core_minus_surface_K_with_extra_error": "1341/2288",
+    "all_31_C_witnesses_from_cell": "3"
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "independent_primary_cycle_error_assessments": 84,
+    "independent_threshold_cycle_error_assessments": 84,
+    "verified_open_interval_endpoints_and_interiors": true,
+    "focused_unit_tests_per_runtime": 5,
+    "owner_unit_tests": 25,
+    "owner_exact_replay": {"pilot": 8, "main": 816},
+    "gitless": {
+      "primary_and_sweep_replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "files": 18,
+      "bytes": 685644,
+      "denial_probes": ["socket creation", "DNS", "original checkout reads", "file writes", "directory creation"],
+      "tamper_refusals": ["wrong freeze pin", "changed decoded figure", "changed primary result", "changed threshold result"]
+    }
+  },
+  "files_sha256": {
+    "successors/warwick-core-surface-v1/freeze.json": "e0ad8814e420c4835f580a2ce885de41f219a68f1f5c61fbe8dcfb65bcd67a3f",
+    "successors/warwick-core-surface-v1/source.json": "2e79b6b07c357e83785ab6a36a84a1521629c1c44ed3c86cd7fe3385ebcd04f8",
+    "successors/warwick-core-surface-v1/figure17.ppm.gz": "4f18b5223c9e97c6c0b132da9b6f78fd9f25049f4f38e635d874df86bb04ecde",
+    "successors/warwick-core-surface-v1/results/first-attempt.json": "4def65588b92e1224b716873c8d52b09c67003d830b0d4ef95ffa93d78773583",
+    "successors/warwick-core-surface-v1/results/study.json": "1c436ada12b81d45a12efbd86e93a533ec32948c2c0aaa6f5a29bc75c438b925",
+    "successors/warwick-core-surface-v1/results/audit.json": "a810070612623132eb26ebae16f44ff88c5f1a04a2103dd960c826041d4ec78b",
+    "successors/warwick-core-surface-v1/results/export-manifest.json": "b92f3aac72416237f40cdf355ad91616e6b1058a6060713eedae2488e160698b",
+    "successors/warwick-core-surface-v1/thresholds-v1/freeze.json": "1c28b321b2ae2e9142433bae1b771c92c6958829adaf1c853398b8ec6917b85b",
+    "successors/warwick-core-surface-v1/thresholds-v1/results/first-attempt.json": "3f6870cdd914242a9e554935c7a997a0037be77d23f8c53c41331bb5acec50bb",
+    "successors/warwick-core-surface-v1/thresholds-v1/results/study.json": "2da717ea60050f61c35a016a0ee7cf714370a61d6673c7ade25e5c11705d1630",
+    "successors/warwick-core-surface-v1/thresholds-v1/results/audit.json": "af52e11899cc5215267329182f36bcf992601d250a03440a864a105c5bdc7f6f",
+    "docs/results/2026/11-27/warwick-core-surface-findings.md": "0f19bb7478d4e8876e281fa5e053acbf949742807351aeeb8dd7a0dbeac3496f"
+  },
+  "remaining_scientific_evidence": "Raw paired samples, logger timing and calibration, reproducibility across instruments and lots, transfer to Stanford discharge and installed packs."
+}

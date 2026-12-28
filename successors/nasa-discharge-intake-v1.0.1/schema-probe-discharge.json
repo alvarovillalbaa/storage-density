@@ -1,0 +1,32 @@
+{
+  "capacity_energy_calculations_executed": 0,
+  "checks": [
+    {
+      "first_discharge_fields": [
+        "Capacity",
+        "Current_load",
+        "Current_measured",
+        "Temperature_measured",
+        "Time",
+        "Voltage_load",
+        "Voltage_measured"
+      ],
+      "member": "B0025.mat",
+      "numeric_values_or_quality_metrics_examined": false
+    },
+    {
+      "first_discharge_fields": [
+        "Capacity",
+        "Current_load",
+        "Current_measured",
+        "Temperature_measured",
+        "Time",
+        "Voltage_load",
+        "Voltage_measured"
+      ],
+      "member": "B0026.mat",
+      "numeric_values_or_quality_metrics_examined": false
+    }
+  ],
+  "stage": "preseal channel-field schema only"
+}

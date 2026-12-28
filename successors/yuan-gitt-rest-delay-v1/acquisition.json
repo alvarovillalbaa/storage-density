@@ -1,0 +1,93 @@
+{
+  "accepted_transport": {
+    "http_status": 200,
+    "route": "direct curl -LsS bounded HTTPS GET"
+  },
+  "archive_bytes": 50062569,
+  "archive_md5": "5a4e6cd8ffc59431c52a2bae4abd521c",
+  "archive_sha256": "b4fa11eed6469c7e0bde046bcacd88495854fceb333705eb254a65ecf1061500",
+  "first_transport": {
+    "detail": "DNS did not resolve zenodo.org; zero response bytes",
+    "exit": 6,
+    "route": "curl subprocess launched inside Python"
+  },
+  "members": [
+    {
+      "bytes": 0,
+      "crc32": "00000000",
+      "path": "additional_cells_3hrest/"
+    },
+    {
+      "bytes": 47622185,
+      "crc32": "ee231979",
+      "path": "additional_cells_3hrest/16_20C_1h3h_20260424_2032h.csv"
+    },
+    {
+      "bytes": 48377497,
+      "crc32": "06e436ec",
+      "path": "additional_cells_3hrest/15_20C_1h3h_20260424_1454.csv"
+    },
+    {
+      "bytes": 47112390,
+      "crc32": "adca4136",
+      "path": "additional_cells_3hrest/14_20C_1h3h_20260424_2430.csv"
+    },
+    {
+      "bytes": 47527083,
+      "crc32": "72c32c08",
+      "path": "additional_cells_3hrest/13_20C_1h3h_20260424_2016griafus.csv"
+    },
+    {
+      "bytes": 48375337,
+      "crc32": "04b3c4c2",
+      "path": "additional_cells_3hrest/11_20C_1h3h_20260424_2032g.csv"
+    },
+    {
+      "bytes": 211,
+      "crc32": "ccf8f725",
+      "path": "additional_cells_3hrest/3h_rest copy.textClipping"
+    },
+    {
+      "bytes": 614,
+      "crc32": "48d4d42e",
+      "path": "__MACOSX/additional_cells_3hrest/._3h_rest copy.textClipping"
+    },
+    {
+      "bytes": 4304,
+      "crc32": "c23cf485",
+      "path": "additional_cells_3hrest/._3h_rest copy.textClipping"
+    },
+    {
+      "bytes": 0,
+      "crc32": "00000000",
+      "path": "additional_cells_30minrest/"
+    },
+    {
+      "bytes": 22436597,
+      "crc32": "b243fffd",
+      "path": "additional_cells_30minrest/11_20C_1h30min_20260507_2032g.csv"
+    },
+    {
+      "bytes": 21827835,
+      "crc32": "9b9719d8",
+      "path": "additional_cells_30minrest/16_20C_1h30min_20260507_2032h.csv"
+    },
+    {
+      "bytes": 22373536,
+      "crc32": "8eacfe31",
+      "path": "additional_cells_30minrest/15_20C_1h30min_20260507_1454.csv"
+    },
+    {
+      "bytes": 20608754,
+      "crc32": "8c88951c",
+      "path": "additional_cells_30minrest/14_20C_1h30min_20260424_2430.csv"
+    },
+    {
+      "bytes": 21776418,
+      "crc32": "39add36b",
+      "path": "additional_cells_30minrest/13_20C_1h30min_20260507_2016griafus.csv"
+    }
+  ],
+  "plan_sha256": "a3eca3464466d57baabeeea293ed42fec20bf1c3c81e0e1c2b913f22013fa957",
+  "status": "PASS"
+}

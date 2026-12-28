@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "version": "en02/stanford-interaction-map/1.0.0",
+  "source": {
+    "doi": "10.17632/kxsbr4x3j2.2",
+    "license": "CC BY 4.0",
+    "archived_step5_projection_sha256": "b0ad245b934f36bfb2184ec32f4d59eebf410c0873b0a348b47ab9a1df64490d",
+    "stanford_parent_receipt_sha256": "9e459b54b1ce3737c4a1e079d436066e65ba645f4b444f8262980a7d8480ccd4",
+    "warwick_sign_method_receipt_sha256": "c1f864fffd57e86616cc12f6b9454f5bace616f50ddd60d669756b8454e23b15",
+    "specimens": 18,
+    "traces": 72,
+    "source_samples": 154170
+  },
+  "files_sha256": {
+    "successors/stanford-interaction-map-v1/freeze.json": "2e015a4ab2d68a41132337e94e7f4c9e23fb4ffafccba8d0a2732dcbef773300",
+    "successors/stanford-interaction-map-v1/results/first-attempt.json": "20f8d443f9fbce161cba896ab9468246dc10f2d27cba13f99368045098167818",
+    "successors/stanford-interaction-map-v1/results/study.json": "25af9895409168e46670a4d5b750c8f50b5ed04a945c0bc6417af6ad0d35316f",
+    "docs/results/2026/11-25/stanford-interaction-map-findings.md": "f8f5f8d9a5665d5454f9aa70fd39cf22c80d29d6af12ce448cbb6609bfb0b219"
+  },
+  "primary": {
+    "criterion_met": false,
+    "registered_primary_range_mV": [2900, 3100],
+    "required_certified_positive_cells": 16,
+    "minimum_certified_positive_cells": 14,
+    "continuous_16_cell_independent_offset_core_mV": [2700, 3029],
+    "fixed_certified_cells_throughout_independent_core": 16,
+    "continuous_16_cell_common_offset_core_mV": [2700, 3091],
+    "fixed_certified_cells_throughout_shared_within_cell_core": 15,
+    "NCA_and_NMC_cells_certified_across_full_range_independently": 12
+  },
+  "checks": {
+    "exact_parent_cell_and_cutoff_anchors": 54,
+    "exact_parent_discharge_anchors": 216,
+    "independently_reconstructed_charge_and_work_endpoints": 39672,
+    "endpoint_tape_sha256": "ed29cabfd634907a474397c38577d6c0281df2e458db3331116a8bc7ae22afa1",
+    "independent_cell_interval_certificates": 27000,
+    "independent_cohort_interval_counts": 8000,
+    "capture_python": "3.12.14",
+    "replay_python": "3.11.16",
+    "isolated_gitless_files": 41,
+    "isolated_gitless_bytes": 5673710,
+    "byte_identical_isolated_replay": true,
+    "socket_and_dns_probes_denied": 2,
+    "wrong_external_pin_duplicate_capture_and_changed_protocol_refused": true,
+    "successor_unit_tests_per_python": 3,
+    "owner_unit_tests": 25,
+    "native_pilot_rows_replayed": 8,
+    "native_main_rows_replayed": 816,
+    "workspace_unit_tests": 18,
+    "owner_git_diff_check": "PASS"
+  },
+  "scope": "Exact continuous sign certificates within fixed one-millivolt bins on the original Stanford specimens and charge-linear traces. Correlated and independent offsets are sensitivity models. Independent batches, calibration correlation, causal effects and pack-level energy remain open."
+}

@@ -1,0 +1,57 @@
+{
+  "study": "en02/stanford-bypass-work/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset_doi": "10.17632/kxsbr4x3j2.2",
+    "raw_projection_sha256": "b0ad245b934f36bfb2184ec32f4d59eebf410c0873b0a348b47ab9a1df64490d",
+    "parent_receipt_sha256": "f7486897cc45db9f2157f715d58b3fcfb9a37b13bd84a95c9bc5edbe1cd2d212",
+    "cell_traces": 72,
+    "raw_samples": 154170,
+    "reconstructed_strings": 12
+  },
+  "primary": {
+    "bias_halfwidth_V": 0.025,
+    "drop_per_removed_cell_V": 0.10,
+    "mean_individual_maximum_Wh_rounded": {"12": 8.195485, "15": 6.369035, "18": 0},
+    "mean_prior_upper_Wh_rounded": {"12": 8.940771, "15": 7.114320, "18": 0},
+    "tightened_strings": {"12": 10, "15": 10, "18": 0},
+    "NCA_25C_3C_at_12V": {"maximum_Wh_rounded": 3.406465, "first_removed_cell": 5,
+      "first_charge_Ah_rounded": 0.943573, "best_uniform_corner_Wh_rounded": 1.405269}
+  },
+  "all_arms": {"count": 288, "attained": 288, "positive_maximum": 174,
+    "tighter_than_prior_upper": 120, "strictly_exceeding_both_uniform_corners": 120},
+  "capture": {
+    "python": "3.12.14",
+    "first_attempt": "ENOSPC at exclusive result creation, with no file created",
+    "first_recovery": "Rejected by the temporary 512 KiB scratch size check before writing",
+    "completed_recovery": "Same frozen scoring and serialization, 806239 bytes published with an exclusive link and read back"
+  },
+  "verification": {
+    "independent_raw_chord_audit": {"status": "PASS", "audited_arms": 288, "eligible_raw_chord_comparisons": 234040},
+    "monotonicity_comparisons": 552,
+    "owner_unit_tests": 25,
+    "focused_method_tests_per_interpreter": 5,
+    "git_diff_check": "PASS",
+    "separate_gitless_source_tree": {
+      "python": "3.11.16",
+      "read_only_hardlinked_source_files": 86,
+      "logical_source_bytes": 10355755,
+      "source_manifest_sha256": "4ed52d24727e187af39f75dc4cf40f2a468c2e38a62e5fc2589a31080b7cd38b",
+      "source_hash_readback": "PASS",
+      "exact_replay": "PASS",
+      "independent_audit": "PASS",
+      "runtime_guards": ["socket creation denied", "DNS lookup denied", "file writes denied", "original workspace path denied"],
+      "negative_cases_rejected": ["wrong pin", "changed optimization source", "changed raw projection", "changed attempt marker", "inflated saved maximum"],
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/stanford-bypass-work-v1/freeze.json": "9f3fad408b9d0fb3c338b9dde715a08aacf4039375e92067d38389cec51f4fd1",
+    "successors/stanford-bypass-work-v1/results/first-attempt.json": "e2f79a556fa53c08bfcc152b094e7a1d43643adc9a2082dfc623c21b07a88f10",
+    "successors/stanford-bypass-work-v1/results/first-attempt-failure.json": "f6cce846c770a6189c2e17a33605b52effb5bf30ffff5d794143a5a18d4f2981",
+    "successors/stanford-bypass-work-v1/results/recovery-attempt-failure.json": "27dd8e1db2d3cbe0b1b19b0363fadf83b3b1e18d32ac9342b752eb54a57a8be5",
+    "successors/stanford-bypass-work-v1/results/study.json": "49a1579ed5e9ab298767b9da36e3d7ef1fa165debbc4e179b654b85dcd088a51",
+    "docs/results/2026/11-26/stanford-bypass-work-findings.md": "426f464a4df92b69d81bd191e04143f36a46ccc55e91d096e62740be625c8eab"
+  },
+  "scope": "Sharp maximum extra input work for idealized guarded bypass over the registered independent bias ranges on recorded stand-alone discharge trajectories. Minimum positive work, switching, fixed-power converter behavior and connected string validation remain open."
+}

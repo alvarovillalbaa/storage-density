@@ -1,0 +1,15 @@
+{
+  "schema_id": "en02/water-nonideality-matrix/1.0.0",
+  "case_count": 9,
+  "cases": [
+    {"case_id": "T500-p0.01", "input": {"temperature_K": "500", "pressure_MPa": "0.01"}},
+    {"case_id": "T500-p0.1", "input": {"temperature_K": "500", "pressure_MPa": "0.1"}},
+    {"case_id": "T500-p1", "input": {"temperature_K": "500", "pressure_MPa": "1"}},
+    {"case_id": "T700-p0.01", "input": {"temperature_K": "700", "pressure_MPa": "0.01"}},
+    {"case_id": "T700-p0.1", "input": {"temperature_K": "700", "pressure_MPa": "0.1"}},
+    {"case_id": "T700-p1", "input": {"temperature_K": "700", "pressure_MPa": "1"}},
+    {"case_id": "T1000-p0.01", "input": {"temperature_K": "1000", "pressure_MPa": "0.01"}},
+    {"case_id": "T1000-p0.1", "input": {"temperature_K": "1000", "pressure_MPa": "0.1"}},
+    {"case_id": "T1000-p1", "input": {"temperature_K": "1000", "pressure_MPa": "1"}}
+  ]
+}

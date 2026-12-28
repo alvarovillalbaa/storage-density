@@ -1,0 +1,6 @@
+{
+  "study": "en02/lfp-calorimetry-composition-bias/1.0.1",
+  "parent_freeze_sha256": "a5a31cf6dec05e031a32a748478a28ec53c6b04177f46dbfe11eeda3cab25c57",
+  "parent_study_sha256": "e73cc989f97c95dd882477ede367b061b2373848a25c2081aa45427243ac491c",
+  "scope": "Repeat the registered numerical study and correct the independent audit adapter; certify the witness's opposing endpoint slopes"
+}

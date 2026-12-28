@@ -1,0 +1,9 @@
+{
+  "schema_version": "monotone-charge-deviation/1.0.0",
+  "relationship": "Additive exploratory family comparison;all parent freezes and first negative outcomes immutable",
+  "changed": "Replace shared unconstrained quadratic charge trend by fixed8segment monotone drop and refit onlyB0025;compare both Rint and fixed100s oneRC",
+  "retained": "Measured-current/V0 conditioning,zero RC initial state,equal-record weighting,all original discharges/samples,passive resistance constraints,original absolute diagnostics",
+  "exposure_boundary": "B0025/B0026/B0027/B0028 all exposed before design;no new confirmatory population or independent validation claim",
+  "not_transferred": "No source Capacity,SOC,temperature,cycle-end feature,physical OCV/resistance interpretation,pack/thermal/lifetime calibration or operating authority",
+  "failure_policy": "Preserve new first attempts;post-freeze corrections require successor version and deviation"
+}

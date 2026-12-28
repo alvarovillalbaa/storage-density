@@ -1,0 +1,16 @@
+{
+  "correction": "Reciprocal first for negative logarithms;same96term power-of-four series and geometric remainder.",
+  "first_failure_sha256": "c9aa651e17632866d07b66ae91a5e65fcae41ab625f33213ce36844e5805a2ae",
+  "limits": [
+    "Only independent verification arithmetic corrected.",
+    "Original failed audit and primary outcomes remain immutable.",
+    "Same sufficient mathematical regions,not exact phase boundaries or physical calibration."
+  ],
+  "original_primary_outcomes_already_exposed": true,
+  "parent_freeze_sha256": "1625dfd1940692b557a3bc46af73016329ae6b1ad2a609adb1b5e4fb0a78789f",
+  "parent_study_sha256": "897cf13831e3a711c4973546cf356b69e080571e55ed93f6d318fd88c5b98a54",
+  "primary_changed": false,
+  "question": "Correct independent log enclosure precision while checking identical primary scientific outcomes.",
+  "raw_paper_or_new_physical_data_acquired": false,
+  "version": "en02/off-half-support/1.0.1"
+}

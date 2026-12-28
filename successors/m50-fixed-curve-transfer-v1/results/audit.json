@@ -1,0 +1,41 @@
+{
+  "folds": {
+    "02": {
+      "compatible_at_inherited_gitt_voltage_halfwidth": false,
+      "conditional_joint_status": "feasible",
+      "literal_test_witnesses": 8,
+      "marginal_readings_within_band": 6,
+      "support": {
+        "full": 0,
+        "outside": 0,
+        "partial": 4
+      }
+    },
+    "03": {
+      "compatible_at_inherited_gitt_voltage_halfwidth": true,
+      "conditional_joint_status": "feasible",
+      "literal_test_witnesses": 8,
+      "marginal_readings_within_band": 8,
+      "support": {
+        "full": 0,
+        "outside": 0,
+        "partial": 4
+      }
+    },
+    "04": {
+      "compatible_at_inherited_gitt_voltage_halfwidth": true,
+      "conditional_joint_status": "feasible",
+      "literal_test_witnesses": 8,
+      "marginal_readings_within_band": 7,
+      "support": {
+        "full": 0,
+        "outside": 0,
+        "partial": 4
+      }
+    }
+  },
+  "landmarks": 24,
+  "source_rows_reconstructed": 18935,
+  "status": "PASS",
+  "study_sha256": "cee63232d9fec56a2c2dd80907729f8e4454630512f7952f7e7201ef9d875025"
+}

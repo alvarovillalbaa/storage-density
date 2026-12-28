@@ -1,0 +1,11 @@
+{
+  "study": "en02/hakadi-charge-2c-channel-lag/1.0.0",
+  "start_jitter_verification_sha256": "b6398556f4753ba5588f8ab05ee6e8879b9cdf0106f56ca61a9818ecbb4921ad",
+  "count": 83,
+  "anchor_cap_ticks": "80731/2",
+  "upper_reference_cap_ticks": "40760",
+  "lag_radii_ms": [0, 20, 40, 100, 250, 500],
+  "question": "Does the common post-2C 83-string witness retain its certified independent start-time radius under an additional voltage-to-current timing offset on each trace?",
+  "method": "Keep the exact pinned nominal starts and current windows. Treat the voltage channel as V(t+d) for an unknown signed shift d within each declared lag radius. Multiply positive current by the pointwise minimum voltage over lagged times, then bound the minimum of the exact rolling mean in the enclosing start interval using cubic Bernstein controls. Check the exact peak of the voltage signal over the expanded support. Take an upper bound on the worst constant-lag power from actual sampled start and lag combinations. Keep the prior global exclusion of the next start-radius tick because zero lag remains in every uncertainty set.",
+  "scope": "20 ms is informed by the instrument description. The other radii are synthetic sensitivity probes. Require both the source archive coverage and the original quarter-current and static bias conditions. The pointwise power certificate covers every bounded shift, and also holds for a time-varying voltage shift within the same interval. A missed certificate concerns the pinned pair and cannot exclude all possible windows."
+}

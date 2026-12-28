@@ -1,0 +1,20 @@
+{
+  "protocol_id": "en02-water-nonideality-v1",
+  "schema_id": "en02/water-nonideality/1.0.0",
+  "question": "Within the water-product temperature and pressure grid of the previous ideal-gas reference, how large are IAPWS-IF97 Region2 residual water properties relative to its own ideal part?",
+  "evidence_class": "Sourced thermodynamic reference computation; zero new measured specimens, devices or independent confirmatory units.",
+  "matrix_file": "matrix.json",
+  "scheduled_cases": 9,
+  "selection": "Three previously exposed temperatures500/700/1000K times three unique water pressures0.01/0.1/1MPa. This is a prospective implementation capture on reused state conditions, not blinded scientific confirmation.",
+  "primary": "Analytic dimensionless Gibbs derivatives, fully private Decimal70 context; table coefficients retained exactly as decimal strings.",
+  "independent": "Independent exact Fraction bivariate Taylor jets of scalar physical Gibbs energy versus T and p; private Decimal130 for ideal logarithm and square root. No primary imports or derivative-sum reuse.",
+  "numerical_tolerance": {"absolute": "1e-55", "relative": "1e-55", "rule": "abs(primary-independent)<=absolute+relative*abs(independent); arithmetic comparison only, not physical uncertainty"},
+  "official_checks": "Three Table15 states with six properties each, three Table35 saturation pressures, one B23 point; center +/- half-last-displayed-place bounds. These public fixtures may be used before freeze; not held-out measurements.",
+  "phase_domain": "273.16<=T<=1073.15K,0<p<=100MPa; forT<=623.15 requirep<psat Eq30; for623.15<T<=863.15 requirep<B23 Eq5; above863.15 requirep<=100MPa. Refuse |p-boundary|<=1e-50MPa on calculated saturation/B23 branches. This numerical exclusion is narrower than publishedRegion2; no saturation-quality/metastable/ice/liquid/twophase handling.",
+  "outputs": "Mass-specific total, ideal and residual g,h,u,s,cp,v,Z; residualZ meansZ-1. Totalcv andsound speed plusideal/residual gamma derivatives for audit. Units kJ/kg,kJ/(kgK),m3/kg,m/s,K,MPa are explicit.",
+  "conventions": "Use sourceR=0.461526kJ/(kgK),p*=1MPa,T*=540K and source triple-point liquid u=s=0 reference. IF97 h/g are not formation values. No conversion to old NIST molar reference or reaction work; no hydrogen/oxygen nonideality or mixture calculation.",
+  "gates": ["All source/card/raw freeze hashes and counts verified before evaluation", "Exclusive first-capture claim before any scheduled model call", "Exactly nine ordered attempts including all failures; no substitutions or filtering", "Official displayed-rounding checks pass", "Every registered numerical leaf independently recomputed with the prospective tolerance", "Readonly exact-byte replay on existing Python3.12 and3.11", "Source drift, malformed input, phase/domain breaches and authored forgeries rejected", "Legacy freezes and results preserved"],
+  "failure_policy": "Freeze all 12 declared files before first registered evaluation. Exclusive first claim and outcomes are never overwritten or retried after interrupted/failed capture. Retain failures. Post-outcome scientific correction requires a successor version with preserved lineage.",
+  "bounds": {"primary_report_max_bytes": 2097152, "independent_report_max_bytes": 2097152},
+  "limits": "No experimental validation, independent measurement uncertainty, chemical-reference harmonization, full real-gas reaction, storage hardware, fuel-cell voltage, efficiency, aircraft performance, safety qualification or external publication. A small residual here cannot validate the old ideal H2/O2 model. FND-01 envelope validation is separate from numerical verification."
+}

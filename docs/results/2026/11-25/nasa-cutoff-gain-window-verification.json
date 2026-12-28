@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "freeze_sha256": "232f42d592495864a58413cfaaffcc519f831508f370fb4d880ff0be96adefe5",
+  "parent_owner_receipt_sha256": "0fca0a0b8ae689d033406c8f40f29ba5356ef1580d3a9ce19e4f7fd276bd73a3",
+  "model_record_roles": 1552,
+  "discharges": 388,
+  "nonempty_gain_windows": 1283,
+  "censor_caps": 56,
+  "files_sha256": {
+    "docs/results/2026/11-25/nasa-cutoff-gain-window-findings.md": "2c5f45ba5511cd95d4e6a6c38daf68e6fa44cf75a3eb70f05ced45f076734f4e",
+    "successors/nasa-cutoff-gain-window-v1/README.md": "e8a0be3dca25ea8a5cc8478a3bff46bafebec572c9f8da4a66cb20726e1ec10c",
+    "successors/nasa-cutoff-gain-window-v1/audit.py": "efc56fbe4323453922093626d49d6d06226cbb62178183778c67bac7df4c6f5f",
+    "successors/nasa-cutoff-gain-window-v1/experiment.py": "35ad581cf4d3e07d97b2c50a8b09d7b4f824217fe0b22e95c5d7a13e09f20dc0",
+    "successors/nasa-cutoff-gain-window-v1/freeze.json": "232f42d592495864a58413cfaaffcc519f831508f370fb4d880ff0be96adefe5",
+    "successors/nasa-cutoff-gain-window-v1/protocol.json": "2e5a07130b9db19581038623c3559b898f4c8b95493402979037339ef53953e3",
+    "successors/nasa-cutoff-gain-window-v1/results/audit.json": "c95005b8b1608c0315c2395f6429236e9a05af61af35d9d7e4b5078bf67399d4",
+    "successors/nasa-cutoff-gain-window-v1/results/first-attempt.json": "09d641b9853ac36facbb4787402c5c117e32b7ce3bdf8d8692a77f77e28322d0",
+    "successors/nasa-cutoff-gain-window-v1/results/study.json": "6b06f6a4cb49598b88ada20aff09f71f956d62c22530714b55a3fb97eb8f21f7",
+    "successors/nasa-cutoff-gain-window-v1/tests/test_windows.py": "1668accda3a9c388a29a5d19ee0eea13cb443e6c273317a2b280b218b0d6c32c",
+    "successors/nasa-cutoff-gain-window-v1/windows.py": "aed3e1ebb9a64e5ad21565130224835354b818d35461c74c4407364ff559bade"
+  },
+  "reproduction": {
+    "Python 3.11": {
+      "status": "PASS",
+      "freeze_sha256": "232f42d592495864a58413cfaaffcc519f831508f370fb4d880ff0be96adefe5",
+      "scientific_sha256": {
+        "study": "6b06f6a4cb49598b88ada20aff09f71f956d62c22530714b55a3fb97eb8f21f7",
+        "audit": "c95005b8b1608c0315c2395f6429236e9a05af61af35d9d7e4b5078bf67399d4"
+      }
+    },
+    "Python 3.12": {
+      "status": "PASS",
+      "freeze_sha256": "232f42d592495864a58413cfaaffcc519f831508f370fb4d880ff0be96adefe5",
+      "scientific_sha256": {
+        "study": "6b06f6a4cb49598b88ada20aff09f71f956d62c22530714b55a3fb97eb8f21f7",
+        "audit": "c95005b8b1608c0315c2395f6429236e9a05af61af35d9d7e4b5078bf67399d4"
+      }
+    }
+  },
+  "checks": {
+    "successor_unit_tests_per_runtime": 4,
+    "owner_unit_tests": 25,
+    "workspace_unit_tests": 18,
+    "git_diff_check": "PASS",
+    "report_links_and_source_whitespace": "PASS"
+  },
+  "evidence_scope": "Exact gain bounds for frozen piecewise linear voltage paths and previously exposed measured cases. The transferred gain uses 1 A outcomes. All runs condition on recorded current and the initial measured voltage."
+}

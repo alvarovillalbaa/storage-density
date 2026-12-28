@@ -1,0 +1,21 @@
+{
+  "command": [
+    "existing Python3.12",
+    "-B",
+    "-c",
+    "import sys;sys.path[:0]=[\"src\",\".\",\"../research-contracts/src\"];from scripts.verify import verify;verify()"
+  ],
+  "current_gitless_network_denied_source_export": "NOT_EXECUTED_storage_guard_failed",
+  "exit_code": 0,
+  "fresh_installation": false,
+  "main_rows_independently_accounted": 816,
+  "native_cli_and_CSV_report_checks": true,
+  "native_payload_and_bundle_checks": true,
+  "native_unit_tests": 25,
+  "new_dependencies_or_environments": 0,
+  "note": "The native verifier returned successfully without printing its returned summary object;no numerical residual maximum is asserted from an uncaptured return value.",
+  "observed_unit_test_output": "Ran25 tests;OK",
+  "old_v1_numerical_outcomes_preserved_by_native_verifier": true,
+  "pilot_and_main_exact_replay": true,
+  "status": "PASS"
+}

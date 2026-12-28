@@ -1,0 +1,15 @@
+{
+  "files": {
+    "README.md": "a065476fe7fa39f3a545d41aacca068fd267c3b4acbb3fdd1f9f620a92ac4e2e",
+    "audit.py": "d03a9ba011e300dee1342e9c7c9860b0bd06f258261592f6dd97fd13b19e3149",
+    "development.json": "c872c47f63b6b63189572fc987268ed1fc7f37779677220721e69abc05435202",
+    "helmholtz.py": "fc704e6b82b554fe1e8cf7a470137de25c480b402171810560a27df0285d69b3",
+    "mixture.py": "88579e1581e35d54f6f6f7d87762bc6f137457342ee95076fa9c4be4bcf70169",
+    "protocol.json": "41d6a1df355433520d621d82dab89601dd93f78ec2b4e871d72b84df8c90df55",
+    "reference.md": "0fd3cc7e1e651dbd6bd433ee30f78f1615153ce8e60ca11006f36f04ee084c90",
+    "source-contract.json": "220bc9e7849e6f92d7c084987c4743aa475c6d259e59d0ff11d2064c8db5e28c",
+    "study.py": "4ef788e39031f80bed9da0174701818f20ab4d737251c7f06b83a1d7fb70b74b",
+    "tests/unit/test_mixture.py": "c262018a29fd90c5edc3537e10dd3954470bfc07fbe690f8930802053b6cd7aa"
+  },
+  "version": "en02/reactive-mixture/1.0.0"
+}

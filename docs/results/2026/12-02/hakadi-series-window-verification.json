@@ -1,0 +1,58 @@
+{
+  "byte_identical_replay": true,
+  "denial_probes_per_process": 5,
+  "files_sha256": {
+    "docs/results/2026/11-28/hakadi-sodium-voltage-window-verification.json": "e54d08e1876c55ea97dc9a1d023b19c2952eb7e74555c50423069c818e0b2719",
+    "successors/hakadi-series-window-v1/README.md": "390400683ab824a5dab4973aa5a1914057c4d6e507d1b029efe6be1eb88754bf",
+    "successors/hakadi-series-window-v1/audit_series.py": "09d327724cc0377cb2c92539f8cc36f7f2325e1fa68ba410264415b9a8b8651b",
+    "successors/hakadi-series-window-v1/freeze.json": "21289715dbf0ed5188481c18d5536fe3c65b75999963aed16a60355f63da417d",
+    "successors/hakadi-series-window-v1/protocol.json": "2948e09a87c7c98b3cdca97195deaa7e8a00c8a9b27602566bad2e1a4652e2dd",
+    "successors/hakadi-series-window-v1/results/first-attempt.json": "dc1003c5b85968c639c30d20c3490780fc0c7085c5a129f254f2d1b216b4aa7c",
+    "successors/hakadi-series-window-v1/results/study.json": "055ca5af9758bf87689c323f25b1b3d07cdfcf2d143eb99db372395844f5b2fb",
+    "successors/hakadi-series-window-v1/run_series.py": "a37fb80aa9bb89446d7e9c37ba3a2d8c71ed9a2560cda4d9bb38390ceb899bfa",
+    "successors/hakadi-sodium-voltage-window-v1/README.md": "ffe4789dfda5e34317676616d1b29e7ca40a29ab8312a2dff97a0c57ec9cf326",
+    "successors/hakadi-sodium-voltage-window-v1/audit.py": "9320157be2c170fdef9de9980945b510c3fd8137f2f72fa73f2a63f71c572c87",
+    "successors/hakadi-sodium-voltage-window-v1/discharges.csv.gz": "1e9ccc32b988a1c479cdd7c813b02f216af3c46ad02ada2189085ce5f0e1cf77",
+    "successors/hakadi-sodium-voltage-window-v1/freeze.json": "85357fd10a56fd24728e77c03ec0e4e8faa3f73a797edbdc8d4a80633fda3035",
+    "successors/hakadi-sodium-voltage-window-v1/protocol.json": "9079aead806ca801110391fc567eab52beba716a1ee4b4459885cb7e5e90a298",
+    "successors/hakadi-sodium-voltage-window-v1/results/audit.json": "c587a2cd789552876304aa55bdc71553859f5558ddedafea81235efb7bbb868f",
+    "successors/hakadi-sodium-voltage-window-v1/results/export-manifest.json": "234f007ccf673a123e45e816cac98b6941ef6ee131466609168937ffe4840b65",
+    "successors/hakadi-sodium-voltage-window-v1/results/first-attempt.json": "27fff342751f1d0b3ead5c8a7389888dd1015bcb6f7dd11292bba513642a020a",
+    "successors/hakadi-sodium-voltage-window-v1/results/study.json": "1598bfca5a5cf9e686960a7f9ed952d717d954ceddc286f09b53c1fba4a1b12d",
+    "successors/hakadi-sodium-voltage-window-v1/retention-floor/README.md": "bc460e35e7f13b849a0fe06d7c11f77b91f2fe85f121db10ced44c9854d911ec",
+    "successors/hakadi-sodium-voltage-window-v1/retention-floor/audit.json": "521eb300456dad876066b91d66ee3612fa103f587892217ffc1d201834419054",
+    "successors/hakadi-sodium-voltage-window-v1/retention-floor/first-attempt.json": "ebda2691ce23cf10f26144de2d3b00f0bdeaf107196d986ba7af23bf9c07ae71",
+    "successors/hakadi-sodium-voltage-window-v1/retention-floor/floor.py": "1013ab92de8b938dbad283a172fd0c9d0e6be77b9e97598785cd1b807fa7afbc",
+    "successors/hakadi-sodium-voltage-window-v1/retention-floor/freeze.json": "382fb54f325759f8bef1eced36621dc21f5719f198399d07531d8b616577d635",
+    "successors/hakadi-sodium-voltage-window-v1/retention-floor/result.json": "71bef895c19113833cf633ee98d8f531c523ac4c2613a209a83b35e7c5e022a6",
+    "successors/hakadi-sodium-voltage-window-v1/source.json": "00516a19dfb574aa40aec6dee68a66c43103994224190e03b2b75b8bb7782e3b",
+    "successors/hakadi-sodium-voltage-window-v1/source.py": "1037b3e7be9260bddf10cb773dd531fb6901a6422793c14a0b9a501e084717a2",
+    "successors/hakadi-sodium-voltage-window-v1/study.py": "408de274857fc8e4842c89b23060a3ed4a6b4260ded0a493e9ce2c313c64cb3d",
+    "successors/stanford-matched-charge-v1/charge.py": "2eb34e2add79f239b43922da6928c7ad6d6334487e46e5aaebfa46606d5ced31",
+    "tools/verify_hakadi_series_window_export.py": "be4abcf582a065ed2382833fd018e63ba501c21e6bb8ea3bd11c9a9db0233a58"
+  },
+  "freeze_sha256": "21289715dbf0ed5188481c18d5536fe3c65b75999963aed16a60355f63da417d",
+  "gitless": true,
+  "independent_audit": {
+    "global_derivative_checks": 4,
+    "raw_samples": 106363,
+    "status": "PASS",
+    "study_sha256": "055ca5af9758bf87689c323f25b1b3d07cdfcf2d143eb99db372395844f5b2fb",
+    "windows_audited": 672,
+    "work_enclosures_checked": 3360
+  },
+  "logical_source_bytes": 1061350,
+  "payload_bytes_copied": 0,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 28,
+  "status": "PASS",
+  "study_sha256": "055ca5af9758bf87689c323f25b1b3d07cdfcf2d143eb99db372395844f5b2fb",
+  "temporary_export_removed": true,
+  "wrong_study_pin_rejected_by": [
+    "replay",
+    "audit"
+  ]
+}

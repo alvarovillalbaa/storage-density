@@ -1,0 +1,12 @@
+{
+  "study": "en02/stanford-intermediate-rate/1.0.0",
+  "frontier_receipt_sha256": "4b66425ea91980cbfbccb82ef143a9c7b7d644616a65a859a7a739a367abe843",
+  "dataset_doi": "10.17632/kxsbr4x3j2.2",
+  "new_rate_C": 2,
+  "durations_s": [15, 60, 120, 300, 600],
+  "primary": {"duration_s": 60, "chamber_C": 5, "model": "NMC", "power_W_per_kg": 300, "surface_rise_K": 5, "sensing_arm": "adverse"},
+  "roster": "Every published 2C workbook at the two registered setpoints for all six LFP, NCA and NMC specimens. Match workbook identities to the 1C and 3C extract. Compare measured currents and surfaces in the original step-5 sample time and retain the listed cell masses.",
+  "frontier": "Reuse the prior continuous power and rise bounds for 1C and 3C. Calculate the new 2C bounds by the same exact method at each registered duration and sensing arm. Reproduce the old regions before extending the union to all three rates. Keep rate-labeled intersections and the per-specimen envelope.",
+  "interpolation": "Predict 2C by the arithmetic midpoint of the 1C and 3C minimum voltage, minimum power and maximum rise separately at 60 s. Evaluate the 3.0 V, 300 W/kg, 5 K requirements for both the pooled group and each specimen. Strict predicted violation fails. Exact equality is unresolved unless another metric strictly fails. If a metric cannot be evaluated through 60 s for an endpoint, retain the prediction as unavailable. Compare measured 2C cutoff work with the midpoint of the nominal 1C and 3C work at 3.0 V. Do not score censored triplets as point predictions.",
+  "limits": "Fixed-current, same specimen and chamber labels from the published experimental campaign, exactly integrated reconstructed loaded traces. No calibrated uncertainty, core-temperature inference, physical pack rating or claims about untested rates."
+}

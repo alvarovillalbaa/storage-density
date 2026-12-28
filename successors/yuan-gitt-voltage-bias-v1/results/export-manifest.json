@@ -1,0 +1,53 @@
+{
+  "audit_runtime": "3.12.14",
+  "byte_identical_replay": true,
+  "denial_probes": [
+    "socket creation",
+    "DNS",
+    "original workspace read",
+    "write",
+    "directory creation"
+  ],
+  "duplicated_payload_bytes": 0,
+  "file_count": 24,
+  "files_sha256": {
+    "docs/results/2026/11-27/yuan-gitt-campaign-transfer-findings.md": "3d96d9c2f265ce996105ad280be7acd726010546b5d6f7bef05838f9196cdd40",
+    "docs/results/2026/11-27/yuan-gitt-campaign-transfer-verification.json": "58fff95bdd042aa8a1e09ff3c6d44b650a6f3de4809966a25e5acc4758294d48",
+    "successors/yuan-gitt-campaign-transfer-v1/README.md": "bd030a5caf17fa19e2b5394bbdb4b53d4f3e72352c02b51b15a06ed53be284f9",
+    "successors/yuan-gitt-campaign-transfer-v1/audit_transfer.py": "2656d065cc4bf343677581b43e1947fbacf9a3f874cc80c84ccdac316a134478",
+    "successors/yuan-gitt-campaign-transfer-v1/compare.py": "9449826ffc137bfd41ad46f6c93742599ccec9288aa1f72f785ebe3596c4c3ed",
+    "successors/yuan-gitt-campaign-transfer-v1/freeze.json": "d482a53f48ad18bfcab2479531d686e1aa7ed3f9804577340dc001c0ac9c7366",
+    "successors/yuan-gitt-campaign-transfer-v1/protocol.json": "bdb866963a9013f651cde7524d26cbca149c546d2b7005991dd52009566e8e65",
+    "successors/yuan-gitt-campaign-transfer-v1/results/audit.json": "f56cf83170cd88d4c2668e5f6232964609a367a676fdc31b82274f09939a7987",
+    "successors/yuan-gitt-campaign-transfer-v1/results/export-manifest.json": "3a31633f50d7cf1920a6ee2f7b4c131b6488d65e5c29e8af97affa8af14c73ba",
+    "successors/yuan-gitt-campaign-transfer-v1/results/first-attempt.json": "e9f10ce3a6636b4dcdd43d74eef6c1af4ced353be18cd837ad89d882d38139a6",
+    "successors/yuan-gitt-campaign-transfer-v1/results/study.json": "50e1045120d872495d874ee786d30e1710128233a4549dd958bf4d7a21e29293",
+    "successors/yuan-gitt-campaign-transfer-v1/run_transfer.py": "fd92d8fabe03dcada71602ccbc783f2ffdd5a522b1a27d9fb71bc635a026a1e5",
+    "successors/yuan-gitt-campaign-transfer-v1/tests/test_compare.py": "6d7f69f57c64dfff933c1c555f75e77e4b87365b700a2a17483fd2519204c29e",
+    "successors/yuan-gitt-rest-delay-v1/rest.py": "e8b0a11aa3e527980b4404dc9c8c9a9a37effe6769da368397d23576f3882a54",
+    "successors/yuan-gitt-rest-delay-v1/run_rest.py": "7a10db389bba39b44a0afcbc65437faffbabf153c761da534baf77908d890a2a",
+    "successors/yuan-gitt-voltage-bias-v1/README.md": "10104bf6aa8ac45e8611d1d460362fa34f0314507482df3cd794d1d4faded936",
+    "successors/yuan-gitt-voltage-bias-v1/alignment.py": "f4aceb67026042d2f2445de16e0304a73d1a744ee19d8d493cd72cb05fc82f34",
+    "successors/yuan-gitt-voltage-bias-v1/audit_bias.py": "d2256aa471676dd54248d90d53734e2ba10a3b6e68c092f3af8030488a371ec6",
+    "successors/yuan-gitt-voltage-bias-v1/freeze.json": "83756ffc8f8a1a281f8ee3127f5c46f6a71592dd64d8cc06673dec48e6460f6d",
+    "successors/yuan-gitt-voltage-bias-v1/protocol.json": "711971c108bc2bf1cc1fc0d8b675cd6bdbab60fbc06493eb615e24f4c2615a7a",
+    "successors/yuan-gitt-voltage-bias-v1/results/first-attempt.json": "dd4936f0d5cf87c41e54612da360143713b0630fb4761265b8152f29bfa3165a",
+    "successors/yuan-gitt-voltage-bias-v1/results/study.json": "abdcbdb45fbaa936b1bdf6ced629bce98a2e578baab188633f3fef2d9945a310",
+    "successors/yuan-gitt-voltage-bias-v1/run_bias.py": "9e667e4e8542de0d90f9eea348f803d9a66665238358eda1464845f0087775a8",
+    "successors/yuan-gitt-voltage-bias-v1/tests/test_alignment.py": "2b066b81578ca634d5f1e28fcdeb56e6cf0b8f9edaff82b27c343a7c12da0659"
+  },
+  "gitless": true,
+  "independent_audit": true,
+  "logical_bytes": 241533,
+  "method": "Same-volume hard links under a write-denying audit hook",
+  "replay_runtime": "3.11.16",
+  "source_and_staged_sha256_verified": true,
+  "status": "PASS",
+  "tamper_refusals": [
+    "wrong freeze pin",
+    "wrong study pin",
+    "false active observation",
+    "attained but suboptimal fit",
+    "false cohort"
+  ]
+}

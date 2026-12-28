@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "version": "en02/m50-throughput-gap/1.0.0",
+  "source": {
+    "doi": "10.5281/zenodo.4032561",
+    "license": "CC BY 4.0",
+    "bound_cell_logs": 3,
+    "parent_receipt_sha256": "14238dcdba4a61b215e642f0da17b6a3b82a62800d9046c579c0ce546b3910a1"
+  },
+  "freeze_sha256": "8183b697a14c54abf37fb47a6fcd9341660f0bf66337f4b502484c7f8ccbf74c",
+  "study_sha256": "6e0de12de85f82083bc28e288fef09404e9c4f8c7949372c9a287bcb05ebc421",
+  "files_sha256": {
+    "successors/m50-throughput-gap-v1/freeze.json": "8183b697a14c54abf37fb47a6fcd9341660f0bf66337f4b502484c7f8ccbf74c",
+    "successors/m50-throughput-gap-v1/results/first-attempt.json": "6fd38c12c6ed3830c057872fe3818ad0c8383b74c3e19aa4a777c1d4cedaef73",
+    "successors/m50-throughput-gap-v1/results/study.json": "6e0de12de85f82083bc28e288fef09404e9c4f8c7949372c9a287bcb05ebc421",
+    "docs/results/2026/11-25/m50-throughput-gap-findings.md": "5f9a41ffd831953704e57dd4c4c390878678bdb72397f4006f2a584a496d0951"
+  },
+  "counts": {
+    "cycles": 12,
+    "with_return": 9,
+    "missing_return": 3,
+    "matched_bands": 90,
+    "additional_gap_bands": 30,
+    "reconciled_intervals": 9905
+  },
+  "checks": {
+    "directed_primary_signs_below_uniform": 6,
+    "positive_additional_gap_bands_under_interpolation_bound": 30,
+    "second_fifth_maximum_under_interpolation_bound": 6,
+    "capture_python": "3.12",
+    "replay_python": "3.11.16",
+    "byte_identical_replay": true,
+    "socket_and_dns_probes_denied": 2,
+    "wrong_external_pin_rejected": true,
+    "focused_unit_tests_per_python": 3,
+    "owner_unit_tests": 25,
+    "workspace_unit_tests": 18,
+    "owner_core_study_replay": {
+      "pilot": 8,
+      "main": 816
+    },
+    "owner_git_diff_check": "PASS"
+  },
+  "scope": "Retrospective cell-terminal work comparison on equal fractions of shared logged charge. Interpolation bounds address reconstruction only. No causal identification across treatment order, independent cells beyond the three specimens, SOC closure or pack heat/loss inference."
+}

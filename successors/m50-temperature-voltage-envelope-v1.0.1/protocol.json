@@ -1,0 +1,6 @@
+{
+  "study": "en02/m50-temperature-voltage-envelope/1.0.1",
+  "original_freeze_sha256": "c0e8322bd0adca2b024788fe57905ca44e4d29335ae4df4edc20a934b1a98d38",
+  "original_attempt_sha256": "b4e28b916774c7297602de044e8572ed6c4bab8f53709d3fc95f7026bf53392f",
+  "deviation": "Materialize each end-aligned grid with its own recorded charge total, matching the admitted current-only method and the frozen definition. The initial capture failed an inherited parity check and wrote no result. Retain the original and its failure record. Keep the thermometry channels, cohort, diagnostics, cutoff, optimizer and independent audit."
+}

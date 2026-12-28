@@ -1,0 +1,27 @@
+{
+  "study": "en02/lfp-entropy-quintic-margin/1.0.0",
+  "degree_six_receipt_sha256": "ba0d3d9bede0da57bdb2a70ef5ea472b96e2f32b427ff9365b21ae5c55f44173",
+  "base_rounding_denominator": 100000000,
+  "slope_root_bisections": 34,
+  "cases": {
+    "original_closures": {
+      "closure_targets": {
+        "left": {"x": "0.34425", "temperature_C": "319.999"},
+        "right": {"x": "0.76550", "temperature_C": "276.001"}
+      },
+      "300_C_tilt_bracket": ["-2.9322551", "-2.9322545"]
+    },
+    "original_contacts": {
+      "closure_targets": {
+        "left": {"x": "0.34425", "temperature_C": "320.15"},
+        "right": {"x": "0.76553", "temperature_C": "276.002"}
+      },
+      "300_C_tilt_bracket": ["-2.9327878", "-2.9327871"]
+    }
+  },
+  "sensitivity_allowances": {
+    "upper_contact_floor_drop_Li_fraction": "0.00023",
+    "li_poor_apex_ceiling_rise_C": "0.151"
+  },
+  "lineage": "Floating-point reconstruction and numerical search informed the apex targets and trial tilt brackets. The original bands, reference fit and comparison conditions are inherited. The allowances are probes for the two fixed witnesses; they do not represent empirical uncertainty or minima across the full quintic family."
+}

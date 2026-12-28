@@ -1,0 +1,20 @@
+{
+  "before_first_complete_successful_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "cc514c7567b3771b0e5a2b02cc8cb72bdd4991cb520f5a5526c25ed8fa98c017",
+    "audit.py": "13fd40f3a177b6fabb2ff7c75c7f5e05ae9b87b27a93567090fff58d9bbcbd00",
+    "deviation.md": "b8a65054d28359892dbf1e69e258ec7d243680181b5608ff8c58de3ba173e0f9",
+    "inputs.json": "f53452c06a759d12f5181c0578afa976527067c7d289dc13c1c345fe2caf0b87",
+    "protocol.json": "c71fdff3360247d05fdc8bd34375206cf40858d4defa5c63c5b72e54daea74a1",
+    "record.py": "7f9ade8a3702a2a07230c8328c170df8471c6bc46172fa54831226eeb2ec6405",
+    "source-binding.json": "84246698c9dfd3f679a782dc4d32b78413d12935768e5de77177a8411e022707",
+    "study.py": "8c92978bc151f4da634b1793bce143d58b80087f77ec0c9d27802d3fee22db76",
+    "tests/unit/test_normalization.py": "26d594c3190fc6f6667c4833130d058d25628cd7a777d430c02518481154dc0f"
+  },
+  "first_failure_sha256": "2e4b383878958e921e588d8960693fc400ca809b960600eed58e8db4c34a4dad",
+  "original_freeze_sha256": "2a8df9d0cc4ff957952de06d7569c719b113884f53eedd72c7337d83f4496047",
+  "partial_original_attempt_exposed": true,
+  "recorded_at": "2026-11-20T17:45:27.863812+00:00",
+  "version": "en02/quartet-moment/1.0.1"
+}

@@ -1,0 +1,13 @@
+{
+  "study": "en02/m50-temperature-voltage-envelope/1.0.0",
+  "parent_receipt_sha256": "e6734a2cdf4b6f4023727d55876bb19bbd9e5220a356f295c041cb9004bfdd95",
+  "cohort": "Keep the three LG M50 cells and all four archived discharge currents. Use the same exact extracted charge from the first or the last recorded sample, without extrapolation or rescaling. Interpolate voltage, cell temperature and chamber temperature linearly on this charge axis.",
+  "supports": "Evaluate the full inherited common window and its subset before the first 3.0 V contact of every trace in that cell. Include each interpolation contact point if it bounds the shared subset. In last-sample alignment, this subset starts at the largest remaining charge at contact and extends to the original common support limit.",
+  "model": "Compare V=E(q)-I*R(q)+beta*theta with R(q)>=0. Intercept and effective resistance may vary independently by cell and depth. The scalar beta is constant in depth, first estimated per cell and then shared among all three cells. Evaluate theta as cell temperature and separately as cell-minus-chamber temperature. Compare the no-correction reference, beta free, and a symmetric diagnostic beta allowance.",
+  "cutoff_V": "3",
+  "diagnostic_coefficient_limit_V_per_K": "1/200",
+  "target_error_V": "1/100",
+  "primary": "Determine whether a single temperature coefficient over all three cells cuts the smallest worst absolute voltage error to 10 mV on either alignment. Report exact residual minima with and without coefficient bounds, the coefficient witnesses, and the change when retaining only the common pre-contact support.",
+  "audit": "Independently read the three CSVs, rebuild the exact charge and temperature interpolation and use the pairwise resistance corridor instead of triple interpolation. Check feasibility and supporting derivative signs for each optimum, and reproduce the inherited no-correction bounds on full windows.",
+  "limits": "Retrospective terminal-voltage compatibility. The 5 mV/K box and 10 mV residual are diagnostic, not metrology or calibration. Temperature, current and test history covary, and endpoint alignment is not matched state of charge. Physical entropic coefficients and prediction on new experiments remain open."
+}

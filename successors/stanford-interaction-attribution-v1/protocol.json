@@ -1,0 +1,15 @@
+{
+  "version": "en02/stanford-interaction-attribution/1.0.0",
+  "parent_receipt_sha256": "9e459b54b1ce3737c4a1e079d436066e65ba645f4b444f8262980a7d8480ccd4",
+  "dataset_doi": "10.17632/kxsbr4x3j2.2",
+  "cutoffs_V": ["2.7", "3.0", "3.2"],
+  "primary_cutoff_V": "3.0",
+  "offset_V": "0.025",
+  "question": "Does reaching the cutoff at less extracted charge account for more of the multiplicative energy forecast error than mean terminal voltage at 5 °C and labeled 3C?",
+  "cohort": "Reanalyse the 18 previously admitted cells and their four named operating corners. Validate the new nominal endpoints against the frozen temperature-rate predecessor. The predecessor already established the sign of its multiplicative error; attribution is new and uses the same cells.",
+  "primary": "Among cells with four strictly positive observed charge endpoints and positive multiplicative energy overprediction, count cells whose reach contribution is strictly greater than the absolute mean-voltage contribution. A majority supports charge as the larger contribution in this data subset. Report charge-dominance counts within each model and all zero-stop, censored, indeterminate and direction-reversal cases. Assess 2.7 and 3.2 V with the same rules.",
+  "decomposition": "Factor each observed work endpoint into charge times its charge-weighted mean voltage. Form separate multiplicative predictions for charge and mean voltage from the same three other operating corners. Average the two orders of replacing the observed factors with the predicted factors to allocate their product difference exactly. Report the signed factors and both contributions. Do not invent a mean at zero extracted charge.",
+  "offset": "Effective thresholds vary independently and continuously by ±25 mV. Preserve the predecessor's exact bounds on total work error. Use cutoff endpoint charge ranges and certify a decreasing mean-voltage range by checking q V(q) - E(q) at both endpoints of each intersecting linear chord. When certified, q divided by mean voltage increases and its extrema are simultaneous cutoff endpoints. Otherwise use conservative quotient bounds from cumulative work and charge. Bound the ratio of predicted to observed charge per mean voltage. Certify charge dominance only when both the total error is positive and the ratio exceeds one throughout the modeled box.",
+  "matched_charge": "Use the earliest crossing charge among all four traces as a shared nominal prefix. Repeat with the earliest crossing at the high threshold so the prefix is included for every modeled offset. On each fixed positive prefix compare the target's mean voltage with the product of the two singly stressed means divided by the reference mean. Report both signs and magnitudes. This is a distinct diagnostic because cutoff-specific mean voltages average over different charge intervals.",
+  "limits": "Charge to cutoff is a service boundary, not total chemical capacity or absolute SOC. Mean voltage and charge reach can share underlying mechanisms. Within-campaign comparisons do not identify separate causal contributions, pack behavior, uncertainty distributions or new-cell performance."
+}

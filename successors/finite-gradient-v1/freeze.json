@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "3ae939294db6e068f0a30f821411c82c47f9e68687dcc0d5fec4e3b0fc9f3f93",
+    "audit.py": "94a0321018ce337cecaf3e6d256802f87e652ea8edb66af2a0cc82f58e4771df",
+    "inputs.json": "6413d360e7e361a01188d254e23aacde18053b534ac28b1b4cf04d651c2f0b6e",
+    "model.py": "3fe03c6eb55a75204af968cbb1255b2280851e348788adbb28c52c140a8735fc",
+    "protocol.json": "9748e374c7e465206384600d42a85661d0574c227cc94d69c92a4cd6bebaf232",
+    "record.py": "8f6c9939015b971b10f06e875a6b1066e40f3288059968dc8127984ecc569d4e",
+    "reference.md": "15fbac99bb021303eed77b1ffa32cfb8d4b06060490be2e4108c29f3ddfa4f8f",
+    "source-binding.json": "6eab3ed1ddafc064785fd1be60e1a3e6bf89c162e998f04d0908173fef963a63",
+    "source-review.json": "e85a2f39b5e1dc7cd62df17f9493ba601c3f62eeaf58c4842a68aa4a0441b3cf",
+    "study.py": "fdf40895e93d561dc6ee9deb90ba6fc683cca832c9475f91624db2ac3379e224",
+    "tests/test_gradient.py": "a1f0778d79711c26ef75ea9d343c9d793ed13ca59bac708f134ef332e62db913"
+  },
+  "recorded_at": "2026-11-19T10:05:07.765384+00:00",
+  "version": "en02/finite-gradient/1.0.0"
+}

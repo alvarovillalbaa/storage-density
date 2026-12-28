@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "study": "en02/stanford-series-bypass/1.0.0",
+  "scope": "Exact piecewise-linear work and bus-floor crossings of permanently reconfigured series strings reconstructed from cell traces. Fixed current-shape inputs, hypothetical bypass drop and no connected-pack validation.",
+  "source": {
+    "dataset_doi": "10.17632/kxsbr4x3j2.2",
+    "parent_receipt_path": "docs/results/2026/11-25/stanford-series-cutoff-verification.json",
+    "parent_receipt_sha256": "0eaddfb75028f40b498eed8674b4511c3664aeef9089eabb2f587909962500b7",
+    "cells": 18,
+    "traces": 72,
+    "samples": 154170,
+    "model_condition_cutoff_cases": 36
+  },
+  "primary": {
+    "cell_floor_V": 3.0,
+    "cases": 12,
+    "strict_gain_bus_floor_suprema_V_rounded_range": [6.609, 16.846],
+    "ideal_bypass_by_bus_floor_V": {
+      "12": {"gain_cases": 11, "mean_gain_Wh_rounded": 4.794, "max_gain_Wh_rounded": 14.254, "mean_recovery_pct_rounded": 54.13},
+      "15": {"gain_cases": 10, "mean_gain_Wh_rounded": 2.645, "max_gain_Wh_rounded": 13.375, "mean_recovery_pct_rounded": 25.76},
+      "18": {"gain_cases": 0, "mean_gain_Wh_rounded": 0, "max_gain_Wh_rounded": 0, "mean_recovery_pct_rounded": 0}
+    },
+    "mean_gain_Wh_at_12V_with_0_10V_per_bypass_rounded": 4.455,
+    "gain_cases_at_12V_with_0_10V_per_bypass": 11,
+    "zero_loss_no_floor_closures": 36
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "frozen_files": 6,
+    "decimal_precision_digits": 72,
+    "absolute_audit_tolerance_V_Ah_Wh": "1E-48",
+    "independent_arm_endpoints": 576,
+    "independent_segments": 1430,
+    "gitless_replay": {
+      "python": "3.11.16",
+      "files": 51,
+      "bytes": 8216308,
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical": true,
+      "independent_audit_replayed": true,
+      "negative_controls_refused": 5
+    },
+    "successor_unit_tests_per_interpreter": 3,
+    "owner_unit_tests": 25,
+    "owner_native_pilot_rows_replayed": 8,
+    "owner_native_main_rows_replayed": 816,
+    "owner_git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/stanford-series-bypass-v1/freeze.json": "18dce634bcacd7dce49faac2cb09222252f95c2b20163f0aa5cea33b7ee191e0",
+    "successors/stanford-series-bypass-v1/results/first-attempt.json": "ac5ceaa11de9a248c02791fac82f14f2e8477a30620fccda05819592ed4ff95d",
+    "successors/stanford-series-bypass-v1/results/study.json": "4db712ac6c3193729d982898963b93bd3c283d03a0bac03b035c5760fb7250a1",
+    "docs/results/2026/11-26/stanford-series-bypass-findings.md": "13a2daf4cbc315ffede0c8b01ef2b476ead88f6a243d7831ca2eb9c7cc37dfe2"
+  }
+}

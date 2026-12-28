@@ -1,0 +1,3311 @@
+{
+  "counts": {
+    "distinct_horizon_targets": 36,
+    "equal_clock_rows_collapsed": 3,
+    "paired_forecasts": 252,
+    "recharge_status": {
+      "return_observed": 9,
+      "return_unobserved": 3
+    },
+    "rests": 12,
+    "samples": 3080
+  },
+  "data": [
+    {
+      "anchor_to_120min_cell_delta_C": "-11009/10000",
+      "anchor_to_120min_delta_V": "1519/10000",
+      "arms": {
+        "exponential_donor_tau": {
+          "forecast_V": [
+            "2.853777442321",
+            "2.885541316353",
+            "2.890421864888"
+          ],
+          "signed_error_V": [
+            "0.036429574921",
+            "0.030073716153",
+            "-0.011578135112"
+          ],
+          "tau_s": 900
+        },
+        "exponential_prefix": {
+          "forecast_V": [
+            "2.764369295045",
+            "2.764463334806",
+            "2.764463386846"
+          ],
+          "signed_error_V": [
+            "-0.052978572355",
+            "-0.091004265394",
+            "-0.137536613154"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_donor_tau": {
+          "forecast_V": [
+            "2.813156869335",
+            "2.843432745494",
+            "2.866350229452"
+          ],
+          "signed_error_V": [
+            "-0.004190998065",
+            "-0.012034854706",
+            "-0.035649770548"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_prefix": {
+          "forecast_V": [
+            "2.795752807106",
+            "2.815816159150",
+            "2.830513791737"
+          ],
+          "signed_error_V": [
+            "-0.021595060294",
+            "-0.039651441050",
+            "-0.071486208263"
+          ],
+          "tau_s": 120
+        },
+        "persistence": {
+          "forecast_V": [
+            "2.750100000000",
+            "2.750100000000",
+            "2.750100000000"
+          ],
+          "signed_error_V": [
+            "-0.067247867400",
+            "-0.105367600200",
+            "-0.151900000000"
+          ],
+          "tau_s": null
+        },
+        "pooled_donor": {
+          "forecast_V": [
+            "2.793990850000",
+            "2.819843237450",
+            "2.847000000000"
+          ],
+          "signed_error_V": [
+            "-0.023357017400",
+            "-0.035624362750",
+            "-0.055000000000"
+          ],
+          "tau_s": null
+        },
+        "same_current_donor": {
+          "forecast_V": [
+            "2.816552883000",
+            "2.854065399800",
+            "2.899800000000"
+          ],
+          "signed_error_V": [
+            "-0.000794984400",
+            "-0.001402200400",
+            "-0.002200000000"
+          ],
+          "tau_s": null
+        }
+      },
+      "cell": "02",
+      "current_A": "1/2",
+      "discharge_step": 7,
+      "equal_clock_rows_collapsed": 1,
+      "final_hour_delta_V": "232661999/5000000000",
+      "parent_return_status": "return_observed",
+      "prefix": [
+        {
+          "cell_temperature": "71417/2500",
+          "chamber_temperature": "268293/10000",
+          "time": "1088499/50000",
+          "voltage": "26033/10000"
+        },
+        {
+          "cell_temperature": "57067/2000",
+          "chamber_temperature": "268127/10000",
+          "time": "2702499/50000",
+          "voltage": "1646/625"
+        },
+        {
+          "cell_temperature": "284501/10000",
+          "chamber_temperature": "267961/10000",
+          "time": "5691999/50000",
+          "voltage": "13319/5000"
+        },
+        {
+          "cell_temperature": "283333/10000",
+          "chamber_temperature": "267961/10000",
+          "time": "11661999/50000",
+          "voltage": "1686/625"
+        },
+        {
+          "cell_temperature": "282333/10000",
+          "chamber_temperature": "268293/10000",
+          "time": "17661999/50000",
+          "voltage": "27199/10000"
+        },
+        {
+          "cell_temperature": "139999/5000",
+          "chamber_temperature": "267961/10000",
+          "time": "29661999/50000",
+          "voltage": "27501/10000"
+        }
+      ],
+      "reference": [
+        {
+          "cell_temperature": "136690053833/5000000000",
+          "chamber_temperature": "66958101361/2500000000",
+          "time": "1800",
+          "voltage": "14086739337/5000000000"
+        },
+        {
+          "cell_temperature": "67581/2500",
+          "chamber_temperature": "267463/10000",
+          "time": "3600",
+          "voltage": "14277338001/5000000000"
+        },
+        {
+          "cell_temperature": "268989/10000",
+          "chamber_temperature": "267463/10000",
+          "time": "7200",
+          "voltage": "1451/500"
+        }
+      ],
+      "rest_samples": 254
+    },
+    {
+      "anchor_to_120min_cell_delta_C": "-44697/10000",
+      "anchor_to_120min_delta_V": "913/10000",
+      "arms": {
+        "exponential_donor_tau": {
+          "forecast_V": [
+            "2.996982306958",
+            "3.018178127332",
+            "3.021434884678"
+          ],
+          "signed_error_V": [
+            "0.030642506958",
+            "0.025958227332",
+            "0.003934884678"
+          ],
+          "tau_s": 900
+        },
+        "exponential_prefix": {
+          "forecast_V": [
+            "2.927232433411",
+            "2.927232472437",
+            "2.927232472437"
+          ],
+          "signed_error_V": [
+            "-0.039107366589",
+            "-0.064987427563",
+            "-0.090267527563"
+          ],
+          "tau_s": 120
+        },
+        "inverse_root_donor_tau": {
+          "forecast_V": [
+            "2.969277458048",
+            "2.989442745382",
+            "3.004706965864"
+          ],
+          "signed_error_V": [
+            "0.002937658048",
+            "-0.002777154618",
+            "-0.012793034136"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_prefix": {
+          "forecast_V": [
+            "2.950036157001",
+            "2.959710419901",
+            "2.966675612500"
+          ],
+          "signed_error_V": [
+            "-0.016303642999",
+            "-0.032509480099",
+            "-0.050824387500"
+          ],
+          "tau_s": 60
+        },
+        "persistence": {
+          "forecast_V": [
+            "2.926200000000",
+            "2.926200000000",
+            "2.926200000000"
+          ],
+          "signed_error_V": [
+            "-0.040139800000",
+            "-0.066019900000",
+            "-0.091300000000"
+          ],
+          "tau_s": null
+        },
+        "pooled_donor": {
+          "forecast_V": [
+            "2.970090850000",
+            "2.995943237450",
+            "3.023100000000"
+          ],
+          "signed_error_V": [
+            "0.003751050000",
+            "0.003723337450",
+            "0.005600000000"
+          ],
+          "tau_s": null
+        },
+        "same_current_donor": {
+          "forecast_V": [
+            "2.964098000200",
+            "2.988779566700",
+            "3.012700000000"
+          ],
+          "signed_error_V": [
+            "-0.002241799800",
+            "-0.003440333300",
+            "-0.004800000000"
+          ],
+          "tau_s": null
+        }
+      },
+      "cell": "02",
+      "current_A": "5/2",
+      "discharge_step": 12,
+      "equal_clock_rows_collapsed": 0,
+      "final_hour_delta_V": "252801/10000000",
+      "parent_return_status": "return_observed",
+      "prefix": [
+        {
+          "cell_temperature": "172063/5000",
+          "chamber_temperature": "271281/10000",
+          "time": "1199499/50000",
+          "voltage": "28209/10000"
+        },
+        {
+          "cell_temperature": "21457/625",
+          "chamber_temperature": "271281/10000",
+          "time": "1338/25",
+          "voltage": "28511/10000"
+        },
+        {
+          "cell_temperature": "170191/5000",
+          "chamber_temperature": "270949/10000",
+          "time": "9801/100",
+          "voltage": "14357/5000"
+        },
+        {
+          "cell_temperature": "166691/5000",
+          "chamber_temperature": "54223/2000",
+          "time": "21801/100",
+          "voltage": "28957/10000"
+        },
+        {
+          "cell_temperature": "326057/10000",
+          "chamber_temperature": "270783/10000",
+          "time": "33801/100",
+          "voltage": "2909/1000"
+        },
+        {
+          "cell_temperature": "156843/5000",
+          "chamber_temperature": "54057/2000",
+          "time": "57801/100",
+          "voltage": "14631/5000"
+        }
+      ],
+      "reference": [
+        {
+          "cell_temperature": "282632767/10000000",
+          "chamber_temperature": "134168661/5000000",
+          "time": "1800",
+          "voltage": "14831699/5000000"
+        },
+        {
+          "cell_temperature": "135579/5000",
+          "chamber_temperature": "267961/10000",
+          "time": "3600",
+          "voltage": "29922199/10000000"
+        },
+        {
+          "cell_temperature": "268989/10000",
+          "chamber_temperature": "267463/10000",
+          "time": "7200",
+          "voltage": "1207/400"
+        }
+      ],
+      "rest_samples": 261
+    },
+    {
+      "anchor_to_120min_cell_delta_C": "-98597/10000",
+      "anchor_to_120min_delta_V": "103/1250",
+      "arms": {
+        "exponential_donor_tau": {
+          "forecast_V": [
+            "2.999550857388",
+            "3.020007076975",
+            "3.023150193978"
+          ],
+          "signed_error_V": [
+            "0.030345524388",
+            "0.028226010375",
+            "0.009750193978"
+          ],
+          "tau_s": 900
+        },
+        "exponential_prefix": {
+          "forecast_V": [
+            "2.940792101660",
+            "2.940852054133",
+            "2.940852087310"
+          ],
+          "signed_error_V": [
+            "-0.028413231340",
+            "-0.050929012467",
+            "-0.072547912690"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_donor_tau": {
+          "forecast_V": [
+            "2.972646553340",
+            "2.992066439825",
+            "3.006766425208"
+          ],
+          "signed_error_V": [
+            "0.003441220340",
+            "0.000285373225",
+            "-0.006633574792"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_prefix": {
+          "forecast_V": [
+            "2.954175042066",
+            "2.963539597466",
+            "2.970281809523"
+          ],
+          "signed_error_V": [
+            "-0.015030290934",
+            "-0.028241469134",
+            "-0.043118190477"
+          ],
+          "tau_s": 60
+        },
+        "persistence": {
+          "forecast_V": [
+            "2.931000000000",
+            "2.931000000000",
+            "2.931000000000"
+          ],
+          "signed_error_V": [
+            "-0.038205333000",
+            "-0.060781066600",
+            "-0.082400000000"
+          ],
+          "tau_s": null
+        },
+        "pooled_donor": {
+          "forecast_V": [
+            "2.974890850000",
+            "3.000743237450",
+            "3.027900000000"
+          ],
+          "signed_error_V": [
+            "0.005685517000",
+            "0.008962170850",
+            "0.014500000000"
+          ],
+          "tau_s": null
+        },
+        "same_current_donor": {
+          "forecast_V": [
+            "2.968150649900",
+            "2.990135049900",
+            "3.011400000000"
+          ],
+          "signed_error_V": [
+            "-0.001054683100",
+            "-0.001646016700",
+            "-0.002000000000"
+          ],
+          "tau_s": null
+        }
+      },
+      "cell": "02",
+      "current_A": "5",
+      "discharge_step": 17,
+      "equal_clock_rows_collapsed": 0,
+      "final_hour_delta_V": "108094667/5000000000",
+      "parent_return_status": "return_observed",
+      "prefix": [
+        {
+          "cell_temperature": "436853/10000",
+          "chamber_temperature": "275597/10000",
+          "time": "1448499/50000",
+          "voltage": "28353/10000"
+        },
+        {
+          "cell_temperature": "434937/10000",
+          "chamber_temperature": "275597/10000",
+          "time": "2528001/50000",
+          "voltage": "28557/10000"
+        },
+        {
+          "cell_temperature": "53349/1250",
+          "chamber_temperature": "275099/10000",
+          "time": "4784001/50000",
+          "voltage": "28759/10000"
+        },
+        {
+          "cell_temperature": "204931/5000",
+          "chamber_temperature": "54887/2000",
+          "time": "10784001/50000",
+          "voltage": "29001/10000"
+        },
+        {
+          "cell_temperature": "3941/100",
+          "chamber_temperature": "54721/2000",
+          "time": "16784001/50000",
+          "voltage": "1821/625"
+        },
+        {
+          "cell_temperature": "22922/625",
+          "chamber_temperature": "10911/400",
+          "time": "28784001/50000",
+          "voltage": "2931/1000"
+        }
+      ],
+      "reference": [
+        {
+          "cell_temperature": "74458726139/2500000000",
+          "chamber_temperature": "67314392639/2500000000",
+          "time": "1800",
+          "voltage": "2969205333/1000000000"
+        },
+        {
+          "cell_temperature": "273993/10000",
+          "chamber_temperature": "66857892639/2500000000",
+          "time": "3600",
+          "voltage": "14958905333/5000000000"
+        },
+        {
+          "cell_temperature": "53631/2000",
+          "chamber_temperature": "266799/10000",
+          "time": "7200",
+          "voltage": "15067/5000"
+        }
+      ],
+      "rest_samples": 256
+    },
+    {
+      "anchor_to_120min_cell_delta_C": "-145139/5000",
+      "anchor_to_120min_delta_V": "353/5000",
+      "arms": {
+        "exponential_donor_tau": {
+          "forecast_V": [
+            "3.014497628858",
+            "3.032992039895",
+            "3.035833723205"
+          ],
+          "signed_error_V": [
+            "0.027102029258",
+            "0.026344240095",
+            "0.011833723205"
+          ],
+          "tau_s": 900
+        },
+        "exponential_prefix": {
+          "forecast_V": [
+            "2.962016774867",
+            "2.962071684310",
+            "2.962071714697"
+          ],
+          "signed_error_V": [
+            "-0.025378824733",
+            "-0.044576115490",
+            "-0.061928285303"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_donor_tau": {
+          "forecast_V": [
+            "2.990744767253",
+            "3.008437687409",
+            "3.021830436530"
+          ],
+          "signed_error_V": [
+            "0.003349167653",
+            "0.001789887609",
+            "-0.002169563470"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_prefix": {
+          "forecast_V": [
+            "2.974224548292",
+            "2.982792368094",
+            "2.988960953307"
+          ],
+          "signed_error_V": [
+            "-0.013171051308",
+            "-0.023855431706",
+            "-0.035039046693"
+          ],
+          "tau_s": 60
+        },
+        "persistence": {
+          "forecast_V": [
+            "2.953400000000",
+            "2.953400000000",
+            "2.953400000000"
+          ],
+          "signed_error_V": [
+            "-0.033995599600",
+            "-0.053247799800",
+            "-0.070600000000"
+          ],
+          "tau_s": null
+        },
+        "pooled_donor": {
+          "forecast_V": [
+            "2.997290850000",
+            "3.023143237450",
+            "3.050300000000"
+          ],
+          "signed_error_V": [
+            "0.009895250400",
+            "0.016495437650",
+            "0.026300000000"
+          ],
+          "tau_s": null
+        },
+        "same_current_donor": {
+          "forecast_V": [
+            "2.987461866900",
+            "3.006692933400",
+            "3.024400000000"
+          ],
+          "signed_error_V": [
+            "0.000066267300",
+            "0.000045133600",
+            "0.000400000000"
+          ],
+          "tau_s": null
+        }
+      },
+      "cell": "02",
+      "current_A": "15/2",
+      "discharge_step": 22,
+      "equal_clock_rows_collapsed": 0,
+      "final_hour_delta_V": "86761001/5000000000",
+      "parent_return_status": "return_unobserved",
+      "prefix": [
+        {
+          "cell_temperature": "544771/10000",
+          "chamber_temperature": "281241/10000",
+          "time": "1410999/50000",
+          "voltage": "28653/10000"
+        },
+        {
+          "cell_temperature": "269407/5000",
+          "chamber_temperature": "56049/2000",
+          "time": "2633499/50000",
+          "voltage": "3607/1250"
+        },
+        {
+          "cell_temperature": "264391/5000",
+          "chamber_temperature": "280411/10000",
+          "time": "5261001/50000",
+          "voltage": "29049/10000"
+        },
+        {
+          "cell_temperature": "498661/10000",
+          "chamber_temperature": "278751/10000",
+          "time": "11261001/50000",
+          "voltage": "5851/2000"
+        },
+        {
+          "cell_temperature": "472469/10000",
+          "chamber_temperature": "278087/10000",
+          "time": "17261001/50000",
+          "voltage": "29377/10000"
+        },
+        {
+          "cell_temperature": "86061/2000",
+          "chamber_temperature": "275929/10000",
+          "time": "29261001/50000",
+          "voltage": "14767/5000"
+        }
+      ],
+      "reference": [
+        {
+          "cell_temperature": "39548439843/1250000000",
+          "chamber_temperature": "33702929361/1250000000",
+          "time": "1800",
+          "voltage": "7468488999/2500000000"
+        },
+        {
+          "cell_temperature": "138498971111/5000000000",
+          "chamber_temperature": "267463/10000",
+          "time": "3600",
+          "voltage": "15033238999/5000000000"
+        },
+        {
+          "cell_temperature": "140027/10000",
+          "chamber_temperature": "34393/2500",
+          "time": "7200",
+          "voltage": "378/125"
+        }
+      ],
+      "rest_samples": 254
+    },
+    {
+      "anchor_to_120min_cell_delta_C": "-4413/5000",
+      "anchor_to_120min_delta_V": "1519/10000",
+      "arms": {
+        "exponential_donor_tau": {
+          "forecast_V": [
+            "2.853716306263",
+            "2.884862682081",
+            "2.889648351447"
+          ],
+          "signed_error_V": [
+            "0.035849206263",
+            "0.029055082081",
+            "-0.012951648553"
+          ],
+          "tau_s": 900
+        },
+        "exponential_prefix": {
+          "forecast_V": [
+            "2.765095680431",
+            "2.765187111921",
+            "2.765187162519"
+          ],
+          "signed_error_V": [
+            "-0.052771419569",
+            "-0.090620488079",
+            "-0.137412837481"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_donor_tau": {
+          "forecast_V": [
+            "2.813174835441",
+            "2.842734786157",
+            "2.865110346580"
+          ],
+          "signed_error_V": [
+            "-0.004692264559",
+            "-0.013072813843",
+            "-0.037489653420"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_prefix": {
+          "forecast_V": [
+            "2.796040295528",
+            "2.815653217786",
+            "2.830020883002"
+          ],
+          "signed_error_V": [
+            "-0.021826804472",
+            "-0.040154382214",
+            "-0.072579116998"
+          ],
+          "tau_s": 120
+        },
+        "persistence": {
+          "forecast_V": [
+            "2.750700000000",
+            "2.750700000000",
+            "2.750700000000"
+          ],
+          "signed_error_V": [
+            "-0.067167100000",
+            "-0.105107600000",
+            "-0.151900000000"
+          ],
+          "tau_s": null
+        },
+        "pooled_donor": {
+          "forecast_V": [
+            "2.795496758275",
+            "2.821773629125",
+            "2.849112500000"
+          ],
+          "signed_error_V": [
+            "-0.022370341725",
+            "-0.034033970875",
+            "-0.053487500000"
+          ],
+          "tau_s": null
+        },
+        "same_current_donor": {
+          "forecast_V": [
+            "2.817193266700",
+            "2.854795399900",
+            "2.900400000000"
+          ],
+          "signed_error_V": [
+            "-0.000673833300",
+            "-0.001012200100",
+            "-0.002200000000"
+          ],
+          "tau_s": null
+        }
+      },
+      "cell": "03",
+      "current_A": "1/2",
+      "discharge_step": 7,
+      "equal_clock_rows_collapsed": 1,
+      "final_hour_delta_V": "116981/2500000",
+      "parent_return_status": "return_observed",
+      "prefix": [
+        {
+          "cell_temperature": "698/25",
+          "chamber_temperature": "268127/10000",
+          "time": "2727/100",
+          "voltage": "13067/5000"
+        },
+        {
+          "cell_temperature": "279033/10000",
+          "chamber_temperature": "268127/10000",
+          "time": "99/2",
+          "voltage": "1646/625"
+        },
+        {
+          "cell_temperature": "278867/10000",
+          "chamber_temperature": "267961/10000",
+          "time": "10683/100",
+          "voltage": "26639/10000"
+        },
+        {
+          "cell_temperature": "276869/10000",
+          "chamber_temperature": "268127/10000",
+          "time": "22443/100",
+          "voltage": "26981/10000"
+        },
+        {
+          "cell_temperature": "27587/1000",
+          "chamber_temperature": "268127/10000",
+          "time": "34443/100",
+          "voltage": "27207/10000"
+        },
+        {
+          "cell_temperature": "54741/2000",
+          "chamber_temperature": "53559/2000",
+          "time": "58443/100",
+          "voltage": "27507/10000"
+        }
+      ],
+      "reference": [
+        {
+          "cell_temperature": "26821/1000",
+          "chamber_temperature": "133768269/5000000",
+          "time": "1800",
+          "voltage": "28178671/10000000"
+        },
+        {
+          "cell_temperature": "132523/5000",
+          "chamber_temperature": "133774577/5000000",
+          "time": "3600",
+          "voltage": "7139519/2500000"
+        },
+        {
+          "cell_temperature": "264879/10000",
+          "chamber_temperature": "267463/10000",
+          "time": "7200",
+          "voltage": "14513/5000"
+        }
+      ],
+      "rest_samples": 255
+    },
+    {
+      "anchor_to_120min_cell_delta_C": "-3841/1000",
+      "anchor_to_120min_delta_V": "843/10000",
+      "arms": {
+        "exponential_donor_tau": {
+          "forecast_V": [
+            "3.003288669027",
+            "3.022979985645",
+            "3.026005574602"
+          ],
+          "signed_error_V": [
+            "0.027512268627",
+            "0.023167252245",
+            "0.002405574602"
+          ],
+          "tau_s": 900
+        },
+        "exponential_prefix": {
+          "forecast_V": [
+            "2.948174064628",
+            "2.948233273528",
+            "2.948233306293"
+          ],
+          "signed_error_V": [
+            "-0.027602335772",
+            "-0.051579459872",
+            "-0.075366693707"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_donor_tau": {
+          "forecast_V": [
+            "2.978607846485",
+            "2.997573426418",
+            "3.011929522062"
+          ],
+          "signed_error_V": [
+            "0.002831446085",
+            "-0.002239306982",
+            "-0.011670477938"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_prefix": {
+          "forecast_V": [
+            "2.961154761650",
+            "2.970333727797",
+            "2.976942320899"
+          ],
+          "signed_error_V": [
+            "-0.014621638750",
+            "-0.029479005603",
+            "-0.046657679101"
+          ],
+          "tau_s": 60
+        },
+        "persistence": {
+          "forecast_V": [
+            "2.939300000000",
+            "2.939300000000",
+            "2.939300000000"
+          ],
+          "signed_error_V": [
+            "-0.036476400400",
+            "-0.060512733400",
+            "-0.084300000000"
+          ],
+          "tau_s": null
+        },
+        "pooled_donor": {
+          "forecast_V": [
+            "2.984096758275",
+            "3.010373629125",
+            "3.037712500000"
+          ],
+          "signed_error_V": [
+            "0.008320357875",
+            "0.010560895725",
+            "0.014112500000"
+          ],
+          "tau_s": null
+        },
+        "same_current_donor": {
+          "forecast_V": [
+            "2.979029700000",
+            "3.004633150000",
+            "3.029300000000"
+          ],
+          "signed_error_V": [
+            "0.003253299600",
+            "0.004820416600",
+            "0.005700000000"
+          ],
+          "tau_s": null
+        }
+      },
+      "cell": "03",
+      "current_A": "5/2",
+      "discharge_step": 12,
+      "equal_clock_rows_collapsed": 0,
+      "final_hour_delta_V": "118936333/5000000000",
+      "parent_return_status": "return_observed",
+      "prefix": [
+        {
+          "cell_temperature": "83211/2500",
+          "chamber_temperature": "271281/10000",
+          "time": "2781/100",
+          "voltage": "14213/5000"
+        },
+        {
+          "cell_temperature": "332519/10000",
+          "chamber_temperature": "271281/10000",
+          "time": "2370999/50000",
+          "voltage": "28629/10000"
+        },
+        {
+          "cell_temperature": "163659/5000",
+          "chamber_temperature": "54223/2000",
+          "time": "5808999/50000",
+          "voltage": "28919/10000"
+        },
+        {
+          "cell_temperature": "32033/1000",
+          "chamber_temperature": "54223/2000",
+          "time": "11808999/50000",
+          "voltage": "29123/10000"
+        },
+        {
+          "cell_temperature": "313991/10000",
+          "chamber_temperature": "270949/10000",
+          "time": "17808999/50000",
+          "voltage": "29241/10000"
+        },
+        {
+          "cell_temperature": "30229/1000",
+          "chamber_temperature": "269953/10000",
+          "time": "29808999/50000",
+          "voltage": "29393/10000"
+        }
+      ],
+      "reference": [
+        {
+          "cell_temperature": "137330798889/5000000000",
+          "chamber_temperature": "268459/10000",
+          "time": "1800",
+          "voltage": "7439441001/2500000000"
+        },
+        {
+          "cell_temperature": "133011867611/5000000000",
+          "chamber_temperature": "66984965639/2500000000",
+          "time": "3600",
+          "voltage": "14999063667/5000000000"
+        },
+        {
+          "cell_temperature": "6597/250",
+          "chamber_temperature": "267629/10000",
+          "time": "7200",
+          "voltage": "7559/2500"
+        }
+      ],
+      "rest_samples": 263
+    },
+    {
+      "anchor_to_120min_cell_delta_C": "-4261/500",
+      "anchor_to_120min_delta_V": "783/10000",
+      "arms": {
+        "exponential_donor_tau": {
+          "forecast_V": [
+            "3.002628546847",
+            "3.022781758632",
+            "3.025878318207"
+          ],
+          "signed_error_V": [
+            "0.030975647047",
+            "0.029528858832",
+            "0.011578318207"
+          ],
+          "tau_s": 900
+        },
+        "exponential_prefix": {
+          "forecast_V": [
+            "2.936943519357",
+            "2.936943557070",
+            "2.936943557070"
+          ],
+          "signed_error_V": [
+            "-0.034709380443",
+            "-0.056309342730",
+            "-0.077356442930"
+          ],
+          "tau_s": 120
+        },
+        "inverse_root_donor_tau": {
+          "forecast_V": [
+            "2.976762078435",
+            "2.996057637419",
+            "3.010663512445"
+          ],
+          "signed_error_V": [
+            "0.005109178635",
+            "0.002804737619",
+            "-0.003636487555"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_prefix": {
+          "forecast_V": [
+            "2.954226665402",
+            "2.961512716890",
+            "2.966711854450"
+          ],
+          "signed_error_V": [
+            "-0.017426234398",
+            "-0.031740182910",
+            "-0.047588145550"
+          ],
+          "tau_s": 30
+        },
+        "persistence": {
+          "forecast_V": [
+            "2.936000000000",
+            "2.936000000000",
+            "2.936000000000"
+          ],
+          "signed_error_V": [
+            "-0.035652899800",
+            "-0.057252899800",
+            "-0.078300000000"
+          ],
+          "tau_s": null
+        },
+        "pooled_donor": {
+          "forecast_V": [
+            "2.980796758275",
+            "3.007073629125",
+            "3.034412500000"
+          ],
+          "signed_error_V": [
+            "0.009143858475",
+            "0.013820729325",
+            "0.020112500000"
+          ],
+          "tau_s": null
+        },
+        "same_current_donor": {
+          "forecast_V": [
+            "2.974426866500",
+            "2.996899133300",
+            "3.018450000000"
+          ],
+          "signed_error_V": [
+            "0.002773966700",
+            "0.003646233500",
+            "0.004150000000"
+          ],
+          "tau_s": null
+        }
+      },
+      "cell": "03",
+      "current_A": "5",
+      "discharge_step": 17,
+      "equal_clock_rows_collapsed": 0,
+      "final_hour_delta_V": "105235501/5000000000",
+      "parent_return_status": "return_observed",
+      "prefix": [
+        {
+          "cell_temperature": "419577/10000",
+          "chamber_temperature": "275597/10000",
+          "time": "2439/100",
+          "voltage": "3543/1250"
+        },
+        {
+          "cell_temperature": "415751/10000",
+          "chamber_temperature": "275597/10000",
+          "time": "5499/100",
+          "voltage": "573/200"
+        },
+        {
+          "cell_temperature": "81747/2000",
+          "chamber_temperature": "55053/2000",
+          "time": "5235501/50000",
+          "voltage": "7213/2500"
+        },
+        {
+          "cell_temperature": "389563/10000",
+          "chamber_temperature": "274269/10000",
+          "time": "11235501/50000",
+          "voltage": "2907/1000"
+        },
+        {
+          "cell_temperature": "93409/2500",
+          "chamber_temperature": "273439/10000",
+          "time": "17235501/50000",
+          "voltage": "14599/5000"
+        },
+        {
+          "cell_temperature": "348933/10000",
+          "chamber_temperature": "10911/400",
+          "time": "29235501/50000",
+          "voltage": "367/125"
+        }
+      ],
+      "reference": [
+        {
+          "cell_temperature": "143052838333/5000000000",
+          "chamber_temperature": "269123/10000",
+          "time": "1800",
+          "voltage": "14858264499/5000000000"
+        },
+        {
+          "cell_temperature": "66614848861/2500000000",
+          "chamber_temperature": "267463/10000",
+          "time": "3600",
+          "voltage": "14966264499/5000000000"
+        },
+        {
+          "cell_temperature": "263713/10000",
+          "chamber_temperature": "266799/10000",
+          "time": "7200",
+          "voltage": "30143/10000"
+        }
+      ],
+      "rest_samples": 257
+    },
+    {
+      "anchor_to_120min_cell_delta_C": "-16794/625",
+      "anchor_to_120min_delta_V": "87/1250",
+      "arms": {
+        "exponential_donor_tau": {
+          "forecast_V": [
+            "3.013247249376",
+            "3.032723608623",
+            "3.035716169180"
+          ],
+          "signed_error_V": [
+            "0.030202315776",
+            "0.030823608623",
+            "0.016116169180"
+          ],
+          "tau_s": 900
+        },
+        "exponential_prefix": {
+          "forecast_V": [
+            "2.958698918159",
+            "2.958757068115",
+            "2.958757100294"
+          ],
+          "signed_error_V": [
+            "-0.024346015441",
+            "-0.043142931885",
+            "-0.060842899706"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_donor_tau": {
+          "forecast_V": [
+            "2.988641612935",
+            "3.007299692045",
+            "3.021423023321"
+          ],
+          "signed_error_V": [
+            "0.005596679335",
+            "0.005399692045",
+            "0.001823023321"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_prefix": {
+          "forecast_V": [
+            "2.971184651688",
+            "2.980089688914",
+            "2.986501061028"
+          ],
+          "signed_error_V": [
+            "-0.011860281912",
+            "-0.021810311086",
+            "-0.033098938972"
+          ],
+          "tau_s": 60
+        },
+        "persistence": {
+          "forecast_V": [
+            "2.950000000000",
+            "2.950000000000",
+            "2.950000000000"
+          ],
+          "signed_error_V": [
+            "-0.033044933600",
+            "-0.051900000000",
+            "-0.069600000000"
+          ],
+          "tau_s": null
+        },
+        "pooled_donor": {
+          "forecast_V": [
+            "2.994796758275",
+            "3.021073629125",
+            "3.048412500000"
+          ],
+          "signed_error_V": [
+            "0.011751824675",
+            "0.019173629125",
+            "0.028812500000"
+          ],
+          "tau_s": null
+        },
+        "same_current_donor": {
+          "forecast_V": [
+            "2.984537199900",
+            "3.003966833300",
+            "3.021500000000"
+          ],
+          "signed_error_V": [
+            "0.001492266300",
+            "0.002066833300",
+            "0.001900000000"
+          ],
+          "tau_s": null
+        }
+      },
+      "cell": "03",
+      "current_A": "15/2",
+      "discharge_step": 22,
+      "equal_clock_rows_collapsed": 0,
+      "final_hour_delta_V": "177/10000",
+      "parent_return_status": "return_unobserved",
+      "prefix": [
+        {
+          "cell_temperature": "521383/10000",
+          "chamber_temperature": "281241/10000",
+          "time": "618/25",
+          "voltage": "14271/5000"
+        },
+        {
+          "cell_temperature": "259361/5000",
+          "chamber_temperature": "280743/10000",
+          "time": "2201499/50000",
+          "voltage": "5749/2000"
+        },
+        {
+          "cell_temperature": "249891/5000",
+          "chamber_temperature": "280743/10000",
+          "time": "5831499/50000",
+          "voltage": "29027/10000"
+        },
+        {
+          "cell_temperature": "470443/10000",
+          "chamber_temperature": "279083/10000",
+          "time": "11831499/50000",
+          "voltage": "14613/5000"
+        },
+        {
+          "cell_temperature": "44493/1000",
+          "chamber_temperature": "278419/10000",
+          "time": "17831499/50000",
+          "voltage": "5869/2000"
+        },
+        {
+          "cell_temperature": "200939/5000",
+          "chamber_temperature": "276427/10000",
+          "time": "29831499/50000",
+          "voltage": "59/20"
+        }
+      ],
+      "reference": [
+        {
+          "cell_temperature": "37441546389/1250000000",
+          "chamber_temperature": "33665786861/1250000000",
+          "time": "1800",
+          "voltage": "3728806167/1250000000"
+        },
+        {
+          "cell_temperature": "134095620111/5000000000",
+          "chamber_temperature": "66902588139/2500000000",
+          "time": "3600",
+          "voltage": "30019/10000"
+        },
+        {
+          "cell_temperature": "66587/5000",
+          "chamber_temperature": "136897/10000",
+          "time": "7200",
+          "voltage": "7549/2500"
+        }
+      ],
+      "rest_samples": 255
+    },
+    {
+      "anchor_to_120min_cell_delta_C": "-6609/5000",
+      "anchor_to_120min_delta_V": "59/400",
+      "arms": {
+        "exponential_donor_tau": {
+          "forecast_V": [
+            "2.847639453113",
+            "2.878702892797",
+            "2.883475818949"
+          ],
+          "signed_error_V": [
+            "0.034800787113",
+            "0.028779693197",
+            "-0.011124181051"
+          ],
+          "tau_s": 900
+        },
+        "exponential_prefix": {
+          "forecast_V": [
+            "2.760851260755",
+            "2.760944040407",
+            "2.760944091750"
+          ],
+          "signed_error_V": [
+            "-0.051987405245",
+            "-0.088979159193",
+            "-0.133655908250"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_donor_tau": {
+          "forecast_V": [
+            "2.808527310881",
+            "2.838296575784",
+            "2.860830577683"
+          ],
+          "signed_error_V": [
+            "-0.004311355119",
+            "-0.011626623816",
+            "-0.033769422317"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_prefix": {
+          "forecast_V": [
+            "2.791668912384",
+            "2.811453649496",
+            "2.825947179603"
+          ],
+          "signed_error_V": [
+            "-0.021169753616",
+            "-0.038469550104",
+            "-0.068652820397"
+          ],
+          "tau_s": 120
+        },
+        "persistence": {
+          "forecast_V": [
+            "2.747100000000",
+            "2.747100000000",
+            "2.747100000000"
+          ],
+          "signed_error_V": [
+            "-0.065738666000",
+            "-0.102823199600",
+            "-0.147500000000"
+          ],
+          "tau_s": null
+        },
+        "pooled_donor": {
+          "forecast_V": [
+            "2.791091241725",
+            "2.817123699975",
+            "2.844637500000"
+          ],
+          "signed_error_V": [
+            "-0.021747424275",
+            "-0.032799499625",
+            "-0.049962500000"
+          ],
+          "tau_s": null
+        },
+        "same_current_donor": {
+          "forecast_V": [
+            "2.814307483700",
+            "2.852337600100",
+            "2.899000000000"
+          ],
+          "signed_error_V": [
+            "0.001468817700",
+            "0.002414400500",
+            "0.004400000000"
+          ],
+          "tau_s": null
+        }
+      },
+      "cell": "04",
+      "current_A": "1/2",
+      "discharge_step": 7,
+      "equal_clock_rows_collapsed": 1,
+      "final_hour_delta_V": "111692001/2500000000",
+      "parent_return_status": "return_observed",
+      "prefix": [
+        {
+          "cell_temperature": "5689/200",
+          "chamber_temperature": "267961/10000",
+          "time": "2247/100",
+          "voltage": "13013/5000"
+        },
+        {
+          "cell_temperature": "142141/5000",
+          "chamber_temperature": "268293/10000",
+          "time": "2799/50",
+          "voltage": "26329/10000"
+        },
+        {
+          "cell_temperature": "141723/5000",
+          "chamber_temperature": "268293/10000",
+          "time": "5943/50",
+          "voltage": "5327/2000"
+        },
+        {
+          "cell_temperature": "282107/10000",
+          "chamber_temperature": "53559/2000",
+          "time": "11942001/50000",
+          "voltage": "6741/2500"
+        },
+        {
+          "cell_temperature": "2801/100",
+          "chamber_temperature": "268293/10000",
+          "time": "17942001/50000",
+          "voltage": "27181/10000"
+        },
+        {
+          "cell_temperature": "27759/1000",
+          "chamber_temperature": "268127/10000",
+          "time": "29942001/50000",
+          "voltage": "27471/10000"
+        }
+      ],
+      "reference": [
+        {
+          "cell_temperature": "269391/10000",
+          "chamber_temperature": "66867354639/2500000000",
+          "time": "1800",
+          "voltage": "1406419333/500000000"
+        },
+        {
+          "cell_temperature": "16606531507/625000000",
+          "chamber_temperature": "267463/10000",
+          "time": "3600",
+          "voltage": "7124807999/2500000000"
+        },
+        {
+          "cell_temperature": "66093/2500",
+          "chamber_temperature": "267297/10000",
+          "time": "7200",
+          "voltage": "14473/5000"
+        }
+      ],
+      "rest_samples": 254
+    },
+    {
+      "anchor_to_120min_cell_delta_C": "-55073/10000",
+      "anchor_to_120min_delta_V": "887/10000",
+      "arms": {
+        "exponential_donor_tau": {
+          "forecast_V": [
+            "2.984780075480",
+            "3.005627760064",
+            "3.008831026025"
+          ],
+          "signed_error_V": [
+            "0.029160475480",
+            "0.024681360064",
+            "0.003831026025"
+          ],
+          "tau_s": 900
+        },
+        "exponential_prefix": {
+          "forecast_V": [
+            "2.925965627557",
+            "2.926028210046",
+            "2.926028244679"
+          ],
+          "signed_error_V": [
+            "-0.029653972443",
+            "-0.054918189954",
+            "-0.078971755321"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_donor_tau": {
+          "forecast_V": [
+            "2.958434720832",
+            "2.978523626178",
+            "2.993730028911"
+          ],
+          "signed_error_V": [
+            "0.002815120832",
+            "-0.002422773822",
+            "-0.011269971089"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_prefix": {
+          "forecast_V": [
+            "2.939932122145",
+            "2.949724909263",
+            "2.956775435909"
+          ],
+          "signed_error_V": [
+            "-0.015687477855",
+            "-0.031221490737",
+            "-0.048224564091"
+          ],
+          "tau_s": 60
+        },
+        "persistence": {
+          "forecast_V": [
+            "2.916300000000",
+            "2.916300000000",
+            "2.916300000000"
+          ],
+          "signed_error_V": [
+            "-0.039319600000",
+            "-0.064646400000",
+            "-0.088700000000"
+          ],
+          "tau_s": null
+        },
+        "pooled_donor": {
+          "forecast_V": [
+            "2.960291241725",
+            "2.986323699975",
+            "3.013837500000"
+          ],
+          "signed_error_V": [
+            "0.004671641725",
+            "0.005377299975",
+            "0.008837500000"
+          ],
+          "tau_s": null
+        },
+        "same_current_donor": {
+          "forecast_V": [
+            "2.954608100200",
+            "2.979566316700",
+            "3.004100000000"
+          ],
+          "signed_error_V": [
+            "-0.001011499800",
+            "-0.001380083300",
+            "-0.000900000000"
+          ],
+          "tau_s": null
+        }
+      },
+      "cell": "04",
+      "current_A": "5/2",
+      "discharge_step": 12,
+      "equal_clock_rows_collapsed": 0,
+      "final_hour_delta_V": "30067/1250000",
+      "parent_return_status": "return_observed",
+      "prefix": [
+        {
+          "cell_temperature": "44237/1250",
+          "chamber_temperature": "271281/10000",
+          "time": "1326501/50000",
+          "voltage": "28127/10000"
+        },
+        {
+          "cell_temperature": "87821/2500",
+          "chamber_temperature": "54223/2000",
+          "time": "2979501/50000",
+          "voltage": "28431/10000"
+        },
+        {
+          "cell_temperature": "43339/1250",
+          "chamber_temperature": "271281/10000",
+          "time": "5451/50",
+          "voltage": "3579/1250"
+        },
+        {
+          "cell_temperature": "338547/10000",
+          "chamber_temperature": "270949/10000",
+          "time": "11451/50",
+          "voltage": "28859/10000"
+        },
+        {
+          "cell_temperature": "83167/2500",
+          "chamber_temperature": "54223/2000",
+          "time": "17451/50",
+          "voltage": "28991/10000"
+        },
+        {
+          "cell_temperature": "159639/5000",
+          "chamber_temperature": "270451/10000",
+          "time": "29451/50",
+          "voltage": "29163/10000"
+        }
+      ],
+      "reference": [
+        {
+          "cell_temperature": "142018573/5000000",
+          "chamber_temperature": "67171439/2500000",
+          "time": "1800",
+          "voltage": "7389049/2500000"
+        },
+        {
+          "cell_temperature": "134413939/5000000",
+          "chamber_temperature": "53559/2000",
+          "time": "3600",
+          "voltage": "3726183/1250000"
+        },
+        {
+          "cell_temperature": "52841/2000",
+          "chamber_temperature": "267629/10000",
+          "time": "7200",
+          "voltage": "601/200"
+        }
+      ],
+      "rest_samples": 261
+    },
+    {
+      "anchor_to_120min_cell_delta_C": "-117949/10000",
+      "anchor_to_120min_delta_V": "33/400",
+      "arms": {
+        "exponential_donor_tau": {
+          "forecast_V": [
+            "2.991256566648",
+            "3.012154634828",
+            "3.015365642274"
+          ],
+          "signed_error_V": [
+            "0.031708166648",
+            "0.030237434828",
+            "0.011965642274"
+          ],
+          "tau_s": 900
+        },
+        "exponential_prefix": {
+          "forecast_V": [
+            "2.930987710739",
+            "2.931048675657",
+            "2.931048709394"
+          ],
+          "signed_error_V": [
+            "-0.028560689261",
+            "-0.050868524343",
+            "-0.072351290606"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_donor_tau": {
+          "forecast_V": [
+            "2.963545860991",
+            "2.983329185982",
+            "2.998304278056"
+          ],
+          "signed_error_V": [
+            "0.003997460991",
+            "0.001411985982",
+            "-0.005095721944"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_prefix": {
+          "forecast_V": [
+            "2.944594441325",
+            "2.954112797677",
+            "2.960965742021"
+          ],
+          "signed_error_V": [
+            "-0.014953958675",
+            "-0.027804402323",
+            "-0.042434257979"
+          ],
+          "tau_s": 60
+        },
+        "persistence": {
+          "forecast_V": [
+            "2.920900000000",
+            "2.920900000000",
+            "2.920900000000"
+          ],
+          "signed_error_V": [
+            "-0.038648400000",
+            "-0.061017200000",
+            "-0.082500000000"
+          ],
+          "tau_s": null
+        },
+        "pooled_donor": {
+          "forecast_V": [
+            "2.964891241725",
+            "2.990923699975",
+            "3.018437500000"
+          ],
+          "signed_error_V": [
+            "0.005342841725",
+            "0.009006499975",
+            "0.015037500000"
+          ],
+          "tau_s": null
+        },
+        "same_current_donor": {
+          "forecast_V": [
+            "2.957829116400",
+            "2.979916983200",
+            "3.001250000000"
+          ],
+          "signed_error_V": [
+            "-0.001719283600",
+            "-0.002000216800",
+            "-0.002150000000"
+          ],
+          "tau_s": null
+        }
+      },
+      "cell": "04",
+      "current_A": "5",
+      "discharge_step": 17,
+      "equal_clock_rows_collapsed": 0,
+      "final_hour_delta_V": "53707/2500000",
+      "parent_return_status": "return_observed",
+      "prefix": [
+        {
+          "cell_temperature": "228651/5000",
+          "chamber_temperature": "275929/10000",
+          "time": "1446501/50000",
+          "voltage": "5647/2000"
+        },
+        {
+          "cell_temperature": "227209/5000",
+          "chamber_temperature": "55219/2000",
+          "time": "2493/50",
+          "voltage": "711/250"
+        },
+        {
+          "cell_temperature": "447689/10000",
+          "chamber_temperature": "275763/10000",
+          "time": "4629/50",
+          "voltage": "28643/10000"
+        },
+        {
+          "cell_temperature": "26769/625",
+          "chamber_temperature": "275597/10000",
+          "time": "10629/50",
+          "voltage": "28891/10000"
+        },
+        {
+          "cell_temperature": "411481/10000",
+          "chamber_temperature": "275099/10000",
+          "time": "16629/50",
+          "voltage": "3629/1250"
+        },
+        {
+          "cell_temperature": "381819/10000",
+          "chamber_temperature": "273107/10000",
+          "time": "28629/50",
+          "voltage": "29209/10000"
+        }
+      ],
+      "reference": [
+        {
+          "cell_temperature": "151747579/5000000",
+          "chamber_temperature": "53891/2000",
+          "time": "1800",
+          "voltage": "7398871/2500000"
+        },
+        {
+          "cell_temperature": "272403/10000",
+          "chamber_temperature": "16707847/625000",
+          "time": "3600",
+          "voltage": "7454793/2500000"
+        },
+        {
+          "cell_temperature": "26387/1000",
+          "chamber_temperature": "53393/2000",
+          "time": "7200",
+          "voltage": "15017/5000"
+        }
+      ],
+      "rest_samples": 256
+    },
+    {
+      "anchor_to_120min_cell_delta_C": "-80533/2500",
+      "anchor_to_120min_delta_V": "181/2500",
+      "arms": {
+        "exponential_donor_tau": {
+          "forecast_V": [
+            "3.010575152244",
+            "3.030277084527",
+            "3.033304304590"
+          ],
+          "signed_error_V": [
+            "0.031296352044",
+            "0.031391217727",
+            "0.016704304590"
+          ],
+          "tau_s": 900
+        },
+        "exponential_prefix": {
+          "forecast_V": [
+            "2.953675729893",
+            "2.953732885993",
+            "2.953732917622"
+          ],
+          "signed_error_V": [
+            "-0.025603070307",
+            "-0.045152980807",
+            "-0.062867082378"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_donor_tau": {
+          "forecast_V": [
+            "2.984262001929",
+            "3.002832423679",
+            "3.016889402255"
+          ],
+          "signed_error_V": [
+            "0.004983201729",
+            "0.003946556879",
+            "0.000289402255"
+          ],
+          "tau_s": 240
+        },
+        "inverse_root_prefix": {
+          "forecast_V": [
+            "2.966198342467",
+            "2.975027648215",
+            "2.981384495830"
+          ],
+          "signed_error_V": [
+            "-0.013080457733",
+            "-0.023858218585",
+            "-0.035215504170"
+          ],
+          "tau_s": 60
+        },
+        "persistence": {
+          "forecast_V": [
+            "2.944200000000",
+            "2.944200000000",
+            "2.944200000000"
+          ],
+          "signed_error_V": [
+            "-0.035078800200",
+            "-0.054685866800",
+            "-0.072400000000"
+          ],
+          "tau_s": null
+        },
+        "pooled_donor": {
+          "forecast_V": [
+            "2.988191241725",
+            "3.014223699975",
+            "3.041737500000"
+          ],
+          "signed_error_V": [
+            "0.008912441525",
+            "0.015337833175",
+            "0.025137500000"
+          ],
+          "tau_s": null
+        },
+        "same_current_donor": {
+          "forecast_V": [
+            "2.977720266600",
+            "2.996773899900",
+            "3.014300000000"
+          ],
+          "signed_error_V": [
+            "-0.001558533600",
+            "-0.002111966900",
+            "-0.002300000000"
+          ],
+          "tau_s": null
+        }
+      },
+      "cell": "04",
+      "current_A": "15/2",
+      "discharge_step": 22,
+      "equal_clock_rows_collapsed": 0,
+      "final_hour_delta_V": "44285333/2500000000",
+      "parent_return_status": "return_unobserved",
+      "prefix": [
+        {
+          "cell_temperature": "2899/50",
+          "chamber_temperature": "56381/2000",
+          "time": "513/20",
+          "voltage": "2851/1000"
+        },
+        {
+          "cell_temperature": "286991/5000",
+          "chamber_temperature": "282071/10000",
+          "time": "2316999/50000",
+          "voltage": "28711/10000"
+        },
+        {
+          "cell_temperature": "561403/10000",
+          "chamber_temperature": "282071/10000",
+          "time": "4605999/50000",
+          "voltage": "14457/5000"
+        },
+        {
+          "cell_temperature": "26537/500",
+          "chamber_temperature": "11243/400",
+          "time": "10605999/50000",
+          "voltage": "29149/10000"
+        },
+        {
+          "cell_temperature": "125373/2500",
+          "chamber_temperature": "280577/10000",
+          "time": "16605999/50000",
+          "voltage": "29277/10000"
+        },
+        {
+          "cell_temperature": "28321/625",
+          "chamber_temperature": "278087/10000",
+          "time": "28605999/50000",
+          "voltage": "14721/5000"
+        }
+      ],
+      "reference": [
+        {
+          "cell_temperature": "163015367061/5000000000",
+          "chamber_temperature": "270119/10000",
+          "time": "1800",
+          "voltage": "14896394001/5000000000"
+        },
+        {
+          "cell_temperature": "69239118583/2500000000",
+          "chamber_temperature": "267463/10000",
+          "time": "3600",
+          "voltage": "7497214667/2500000000"
+        },
+        {
+          "cell_temperature": "32751/2500",
+          "chamber_temperature": "135039/10000",
+          "time": "7200",
+          "voltage": "15083/5000"
+        }
+      ],
+      "rest_samples": 254
+    }
+  ],
+  "folds": {
+    "02": {
+      "donor_cells": [
+        "03",
+        "04"
+      ],
+      "donor_tau_s": {
+        "exponential": 900,
+        "inverse_root": 240
+      }
+    },
+    "03": {
+      "donor_cells": [
+        "02",
+        "04"
+      ],
+      "donor_tau_s": {
+        "exponential": 900,
+        "inverse_root": 240
+      }
+    },
+    "04": {
+      "donor_cells": [
+        "02",
+        "03"
+      ],
+      "donor_tau_s": {
+        "exponential": 900,
+        "inverse_root": 240
+      }
+    }
+  },
+  "forecast_targets_s": [
+    1800,
+    3600,
+    7200
+  ],
+  "freeze_sha256": "d1e16d835a9da6ac97dd2d3685cc956ef4571c3d6de54eeba7c186d28aad79b0",
+  "status": "PASS",
+  "summary": {
+    "all": {
+      "all": {
+        "exponential_donor_tau": {
+          "1800": {
+            "MAE_V": "0.031335404544",
+            "bias_V": "0.031335404544",
+            "n": 12,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.036429574921"
+          },
+          "3600": {
+            "MAE_V": "0.028188891796",
+            "bias_V": "0.028188891796",
+            "n": 12,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.031391217727"
+          },
+          "7200": {
+            "MAE_V": "0.010314483455",
+            "bias_V": "0.004372156002",
+            "n": 12,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.016704304590"
+          }
+        },
+        "exponential_prefix": {
+          "1800": {
+            "MAE_V": "0.035092690292",
+            "bias_V": "-0.035092690292",
+            "n": 12,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.052978572355"
+          },
+          "3600": {
+            "MAE_V": "0.061088991482",
+            "bias_V": "-0.061088991482",
+            "n": 12,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.091004265394"
+          },
+          "7200": {
+            "MAE_V": "0.088425437424",
+            "bias_V": "-0.088425437424",
+            "n": 12,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.137536613154"
+          }
+        },
+        "inverse_root_donor_tau": {
+          "1800": {
+            "MAE_V": "0.004021312616",
+            "bias_V": "0.001822209659",
+            "n": 12,
+            "within_5mV": 10,
+            "worst_absolute_error_V": "0.005596679335"
+          },
+          "3600": {
+            "MAE_V": "0.004984313429",
+            "bias_V": "-0.002377941202",
+            "n": 12,
+            "within_5mV": 8,
+            "worst_absolute_error_V": "0.013072813843"
+          },
+          "7200": {
+            "MAE_V": "0.013524175232",
+            "bias_V": "-0.013172104303",
+            "n": 12,
+            "within_5mV": 4,
+            "worst_absolute_error_V": "0.037489653420"
+          }
+        },
+        "inverse_root_prefix": {
+          "1800": {
+            "MAE_V": "0.016393887745",
+            "bias_V": "-0.016393887745",
+            "n": 12,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.021826804472"
+          },
+          "3600": {
+            "MAE_V": "0.030732947129",
+            "bias_V": "-0.030732947129",
+            "n": 12,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.040154382214"
+          },
+          "7200": {
+            "MAE_V": "0.049576571683",
+            "bias_V": "-0.049576571683",
+            "n": 12,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.072579116998"
+          }
+        },
+        "persistence": {
+          "1800": {
+            "MAE_V": "0.044226283333",
+            "bias_V": "-0.044226283333",
+            "n": 12,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.067247867400"
+          },
+          "3600": {
+            "MAE_V": "0.070280188850",
+            "bias_V": "-0.070280188850",
+            "n": 12,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.105367600200"
+          },
+          "7200": {
+            "MAE_V": "0.097616666667",
+            "bias_V": "-0.097616666667",
+            "n": 12,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.151900000000"
+          }
+        },
+        "pooled_donor": {
+          "1800": {
+            "MAE_V": "0.011245797233",
+            "bias_V": "0E-12",
+            "n": 12,
+            "within_5mV": 2,
+            "worst_absolute_error_V": "0.023357017400"
+          },
+          "3600": {
+            "MAE_V": "0.017076305542",
+            "bias_V": "0E-12",
+            "n": 12,
+            "within_5mV": 1,
+            "worst_absolute_error_V": "0.035624362750"
+          },
+          "7200": {
+            "MAE_V": "0.026408333333",
+            "bias_V": "0E-12",
+            "n": 12,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.055000000000"
+          }
+        },
+        "same_current_donor": {
+          "1800": {
+            "MAE_V": "0.001509102933",
+            "bias_V": "0E-12",
+            "n": 12,
+            "within_5mV": 12,
+            "worst_absolute_error_V": "0.003253299600"
+          },
+          "3600": {
+            "MAE_V": "0.002165502917",
+            "bias_V": "0E-12",
+            "n": 12,
+            "within_5mV": 12,
+            "worst_absolute_error_V": "0.004820416600"
+          },
+          "7200": {
+            "MAE_V": "0.002758333333",
+            "bias_V": "0E-12",
+            "n": 12,
+            "within_5mV": 11,
+            "worst_absolute_error_V": "0.005700000000"
+          }
+        }
+      }
+    },
+    "cell": {
+      "02": {
+        "exponential_donor_tau": {
+          "1800": {
+            "MAE_V": "0.031129908881",
+            "bias_V": "0.031129908881",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.036429574921"
+          },
+          "3600": {
+            "MAE_V": "0.027650548489",
+            "bias_V": "0.027650548489",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.030073716153"
+          },
+          "7200": {
+            "MAE_V": "0.009274234243",
+            "bias_V": "0.003485166687",
+            "n": 4,
+            "within_5mV": 1,
+            "worst_absolute_error_V": "0.011833723205"
+          }
+        },
+        "exponential_prefix": {
+          "1800": {
+            "MAE_V": "0.036469498754",
+            "bias_V": "-0.036469498754",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.052978572355"
+          },
+          "3600": {
+            "MAE_V": "0.062874205229",
+            "bias_V": "-0.062874205229",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.091004265394"
+          },
+          "7200": {
+            "MAE_V": "0.090570084678",
+            "bias_V": "-0.090570084678",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.137536613154"
+          }
+        },
+        "inverse_root_donor_tau": {
+          "1800": {
+            "MAE_V": "0.003479761026",
+            "bias_V": "0.001384261994",
+            "n": 4,
+            "within_5mV": 4,
+            "worst_absolute_error_V": "0.004190998065"
+          },
+          "3600": {
+            "MAE_V": "0.004221817539",
+            "bias_V": "-0.003184187122",
+            "n": 4,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.012034854706"
+          },
+          "7200": {
+            "MAE_V": "0.014311485737",
+            "bias_V": "-0.014311485737",
+            "n": 4,
+            "within_5mV": 1,
+            "worst_absolute_error_V": "0.035649770548"
+          }
+        },
+        "inverse_root_prefix": {
+          "1800": {
+            "MAE_V": "0.016525011384",
+            "bias_V": "-0.016525011384",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.021595060294"
+          },
+          "3600": {
+            "MAE_V": "0.031064455497",
+            "bias_V": "-0.031064455497",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.039651441050"
+          },
+          "7200": {
+            "MAE_V": "0.050116958233",
+            "bias_V": "-0.050116958233",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.071486208263"
+          }
+        },
+        "persistence": {
+          "1800": {
+            "MAE_V": "0.044897150000",
+            "bias_V": "-0.044897150000",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.067247867400"
+          },
+          "3600": {
+            "MAE_V": "0.071354091650",
+            "bias_V": "-0.071354091650",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.105367600200"
+          },
+          "7200": {
+            "MAE_V": "0.099050000000",
+            "bias_V": "-0.099050000000",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.151900000000"
+          }
+        },
+        "pooled_donor": {
+          "1800": {
+            "MAE_V": "0.010672208700",
+            "bias_V": "-0.001006300000",
+            "n": 4,
+            "within_5mV": 1,
+            "worst_absolute_error_V": "0.023357017400"
+          },
+          "3600": {
+            "MAE_V": "0.016201327175",
+            "bias_V": "-0.001610854200",
+            "n": 4,
+            "within_5mV": 1,
+            "worst_absolute_error_V": "0.035624362750"
+          },
+          "7200": {
+            "MAE_V": "0.025350000000",
+            "bias_V": "-0.002150000000",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.055000000000"
+          }
+        },
+        "same_current_donor": {
+          "1800": {
+            "MAE_V": "0.001039433650",
+            "bias_V": "-0.001006300000",
+            "n": 4,
+            "within_5mV": 4,
+            "worst_absolute_error_V": "0.002241799800"
+          },
+          "3600": {
+            "MAE_V": "0.001633421000",
+            "bias_V": "-0.001610854200",
+            "n": 4,
+            "within_5mV": 4,
+            "worst_absolute_error_V": "0.003440333300"
+          },
+          "7200": {
+            "MAE_V": "0.002350000000",
+            "bias_V": "-0.002150000000",
+            "n": 4,
+            "within_5mV": 4,
+            "worst_absolute_error_V": "0.004800000000"
+          }
+        }
+      },
+      "03": {
+        "exponential_donor_tau": {
+          "1800": {
+            "MAE_V": "0.031134859428",
+            "bias_V": "0.031134859428",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.035849206263"
+          },
+          "3600": {
+            "MAE_V": "0.028143700445",
+            "bias_V": "0.028143700445",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.030823608623"
+          },
+          "7200": {
+            "MAE_V": "0.010762927635",
+            "bias_V": "0.004287103359",
+            "n": 4,
+            "within_5mV": 1,
+            "worst_absolute_error_V": "0.016116169180"
+          }
+        },
+        "exponential_prefix": {
+          "1800": {
+            "MAE_V": "0.034857287806",
+            "bias_V": "-0.034857287806",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.052771419569"
+          },
+          "3600": {
+            "MAE_V": "0.060413055642",
+            "bias_V": "-0.060413055642",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.090620488079"
+          },
+          "7200": {
+            "MAE_V": "0.087744718456",
+            "bias_V": "-0.087744718456",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.137412837481"
+          }
+        },
+        "inverse_root_donor_tau": {
+          "1800": {
+            "MAE_V": "0.004557392154",
+            "bias_V": "0.002211259874",
+            "n": 4,
+            "within_5mV": 2,
+            "worst_absolute_error_V": "0.005596679335"
+          },
+          "3600": {
+            "MAE_V": "0.005879137622",
+            "bias_V": "-0.001776922790",
+            "n": 4,
+            "within_5mV": 2,
+            "worst_absolute_error_V": "0.013072813843"
+          },
+          "7200": {
+            "MAE_V": "0.013654910558",
+            "bias_V": "-0.012743398898",
+            "n": 4,
+            "within_5mV": 2,
+            "worst_absolute_error_V": "0.037489653420"
+          }
+        },
+        "inverse_root_prefix": {
+          "1800": {
+            "MAE_V": "0.016433739883",
+            "bias_V": "-0.016433739883",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.021826804472"
+          },
+          "3600": {
+            "MAE_V": "0.030795970453",
+            "bias_V": "-0.030795970453",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.040154382214"
+          },
+          "7200": {
+            "MAE_V": "0.049980970155",
+            "bias_V": "-0.049980970155",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.072579116998"
+          }
+        },
+        "persistence": {
+          "1800": {
+            "MAE_V": "0.043085333450",
+            "bias_V": "-0.043085333450",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.067167100000"
+          },
+          "3600": {
+            "MAE_V": "0.068693308300",
+            "bias_V": "-0.068693308300",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.105107600000"
+          },
+          "7200": {
+            "MAE_V": "0.096025000000",
+            "bias_V": "-0.096025000000",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.151900000000"
+          }
+        },
+        "pooled_donor": {
+          "1800": {
+            "MAE_V": "0.012896595688",
+            "bias_V": "0.001711424825",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.022370341725"
+          },
+          "3600": {
+            "MAE_V": "0.019397306262",
+            "bias_V": "0.002380320825",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.034033970875"
+          },
+          "7200": {
+            "MAE_V": "0.029131250000",
+            "bias_V": "0.002387500000",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.053487500000"
+          }
+        },
+        "same_current_donor": {
+          "1800": {
+            "MAE_V": "0.002048341475",
+            "bias_V": "0.001711424825",
+            "n": 4,
+            "within_5mV": 4,
+            "worst_absolute_error_V": "0.003253299600"
+          },
+          "3600": {
+            "MAE_V": "0.002886420875",
+            "bias_V": "0.002380320825",
+            "n": 4,
+            "within_5mV": 4,
+            "worst_absolute_error_V": "0.004820416600"
+          },
+          "7200": {
+            "MAE_V": "0.003487500000",
+            "bias_V": "0.002387500000",
+            "n": 4,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.005700000000"
+          }
+        }
+      },
+      "04": {
+        "exponential_donor_tau": {
+          "1800": {
+            "MAE_V": "0.031741445321",
+            "bias_V": "0.031741445321",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.034800787113"
+          },
+          "3600": {
+            "MAE_V": "0.028772426454",
+            "bias_V": "0.028772426454",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.031391217727"
+          },
+          "7200": {
+            "MAE_V": "0.010906288485",
+            "bias_V": "0.005344197959",
+            "n": 4,
+            "within_5mV": 1,
+            "worst_absolute_error_V": "0.016704304590"
+          }
+        },
+        "exponential_prefix": {
+          "1800": {
+            "MAE_V": "0.033951284314",
+            "bias_V": "-0.033951284314",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.051987405245"
+          },
+          "3600": {
+            "MAE_V": "0.059979713574",
+            "bias_V": "-0.059979713574",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.088979159193"
+          },
+          "7200": {
+            "MAE_V": "0.086961509139",
+            "bias_V": "-0.086961509139",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.133655908250"
+          }
+        },
+        "inverse_root_donor_tau": {
+          "1800": {
+            "MAE_V": "0.004026784668",
+            "bias_V": "0.001871107108",
+            "n": 4,
+            "within_5mV": 4,
+            "worst_absolute_error_V": "0.004983201729"
+          },
+          "3600": {
+            "MAE_V": "0.004851985125",
+            "bias_V": "-0.002172713694",
+            "n": 4,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.011626623816"
+          },
+          "7200": {
+            "MAE_V": "0.012606129401",
+            "bias_V": "-0.012461428274",
+            "n": 4,
+            "within_5mV": 1,
+            "worst_absolute_error_V": "0.033769422317"
+          }
+        },
+        "inverse_root_prefix": {
+          "1800": {
+            "MAE_V": "0.016222911970",
+            "bias_V": "-0.016222911970",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.021169753616"
+          },
+          "3600": {
+            "MAE_V": "0.030338415437",
+            "bias_V": "-0.030338415437",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.038469550104"
+          },
+          "7200": {
+            "MAE_V": "0.048631786659",
+            "bias_V": "-0.048631786659",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.068652820397"
+          }
+        },
+        "persistence": {
+          "1800": {
+            "MAE_V": "0.044696366550",
+            "bias_V": "-0.044696366550",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.065738666000"
+          },
+          "3600": {
+            "MAE_V": "0.070793166600",
+            "bias_V": "-0.070793166600",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.102823199600"
+          },
+          "7200": {
+            "MAE_V": "0.097775000000",
+            "bias_V": "-0.097775000000",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.147500000000"
+          }
+        },
+        "pooled_donor": {
+          "1800": {
+            "MAE_V": "0.010168587312",
+            "bias_V": "-0.000705124825",
+            "n": 4,
+            "within_5mV": 1,
+            "worst_absolute_error_V": "0.021747424275"
+          },
+          "3600": {
+            "MAE_V": "0.015630283188",
+            "bias_V": "-0.000769466625",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.032799499625"
+          },
+          "7200": {
+            "MAE_V": "0.024743750000",
+            "bias_V": "-0.000237500000",
+            "n": 4,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.049962500000"
+          }
+        },
+        "same_current_donor": {
+          "1800": {
+            "MAE_V": "0.001439533675",
+            "bias_V": "-0.000705124825",
+            "n": 4,
+            "within_5mV": 4,
+            "worst_absolute_error_V": "0.001719283600"
+          },
+          "3600": {
+            "MAE_V": "0.001976666875",
+            "bias_V": "-0.000769466625",
+            "n": 4,
+            "within_5mV": 4,
+            "worst_absolute_error_V": "0.002414400500"
+          },
+          "7200": {
+            "MAE_V": "0.002437500000",
+            "bias_V": "-0.000237500000",
+            "n": 4,
+            "within_5mV": 4,
+            "worst_absolute_error_V": "0.004400000000"
+          }
+        }
+      }
+    },
+    "current_A": {
+      "1/2": {
+        "exponential_donor_tau": {
+          "1800": {
+            "MAE_V": "0.035693189432",
+            "bias_V": "0.035693189432",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.036429574921"
+          },
+          "3600": {
+            "MAE_V": "0.029302830477",
+            "bias_V": "0.029302830477",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.030073716153"
+          },
+          "7200": {
+            "MAE_V": "0.011884654906",
+            "bias_V": "-0.011884654906",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.012951648553"
+          }
+        },
+        "exponential_prefix": {
+          "1800": {
+            "MAE_V": "0.052579132390",
+            "bias_V": "-0.052579132390",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.052978572355"
+          },
+          "3600": {
+            "MAE_V": "0.090201304222",
+            "bias_V": "-0.090201304222",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.091004265394"
+          },
+          "7200": {
+            "MAE_V": "0.136201786295",
+            "bias_V": "-0.136201786295",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.137536613154"
+          }
+        },
+        "inverse_root_donor_tau": {
+          "1800": {
+            "MAE_V": "0.004398205914",
+            "bias_V": "-0.004398205914",
+            "n": 3,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.004692264559"
+          },
+          "3600": {
+            "MAE_V": "0.012244764121",
+            "bias_V": "-0.012244764121",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.013072813843"
+          },
+          "7200": {
+            "MAE_V": "0.035636282095",
+            "bias_V": "-0.035636282095",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.037489653420"
+          }
+        },
+        "inverse_root_prefix": {
+          "1800": {
+            "MAE_V": "0.021530539461",
+            "bias_V": "-0.021530539461",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.021826804472"
+          },
+          "3600": {
+            "MAE_V": "0.039425124456",
+            "bias_V": "-0.039425124456",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.040154382214"
+          },
+          "7200": {
+            "MAE_V": "0.070906048553",
+            "bias_V": "-0.070906048553",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.072579116998"
+          }
+        },
+        "persistence": {
+          "1800": {
+            "MAE_V": "0.066717877800",
+            "bias_V": "-0.066717877800",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.067247867400"
+          },
+          "3600": {
+            "MAE_V": "0.104432799933",
+            "bias_V": "-0.104432799933",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.105367600200"
+          },
+          "7200": {
+            "MAE_V": "0.150433333333",
+            "bias_V": "-0.150433333333",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.151900000000"
+          }
+        },
+        "pooled_donor": {
+          "1800": {
+            "MAE_V": "0.022491594467",
+            "bias_V": "-0.022491594467",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.023357017400"
+          },
+          "3600": {
+            "MAE_V": "0.034152611083",
+            "bias_V": "-0.034152611083",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.035624362750"
+          },
+          "7200": {
+            "MAE_V": "0.052816666667",
+            "bias_V": "-0.052816666667",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.055000000000"
+          }
+        },
+        "same_current_donor": {
+          "1800": {
+            "MAE_V": "0.000979211800",
+            "bias_V": "0E-12",
+            "n": 3,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.001468817700"
+          },
+          "3600": {
+            "MAE_V": "0.001609600333",
+            "bias_V": "0E-12",
+            "n": 3,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.002414400500"
+          },
+          "7200": {
+            "MAE_V": "0.002933333333",
+            "bias_V": "0E-12",
+            "n": 3,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.004400000000"
+          }
+        }
+      },
+      "15/2": {
+        "exponential_donor_tau": {
+          "1800": {
+            "MAE_V": "0.029533565693",
+            "bias_V": "0.029533565693",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.031296352044"
+          },
+          "3600": {
+            "MAE_V": "0.029519688815",
+            "bias_V": "0.029519688815",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.031391217727"
+          },
+          "7200": {
+            "MAE_V": "0.014884732325",
+            "bias_V": "0.014884732325",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.016704304590"
+          }
+        },
+        "exponential_prefix": {
+          "1800": {
+            "MAE_V": "0.025109303494",
+            "bias_V": "-0.025109303494",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.025603070307"
+          },
+          "3600": {
+            "MAE_V": "0.044290676061",
+            "bias_V": "-0.044290676061",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.045152980807"
+          },
+          "7200": {
+            "MAE_V": "0.061879422462",
+            "bias_V": "-0.061879422462",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.062867082378"
+          }
+        },
+        "inverse_root_donor_tau": {
+          "1800": {
+            "MAE_V": "0.004643016239",
+            "bias_V": "0.004643016239",
+            "n": 3,
+            "within_5mV": 2,
+            "worst_absolute_error_V": "0.005596679335"
+          },
+          "3600": {
+            "MAE_V": "0.003712045511",
+            "bias_V": "0.003712045511",
+            "n": 3,
+            "within_5mV": 2,
+            "worst_absolute_error_V": "0.005399692045"
+          },
+          "7200": {
+            "MAE_V": "0.001427329682",
+            "bias_V": "-0.000019045965",
+            "n": 3,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.002169563470"
+          }
+        },
+        "inverse_root_prefix": {
+          "1800": {
+            "MAE_V": "0.012703930317",
+            "bias_V": "-0.012703930317",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.013171051308"
+          },
+          "3600": {
+            "MAE_V": "0.023174653792",
+            "bias_V": "-0.023174653792",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.023858218585"
+          },
+          "7200": {
+            "MAE_V": "0.034451163278",
+            "bias_V": "-0.034451163278",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.035215504170"
+          }
+        },
+        "persistence": {
+          "1800": {
+            "MAE_V": "0.034039777800",
+            "bias_V": "-0.034039777800",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.035078800200"
+          },
+          "3600": {
+            "MAE_V": "0.053277888867",
+            "bias_V": "-0.053277888867",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.054685866800"
+          },
+          "7200": {
+            "MAE_V": "0.070866666667",
+            "bias_V": "-0.070866666667",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.072400000000"
+          }
+        },
+        "pooled_donor": {
+          "1800": {
+            "MAE_V": "0.010186505533",
+            "bias_V": "0.010186505533",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.011751824675"
+          },
+          "3600": {
+            "MAE_V": "0.017002299983",
+            "bias_V": "0.017002299983",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.019173629125"
+          },
+          "7200": {
+            "MAE_V": "0.026750000000",
+            "bias_V": "0.026750000000",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.028812500000"
+          }
+        },
+        "same_current_donor": {
+          "1800": {
+            "MAE_V": "0.001039022400",
+            "bias_V": "0E-12",
+            "n": 3,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.001558533600"
+          },
+          "3600": {
+            "MAE_V": "0.001407977933",
+            "bias_V": "0E-12",
+            "n": 3,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.002111966900"
+          },
+          "7200": {
+            "MAE_V": "0.001533333333",
+            "bias_V": "0E-12",
+            "n": 3,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.002300000000"
+          }
+        }
+      },
+      "5": {
+        "exponential_donor_tau": {
+          "1800": {
+            "MAE_V": "0.031009779361",
+            "bias_V": "0.031009779361",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.031708166648"
+          },
+          "3600": {
+            "MAE_V": "0.029330768012",
+            "bias_V": "0.029330768012",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.030237434828"
+          },
+          "7200": {
+            "MAE_V": "0.011098051486",
+            "bias_V": "0.011098051486",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.011965642274"
+          }
+        },
+        "exponential_prefix": {
+          "1800": {
+            "MAE_V": "0.030561100348",
+            "bias_V": "-0.030561100348",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.034709380443"
+          },
+          "3600": {
+            "MAE_V": "0.052702293180",
+            "bias_V": "-0.052702293180",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.056309342730"
+          },
+          "7200": {
+            "MAE_V": "0.074085215409",
+            "bias_V": "-0.074085215409",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.077356442930"
+          }
+        },
+        "inverse_root_donor_tau": {
+          "1800": {
+            "MAE_V": "0.004182619988",
+            "bias_V": "0.004182619988",
+            "n": 3,
+            "within_5mV": 2,
+            "worst_absolute_error_V": "0.005109178635"
+          },
+          "3600": {
+            "MAE_V": "0.001500698942",
+            "bias_V": "0.001500698942",
+            "n": 3,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.002804737619"
+          },
+          "7200": {
+            "MAE_V": "0.005121928097",
+            "bias_V": "-0.005121928097",
+            "n": 3,
+            "within_5mV": 1,
+            "worst_absolute_error_V": "0.006633574792"
+          }
+        },
+        "inverse_root_prefix": {
+          "1800": {
+            "MAE_V": "0.015803494669",
+            "bias_V": "-0.015803494669",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.017426234398"
+          },
+          "3600": {
+            "MAE_V": "0.029262018122",
+            "bias_V": "-0.029262018122",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.031740182910"
+          },
+          "7200": {
+            "MAE_V": "0.044380198002",
+            "bias_V": "-0.044380198002",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.047588145550"
+          }
+        },
+        "persistence": {
+          "1800": {
+            "MAE_V": "0.037502210933",
+            "bias_V": "-0.037502210933",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.038648400000"
+          },
+          "3600": {
+            "MAE_V": "0.059683722133",
+            "bias_V": "-0.059683722133",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.061017200000"
+          },
+          "7200": {
+            "MAE_V": "0.081066666667",
+            "bias_V": "-0.081066666667",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.082500000000"
+          }
+        },
+        "pooled_donor": {
+          "1800": {
+            "MAE_V": "0.006724072400",
+            "bias_V": "0.006724072400",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.009143858475"
+          },
+          "3600": {
+            "MAE_V": "0.010596466717",
+            "bias_V": "0.010596466717",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.013820729325"
+          },
+          "7200": {
+            "MAE_V": "0.016550000000",
+            "bias_V": "0.016550000000",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.020112500000"
+          }
+        },
+        "same_current_donor": {
+          "1800": {
+            "MAE_V": "0.001849311133",
+            "bias_V": "0E-12",
+            "n": 3,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.002773966700"
+          },
+          "3600": {
+            "MAE_V": "0.002430822333",
+            "bias_V": "0E-12",
+            "n": 3,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.003646233500"
+          },
+          "7200": {
+            "MAE_V": "0.002766666667",
+            "bias_V": "0E-12",
+            "n": 3,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.004150000000"
+          }
+        }
+      },
+      "5/2": {
+        "exponential_donor_tau": {
+          "1800": {
+            "MAE_V": "0.029105083688",
+            "bias_V": "0.029105083688",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.030642506958"
+          },
+          "3600": {
+            "MAE_V": "0.024602279881",
+            "bias_V": "0.024602279881",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.025958227332"
+          },
+          "7200": {
+            "MAE_V": "0.003390495101",
+            "bias_V": "0.003390495101",
+            "n": 3,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.003934884678"
+          }
+        },
+        "exponential_prefix": {
+          "1800": {
+            "MAE_V": "0.032121224935",
+            "bias_V": "-0.032121224935",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.039107366589"
+          },
+          "3600": {
+            "MAE_V": "0.057161692463",
+            "bias_V": "-0.057161692463",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.064987427563"
+          },
+          "7200": {
+            "MAE_V": "0.081535325530",
+            "bias_V": "-0.081535325530",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.090267527563"
+          }
+        },
+        "inverse_root_donor_tau": {
+          "1800": {
+            "MAE_V": "0.002861408322",
+            "bias_V": "0.002861408322",
+            "n": 3,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.002937658048"
+          },
+          "3600": {
+            "MAE_V": "0.002479745141",
+            "bias_V": "-0.002479745141",
+            "n": 3,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.002777154618"
+          },
+          "7200": {
+            "MAE_V": "0.011911161055",
+            "bias_V": "-0.011911161055",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.012793034136"
+          }
+        },
+        "inverse_root_prefix": {
+          "1800": {
+            "MAE_V": "0.015537586535",
+            "bias_V": "-0.015537586535",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.016303642999"
+          },
+          "3600": {
+            "MAE_V": "0.031069992147",
+            "bias_V": "-0.031069992147",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.032509480099"
+          },
+          "7200": {
+            "MAE_V": "0.048568876897",
+            "bias_V": "-0.048568876897",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.050824387500"
+          }
+        },
+        "persistence": {
+          "1800": {
+            "MAE_V": "0.038645266800",
+            "bias_V": "-0.038645266800",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.040139800000"
+          },
+          "3600": {
+            "MAE_V": "0.063726344467",
+            "bias_V": "-0.063726344467",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.066019900000"
+          },
+          "7200": {
+            "MAE_V": "0.088100000000",
+            "bias_V": "-0.088100000000",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.091300000000"
+          }
+        },
+        "pooled_donor": {
+          "1800": {
+            "MAE_V": "0.005581016533",
+            "bias_V": "0.005581016533",
+            "n": 3,
+            "within_5mV": 2,
+            "worst_absolute_error_V": "0.008320357875"
+          },
+          "3600": {
+            "MAE_V": "0.006553844383",
+            "bias_V": "0.006553844383",
+            "n": 3,
+            "within_5mV": 1,
+            "worst_absolute_error_V": "0.010560895725"
+          },
+          "7200": {
+            "MAE_V": "0.009516666667",
+            "bias_V": "0.009516666667",
+            "n": 3,
+            "within_5mV": 0,
+            "worst_absolute_error_V": "0.014112500000"
+          }
+        },
+        "same_current_donor": {
+          "1800": {
+            "MAE_V": "0.002168866400",
+            "bias_V": "0E-12",
+            "n": 3,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.003253299600"
+          },
+          "3600": {
+            "MAE_V": "0.003213611067",
+            "bias_V": "0E-12",
+            "n": 3,
+            "within_5mV": 3,
+            "worst_absolute_error_V": "0.004820416600"
+          },
+          "7200": {
+            "MAE_V": "0.003800000000",
+            "bias_V": "0E-12",
+            "n": 3,
+            "within_5mV": 2,
+            "worst_absolute_error_V": "0.005700000000"
+          }
+        }
+      }
+    }
+  },
+  "version": "en02/m50-rest-forecast/1.0.0"
+}

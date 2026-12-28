@@ -1,0 +1,12 @@
+{
+  "study": "en02/yuan-gitt-sampling/1.0.0",
+  "parent_receipt_sha256": "f8906541efba9040389d19864cf0a6cc4c3c46ef012226e10216d488f3e93ea7",
+  "prefix_end_s": [3600, 7200],
+  "strides_s": [5, 10, 30, 60, 120, 300, 600, 900],
+  "early_window_s": [0, 60],
+  "discard_budgets": [0, 2],
+  "reading_halfwidth_mV": 1,
+  "primary": "Across all 200 rests, compare a regular clock and the same clock with every observation retained through the first minute. Find the fewest reads among the registered designs that retain every one-second forecast meeting the 10 mV midpoint criterion under the two-reading discard budget. Separately count how many of the six one-second zero-discard exclusions each design still detects.",
+  "controls": "Pin the full one-second source and first result. Each subsampled arm relaxes the feasible set of its one-second counterpart. Compare against source-based chord and curve certificates and exhaustively enumerate all deletion sets in irregular-clock toy controls.",
+  "scope": "Retrospective subsampling with exact original read times. The independent measurement allowance and arbitrary erasure budget are sensitivity assumptions. The held-out reading participates only in evaluation. Design comparisons apply to the registered schedules on these archived rests."
+}

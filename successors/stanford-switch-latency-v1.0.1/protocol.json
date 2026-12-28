@@ -1,0 +1,12 @@
+{
+  "version": "en02/stanford-switch-latency/1.0.1",
+  "parent_freeze_sha256": "1ad13f3df51ab4738b4d6db5c2a1d4762fd4f3d4fb9ce4e516d5b37e61093e61",
+  "parent_attempt_sha256": "81b5360d199841c8e931005d7cb10f69540d6e05703174d8e08824e59fd532ec",
+  "deviation": "The v1 capture halted before producing any sensitivity result because five traces start below the 3 V analysis floor. Preserve the failed first attempt and represent every opening explicitly. Freeze this correction before computing any delay scores.",
+  "inheritance": "Keep the source, 72 trace roster, piecewise-linear voltage and current, thresholds, bias, registered delays and inverse guard increments from the pinned protocol.",
+  "full_cohort": "Retain opening voltage, opening state and workbook identity for all 72 traces. Record that no common guard over this whole roster can certify a floor that is already violated at entry. Retain a distinct right-censored status if an above-floor trace never reaches the floor within support.",
+  "conditional_cohort": "For traces with first voltage at least 3 V and an observed first at-or-below touch, report the originally registered latency metrics. Fix the eligible roster before scoring every delay. A delay exceeding any eligible trace's elapsed time to the floor precludes a common threshold for this fixed subset. Retain any such traces and the minimum for those that are individually feasible.",
+  "primary": "First report full-cohort opening failures. Then compare shared threshold and work sacrifice at 1 and 5 seconds on the fixed opening-eligible observed-touch subset. Report interpolation and conditioned scope wherever presenting the quantitative margin.",
+  "stratification": "Retain the same 12 model-temperature-rate groups. Within each group's fixed eligible subset, score a group-common guard whenever every eligible member meets the delay. Report the original and eligible group sizes. A partial group never becomes a whole-string certificate.",
+  "limits": "No claim about pre-sample operation or a protective setting based on the outcome-dependent observed-touch label. Retain all v1 limits. The roster is a repeated-condition archive and the revised comparison is retrospective."
+}

@@ -1,0 +1,21 @@
+{
+  "version": "en02/global-energy/1.0.0",
+  "question": "What certified lower bounds on the full mean-half H1 variational minimum and upper suboptimality gaps can be obtained for all19existing fundamental profiles?",
+  "registration": "Theory,algorithms,source pins and small T2 controls freeze before first complete19profile/three-resolution matrix. Parent b/energy enclosures are exposed;no empirical holdout or novelty-priority claim.",
+  "parent_report": "successors/stationary-branch-v1/results/study.json",
+  "eligible_parent_profiles": 19,
+  "parent_family_refusals_retained": 23,
+  "resolutions": [[4,16],[8,32],[16,64]],
+  "integer_scale": 1000000000000,
+  "primary_log_terms": 24,
+  "primary_pi_terms": 24,
+  "model": "Relative free energy E[c]=integral(W_w(c)+b/(2*pi^2)*c_s^2)ds on[0,1],H1,0<=c<=1,integral c=1/2. W=c ln(2c)+(1-c)ln(2(1-c))-w(c-1/2)^2,0ln0=0. Natural Neumann boundary,not a fixed endpoint-value constraint.",
+  "lower_relaxation": "Block means,h=1/N,d=max(0,2w-4). Semiconvexity plus block Poincare and tent-weight gradient inequality imply E>=h sum W(mi)+(b-d*h^2)/(2*pi^2*h)sum(mi+1-mi)^2 when b>d*h^2. Use parent b lower bound and pi upper bound. If not coercive,retain a bulk-only bound with no DP claim.",
+  "composition_relaxation": "Each mean belongs to closed interval[k/K,(k+1)/K],k=0..K-1. A concave semiconvex tangent bounds W throughout that bin. Pair gradient uses interval distance max(0,abs(k-l)-1)/K. Keep all bin paths whose sum-indexS satisfies NK/2-N<=S<=NK/2,including endpoints. Bin membership does not assert each relaxed path has a continuous realization.",
+  "primary": "Exact rational logarithm/pi enclosures;floor node and pair costs onto integer scale. Resource-index Bellman recursion;three-neighbor widening followed by an integer lower-envelope quadratic distance transform. Store every level state count and big-endian signed-int64 table hash,not a sampled field minimizer.",
+  "audit": "Separate rational series and pi identity verify all integer coefficients. A monotone divide-and-conquer min-convolution uses the convex Monge cost directly,without primary envelope or widening imports. Independently rebuild every reachable Bellman state and level digest,terminal resource range and bound/gap. Shared variational inequalities,rational arithmetic and accepted parent enclosures;no formal proof checker.",
+  "integer_infinity": 4611686018427387904,
+  "phase_wall_seconds": 300,
+  "maximum_report_bytes": 4194304,
+  "limits": {"physical_validation":false,"exact_global_minimizer_identified":false,"global_stationary_profile_minimality_proven":false,"full_miscibility_map":false,"dynamical_stability":false,"material_gradient_length_temperature_time_or_mobility_identified":false,"pack_or_aircraft_coupling":false,"new_measurements":0,"operating_authority":"none"}
+}

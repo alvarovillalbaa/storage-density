@@ -1,0 +1,29 @@
+{
+  "artifact_path": "docs/results/2026/11-17/oxygen-observation-v1.artifact.json",
+  "artifact_root": "owning repository;owner-relative payload",
+  "artifact_sha256": "57a7585d1f3b620e55b37243a52025fb3a1a3458b5bdda5dd6d03dac24bb54ce",
+  "base3_11_FND_executed": false,
+  "envelopes": 1,
+  "new_dependencies_or_environments": 0,
+  "physics_validated_by_FND": false,
+  "records": [
+    {
+      "denied": true,
+      "errors": "[{'code': 'payload.digest', 'path': '/payload_path', 'message': 'SHA-256 differs from the referenced raw bytes'}]",
+      "field": "payload_sha256"
+    },
+    {
+      "denied": true,
+      "errors": "[{'code': 'path.unauthorized', 'path': '/payload_path', 'message': 'Only plain relative paths without traversal or URI syntax are allowed'}]",
+      "field": "payload_path"
+    },
+    {
+      "denied": true,
+      "errors": "[{'code': 'schema.const', 'path': '/schema_version', 'message': \"'0.1.0' was expected\"}]",
+      "field": "schema_version"
+    }
+  ],
+  "runtime": "existing Python3.12",
+  "status": "PASS",
+  "tamper_denials": 3
+}

@@ -1,0 +1,8 @@
+{
+  "study": "en02/gitt-half-step-rate/1.0.0",
+  "parent_freeze_sha256": "0b229158e8dc1cc4e628c8ad0389f1b9c3be9485ccad04111d07ef3f8b17045a",
+  "parent_study_sha256": "acf895a513803cc6b125ea301d47cad87fac2ea85a29ace98229d90832e6e3f5",
+  "primary": "At the same 12.5 mAh maximum initial offset span find the exact minimum slope-variation rate for the trapezoidal inner and outer models, and its lower bound from necessary pair separations under intersample current uncertainty. Compare each optimum to the parent's within-file reference rate.",
+  "controls": "Retain all six policy and history-family combinations, normalized offset witnesses and slope witnesses on fixed charges. Verify all prior one, two and four times reference threshold decisions in the corresponding arms.",
+  "scope": "Post-outcome exact inverse on the predeclared half-step span, with no new initial-charge or temperature observation."
+}

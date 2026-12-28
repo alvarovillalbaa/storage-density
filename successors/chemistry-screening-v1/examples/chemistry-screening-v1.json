@@ -1,0 +1,27 @@
+{
+  "schema_version": "chemistry-screening/1.0.0",
+  "screen_id": "water-formation-formal-sensitivity-v1",
+  "atomic_molar_masses_g_mol": {"H": 1.0, "O": 16.0},
+  "species": {
+    "H2": {"atoms": {"H": 2}, "charge": 0, "phase": "gas"},
+    "Hplus": {"atoms": {"H": 1}, "charge": 1, "phase": "aqueous"},
+    "O2": {"atoms": {"O": 2}, "charge": 0, "phase": "gas"},
+    "H2O": {"atoms": {"H": 2, "O": 1}, "charge": 0, "phase": "liquid"}
+  },
+  "half_reactions": [
+    {"coefficients": {"H2": -1, "Hplus": 2}, "electrons": 2},
+    {"coefficients": {"O2": -1, "Hplus": -4, "H2O": 2}, "electrons": -4}
+  ],
+  "reactant_supply": {"H2": "carried", "O2": "external"},
+  "mean_voltage_range_V": [1.0, 2.0],
+  "installation": {"inactive_mass_kg_per_reaction": 0.018, "utilization_fraction": 0.5},
+  "provenance": {
+    "reaction": "Authored formal atom/charge bookkeeping fixture: 2 H2 + O2 -> 2 H2O; no reactor or battery design.",
+    "atomic_masses": "Rounded illustrative assumptions H=1 and O=16 g/mol; not isotope-specific reference measurements.",
+    "voltage": "Arbitrary 1-2 V sensitivity bounds; not a claimed water-cell voltage or thermodynamic ceiling.",
+    "mass_boundary": "All consumed H2 and O2 counted; O2 explicitly external. Added 18 g inactive mass per complete reaction basis.",
+    "rights": "authored_synthetic",
+    "conditions": "Formal gas/aqueous/liquid species; no specified temperature, pressure, activities, voltage curve, storage vessels or cycle life.",
+    "evidence_class": "authored_sensitivity"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "version": "en02/gitt-rate-transfer/1.0.0",
+  "question": "Do decline-rate bounds calibrated on other records retain compatibility and narrow the shared voltage-slope ranges in a held-out rest-duration record?",
+  "registration": "Exploratory follow-up on previously exposed measurements and model results. Freeze before calculating record-held-out rates, classifications or slope projections.",
+  "parent_freeze_sha256": "c6ee6fdca12847712b740dbbafb732ed3d40b4a9e6b2fe020dfa662fcbe941c7",
+  "parent_study_sha256": "3368a0c59c6843c4e00466b6ad8aaacff97e3dd19637f4e177e294636a2615ca",
+  "parent_audit_sha256": "b7c4bfe2747d3aec771052acc36d4950c9a050fa5965447f5fb3e8ba9f5970c6",
+  "parent_receipt_sha256": "ef16b89f044c0b67e1f78b219fdd9724a4cd3629d67da3ea28ffc87d410fe1bc",
+  "record_labels_minutes": [4, 8, 10, 16, 32],
+  "decisions": 73,
+  "roles": 219,
+  "primary_residual_V": "1/2000",
+  "calibration": "For each held-out file label, residual allowance and history family, use the maximum certified upper peak-rate bracket among all other files at that residual allowance and family. Retain the training size and every maximizing source key. Do not examine target rates when choosing this cap.",
+  "assessment": "Reconstruct the unchanged midpoint-clock target system at the transferred cap. Certify compatibility with inner interval endpoints, exclusion with outer half-planes, or retain a numerical uncertainty if only the outer intersection exists.",
+  "reported": "Keep each decision and history family. Report compatibility by file and residual and compare certified width to uncapped and per-window fitted caps on every compatible role. Give 0.5 mV results separately. Treat all observations as same-cell evidence.",
+  "scope": "Choose only the cap using other files. Fit the held-out voltage slope, history and trajectories to the target measurements for a feasibility diagnostic. File labels are rest durations. No claim of voltage forecast, causal rest effect, pristine holdout, independent cell, physical diffusivity or pack transfer."
+}

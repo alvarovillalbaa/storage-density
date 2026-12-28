@@ -1,0 +1,13 @@
+{
+  "study": "en02/m50-temperature-cutoff/1.0.0",
+  "parent_receipt_sha256": "a35552f0cd9cf8700fa11a3e992e3d6f26640f2a4a6b8419e2221b86d91b6721",
+  "cutoff_band_V": ["3", "16/5"],
+  "landmark_cutoffs_V": ["3", "31/10", "16/5"],
+  "anchor_rates_A": ["1/2", "15/2"],
+  "query_rates_A": ["5/2", "5"],
+  "alignment": "first_logged_sample",
+  "thermal_channels": ["cell_temperature", "cell_over_chamber"],
+  "primary": "Compare absolute delivered-energy error with frozen donor coefficient and with zero coefficient across every first-contact cutoff in the registered voltage band. Report the supremum and strict-improvement spans on paired support.",
+  "support": "Build each prediction on the common charge support of its two anchor curves and measured query temperature. The query voltage supplies the full measured comparator. Censor absence of a first contact and keep every role.",
+  "threshold_width_units_per_V": 1000000000000
+}

@@ -1,0 +1,11 @@
+{
+  "study": "en02/hakadi-charge-2c-offset-power/1.0.0",
+  "origin_offset_verification_sha256": "61de071aef196eb83724134a716307af4a05a39901c83391b9849afd06bd5f97",
+  "count": 83,
+  "caps_ticks": [40400, 40760],
+  "opening_offset_allowance_mAh": [0, 140, 145, 147, 148, 150, 152, 155, 160],
+  "pack_power_screen_floor_W": 900,
+  "target_power_width_W": "1/100",
+  "maximum_subdivisions_per_case": 16384,
+  "outer_current_units_per_A": 1000000
+}

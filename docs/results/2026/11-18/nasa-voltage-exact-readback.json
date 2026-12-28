@@ -1,0 +1,17 @@
+{
+  "CSV_cells_matched": 1496,
+  "CSV_rows": 116,
+  "absolute_diagnostic_checks": 12,
+  "absolute_diagnostic_passes": 1,
+  "exact_rational_predicates": 50,
+  "physical_error_bounds_proven": false,
+  "relative_improvement_target": "NOT_MET",
+  "rounded_up_findings_rows": [
+    "| B0027 | oneRC | 126.040914 | 429.129319 | 3.959391 |",
+    "| B0027 | rint | 124.653121 | 497.917434 | 4.154747 |",
+    "| B0028 | oneRC | 95.077076 | 592.815957 | 1.009107 |",
+    "| B0028 | rint | 93.993032 | 596.373137 | 0.694795 |"
+  ],
+  "scope": "Exact readback of serialized numerical metrics,threshold outcomes,phase parent bindings and displayed decimal ceilings. No physical confidence bounds.",
+  "status": "PASS"
+}

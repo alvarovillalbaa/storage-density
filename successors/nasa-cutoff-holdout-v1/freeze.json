@@ -1,0 +1,15 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "3f07d35c939ff16ec71ff95900b82552c5cf985158e60d1a11d098e24a3e3ece",
+    "acquire.py": "4e464a46a73f6c6074b68c74d5d2fcdacb6ee18ff927bcdd81d67bb97f8ba94a",
+    "protocol.json": "11335e2cda499396a100b8a30b44bf5c94b8649239d877e38f7c5b1de949083f",
+    "source/SOURCE-README.txt": "86e1f8102153708c5df4c568138b652866ee04d030314f3c41ad3b634a9440eb",
+    "source/acquisition.json": "384433c65f052dfeea5069579769cd6cdc37ddb23032af8ca259545dca296d52",
+    "source/selected-package.zip": "20170ede4ef5ca0573d6503c8a9c33c087835e8ba270f9bc67cdf8219315b6d9",
+    "study.py": "642bcfda2d8586700224adca7cbc083b2d3bf8f627689484ea33e9b51e1eb9c0",
+    "tests/test_study.py": "70c85701f618361ccf6f0944a570690ad285a1f9e5349f19b79ce3b5650ded37"
+  },
+  "recorded_at": "2026-11-25T06:25:21.627527+00:00",
+  "version": "en02/nasa-cutoff-holdout/1.0.0"
+}

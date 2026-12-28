@@ -1,0 +1,86 @@
+{
+  "files": {
+    "docs/references/measured-voltage-intake-v1.md": {
+      "bytes": 8449,
+      "sha256": "3ec6548e97a3a3d8f566771f8f0379472e5cab604feebcc04627c42ff47627a5"
+    },
+    "protocols/freeze.json": {
+      "bytes": 2722,
+      "sha256": "363ebd3ffc080c96aef0c34f90e889f4479244227f97aa92bb506fac7f2a52a1"
+    },
+    "successors/measured-voltage-intake-v1/README.md": {
+      "bytes": 1543,
+      "sha256": "4c55d23f017b6c0e05d2526df1aa57434c025171df8cdc612114aa5490c48da5"
+    },
+    "successors/measured-voltage-intake-v1/acquisition.json": {
+      "bytes": 3924,
+      "sha256": "b8b64e23f09b9e8fb7da0febbfbbae2c332a6b7493b724b607a6b7634e7aa9c3"
+    },
+    "successors/measured-voltage-intake-v1/protocol-initial.json": {
+      "bytes": 2182,
+      "sha256": "a3905d864378497c1629afbb7b1f58091e5ac462d18aacd6f83b392afce77363"
+    },
+    "successors/measured-voltage-intake-v1/protocol.json": {
+      "bytes": 2203,
+      "sha256": "5cb7dfd355636a7a72de4f62b394205ae7d5a62548f376a3753959ebd525a802"
+    },
+    "successors/measured-voltage-intake-v1/results/cross-cell-duplicate-audit.json": {
+      "bytes": 536,
+      "sha256": "5e7ce8896814aedec7ffbaefd8f3b187079d4404cca64cae007880384d3c1953"
+    },
+    "successors/measured-voltage-intake-v1/results/initial-chronology-only-audit.json": {
+      "bytes": 4527,
+      "sha256": "75772e88e87bb1807c2a6d4ff92a785cc06a5de6d70dc3b77628f8cce42feb3f"
+    },
+    "successors/measured-voltage-intake-v1/results/intake-audit.json": {
+      "bytes": 5594,
+      "sha256": "ce4a2d4e2b01282357c031690b4a16f84174433d033dfc4bc6befc303cadfcdb"
+    },
+    "successors/measured-voltage-intake-v1/source/SOURCE-LICENSE.txt": {
+      "bytes": 1529,
+      "sha256": "39a6c6bae7fa41b0391153c681381c22799350eec6816621b5256f434545edd3"
+    },
+    "successors/measured-voltage-intake-v1/source/SOURCE-README.md": {
+      "bytes": 9723,
+      "sha256": "df4ffbf17177a72d98e2acd6ee9b1d2f6811a17f40d157a7501d0bf156ab1750"
+    },
+    "successors/measured-voltage-intake-v1/source/charge_discharge_voltage_curves__dchg_apreh171000701957.csv": {
+      "bytes": 1215894,
+      "sha256": "da720079824b33f1bceb7b18399f3a9396c6d2ee0124aa3cb8892b00e71f3e50"
+    },
+    "successors/measured-voltage-intake-v1/source/charge_discharge_voltage_curves__dchg_apreh171000707901.csv": {
+      "bytes": 1276664,
+      "sha256": "ce5d8daef7738fcd81fe83f34a243aeaff217e114bf2cf7725207870d585b8f7"
+    },
+    "successors/measured-voltage-intake-v1/src/measured_voltage_intake_v1.py": {
+      "bytes": 12783,
+      "sha256": "e14193ac9424adb0e3786e4fdc43566ef3a453cf30bcd17d0a8bd97b034aaf6e"
+    },
+    "successors/measured-voltage-intake-v1/tests/test_intake.py": {
+      "bytes": 7555,
+      "sha256": "3ae985217bdb28869ea21b9ea810441dcd4c234b724724273c791cc63f3c6cbd"
+    },
+    "successors/nasa-discharge-intake-v1/README.md": {
+      "bytes": 827,
+      "sha256": "02465a90fb60b84c06e6491ce874f1512b41525c9114fbf88d88ab7d7b511374"
+    },
+    "successors/nasa-discharge-intake-v1/acquisition-outcome.json": {
+      "bytes": 281,
+      "sha256": "8413db840fff288a82696a052dd97812040f072bed8cb3c68f376231789cda25"
+    },
+    "successors/nasa-discharge-intake-v1/acquisition-plan.json": {
+      "bytes": 2357,
+      "sha256": "def75edf333e05364d5cd413b38759f6b1c5a22c20220e51094172860aef5c5f"
+    },
+    "successors/nasa-discharge-intake-v1/outer-directory.json": {
+      "bytes": 1909,
+      "sha256": "128fcfc9b3b90bc456a25940a29600182c8d3ce428f5938344d75ff2dd13adba"
+    },
+    "successors/nasa-discharge-intake-v1/source/outer-central-directory.bin": {
+      "bytes": 910,
+      "sha256": "67a2603c036cb530f5e1d7c27a5c981fa2178586ffde5e738aebcb80d5393017"
+    }
+  },
+  "schema_version": "en02-nasa-discharge-source/1.0.1",
+  "scope": "Bind earlier voltage-intake/duplicate evidence and retained failed acquisition selection. New raw package and source documentation enter this version local freeze;no old source is overwritten."
+}

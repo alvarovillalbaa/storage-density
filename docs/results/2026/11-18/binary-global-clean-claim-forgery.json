@@ -1,0 +1,18 @@
+{
+  "canonical_outputs_modified": false,
+  "checks": 12290,
+  "denied": true,
+  "forgery": "global_promotion_with_numeric_gap_and_otherwise_original_shape",
+  "freeze_sha256": "687b5fdbd5a8fa9979e62e9289a5898803c1691a2e3019a1b677b9e39ff04e65",
+  "mutations": {
+    "candidate_global_gap_upper_G_over_RT": "1",
+    "certificate.status": "CERTIFIED_EPSILON_PLANE"
+  },
+  "purpose": "Verify explicit unresolved-region rejection without relying on malformed null numeric input refusal.",
+  "source_audit_sha256": "356ecb1b8918fcdab2c1fad006d48125fd32306d152ef7aafbd4118de8780967",
+  "status": "PASS",
+  "structured_errors": [
+    "no_unresolved_or_tail_gap",
+    "complete_tree_visit_count"
+  ]
+}

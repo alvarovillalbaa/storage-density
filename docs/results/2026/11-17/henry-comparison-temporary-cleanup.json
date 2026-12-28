@@ -1,0 +1,34 @@
+{
+  "bytes_released": 844586,
+  "canonical_official_PDF_preserved_sha256": "1e258e8d68e02ec7fb207f99c8e344ee41c13b28302165b262853096eead42b5",
+  "existing_repositories_sources_caches_environments_changed": false,
+  "removed_only_exact_task_owned_temporary_render_and_text_files": [
+    {
+      "bytes": 20938,
+      "name": "en02-henry-source.txt",
+      "sha256": "4867de466a68662d0dab3d2aa0990a3b42f7dbf1ef961c3753eb6f95ac306e65"
+    },
+    {
+      "bytes": 276077,
+      "name": "en02-henry-source-2.png",
+      "sha256": "ec64b45fff2e958e3fb4be37958e45fb1de24f4e7b8b56c7ca01f4428af97fc5"
+    },
+    {
+      "bytes": 218973,
+      "name": "en02-henry-source-3.png",
+      "sha256": "8d99483e3f94d22d71010acdded2c25d60c97c94bcb6366b16bfcfcdeb555d2b"
+    },
+    {
+      "bytes": 187959,
+      "name": "en02-henry-source-6.png",
+      "sha256": "4d0cfcd77683005a0471e11052e72d35e35be16059fdc1c9cedd3c0021f238e6"
+    },
+    {
+      "bytes": 140639,
+      "name": "en02-henry-source-8.png",
+      "sha256": "f1a0416daf08b6a903562c780bfc6c90eaa150fc18f20e53a2d6d21362ba11c5"
+    }
+  ],
+  "source_images_visually_inspected_before_removal": true,
+  "status": "PASS"
+}

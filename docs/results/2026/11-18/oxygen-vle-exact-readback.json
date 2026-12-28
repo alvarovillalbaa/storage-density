@@ -1,0 +1,8 @@
+{
+  "cases": 6,
+  "constructed_parcels": 6,
+  "exact_rational_predicates": 133,
+  "scope": "Exact serialized composition/species identities and selected-root duplication;factor/mean-ratio consistency at serialized decimal resolution including saved numerical closure residual.Not an empirical/global-phase certificate.",
+  "source_phase_amounts_inferred": false,
+  "status": "PASS"
+}

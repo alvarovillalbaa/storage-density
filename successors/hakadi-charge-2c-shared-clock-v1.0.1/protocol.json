@@ -1,0 +1,11 @@
+{
+  "study": "en02/hakadi-charge-2c-shared-clock/1.0.1",
+  "independent_timing_verification_sha256": "969083cabaabeba1af10425f5e614e2cc14fd254db14426c2e591498385c3a8a",
+  "shared_fractions": ["0", "1/4", "1/2", "3/4", "1"],
+  "cap_source": "both endpoints of certified_cap_interval_ticks",
+  "start_source": "last_attained_throughout.reserve.witness.windows",
+  "opening_allowance_mAh": 149,
+  "power_role": "dispatch_with_reserve",
+  "radius_step_ms": "1/100",
+  "radius_limit_ms": 500
+}

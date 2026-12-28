@@ -1,0 +1,15 @@
+{
+  "study": "en02/stanford-thermal-anchor/1.0.0",
+  "question": "Can an early 3C surface measurement improve the four-minute thermal forecast, and can any passive one-state cooling time constant explain the remaining error with a constant source?",
+  "registration": "The parent analysis exposed group results and individual endpoint temperatures. Freeze all new variants, thresholds and the audit before computing this retrospective comparison. The two observation delays have separate comparisons.",
+  "parent_receipt_sha256": "2cdf4c9b1f1406664e53571433cd3933dddf627dc2a2a8ca089f9f8039a293d1",
+  "dataset_doi": "10.17632/kxsbr4x3j2.2",
+  "anchors_s": [60, 120],
+  "targets_s": [180, 240],
+  "primary_anchor_s": 60,
+  "primary_target_s": 240,
+  "independent_sample_error_K": ["0", "1/4", "1/2"],
+  "forecast": "Start from the parent rounded 3C surface temperature at the first recorded step-5 sample and adopt its paired 1C fitted cooling time constant. Use one additional 3C reading at the anchor to infer the nonnegative constant effective temperature-rise rate by exact propagation. Restart from the observed anchor and propagate to each target. Compare the inherited nominal quadratic forecast, persistence from the same anchor, and a secondary anchored no-exchange model with nonnegative inferred rate. Scoring uses recorded surface temperatures rounded to 1 nK. Require lower anchored MAE than both the inherited quadratic and same-information persistence in each model and chamber group for the primary endpoint.",
+  "model_exclusion": "For integer multiple n of the anchor time, use the exact range of endpoint temperatures possible across passive one-state time constants with a constant signed source and exact agreement at time zero and the anchor. Include both limiting endpoints. Report above, below or inside_or_indeterminate and the guaranteed temperature-gap lower bound for zero error and independent per-reading error of 0.25 and 0.50 K. These error levels are sensitivity parameters, not calibrated metrology. Classify only the registered target times which are integer anchor multiples.",
+  "limits": "Use all 36 parent held-rate roles. This is a hindsight comparison of known archive conditions. An anchor temperature is a linear interpolation on archived readings, available when its bracket is complete. The model tests compare one surface thermocouple, with an imposed fixed ambient and constant effective source. They do not identify resistance, entropic heat, a specific omitted state, actual sensor uncertainty, or core temperature."
+}

@@ -1,0 +1,11 @@
+{
+  "study": "en02/hakadi-zero-gain-alignment/1.0.0",
+  "refit_receipt_sha256": "22dbd69463547938c82b05d15226c74c201c0d3766514a001c2526f92e15fdfa",
+  "extrema_width_V": "1/200000",
+  "maximum_shift_splits_per_cell": 64,
+  "primary": "With zero pulse gain and the inherited continuous 0.15–1.20 Ah interval, compare the best and worst individually refitted errors over the full ±50 mAh shift domain with the error of one nominal-charge affine model fitted simultaneously to all admissible shifts. Compare each with the inherited descriptive 25 mV threshold.",
+  "pointwise": "A given shift is an absolute-charge window on the voltage difference. Each interval of shifts has a common absolute-charge intersection and a covering union. Their exact affine minimax errors sandwich the refitted error at every shift in that interval. Start with the two extreme shifts, zero and the archived early and end common-witness shifts. Include a shift that contains the union's active lower certificate if possible. Bisect the interval limiting the wider unresolved global-extremum bracket; retain the final complete cover and attained extremum witnesses.",
+  "fixed": "For one nominal-charge affine model, allow every (q,x) with q in [0.15,1.20] Ah, x=q+shift. At each absolute-charge knot or change of the active nominal endpoints, use both extreme nominal q values and the interpolated voltage difference at x. This finite set encloses all linear residual extrema exactly.",
+  "audit": "Reconstruct literal source channels and charge independently. Verify each affine upper witness on every corresponding source knot and each lower bound by its two-point vertical or signed three-point contrast certificate. Check exact dyadic coverage, extrema brackets and archived zero-gain point values.",
+  "scope": "Two archived sodium-ion cells, piecewise-linear voltage differences, zero pulse gain and common translation of both static traces within each cell. The 25 mV level is a descriptive model comparison. Measured alignment and new specimen transfer remain separate."
+}

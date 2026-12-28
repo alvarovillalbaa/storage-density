@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "calibration_roles": 16,
+    "cells": 8,
+    "forecast_comparisons": 978168,
+    "recorded_samples": 163428,
+    "scored_model_roles": 48,
+    "source_discharges": 400
+  },
+  "files_sha256": {
+    "storage-density/docs/results/2026/11-25/nasa-thermal-transfer-development.json": "8666a7cc98d0ce76dc33f42fdf98e0aa5e3b4bc513901b03ff82d379ff0b0482",
+    "storage-density/docs/results/2026/11-25/nasa-thermal-transfer-findings.md": "f90daea35f037ad4727566eece83169a444b135faf21ad9bd581d75cb0bed769",
+    "storage-density/docs/results/2026/11-25/nasa-thermal-transfer-first.json": "e43487d91fe1ff6fe432a2af505472691b8407cd1b6b9fcc642f957c2f884a5d",
+    "storage-density/docs/results/2026/11-25/nasa-thermal-transfer-native.json": "62a6486b38de12283a6fd5d16e346cadfef27d9eb60d5de975866760554f44b1",
+    "storage-density/docs/results/2026/11-25/nasa-thermal-transfer-python311.json": "49086a980d626fba4db302e43e1500c47cfb813a44fe98e94c7d7d529126a2b9",
+    "storage-density/docs/results/2026/11-25/nasa-thermal-transfer-python312.json": "8a80325c0c439022a123f4d9d2c838b035e36544829740e66a55d4428c4a1061",
+    "storage-density/docs/results/2026/11-25/nasa-thermal-transfer-workspace.json": "f6630b56269df9b424120df42be3a0a876d192ac196171c08822c05b6fe93e66",
+    "storage-density/successors/nasa-thermal-transfer-v1/README.md": "e69e34ad0959c2507198a3b3af674407782262d85d13f3303dbab60ba6f7bf85",
+    "storage-density/successors/nasa-thermal-transfer-v1/freeze.json": "720e550e9406b2a1a743137c836dadb44940d435a725d0bbd1fd0c59cd150909",
+    "storage-density/successors/nasa-thermal-transfer-v1/model.py": "1b9446414190ccebb02f5f77d262b4210f951d4d01a286a60ec6cca13e72f041",
+    "storage-density/successors/nasa-thermal-transfer-v1/protocol.json": "25b7a60b44d538dfe520c271e3a721b09b63888da57594bf5c955c0580e40fed",
+    "storage-density/successors/nasa-thermal-transfer-v1/results/audit.json": "d1364d0a9de66a8106a4bbb2218d05cfade6b6803d8f3de99894cf6fa19427e3",
+    "storage-density/successors/nasa-thermal-transfer-v1/results/first-attempt.json": "623e18409c283e73b7c5a9c561aa88ea0fef2ee826e46483aeb642335aacfc82",
+    "storage-density/successors/nasa-thermal-transfer-v1/results/study.json": "89b0e6c693333d523d6c5ec47b6e265a2da137a02eac6a781f3ade4eab5d1438",
+    "storage-density/successors/nasa-thermal-transfer-v1/run.py": "284ced5e0547cd5850a2e784ce1a96051478156b9cfab65a2a659da1b4b415cc",
+    "storage-density/successors/nasa-thermal-transfer-v1/source.py": "8d317b7b76d0ed8d95e9b282127034bf09cf583d9b67f47fbedb80ac80d1f73b",
+    "storage-density/successors/nasa-thermal-transfer-v1/tests/test_thermal.py": "285b5c6a9a19ef01cc515b98eac6fc03b88d81ead1b7adf289eb5dae91e12128",
+    "storage-density/successors/nasa-thermal-transfer-v1/thermal_audit.py": "a46f1fbda99c6a13fe0d905b978f121d3df7729b1e78fb1ad0d3f8ef50bee54a"
+  },
+  "freeze_sha256": "720e550e9406b2a1a743137c836dadb44940d435a725d0bbd1fd0c59cd150909",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 3141,
+  "scientific_sha256": {
+    "audit": "d1364d0a9de66a8106a4bbb2218d05cfade6b6803d8f3de99894cf6fa19427e3",
+    "study": "89b0e6c693333d523d6c5ec47b6e265a2da137a02eac6a781f3ade4eab5d1438"
+  },
+  "status": "PASS",
+  "temperature_conditioned_prediction": true
+}

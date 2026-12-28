@@ -1,0 +1,14 @@
+{
+  "source": "IAPWS R7-97(2012), Table15 p17, Table35 p34, B23 verification p6; displayed centers and half-last-place bounds are computational rounding checks, not empirical uncertainties.",
+  "states": [
+    {"temperature_K": "300", "pressure_MPa": "0.0035", "properties": {"v_m3_kg": ["39.4913866", "5e-8"], "h_kJ_kg": ["2549.91145", "5e-6"], "u_kJ_kg": ["2411.69160", "5e-6"], "s_kJ_kg_K": ["8.52238967", "5e-9"], "cp_kJ_kg_K": ["1.91300162", "5e-9"], "w_m_s": ["427.920172", "5e-7"]}},
+    {"temperature_K": "700", "pressure_MPa": "0.0035", "properties": {"v_m3_kg": ["92.3015898", "5e-8"], "h_kJ_kg": ["3335.68375", "5e-6"], "u_kJ_kg": ["3012.62819", "5e-6"], "s_kJ_kg_K": ["10.1749996", "5e-8"], "cp_kJ_kg_K": ["2.08141274", "5e-9"], "w_m_s": ["644.289068", "5e-7"]}},
+    {"temperature_K": "700", "pressure_MPa": "30", "properties": {"v_m3_kg": ["0.00542946619", "5e-12"], "h_kJ_kg": ["2631.49474", "5e-6"], "u_kJ_kg": ["2468.61076", "5e-6"], "s_kJ_kg_K": ["5.17540298", "5e-9"], "cp_kJ_kg_K": ["10.3505092", "5e-8"], "w_m_s": ["480.386523", "5e-7"]}}
+  ],
+  "saturation": [
+    {"temperature_K": "300", "pressure_MPa": "0.00353658941", "half_last_place_MPa": "5e-12"},
+    {"temperature_K": "500", "pressure_MPa": "2.63889776", "half_last_place_MPa": "5e-9"},
+    {"temperature_K": "600", "pressure_MPa": "12.3443146", "half_last_place_MPa": "5e-8"}
+  ],
+  "b23": [{"temperature_K": "623.15", "pressure_MPa": "16.5291643", "half_last_place_MPa": "5e-8"}]
+}

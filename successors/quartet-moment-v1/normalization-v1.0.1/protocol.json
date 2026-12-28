@@ -1,0 +1,16 @@
+{
+  "version":"en02/quartet-moment/1.0.1",
+  "inherits_protocol":"../protocol.json",
+  "original_freeze_sha256":"2a8df9d0cc4ff957952de06d7569c719b113884f53eedd72c7337d83f4496047",
+  "sole_scientific_input_correction":"Integer arithmetic scale1000000perV is the exact LCM of10000and all original printed voltage denominators. No source rounding,clock change,model change,budget change,candidate change or algorithm change.",
+  "registration":"Freeze before first complete successful matrix. Original run refused an unsupported integer scale after partial computation;that failed receipt and original freeze are preserved. Sources and earlier retrospective outcomes remain exposed;no independent confirmation claim.",
+  "phase_wall_seconds":900,
+  "source_binding_sha256":"INHERITED_FROM_ORIGINAL_FREEZE",
+  "budgets_are_authored":true,
+  "new_measurements":0,
+  "new_source_bodies":0,
+  "finite_positive_tau_realization_established":false,
+  "global_trace_realization_established":false,
+  "physical_validation":false,
+  "operating_authority":"none"
+}

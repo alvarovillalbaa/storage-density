@@ -1,0 +1,13 @@
+{
+  "study": "en02/warwick-surface-alarm/1.0.0",
+  "parent_receipt_sha256": "3636a598a5c7adee75d47bd84266c0dfa6f0d6cd0ef3e3815a5510b4314ca457",
+  "parent_freeze_sha256": "e0ad8814e420c4835f580a2ce885de41f219a68f1f5c61fbe8dcfb65bcd67a3f",
+  "parent_result_sha256": "1c436ada12b81d45a12efbd86e93a533ec32948c2c0aaa6f5a29bc75c438b925",
+  "core_reference_C": ["30", "31"],
+  "primary_core_reference_C": "31",
+  "primary_added_error_K_per_channel": "0.25",
+  "cohorts": ["pooled", "1", "2", "3"],
+  "primary": "Over all real static surface thresholds and the 31 C core comparison with added independent 0.25 K allowance per channel, determine whether any threshold guarantees every resolved hot alarm and every resolved cool silence across panels. Report the smallest possible-cool-alarm count subject to complete guaranteed hot detection, the smallest number of definitely wrong resolved columns, and the extremal cool-hot surface inversion margin with witness coordinates. Also report the equal-threshold comparison.",
+  "controls": "Retain all four combinations of core reference and additional-error allowance, pooled and per cell. Retain columns whose core envelope touches or straddles the reference outside the resolved classes. Where one class is empty, omit the two-class inversion and separation verdict. Keep all right-closed count steps, including exact endpoint equality.",
+  "deviation": "A new comparison after seeing the 30 and 31 C findings. Reuse the same published raster and physical cycles."
+}

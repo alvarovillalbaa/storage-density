@@ -1,0 +1,242 @@
+{
+  "all16_maximum_voltage_diagnostics_failed": true,
+  "evaluation_sha256": "2d2d34d21c1f7df2a335f0d7a8846062ce4b812c1dbcc86cb6c4248c34ff7119",
+  "exploratory_relative_improvement_target": "MET",
+  "independent_confirmatory_holdout": false,
+  "macro_rows": [
+    {
+      "absolute_diagnostics": {
+        "macro_RMSE_pass": false,
+        "maximum_energy_error_pass": true,
+        "maximum_voltage_error_pass": false
+      },
+      "arm": "monotone_rc",
+      "cell_id": "B0025",
+      "macro_RMSE_V": "0.077877671160187761",
+      "maximum_absolute_error_V": "1.1196928690804469",
+      "maximum_absolute_terminal_energy_relative_error": "0.0041544560757111881",
+      "relative_RMSE_reduction_vs_matching_quadratic": "0.244443973452519",
+      "scored_charge_domain_extrapolation_samples": 0
+    },
+    {
+      "absolute_diagnostics": {
+        "macro_RMSE_pass": false,
+        "maximum_energy_error_pass": true,
+        "maximum_voltage_error_pass": false
+      },
+      "arm": "monotone_rint",
+      "cell_id": "B0025",
+      "macro_RMSE_V": "0.086068851772422114",
+      "maximum_absolute_error_V": "1.2517629793676708",
+      "maximum_absolute_terminal_energy_relative_error": "0.0034182276149625768",
+      "relative_RMSE_reduction_vs_matching_quadratic": "0.19454625058693131",
+      "scored_charge_domain_extrapolation_samples": 0
+    },
+    {
+      "absolute_diagnostics": {
+        "macro_RMSE_pass": false,
+        "maximum_energy_error_pass": true,
+        "maximum_voltage_error_pass": false
+      },
+      "arm": "quadratic_rc",
+      "cell_id": "B0025",
+      "macro_RMSE_V": "0.10307332404725877",
+      "maximum_absolute_error_V": "1.196632659107463",
+      "maximum_absolute_terminal_energy_relative_error": "0.0042867742896334216",
+      "relative_RMSE_reduction_vs_matching_quadratic": null,
+      "scored_charge_domain_extrapolation_samples": null
+    },
+    {
+      "absolute_diagnostics": {
+        "macro_RMSE_pass": false,
+        "maximum_energy_error_pass": true,
+        "maximum_voltage_error_pass": false
+      },
+      "arm": "quadratic_rint",
+      "cell_id": "B0025",
+      "macro_RMSE_V": "0.1068575965226311",
+      "maximum_absolute_error_V": "1.2680815477065197",
+      "maximum_absolute_terminal_energy_relative_error": "0.0033575649872388258",
+      "relative_RMSE_reduction_vs_matching_quadratic": null,
+      "scored_charge_domain_extrapolation_samples": null
+    },
+    {
+      "absolute_diagnostics": {
+        "macro_RMSE_pass": false,
+        "maximum_energy_error_pass": false,
+        "maximum_voltage_error_pass": false
+      },
+      "arm": "monotone_rc",
+      "cell_id": "B0026",
+      "macro_RMSE_V": "0.10355471895401258",
+      "maximum_absolute_error_V": "1.0104330683539462",
+      "maximum_absolute_terminal_energy_relative_error": "0.010684561094997824",
+      "relative_RMSE_reduction_vs_matching_quadratic": "-0.0042012229332715201",
+      "scored_charge_domain_extrapolation_samples": 0
+    },
+    {
+      "absolute_diagnostics": {
+        "macro_RMSE_pass": false,
+        "maximum_energy_error_pass": false,
+        "maximum_voltage_error_pass": false
+      },
+      "arm": "monotone_rint",
+      "cell_id": "B0026",
+      "macro_RMSE_V": "0.094287862982782147",
+      "maximum_absolute_error_V": "1.1169123795394922",
+      "maximum_absolute_terminal_energy_relative_error": "0.011181877264431317",
+      "relative_RMSE_reduction_vs_matching_quadratic": "0.097813973251537401",
+      "scored_charge_domain_extrapolation_samples": 0
+    },
+    {
+      "absolute_diagnostics": {
+        "macro_RMSE_pass": false,
+        "maximum_energy_error_pass": true,
+        "maximum_voltage_error_pass": false
+      },
+      "arm": "quadratic_rc",
+      "cell_id": "B0026",
+      "macro_RMSE_V": "0.10312148261633189",
+      "maximum_absolute_error_V": "1.0645343119159183",
+      "maximum_absolute_terminal_energy_relative_error": "0.0049202737263185359",
+      "relative_RMSE_reduction_vs_matching_quadratic": null,
+      "scored_charge_domain_extrapolation_samples": null
+    },
+    {
+      "absolute_diagnostics": {
+        "macro_RMSE_pass": false,
+        "maximum_energy_error_pass": true,
+        "maximum_voltage_error_pass": false
+      },
+      "arm": "quadratic_rint",
+      "cell_id": "B0026",
+      "macro_RMSE_V": "0.10451044483874547",
+      "maximum_absolute_error_V": "1.12832690161356",
+      "maximum_absolute_terminal_energy_relative_error": "0.0043361886306421127",
+      "relative_RMSE_reduction_vs_matching_quadratic": null,
+      "scored_charge_domain_extrapolation_samples": null
+    },
+    {
+      "absolute_diagnostics": {
+        "macro_RMSE_pass": false,
+        "maximum_energy_error_pass": false,
+        "maximum_voltage_error_pass": false
+      },
+      "arm": "monotone_rc",
+      "cell_id": "B0027",
+      "macro_RMSE_V": "0.11226797455319182",
+      "maximum_absolute_error_V": "0.35661618266233663",
+      "maximum_absolute_terminal_energy_relative_error": "0.040395457339258201",
+      "relative_RMSE_reduction_vs_matching_quadratic": "0.10927355391374827",
+      "scored_charge_domain_extrapolation_samples": 1
+    },
+    {
+      "absolute_diagnostics": {
+        "macro_RMSE_pass": false,
+        "maximum_energy_error_pass": false,
+        "maximum_voltage_error_pass": false
+      },
+      "arm": "monotone_rint",
+      "cell_id": "B0027",
+      "macro_RMSE_V": "0.11179312597481712",
+      "maximum_absolute_error_V": "0.48113771529985128",
+      "maximum_absolute_terminal_energy_relative_error": "0.04157400366176911",
+      "relative_RMSE_reduction_vs_matching_quadratic": "0.10316624720880763",
+      "scored_charge_domain_extrapolation_samples": 1
+    },
+    {
+      "absolute_diagnostics": {
+        "macro_RMSE_pass": false,
+        "maximum_energy_error_pass": false,
+        "maximum_voltage_error_pass": false
+      },
+      "arm": "quadratic_rc",
+      "cell_id": "B0027",
+      "macro_RMSE_V": "0.12604091306201159",
+      "maximum_absolute_error_V": "0.42912931805400412",
+      "maximum_absolute_terminal_energy_relative_error": "0.039593900317638875",
+      "relative_RMSE_reduction_vs_matching_quadratic": null,
+      "scored_charge_domain_extrapolation_samples": null
+    },
+    {
+      "absolute_diagnostics": {
+        "macro_RMSE_pass": false,
+        "maximum_energy_error_pass": false,
+        "maximum_voltage_error_pass": false
+      },
+      "arm": "quadratic_rint",
+      "cell_id": "B0027",
+      "macro_RMSE_V": "0.12465312063343544",
+      "maximum_absolute_error_V": "0.49791743346463502",
+      "maximum_absolute_terminal_energy_relative_error": "0.041547465029498243",
+      "relative_RMSE_reduction_vs_matching_quadratic": null,
+      "scored_charge_domain_extrapolation_samples": null
+    },
+    {
+      "absolute_diagnostics": {
+        "macro_RMSE_pass": false,
+        "maximum_energy_error_pass": false,
+        "maximum_voltage_error_pass": false
+      },
+      "arm": "monotone_rc",
+      "cell_id": "B0028",
+      "macro_RMSE_V": "0.076832774809972942",
+      "maximum_absolute_error_V": "0.64170645772618506",
+      "maximum_absolute_terminal_energy_relative_error": "0.021590853701614066",
+      "relative_RMSE_reduction_vs_matching_quadratic": "0.19188958529976796",
+      "scored_charge_domain_extrapolation_samples": 0
+    },
+    {
+      "absolute_diagnostics": {
+        "macro_RMSE_pass": true,
+        "maximum_energy_error_pass": true,
+        "maximum_voltage_error_pass": false
+      },
+      "arm": "monotone_rint",
+      "cell_id": "B0028",
+      "macro_RMSE_V": "0.047246092729265929",
+      "maximum_absolute_error_V": "0.60583925831510133",
+      "maximum_absolute_terminal_energy_relative_error": "0.0068710015063033758",
+      "relative_RMSE_reduction_vs_matching_quadratic": "0.49734473039283533",
+      "scored_charge_domain_extrapolation_samples": 0
+    },
+    {
+      "absolute_diagnostics": {
+        "macro_RMSE_pass": false,
+        "maximum_energy_error_pass": false,
+        "maximum_voltage_error_pass": false
+      },
+      "arm": "quadratic_rc",
+      "cell_id": "B0028",
+      "macro_RMSE_V": "0.095077075375243125",
+      "maximum_absolute_error_V": "0.59281595693851852",
+      "maximum_absolute_terminal_energy_relative_error": "0.010091069048818069",
+      "relative_RMSE_reduction_vs_matching_quadratic": null,
+      "scored_charge_domain_extrapolation_samples": null
+    },
+    {
+      "absolute_diagnostics": {
+        "macro_RMSE_pass": false,
+        "maximum_energy_error_pass": true,
+        "maximum_voltage_error_pass": false
+      },
+      "arm": "quadratic_rint",
+      "cell_id": "B0028",
+      "macro_RMSE_V": "0.093993031777404243",
+      "maximum_absolute_error_V": "0.59637313655269031",
+      "maximum_absolute_terminal_energy_relative_error": "0.0069479494580333423",
+      "relative_RMSE_reduction_vs_matching_quadratic": null,
+      "scored_charge_domain_extrapolation_samples": null
+    }
+  ],
+  "new_RC_worsens_vs_monotone_Rint_cells": [
+    "B0026",
+    "B0027",
+    "B0028"
+  ],
+  "new_measurements": 0,
+  "physical_model_validated": false,
+  "record_arm_count": 448,
+  "schema_version": "monotone-charge-summary/1.0.0",
+  "source_discharge_records": 112
+}

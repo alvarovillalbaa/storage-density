@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "date": "2026-11-28",
+  "study": "en02/m50-affine-current-envelope/1.0.0",
+  "public_source": "https://doi.org/10.5281/zenodo.4032561",
+  "checkout_head": "1c5ff09917a07c2445f23d378ee9869cae766311",
+  "proof": "Local analysis of the previously archived terminal-voltage traces. Byte-identical Gitless replay and an independent CSV and interval audit. No new cells, charge-state calibration, installation, or publication.",
+  "nominal_currents_A": [
+    0.5,
+    2.5,
+    5,
+    7.5
+  ],
+  "focused_tests": {
+    "python_3_11": 4,
+    "python_3_12": 4
+  },
+  "owner_unit_tests": 25,
+  "workspace_unit_tests": 23,
+  "isolated_replay_files": 34,
+  "sha256": {
+    "docs/results/2026/11-25/m50-rate-transfer-verification.json": "63b1c0659fd5d362d3d83bef46a3e1a765465f52611d9314322107a76774094c",
+    "successors/m50-affine-current-envelope-v1/README.md": "dbae78511e869737d8641e2ff84c3dbde7a1240e9fe59cb6df791e2b8fe9e6c1",
+    "successors/m50-affine-current-envelope-v1/protocol.json": "c6958e60542797d31e5e1e1a146a6e31fb54b4c253c87528a6595587ecd531d5",
+    "successors/m50-affine-current-envelope-v1/freeze.json": "c39b563b61b24299c413f7d62ca37e78cea144603593808355287bcf25c1e938",
+    "successors/m50-affine-current-envelope-v1/results/first-attempt.json": "efe14baa5da803bc2ff8533168695ed61277fd066a0b4be794a0f69e38978a9c",
+    "successors/m50-affine-current-envelope-v1/results/study.json": "239a97c3617fd93333c64fc962c75870fe830e25c6488eb6294f72594c2c714a",
+    "successors/m50-affine-current-envelope-v1/results/audit.json": "7162c8aeddf1b742ff1504181867c98debcae2c9b2a82c3649d8cd0d21ac231c",
+    "successors/m50-affine-current-envelope-v1/results/export-manifest.json": "a1f02ba8857a00558dc8d73c18dfe7d169a4a9b930c9b29c9c43a97cce127126",
+    "docs/results/2026/11-28/m50-affine-current-envelope-findings.md": "719419462a3201f540bd072b99d3f6ef2abb38f7892345d65b5371692e8db201"
+  },
+  "per_cell_summary": {
+    "02": {
+      "start": {
+        "common_Ah": 4.922523,
+        "variable_resistance_error_mV": 106.614728,
+        "constant_resistance_error_mV": 106.614728,
+        "charge_above_5_mV_percent": 91.550102,
+        "charge_above_10_mV_percent": 35.376639
+      },
+      "end": {
+        "common_Ah": 4.922523,
+        "variable_resistance_error_mV": 17.254959,
+        "constant_resistance_error_mV": 74.765334,
+        "charge_above_5_mV_percent": 54.302473,
+        "charge_above_10_mV_percent": 7.964003
+      }
+    },
+    "03": {
+      "start": {
+        "common_Ah": 4.923743,
+        "variable_resistance_error_mV": 115.115883,
+        "constant_resistance_error_mV": 115.115883,
+        "charge_above_5_mV_percent": 91.188235,
+        "charge_above_10_mV_percent": 36.351929
+      },
+      "end": {
+        "common_Ah": 4.923743,
+        "variable_resistance_error_mV": 23.833849,
+        "constant_resistance_error_mV": 72.388485,
+        "charge_above_5_mV_percent": 55.440945,
+        "charge_above_10_mV_percent": 8.044713
+      }
+    },
+    "04": {
+      "start": {
+        "common_Ah": 4.922932,
+        "variable_resistance_error_mV": 94.405612,
+        "constant_resistance_error_mV": 94.420339,
+        "charge_above_5_mV_percent": 91.697188,
+        "charge_above_10_mV_percent": 34.805784
+      },
+      "end": {
+        "common_Ah": 4.922932,
+        "variable_resistance_error_mV": 16.581225,
+        "constant_resistance_error_mV": 71.502207,
+        "charge_above_5_mV_percent": 54.003404,
+        "charge_above_10_mV_percent": 8.991508
+      }
+    }
+  },
+  "independent_audit": {
+    "constant_bounds_checked": 6,
+    "continuous_tolerance_lengths_checked": 12,
+    "discharge_intervals_checked": 5450,
+    "discharge_profiles_checked": 12,
+    "merged_charge_knots_checked": 10715,
+    "pointwise_bounds_checked": 6,
+    "status": "PASS",
+    "study_sha256": "239a97c3617fd93333c64fc962c75870fe830e25c6488eb6294f72594c2c714a"
+  }
+}

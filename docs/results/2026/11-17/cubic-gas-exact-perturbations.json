@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {
+      "after": "219068.8978863495178799735277108367899259657502962888011965871",
+      "before": "2.190678978863495178799735277108367899259657502962888011965871E+5",
+      "case": "reaction_work_exact_plus_1J",
+      "errors": [
+        "T500-reference/reversible_work_J"
+      ],
+      "exact_delta": "1"
+    },
+    {
+      "after": "1.9996211829454587019426152394840690235509249068699112510303945",
+      "before": "9.996211829454587019426152394840690235509249068699112510303945E-1",
+      "case": "water_Z_exact_plus_1",
+      "errors": [
+        "T500-p0.01/PR_Z"
+      ],
+      "exact_delta": "1"
+    }
+  ],
+  "clarification": "Earlier forged numeric strings approximated a +1 perturbation by rounding. This supplemental run meets the prospectively specified exact +1 in Decimal95; previous receipt preserved. Scientific source and first outcomes unchanged.",
+  "status": "PASS"
+}

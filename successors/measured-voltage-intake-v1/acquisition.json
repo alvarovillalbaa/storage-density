@@ -1,0 +1,80 @@
+{
+  "acquisition_failures": [
+    {
+      "failure": "DNS resolution unavailable; no body acquired",
+      "route": "local urllib HTTPS"
+    },
+    {
+      "failure": "CSV >1MB unsupported; recovered using documented blob-by-SHA API",
+      "route": "GitHub file fetch API"
+    },
+    {
+      "failure": "Single write call exceeded64000-byte review limit; recovered with bounded public CSV text chunks and verified full bytes/blob hashes",
+      "route": "node file transfer"
+    }
+  ],
+  "acquisition_id": "en02-measured-voltage-intake-v1",
+  "creators": [
+    "VOICILA Iulian-Teodor",
+    "ENACHE Bogdan-Adrian",
+    "VILCIU Irina",
+    "SERITAN George-Calin"
+  ],
+  "dataset_doi": "10.21227/cm0f-jg66",
+  "dataset_version": "IEEE DataPort Version1,2026; author GitHub mirror pinned to exact commit",
+  "declared_conditions": {
+    "ambient_temperature_C": "23 +/-2 (author metadata; not per-row measurement)",
+    "chemistry": "LiFePO4",
+    "discharge_profiles": "Source labels C1/1,C2/2,C3/3; no measured current channel is present. Do not infer numerical test current from the standard-discharge-condition table.",
+    "equipment": "Tenma72-13200 electronic load; NIUSB-6251 acquisition; custom thermal chamber (author metadata)",
+    "nominal_capacity_Ah": 1.1,
+    "nominal_voltage_V": 3.3,
+    "relative_humidity_percent": "65 +/-20 (author metadata)",
+    "sampling_interval_s": 1,
+    "specimen_family": "Lithium Werks APR"
+  },
+  "files": {
+    "SOURCE-LICENSE.txt": {
+      "bytes": 1529,
+      "git_blob_sha1": "72e0747575098ffbf6276ce24f52d702b78cb196",
+      "sha256": "39a6c6bae7fa41b0391153c681381c22799350eec6816621b5256f434545edd3"
+    },
+    "SOURCE-README.md": {
+      "bytes": 9723,
+      "git_blob_sha1": "695cac0275d8d14649e24e460ada481427cb6591",
+      "sha256": "df4ffbf17177a72d98e2acd6ee9b1d2f6811a17f40d157a7501d0bf156ab1750"
+    },
+    "charge_discharge_voltage_curves__dchg_apreh171000701957.csv": {
+      "bytes": 1215894,
+      "git_blob_sha1": "3dd10b5624fe2a7fdb409cfbb8d878d8edb3b291",
+      "sha256": "da720079824b33f1bceb7b18399f3a9396c6d2ee0124aa3cb8892b00e71f3e50"
+    },
+    "charge_discharge_voltage_curves__dchg_apreh171000707901.csv": {
+      "bytes": 1276664,
+      "git_blob_sha1": "8ede443892f69af904f1c3a313c62adb52f61d24",
+      "sha256": "ce5d8daef7738fcd81fe83f34a243aeaff217e114bf2cf7725207870d585b8f7"
+    }
+  },
+  "institution": "National University of Science and Technology POLITEHNICA Bucharest",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "measured_channels": [
+    "time_h",
+    "voltage_V"
+  ],
+  "modifications": "CSV and source README/LICENSE bytes preserved exactly; local filenames for README/LICENSE changed. Only derived audit summaries are added.",
+  "protocol_deviation": "After acquisition, added a10000h numerical time bound to prevent finite-float arithmetic overflow. Cell selection, partitions, units and1.5s gap rule were unchanged. The initial pre-download protocol is retained separately; all intake is exploratory and unblinded.",
+  "related_publication": "Voicila,T.I.;Enache,B.A.;Mateescu,M.V.;Seritan,G.C.(2025). A high-speed multi-chemistry and multi-battery state-of-health screening system for retired lithium-ion batteries. UPB Scientific Bulletin SeriesC87(3).WOS:001562110500021.",
+  "retrieved_at_utc": "2026-11-16T19:01:09.815492+00:00",
+  "source_license_url": "https://github.com/BulyK47/battery-datasets/blob/ec8f3f3bc0898bb440432cb11a434250d6bcbb0c/LICENSE",
+  "source_readme_url": "https://github.com/BulyK47/battery-datasets/blob/ec8f3f3bc0898bb440432cb11a434250d6bcbb0c/charge-discharge-voltage-curves/README.md",
+  "source_repository": "BulyK47/battery-datasets",
+  "source_revision": "ec8f3f3bc0898bb440432cb11a434250d6bcbb0c",
+  "unrecorded_channels": [
+    "current_A",
+    "cell_temperature_C",
+    "ambient_temperature_per_row_C",
+    "capacity_Ah",
+    "energy_Wh"
+  ]
+}

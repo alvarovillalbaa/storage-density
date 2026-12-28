@@ -1,0 +1,26 @@
+{
+  "bytes": 82948,
+  "extracted_text_sha256": "4867de466a68662d0dab3d2aa0990a3b42f7dbf1ef961c3753eb6f95ac306e65",
+  "journal_article": "Official linked2003 DOI fetch failed;full article not read.",
+  "official_document_url": "https://iapws.org/technical-guidance/release/HenGuide.download",
+  "public_checks_are_new_independent_measurements": false,
+  "raw_path": "sources/HenGuide.pdf",
+  "rendered_page_sha256": {
+    "2": "ec64b45fff2e958e3fb4be37958e45fb1de24f4e7b8b56c7ca01f4428af97fc5",
+    "3": "8d99483e3f94d22d71010acdded2c25d60c97c94bcb6366b16bfcfcdeb555d2b",
+    "6": "4d0cfcd77683005a0471e11052e72d35e35be16059fdc1c9cedd3c0021f238e6",
+    "8": "f1a0416daf08b6a903562c780bfc6c90eaa150fc18f20e53a2d6d21362ba11c5"
+  },
+  "rendering": "Existing pdftoppm at1400px;four bounded temporary PNGs.Fontconfig cache not writable warning,rendered images inspected successfully.No font install or cache permission change.",
+  "retrieved_at_UTC": "2026-11-17T21:30:01.619801+00:00",
+  "rights": "IAPWS2004 cover permits publication in whole or part with IAPWS attribution.",
+  "sha256": "1e258e8d68e02ec7fb207f99c8e344ee41c13b28302165b262853096eead42b5",
+  "transcription": "Only H2O Eq3/4/Table1,H2/O2 Table2/Table5/Table6 values selected.No raw experimental records ingested.",
+  "visual_audit_pages": [
+    2,
+    3,
+    6,
+    8
+  ],
+  "visual_audit_performed_before_registered_comparison": true
+}

@@ -1,0 +1,13 @@
+{
+  "study": "en02/m50-temperature-transfer/1.0.0",
+  "parent_receipt_sha256": "d5a73d04efa9152f985841e57466a44690b8eead92b243a6f99dfa4ee81a8a97",
+  "cutoff_V": "3",
+  "anchor_rates_A": ["1/2", "15/2"],
+  "query_rates_A": ["5/2", "5"],
+  "expected_cells": ["02", "03", "04"],
+  "beta_limit_V_per_K": "1/200",
+  "diagnostic_voltage_target_V": "1/100",
+  "alignments": ["start", "end"],
+  "channels": ["cell_temperature", "cell_over_chamber"],
+  "primary": "At start alignment, each held-out cell must have a strictly smaller worst voltage error across both middle currents with cell surface temperature than with zero coefficient."
+}

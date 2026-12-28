@@ -1,0 +1,34 @@
+{
+  "artifact_id": "EN-02:oxygen-metrology:independent:1880223d88289666ed738543a24be770bb7c30f60875e55eb4e09b4d8bbe2c12",
+  "artifact_type": "RootAndResponseCertificateAudit",
+  "evidence_class": "derived",
+  "limitations": [
+    "Two exposed published reduced means with six authored fixed-model sensitivity boxes;no new observations or holdout.",
+    "T/P rectangles are an instrument-coordinate sensitivity assumption,not joint measurement coverage or a confidence interval.",
+    "Pure-water infinite-dilution PR is not original finite-composition vapor reduction;physical model error,calibration,device/storage and authority remain unestablished."
+  ],
+  "payload_path": "successors/oxygen-metrology-v1/results/independent.json",
+  "payload_schema": "en02/oxygen-metrology/1.0.0",
+  "payload_sha256": "1880223d88289666ed738543a24be770bb7c30f60875e55eb4e09b4d8bbe2c12",
+  "producer_version": "en02/oxygen-metrology/1.0.0",
+  "project_id": "EN-02",
+  "provenance": {
+    "created_at": "2026-11-18T15:47:49.231963Z",
+    "parent_artifact_ids": [
+      "en02-oxygen-observation-v1"
+    ],
+    "producer_revision": "1c5ff09917a07c2445f23d378ee9869cae766311",
+    "source_refs": [
+      "successors/oxygen-metrology-v1/freeze.json SHA256 594fa46ecae633b9288edf4e555d8f7156aad6a4a2b8c26eba7ad74594bf5d51",
+      "successors/oxygen-metrology-v1/source-contract.json SHA256 0a81ee3bee3eadc8b080c2810535a8c8abe4fdac171ce54454a5ae825497665a"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "Henry_constant": "Pa",
+    "molar_volume": "m3/mol",
+    "pressure": "Pa",
+    "relative_difference": "1",
+    "temperature": "K"
+  }
+}

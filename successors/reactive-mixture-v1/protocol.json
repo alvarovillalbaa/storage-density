@@ -1,0 +1,28 @@
+{
+  "version":"en02/reactive-mixture/1.0.0",
+  "question":"How do one-fluid PR mixture fugacities change conditional homogeneous H2/O2/H2O equilibrium relative to ideal mixing,under explicit binary-interaction sensitivities?",
+  "registration":"New mixture-composition and reaction-stationary calculations,after exposed pure-reservoir PR and ideal Shomate studies. Same T/P anchors and source fits are reused;no independent empirical confirmation.",
+  "temperatures_K":["500","700","1000"],
+  "pressures_Pa":["10000","100000","1000000"],
+  "central_extent_grid":["0.01","0.1","0.5","0.9","0.99"],
+  "interaction_scenarios":[
+    {"id":"zero","pair":null,"kij":"0"},
+    {"id":"H2-O2-minus","pair":[0,1],"kij":"-0.05"},
+    {"id":"H2-O2-plus","pair":[0,1],"kij":"0.05"},
+    {"id":"H2-H2O-minus","pair":[0,2],"kij":"-0.05"},
+    {"id":"H2-H2O-plus","pair":[0,2],"kij":"0.05"},
+    {"id":"O2-H2O-minus","pair":[1,2],"kij":"-0.05"},
+    {"id":"O2-H2O-plus","pair":[1,2],"kij":"0.05"}
+  ],
+  "count_derivation":"9 T/P anchors. Zero-interaction card has5 extents and6 sensitivity cards have1 each:9*(5+6)=99 fixed states.9*7=63 PR stationary candidates and9 ideal controls. Root iterations/local probes are not independent specimens.",
+  "reaction":"Closed parcel nH2=2*(1-xi),nO2=1-xi,nH2O=2*xi,0<xi<1.Only these3 species and one homogeneous phase. Fixed external T/P,not an adiabatic or kinetic process. Standard pressure100000Pa. No absolute IF97 or CoolProp reference offsets imported.",
+  "model":"Original PR76 pure parameters retained. a_mix=sum xi*xj*(1-kij)*sqrt(ai*aj),b_mix=sum xi*bi. Symmetric kij,zero diagonal,one pair changed at a time;all values authored,not fitted or uncertainty intervals. Same coherent NIST ideal h/s/mu anchors plus ideal mixing/pressure entropy and PR residuals.",
+  "phase":"Enumerate physical Z>B roots. Admit largest Z>0.5 with negative dp/dv and minimum molar Gibbs among mechanically stable roots at that composition. Retain all candidates/failures. This is NOT tangent-plane/global phase-split stability or a global reactive multiphase equilibrium certificate.",
+  "primary":"Decimal90,closed mixture partial fugacity coefficients and h_res derivative,audit Euler G_res=sum x_i RT lnphi_i. Bisect affinity dG/dxi in u=-ln(1-xi) over[1e-8,180],max180,interval<1e-32. Record positive trace amounts,not rounded complete conversion. Retain local G diagnostics at u offsets+-1e-6,+-1e-3.",
+  "independent":"Decimal110,independently constructed parameters,safeguarded physical-volume Newton and quadratic cubic deflation. Differentiate extensive residual Helmholtz in nH2,nO2,nH2O,V,T using first-order jets. Partial lnphi_i=(dA_res/dni)/(RT)-lnZ;P=nRT/V-dA_res/dV;S_res=-dA_res/dT+nRlnZ. Minimize total Gibbs directly in u by golden section,max240,interval<1e-29. Ideal depletion independently solves [(K*P/P0)-1]*delta^3+3*delta-2=0.",
+  "gates":{"full_counts_no_failures":true,"scaled_property_gap_max":"1e-24","relative_depletion_gap_max":"1e-24","stationary_affinity_over_RT_max":"1e-24","residual_Euler_gap_J_mol_max":"1e-24","all_physical_roots_match":true,"exact_atom_balance":true,"positive_local_G_offsets":true,"byte_replay_runtimes":["3.12","3.11"]},
+  "forgeries":["partial_fugacity_changed","depletion_rounded_to_zero","physical_root_omitted","atom_balance_changed","one_equilibrium_removed","interactions_claimed_measured"],
+  "failure_policy":"Freeze all10 local source/protocol/test files and raw upstream bindings before registered mixture calculations. Exclusively claim first primary and independent attempts;retain every failed outcome. Scientific corrections after freeze require successor and deviation;never overwrite first results.",
+  "bounds_bytes":{"primary_max":4194304,"independent_max":4194304},
+  "limits":["Restricted homogeneous single-reaction stationary candidates with local diagnostics,not certified global equilibrium","No phase-split proof,radical/other-species chemistry,kinetics,ignition,device efficiency,installed storage or operating authority","Cubic mixture and interaction sensitivities are not calibrated against mixture data","Equilibrium composition is not delivered chemical/electrical work or improved storage performance"]
+}

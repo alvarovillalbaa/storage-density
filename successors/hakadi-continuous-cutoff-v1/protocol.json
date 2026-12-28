@@ -1,0 +1,8 @@
+{
+  "study": "en02/hakadi-continuous-cutoff/1.0.0",
+  "series_receipt_sha256": "f8a0de184a69d36c52081c26a45aac993dfb1035d02a236beb1bdb432c29230d",
+  "sizing_request_sha256": "7580939f1b805621778c32dc8e5fd973197816a2a5f0fb9a1e32bf580e8bf198",
+  "bisection_steps": 27,
+  "grid_controls_mV": {"1": [3700], "2": [3510, 3575]},
+  "scope": "Continuous nominal cutoff with the series-window model and the same two archived specimens per nominal rate. Power floor sizing and AC accounting. No additional measurements or pack inference."
+}

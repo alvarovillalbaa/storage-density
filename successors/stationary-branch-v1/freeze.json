@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "93bf774ab49e3d165f893f1097a1aca1ff7088868ad954bc235a9f3a7c4b4bb9",
+    "audit.py": "77b92b22e743fdde6831d04681c2bb63e3542689c3dc560249c5c572d60788ed",
+    "independent.py": "beda67d9968bb3b2b06f31d8b58fea2c8c8fea544dd6f639d20ec1cafca3eebb",
+    "inputs.json": "5e11fedd087e1fada9b74af95294442afe96a3c0624ef8f7b4228d9c1cbed3c4",
+    "numeric.py": "607eba8b3514210c8548b568931e2f5f8d27ff24f507b9d8d749087d401ac28f",
+    "protocol.json": "6bffbedf45393b3b39c97def491ef68a09a75f3fceaecd7eef7a7f47ca040c11",
+    "record.py": "5e54967cedc8d0612ec886562d059699c2df8cd60bf99ce6c006068e9fc73e16",
+    "reference.md": "463f91db913b100d65bf430d989a572490b556f972408edeb8352291bc5f50e1",
+    "source-binding.json": "ba8d0a02b3f4b5a1ca107335b4fde227e8c5c07863a868bdc31222c13dfa4f46",
+    "study.py": "ff80cd21168613008a17e141209c6126ac4338e26e3fd19aba9d5d8f5e53d37b",
+    "tests/unit/test_stationary.py": "798bc4b00ff71e5729fd31d56b58290ea6aba5e8bcc8ce0b330ef6bad1090283"
+  },
+  "recorded_at": "2026-11-19T14:13:24.687165+00:00",
+  "version": "en02/stationary-branch/1.0.0"
+}

@@ -1,0 +1,19 @@
+{
+  "before_first_complete_accepted_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "acquire.py": "d1a4aba53bb182eb3250c1dcc6269b2edc0e8dfa90f20ca031df1490347245f0",
+    "audit.py": "9d2dd9bc2127be98753f8e1f6765c39d342a6b9a9b2c402b2428ceb29d46db78",
+    "data_only_thermal.py": "310633c0a10360a9247654651971bd0e22ad1c69eb608f86a872f2014356575a",
+    "deviation.md": "fc11d2c4d0c4bdb3c57ece08776c958ff384eabc1c78df6be92ccf2dbea3d46c",
+    "kernel.py": "681d36bb2b54387f84e0a765f6c41a7c6989da03a1fb8451f3390a087e65244a",
+    "protocol.json": "50ce66244d04493dd7f2182b42ce1b854352596bcd831adbf99169989d6f05da",
+    "record.py": "2cba4431a0909844f35736dbe8ad55225e922992dd3efaa2ec14de6864e4fe42",
+    "source-binding.json": "1f2d1b55e743fa9151fea143bb2191a78d3b97831336df52a9a33f029c5eabd7",
+    "study.py": "4797db94e499911c2b3a05325f5d1298f3fbe62f3ecb47bae2aa92ba4f4e0150",
+    "tests/unit/test_thermal_intake.py": "ba04ed37863713343eb2fbde187f0f3a620164a82f71d5ed76efe3508a552195"
+  },
+  "partial_thermal_source_exposed_in_original_refusal": true,
+  "recorded_at": "2026-11-21T16:54:48.634186+00:00",
+  "version": "en02/gitt-thermal-intake/1.0.1"
+}

@@ -1,0 +1,9 @@
+{
+  "cell_cutoff_donor_roles_checked": 126,
+  "forecasts_checked": 378,
+  "forecasts_scored": 378,
+  "source_samples": 21079,
+  "source_stops_checked": 81,
+  "status": "PASS",
+  "study_sha256": "c3c98fb9f97b53ff90eb7102dd464639a207b851b70e3f2a0b35d1455c9df552"
+}

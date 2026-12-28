@@ -1,0 +1,41 @@
+{
+  "counts": {
+    "COMPATIBLE": 206,
+    "EXCLUDED": 13,
+    "INDETERMINATE": 0,
+    "certified_narrower_than_uncapped": 100,
+    "certified_wider_than_local_cap": 206,
+    "decisions": 73,
+    "roles": 219
+  },
+  "diffusion_coefficient_identified": false,
+  "files_sha256": {
+    "storage-density/docs/results/2026/11-25/gitt-rate-transfer-development.json": "fc490fa1c1cf5baabf6bd146e06e5e1e487970faadc276eb36bf1db098c23b8a",
+    "storage-density/docs/results/2026/11-25/gitt-rate-transfer-findings.md": "70207ebcbfd0ed0867a0aa72935a6908fdc146dd80eae317b247cab70eed1681",
+    "storage-density/docs/results/2026/11-25/gitt-rate-transfer-first.json": "384d72fb537cbec0c9ad5a0164f65256bfe9fcdb19fecb1eefa3cd22b7b4a81a",
+    "storage-density/docs/results/2026/11-25/gitt-rate-transfer-native.json": "32db5b532c7b62fb867079bd7699fe16b7b1b786109f5ce2c62ebc303b13f6f5",
+    "storage-density/docs/results/2026/11-25/gitt-rate-transfer-python311.json": "8c72dbcdbb9891ef8cabd23e21b7111f0974a3929de1c22867f7265c82b4818c",
+    "storage-density/docs/results/2026/11-25/gitt-rate-transfer-python312.json": "2714870965a3d91ec990422e0b33f12b8b9e8dc10d1a3098dd264ee2937b73a2",
+    "storage-density/docs/results/2026/11-25/gitt-rate-transfer-workspace.json": "532bf2324a96567d9117f79d3ab0fe4839529634c5c6694016f18fceb6833646",
+    "storage-density/successors/gitt-rate-transfer-v1/README.md": "4b4777af8d3463f591e4e37046b030808449c9d895dc5152abc6132fbbb11a34",
+    "storage-density/successors/gitt-rate-transfer-v1/freeze.json": "a0c684aef5b56c689240bb4c8965a12d0cff64994d5b873904fab31f0e3801da",
+    "storage-density/successors/gitt-rate-transfer-v1/protocol.json": "5e492c843eefa9d9809f18f948648ca9f850515023ce8ff8a01a904049ca7dc6",
+    "storage-density/successors/gitt-rate-transfer-v1/results/audit.json": "f38c012c5c5e93dd46a390b00d786714fd4e9e278ede22ea7f50ebfa5dd61bab",
+    "storage-density/successors/gitt-rate-transfer-v1/results/first-attempt.json": "38ba9788f66c975abeb71ec68640bdec06dfd0d9ca61d145815d2fa416ceeaea",
+    "storage-density/successors/gitt-rate-transfer-v1/results/study.json": "eced8de19550cedd85315088d907ce65338bf5cb080460db35add49cb0dbbafe",
+    "storage-density/successors/gitt-rate-transfer-v1/run.py": "c3a33a176aa2b8d2f81a2497f2781a41249dc7af3d9383db5254024e49e65d23",
+    "storage-density/successors/gitt-rate-transfer-v1/tests/test_rate_transfer.py": "9b769a0106debfcf884c65a02d4e744c6ad5c9739d63f1f0c4fdf8424ea58788",
+    "storage-density/successors/gitt-rate-transfer-v1/verify_transfer.py": "34f1e469fcfa0c0e4139c114cb0f2a6d935a620013c65cc2e97b6383bba22425"
+  },
+  "freeze_sha256": "a0c684aef5b56c689240bb4c8965a12d0cff64994d5b873904fab31f0e3801da",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 3124,
+  "scientific_sha256": {
+    "audit": "f38c012c5c5e93dd46a390b00d786714fd4e9e278ede22ea7f50ebfa5dd61bab",
+    "study": "eced8de19550cedd85315088d907ce65338bf5cb080460db35add49cb0dbbafe"
+  },
+  "status": "PASS"
+}

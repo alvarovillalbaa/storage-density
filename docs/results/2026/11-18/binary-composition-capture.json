@@ -1,0 +1,16 @@
+{
+  "capture_seconds_from_first_claim_to_output": 8.775,
+  "cases": 6,
+  "considered_cells": 3138,
+  "empirical_validation": false,
+  "freeze_sha256": "bd0300b8bb840d9653bae509177501c55e8816d2b9bac23e440f20800c409afe",
+  "fresh_exterior_evaluations": 153,
+  "inherited_exclusions": 2973,
+  "old_proofs_not_relabelled_as_fresh": true,
+  "primary_phase_pairs": 6,
+  "report_bytes": 1054922,
+  "report_cap_bytes": 8388608,
+  "status": "CAPTURE_COMPLETE_PENDING_AUDIT",
+  "study_sha256": "891c2abfcc9fe933811040e92fd9db26c57437a40c8cc44edd2cd6554db16f82",
+  "terminal_leaves": 3135
+}

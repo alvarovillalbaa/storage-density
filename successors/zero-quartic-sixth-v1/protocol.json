@@ -1,0 +1,23 @@
+{
+  "version": "en02/zero-quartic-sixth/1.0.0",
+  "question": "Does the full-complement sixth-order energy reduction determine local uniform minimality on the positive-stiffness zero-quartic locus?",
+  "registration": "Local freeze before the complete eight-boundary/24-curve matrix. Four inherited interactions above two and their reflected algebraic roots;retain all seven interaction strata,147parent view IDs and1470source state IDs/hashes. Same exposed dimensionless functional,not new measured specimens,untouched confirmation or novelty priority.",
+  "reduction": "At b0>0 and Q4=0,use c=m+a*cos(pi*s)+d*a^2*cos(2pi*s)+e*a^3*cos(3pi*s). d=-f3/(12b0);G=f3*d/4+f4/48;e=-G/(4b0). Q6=2b0*e^2+G*e+f4*d^2/16+f5*d/96+f6/2304. The full mean-zero complement is coercive;order-two forcing is mode2,order-three complement forcing is mode3. Higher corrections do not change Q6. The reference proves DeltaE=Q6*a^6+H[eta]+o(a^6+norm(eta,H1)^2).",
+  "global_identity": "For q=m(1-m)in(0,1/4)on the positive-b0zero-quartic locus,Q6=(1-9q+29q^2-31q^3)/(192q^5(1-4q)). Numerator Bernstein coefficients on t=4q are1,1/4,5/48,5/64,all positive. Therefore every such point is a strict local uniform H1minimum. The w=2,b0=0,mean-half endpoint is excluded. No global minimality,branch topology or dynamics follows.",
+  "algebraic_parameters": "Parent root boxes are enclosures of exact polynomial-defined roots,not rounded point parameters. Primary uses inherited80bit q/mean enclosures and rational interval derivatives. Checker independently bisects the polynomial and square roots to128steps,uses on-locus simplified coefficients and encloses them inside primary boxes.",
+  "finite_curves": "For each of eight roots,base=floor(min(mean_lower,1-mean_upper)*256)/256. Execute all three fixed amplitudes base/2^k,k=12,14,16,without an amplitude search. Primary Laurent constant terms integrate the full Taylor polynomial through8;bound the ninth remainder by rho^9/72*[1/(m_lower-rho)^8+1/(1-m_upper-rho)^8]. Checker uses Chebyshev polynomials through10and the analogous eleventh remainder with denominator110. Retain positive,negative and unresolved signs;finite curve signs alone are not the all-field local theorem.",
+  "arithmetic": "Fraction interval arithmetic only,no float,transcendentals or numerical quadrature. Primary b,d,e,G and derivatives round outward on a2^-128grid;checker coefficients round outward on2^-192. Polynomial moment operations remain exact on those enclosures. Fixed dyadic rounding prevents denominator growth;no integer-string guard is disabled. These widths are computational,not physical uncertainty.",
+  "audit_root_bits": 128,
+  "amplitude_base_bits": 8,
+  "amplitude_steps": [12,14,16],
+  "limits": [
+    "Known dimensionless fixed-inventory regular-solution functional and already exposed interaction/root inputs. No physical coefficient,new measured specimen,temperature,size,mobility or kinetic time.",
+    "The positive sixth term and full-complement remainder establish strict local H1uniform minimality on the positive-bzero-quartic locus only. No global nonuniform optimizer,full phase map,stationary branch or tricritical unfolding is supplied.",
+    "Finite three-mode energies are authored mathematical checks,not equilibria,physical nucleation barriers,escape times,hysteresis,OCV or battery-performance predictions.",
+    "Source roots,written theory and Fraction library are shared. Separate polynomial/root/moment arithmetic is not a formal proof checker or independent physical validation.",
+    "All earlier147view outcomes,1470state dispositions,56unresolved global critical intervals,stationary questions,sign indeterminacies,failed audits and measured-model negatives remain unchanged. Parent zero-quartic uncertainty remains in its frozen original version;this successor supplies the new local conclusion.",
+    "No hardware,publication,recovered-laptop merge or operating authority. Source export/fresh installation remain storage-gated."
+  ],
+  "failure_policy": "Exclusive first outcomes;no case deletion,amplitude/precision tuning or scientific correction after full outcomes. A correction requires a successor/deviation.",
+  "resource_scope": "Offline existing stdlib runtimes,bounded in-place evidence,no source acquisition,dependency,environment,copy,provider,database or actuator."
+}

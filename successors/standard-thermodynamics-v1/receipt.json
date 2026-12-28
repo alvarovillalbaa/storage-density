@@ -1,0 +1,28 @@
+{
+  "claim_limit": "Standard-state thermodynamic calculation; no actual efficiency/installation/aircraft performance.",
+  "diagnostics_sha256": "37057360b7b29864bf7b6e32c1667ed93f90ea5a6572fb8bcfb08846f3e5ab68",
+  "failed": 0,
+  "freeze_sha256": "190e2f225e66fa284ae0cf6a1b13ae70f790048ef5774558a989e70f481c3f25",
+  "measured_devices": 0,
+  "payloads": {
+    "ideal_gas-oxygen-external": {
+      "path": "results/ideal_gas-oxygen-external.json",
+      "sha256": "095aba5efdba25945d83532b440ff62f407a53d0d01ae7cf57af65a1c6181b78"
+    },
+    "ideal_gas-oxygen-onboard": {
+      "path": "results/ideal_gas-oxygen-onboard.json",
+      "sha256": "c67754acfd50df802f8fdb6f8d0a61b3e33e5d0cdad26fa00b73bbd889891189"
+    },
+    "liquid-oxygen-external": {
+      "path": "results/liquid-oxygen-external.json",
+      "sha256": "bbc63d7813ba0f82a522e6ee71911bb3059146243b8a985d64f5f87bd047d7c2"
+    },
+    "liquid-oxygen-onboard": {
+      "path": "results/liquid-oxygen-onboard.json",
+      "sha256": "dbcd4a0fd605a22b46227bef1a6d4385f916901dfc8e722a64455399a9d19c5f"
+    }
+  },
+  "recorded_at": "2026-11-16T21:16:31.394123+00:00",
+  "scheduled": 4,
+  "schema_version": "en02/standard-thermodynamics/1.0.0"
+}

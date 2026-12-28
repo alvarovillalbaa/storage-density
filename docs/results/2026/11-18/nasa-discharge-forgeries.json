@@ -1,0 +1,92 @@
+{
+  "checks": [
+    {
+      "denied": true,
+      "forgery": "integral_erased",
+      "structured_errors": [
+        "B0025/4: independent Simpson first_2_7V/charge_Ah_exact",
+        "B0025/4: retained source Capacity comparison first_2_7V"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "energy_forged",
+      "structured_errors": [
+        "B0025/4: independent Simpson whole_record/terminal_energy_Wh_exact"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "source_capacity_forged",
+      "structured_errors": [
+        "B0025/4: exact reported Capacity"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "recorded_sample_count_forged",
+      "structured_errors": [
+        "B0025/4: auditable record"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "complete_discharge_erased",
+      "structured_errors": [
+        "B0025: complete discharge coverage"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "cell_source_digest_forged",
+      "structured_errors": [
+        "B0025: raw member binding"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "raw_fingerprint_forged",
+      "structured_errors": [
+        "B0025/4: independent raw fingerprint"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "first_crossing_flag_forged",
+      "structured_errors": [
+        "B0025/4: first crossing support whole_record"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "physical_model_validation_promoted",
+      "structured_errors": [
+        "no promotion:model_voltage_energy_thermal_or_life_validated"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "physical_interpolation_promoted",
+      "structured_errors": [
+        "B0025/4: no scientific promotion"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "untouched_holdout_promoted",
+      "structured_errors": [
+        "no promotion:untouched_confirmatory_holdout"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "redistribution_rights_promoted",
+      "structured_errors": [
+        "no promotion:redistribution_license_established"
+      ]
+    }
+  ],
+  "negative_payloads": 12,
+  "scope": "Complete two-cell/all56-discharge frozen audit reruns;no per-case result cache or source mutation.",
+  "status": "PASS"
+}

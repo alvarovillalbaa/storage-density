@@ -1,0 +1,39 @@
+{
+  "conditional_archived_current": true,
+  "counts": {
+    "cells": 8,
+    "cutoff_roles": 6400,
+    "discharges": 400,
+    "fit_gains": 96
+  },
+  "files_sha256": {
+    "storage-density/docs/results/2026/11-25/nasa-cutoff-calibration-development.json": "e4a9ab4bd8d9893448bc0221d8e2c3709f1f799c59c182467a90b7e527049046",
+    "storage-density/docs/results/2026/11-25/nasa-cutoff-calibration-findings.md": "b33097f721d73dc4825efc74aab749f87a02232d1f7ee007b4ca994b754326af",
+    "storage-density/docs/results/2026/11-25/nasa-cutoff-calibration-first.json": "52e3559724c1ff46d211c71297637950230cdb7ca5ba9d6d7a9a496b76f19864",
+    "storage-density/docs/results/2026/11-25/nasa-cutoff-calibration-native.json": "77d50aafbe5456642b0b75251c43bce17ac83e416cb0815253746a3861319a73",
+    "storage-density/docs/results/2026/11-25/nasa-cutoff-calibration-python311.json": "06317d9e31675fe559448a985a3fffb2ca2dc29ad1ac58eede4d7632623ae5f1",
+    "storage-density/docs/results/2026/11-25/nasa-cutoff-calibration-python312.json": "336338a50b2d96a9b5d534a33c13dbb02baf4d118e930191f6e1098dbacf0b69",
+    "storage-density/docs/results/2026/11-25/nasa-cutoff-calibration-workspace.json": "5f4dcc6fb01b364382eaf5d1e3a4d874d38884e2efe3da314fde47dc2a9facea",
+    "storage-density/successors/nasa-cutoff-calibration-v1/README.md": "6f4443a371cf9052eb519f54dff5f872902394159567bfaf8c13affd8177a633",
+    "storage-density/successors/nasa-cutoff-calibration-v1/calibrate.py": "e6b2e89d9c5a353c965851bd748c8f3fd253b52a990cfedae1f00e667cf50110",
+    "storage-density/successors/nasa-cutoff-calibration-v1/freeze.json": "5212221df0d744c09ada43279116def83b422a43943b39c50d533ad05a721d3c",
+    "storage-density/successors/nasa-cutoff-calibration-v1/gain_audit.py": "67391a55e4dfa5517336e4871a358cf6efbd6a497c9aeb8aa1528412aee7582b",
+    "storage-density/successors/nasa-cutoff-calibration-v1/protocol.json": "b0be9108552ed83ac296385ea2cf6bf04e6f4d2a1f814a7d7eb7e4be9197d283",
+    "storage-density/successors/nasa-cutoff-calibration-v1/results/audit.json": "d9e0a39f4f4f0057bf2e2f78a9fee579fc8e2416b6410a9f37e99912143d91e0",
+    "storage-density/successors/nasa-cutoff-calibration-v1/results/first-attempt.json": "fc16fef39223a4245af41943fa93e24df728b8999f8b5c272c34536483fac513",
+    "storage-density/successors/nasa-cutoff-calibration-v1/results/study.json": "83d90c2f79d20950b2d699c7fb02622b3c2c1ac18e3be47315ff9368d5d7679e",
+    "storage-density/successors/nasa-cutoff-calibration-v1/run.py": "15a47be13cfe1a518d416b4a78eca1a3a570e8ff164c18f4be01f92e908f9fec",
+    "storage-density/successors/nasa-cutoff-calibration-v1/tests/test_calibration.py": "a9a43b5d91f6e34f75be1712bb4ca8c36cd2969ba3239a3c8e55bd476efd2dd7"
+  },
+  "freeze_sha256": "5212221df0d744c09ada43279116def83b422a43943b39c50d533ad05a721d3c",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 3197,
+  "scientific_sha256": {
+    "audit": "d9e0a39f4f4f0057bf2e2f78a9fee579fc8e2416b6410a9f37e99912143d91e0",
+    "study": "83d90c2f79d20950b2d699c7fb02622b3c2c1ac18e3be47315ff9368d5d7679e"
+  },
+  "status": "PASS"
+}

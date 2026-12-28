@@ -1,0 +1,41 @@
+{
+  "counts": {
+    "calibration_roles": 16,
+    "cells": 8,
+    "forecast_comparisons": 978168,
+    "recorded_samples": 163428,
+    "scored_model_roles": 48,
+    "source_discharges": 400
+  },
+  "files_sha256": {
+    "storage-density/docs/results/2026/11-25/nasa-current-law-development.json": "51ef42eb946e2620f2b0a339cae05ea76fa54fc219493b116e94effa693b60c4",
+    "storage-density/docs/results/2026/11-25/nasa-current-law-findings.md": "1f0aa849622a88d0656f91191a77291f5a8858712a3bbcb18a7bf9de0cc1f0d6",
+    "storage-density/docs/results/2026/11-25/nasa-current-law-first.json": "3961c1f2392c3d0cdd02f1978a7cb634aa54d3592e8d881cfaaf0b4cd9b5663d",
+    "storage-density/docs/results/2026/11-25/nasa-current-law-native.json": "f8e83df7f8b45ce7471c1e161949b917aafe78b16b0087bd63ab55db07430b23",
+    "storage-density/docs/results/2026/11-25/nasa-current-law-python311.json": "2f55eb1720d3584e961629d92560d8790f5c6c313708be2ee8e74c5d43d4d8ad",
+    "storage-density/docs/results/2026/11-25/nasa-current-law-python312.json": "dcdc152879f87067feee9fe8946ad654dbbce4ed22c18eb625d45e57007b1629",
+    "storage-density/docs/results/2026/11-25/nasa-current-law-workspace.json": "8e7fdfc030609464bf35c27cde6ce60d5a68daaddce5716eed61f1bb28f62890",
+    "storage-density/successors/nasa-current-law-v1/README.md": "1ed876cd36ca1b448159fc16096c30b6a5f348d5c936a53cdaa2f9b2be72414a",
+    "storage-density/successors/nasa-current-law-v1/audit.py": "8e81b35063613ce2dabf142add77be291f9185eb878a95234e915102e3fbada3",
+    "storage-density/successors/nasa-current-law-v1/freeze.json": "3214c3f8cb67733814bd1b159e24932aebdd23c34c75ca0a5b0afdd6147f5a08",
+    "storage-density/successors/nasa-current-law-v1/model.py": "76b9008efc760c02d57c6a882467da384928b574ae8d3c178d9880ed54af6765",
+    "storage-density/successors/nasa-current-law-v1/protocol.json": "85f69d891e68cda9574792e4501ec2d13e98627ee0f5dd59e3577180777b3e37",
+    "storage-density/successors/nasa-current-law-v1/results/audit.json": "18329b554233d6e62061055186a74aa8c96fbe3aff17de878007605b9b3d7ef9",
+    "storage-density/successors/nasa-current-law-v1/results/first-attempt.json": "5ccd8ce2a5f9c06d131f6037be6e627d0ec81e135e29d57a9df2c5e1313921be",
+    "storage-density/successors/nasa-current-law-v1/results/study.json": "e9580bac331428f04c361eb946cba0bd1b673f0a3bca2451d1179539129d578b",
+    "storage-density/successors/nasa-current-law-v1/run.py": "91f00b1d4b3813074c1b408b44b96ca443979e04c01da75f4a6bf8907b66e014",
+    "storage-density/successors/nasa-current-law-v1/tests/test_model.py": "2573d93495a33b9fa770c2caa308fc7f5116393ed9066b91289f8ac1ff238422"
+  },
+  "freeze_sha256": "3214c3f8cb67733814bd1b159e24932aebdd23c34c75ca0a5b0afdd6147f5a08",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 3160,
+  "scientific_sha256": {
+    "audit": "18329b554233d6e62061055186a74aa8c96fbe3aff17de878007605b9b3d7ef9",
+    "study": "e9580bac331428f04c361eb946cba0bd1b673f0a3bca2451d1179539129d578b"
+  },
+  "status": "PASS",
+  "temperature_forecast_conditioned_on_current": true
+}

@@ -1,0 +1,18 @@
+{
+  "study": "yuan-gitt-voltage-bias-v1",
+  "campaign_receipt_sha256": "58fff95bdd042aa8a1e09ff3c6d44b650a6f3de4809966a25e5acc4758294d48",
+  "directions": {
+    "charge": 1,
+    "discharge": -1
+  },
+  "matched_delay_s": 1800,
+  "comparison_band_mV": 10,
+  "cohort": "All 168 short-run knots retained by the parent uniform charge support screen.",
+  "joint_charge_radius": "Minimum inherited radius across the two branches.",
+  "separate_charge_radius": "Inherited radius of each branch.",
+  "arms": [
+    "joint_charge_zero_bias",
+    "joint_charge_free_bias",
+    "separate_charge_free_bias"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "study": "en02/hakadi-charge-rolling-span/1.0.0",
+  "rolling_gap_verification_sha256": "72ce2b91eb4942f296e3f753bc0d9e794930cdca86630c6cdcebe341140f4b0a",
+  "duration_tick_ms": 100,
+  "relative_probe_step_ms": 500,
+  "outer_current_units_per_A": 1000000,
+  "maximum_subdivisions_per_duration": 8192,
+  "question": "What is the first 100 ms-grid averaging duration that admits a pair at each previously selected cap when every translated moving mean must meet the 100 microamp condition alongside the same fixed-quarter test and 1 W reserve?",
+  "method": "Filter start pairs by voltage, power and the fixed-quarter constraints once. Evaluate the duration grid in descending order. An excluded longer span excludes any exact integer divisor: every longer mean is an average of the shorter means. For the other durations, use exact rolling intervals at fixed relative probes to reject start boxes, then test rational pairs and bisect remaining boxes as needed. Check an attaining pair at every reported feasible duration. Preserve unresolved durations and certify a first grid duration only if all smaller ones are excluded.",
+  "audit": "Reparse the observed traces and repeat with exact quadrature, the reverse start-pair sweep and direct current integration at each moving-mean extremum. Recheck all stored witnesses and the integer partition implications.",
+  "scope": "A discrete duration sensitivity over the same independent archive windows at fixed caps and bounded static errors. The test visits every translation at each grid duration. Synchronized pack response and bandwidth calibration require separate measurements."
+}

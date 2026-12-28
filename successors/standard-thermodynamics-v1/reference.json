@@ -1,0 +1,18 @@
+{
+  "dataset_id": "nist-janaf-fourth-edition-298.15K-v1",
+  "dataset_version": "NIST-JANAF Thermochemical Tables, Fourth Edition, Chase1998; selected online298.15K rows accessed2026-11-16",
+  "temperature_K": "298.15",
+  "standard_pressure_Pa": "100000",
+  "thermochemistry_convention": "JANAF-only central tabulated standard-state values; Hf in J/mol, S in J/(mol K). Elemental reference Hf values are zero by convention.",
+  "mass_convention": "NIST WebBook H2/O2 identity-header molecular weights interpreted as g/mol; water molar mass derived by exact stoichiometric closure, not independently rounded WebBook water mass. Bookkeeping convention, not isotope/metrology precision.",
+  "mass_source_urls": ["https://webbook.nist.gov/cgi/cbook.cgi?ID=C1333740&Mask=1", "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7782447&Mask=1"],
+  "rights_note": "Selected factual transcriptions with NIST attribution; no blanket public-domain/open license assertion and no bulk database/page/table reproduction. NIST SRD compilation copyright retained by its owner.",
+  "uncertainty_status": "central_tabulated_values_only_no_uncertainty_model",
+  "species": {
+    "H2_g": {"atoms": {"H": "2"}, "phase": "ideal_gas", "standard_formation_enthalpy_J_mol": "0", "standard_entropy_J_mol_K": "130.680", "molar_mass_g_mol": "2.01588", "source_url": "https://janaf.nist.gov/tables/H-050.html", "source_table": "H-050", "source_row_K": "298.15"},
+    "O2_g": {"atoms": {"O": "2"}, "phase": "ideal_gas", "standard_formation_enthalpy_J_mol": "0", "standard_entropy_J_mol_K": "205.147", "molar_mass_g_mol": "31.99880", "source_url": "https://janaf.nist.gov/tables/O-029.html", "source_table": "O-029", "source_row_K": "298.15"},
+    "H2O_l": {"atoms": {"H": "2", "O": "1"}, "phase": "liquid", "standard_formation_enthalpy_J_mol": "-285830", "standard_entropy_J_mol_K": "69.950", "molar_mass_g_mol": "18.01528", "mass_derivation": "M(H2)+M(O2)/2", "source_url": "https://janaf.nist.gov/tables/H-063.html", "source_table": "H-063", "source_row_K": "298.15", "independent_rounded_formation_gibbs_J_mol": "-237141"},
+    "H2O_g": {"atoms": {"H": "2", "O": "1"}, "phase": "ideal_gas", "standard_formation_enthalpy_J_mol": "-241826", "standard_entropy_J_mol_K": "188.834", "molar_mass_g_mol": "18.01528", "mass_derivation": "M(H2)+M(O2)/2", "source_url": "https://janaf.nist.gov/tables/H-064.html", "source_table": "H-064", "source_row_K": "298.15", "independent_rounded_formation_gibbs_J_mol": "-228582"}
+  },
+  "source_notes": ["NIST WebBook CODATA-review S values for O2 and gaseous water differ slightly from JANAF; those alternatives are not mixed into this calculation.", "No Shomate extrapolation: the gas-water WebBook fit starts at500K; only tabulated298.15K values are used.", "Primary PDF mass-header screenshots were unviewable and are not relied on; no large PDF was copied."]
+}

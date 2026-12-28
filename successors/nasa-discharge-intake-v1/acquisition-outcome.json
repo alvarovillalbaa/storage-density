@@ -1,0 +1,9 @@
+{
+  "numeric_outcomes_examined": 0,
+  "selected_compressed_bytes": 56531301,
+  "source_cell_payloads_fetched": 0,
+  "source_data_or_plan_overwritten": false,
+  "status": "NOT_ACQUIRED_RESOURCE_CAP",
+  "successor": "nasa-discharge-intake-v1.0.1",
+  "transfer_cap_bytes": 16777216
+}

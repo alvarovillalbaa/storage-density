@@ -1,0 +1,22 @@
+{
+  "recorded_at_utc": "2026-11-18 23:50:51 UTC",
+  "command": [
+    "curl",
+    "-sS",
+    "-I",
+    "--connect-timeout",
+    "10",
+    "--max-time",
+    "20",
+    "https://phm-datasets.s3.amazonaws.com/NASA/5.%20Battery%20Data%20Set.zip"
+  ],
+  "returncode": 6,
+  "combined_output": "curl: (6) Could not resolve host: phm-datasets.s3.amazonaws.com\n",
+  "status": "SOURCE_ACQUISITION_PENDING",
+  "new_cell_registration_sha256": "369b7c0933f9fee45389f8b038b0f0c49a4151dd8c8ac2debf8bdafbed9e5409",
+  "new_source_payload_bytes": 0,
+  "new_numeric_cells_decoded": 0,
+  "sandbox_escalation_retried": false,
+  "registered_cells_replaced": false,
+  "source_ETag_verified": false
+}

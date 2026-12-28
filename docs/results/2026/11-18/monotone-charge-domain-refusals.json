@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "refusals": [
+    {
+      "probe": "omitted_cell",
+      "refused": true,
+      "reason": "complete accepted cell/record-arm matrix required"
+    },
+    {
+      "probe": "omitted_record",
+      "refused": true,
+      "reason": "record omitted"
+    },
+    {
+      "probe": "foreign_record_identity",
+      "refused": true,
+      "reason": "record identity/sample count differs"
+    },
+    {
+      "probe": "cleared_voltage_failure",
+      "refused": true,
+      "reason": "derived diagnostics differ:absolute_diagnostics"
+    },
+    {
+      "probe": "forged_fit_coefficient",
+      "refused": true,
+      "reason": [
+        "coefficient:monotone_rint"
+      ]
+    }
+  ],
+  "frozen_bytes_mutated": false
+}

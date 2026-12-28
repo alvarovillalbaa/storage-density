@@ -1,0 +1,70 @@
+{
+  "study": "en02/stanford-switch-cadence/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "45a9aba0a17cd9fafc9235fa6a44d50cd60d7d4b94f60d2579dd69219e493b13",
+  "source": {
+    "dataset_doi": "10.17632/kxsbr4x3j2.2",
+    "raw_projection_sha256": "b0ad245b934f36bfb2184ec32f4d59eebf410c0873b0a348b47ab9a1df64490d",
+    "continuous_latency_receipt_sha256": "a082222aa0acc2f6713fe4014d89349774841513c6d22c3347c671906ade4c5a",
+    "raw_samples": 154170,
+    "traces": 72,
+    "eligible": 67,
+    "opening_below_floor": 5,
+    "right_censored": 0
+  },
+  "primary": {
+    "read_period_s": "0.5",
+    "response_delay_s": "1",
+    "continuous_common_mV": 3040,
+    "sampled_common_mV": 3049,
+    "traces_with_a_missed_phase_at_continuous_threshold": 3,
+    "mean_early_loss_continuous_uWh": 779509,
+    "mean_worst_phase_loss_sampled_uWh": 897382,
+    "no_common_guard_at_2_s_period_for_1_s_response": true,
+    "registered_period_delay_pairs": 35,
+    "pairs_with_common_guard": 27,
+    "last_period_control_agrees_in_all_27_common_guards": true,
+    "local_guards_improved_over_last_period_control": 32,
+    "maximum_local_guard_improvement_mV": 5
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "frozen_continuous_thresholds_and_opening_work_reproduced": true,
+    "independent_phase_cases": 2345,
+    "minimum_thresholds_and_one_millivolt_predecessors": 2336,
+    "no_read_witnesses": 9,
+    "independent_simpson_work_checks": 1809,
+    "focused_tests_per_python": 6,
+    "gitless_replay_python": "3.11.16",
+    "gitless_audit_python": "3.12.14",
+    "read_set_files": 34,
+    "read_set_logical_bytes": 4771373,
+    "read_set_manifest_sha256": "e7a7fa153321f38c1e74da6435b241f9bcde7de5303074c964bfa2faebb85ff0",
+    "read_set_hashes_rechecked": true,
+    "denial_probes": ["socket creation", "DNS", "original workspace read", "file write", "directory creation"],
+    "byte_exact_study_and_attempt_replay": true,
+    "isolated_tamper_refusals": ["wrong freeze pin", "changed cadence method", "changed continuous comparison", "changed raw projection", "invalid phase witness"],
+    "owner_git_diff_check": "PASS",
+    "owner_units": 25,
+    "workspace_units": 18,
+    "older_pack_accounting_baseline": {
+      "status": "PASS",
+      "replay_cli_envelope_and_report_python": "3.12.14",
+      "existing_validator_and_decimal_accounting_python": "3.11.8",
+      "scheduled_rows_replayed": 824,
+      "main_rows_independently_accounted": 816,
+      "fnd01_envelopes": 31,
+      "reports_reproduced_exactly": true
+    }
+  },
+  "verification_attempts": [
+    {"check": "Older, byte-exact pack-accounting baseline", "first": "Python 3.11 generated different bytes for the pilot and the modeled export. The preinstalled Python 3.11 rpds module could not be imported into Python 3.12.", "resolved": "The older verifier was run with its replay, CLI, envelope and report generation delegated to the frozen Python 3.12 interpreter. Existing schema validation, tamper tests and independent Decimal accounting ran on Python 3.11. All checks passed without modifying the baseline or installing dependencies."}
+  ],
+  "files_sha256": {
+    "successors/stanford-switch-cadence-v1/freeze.json": "45a9aba0a17cd9fafc9235fa6a44d50cd60d7d4b94f60d2579dd69219e493b13",
+    "successors/stanford-switch-cadence-v1/results/first-attempt.json": "b1125161b47b9d4d2e0def22e9d8d06f47c375a910f1ba6e9cf5d37f4ef7dcba",
+    "successors/stanford-switch-cadence-v1/results/study.json": "813bb40ee351ca620e6e4d793f45aceb9a3ed3746b5d9740704e4ca8127363b4",
+    "docs/results/2026/11-26/stanford-switch-cadence-findings.md": "512ba5f2a9faffe435744728cf3f4374577073801165bec024a130dcb87a1ef1"
+  },
+  "scope": "Unknown initial comparator phase, persistent bias and fixed response on the archived piecewise-linear standalone traces. Phase coverage is exact in that model. Connected-pack behavior, time-varying readout and response, sub-sample voltage, independent cell validation and a fresh installation remain open."
+}

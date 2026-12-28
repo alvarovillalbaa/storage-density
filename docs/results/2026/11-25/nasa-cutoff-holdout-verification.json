@@ -1,0 +1,62 @@
+{
+  "cells": [
+    "B0049",
+    "B0050",
+    "B0051",
+    "B0052"
+  ],
+  "checked_cutoff_roles": 2000,
+  "discharges": 100,
+  "files_sha256": {
+    "docs/results/2026/11-25/nasa-cutoff-holdout-findings.md": "85beab10a3f1cc4d0324cfa3a043778affb6182cb4e20e9d411d8a61fbdd072a",
+    "successors/nasa-cutoff-holdout-v1/README.md": "3f07d35c939ff16ec71ff95900b82552c5cf985158e60d1a11d098e24a3e3ece",
+    "successors/nasa-cutoff-holdout-v1/acquire.py": "4e464a46a73f6c6074b68c74d5d2fcdacb6ee18ff927bcdd81d67bb97f8ba94a",
+    "successors/nasa-cutoff-holdout-v1/freeze.json": "a159047e1960e8f963cc0e4eae87d42c77b00c1acdea25edc445ddd0f235f86e",
+    "successors/nasa-cutoff-holdout-v1/protocol.json": "11335e2cda499396a100b8a30b44bf5c94b8649239d877e38f7c5b1de949083f",
+    "successors/nasa-cutoff-holdout-v1/results/audit.json": "9cdbba8f20b3ddfe579da613e0d06151a32053e583ce8b4b6c5f32d578e29392",
+    "successors/nasa-cutoff-holdout-v1/results/first-attempt.json": "7e34d41c2321a1e8eff60ed68f54650c126d21dfdd26744ae8fcafa177e33d49",
+    "successors/nasa-cutoff-holdout-v1/results/study.json": "30f66f33ccde5d2d144d9597f98746c8003fa0c04601bc8d30cc70eee71a81d1",
+    "successors/nasa-cutoff-holdout-v1/source/SOURCE-README.txt": "86e1f8102153708c5df4c568138b652866ee04d030314f3c41ad3b634a9440eb",
+    "successors/nasa-cutoff-holdout-v1/source/acquisition.json": "384433c65f052dfeea5069579769cd6cdc37ddb23032af8ca259545dca296d52",
+    "successors/nasa-cutoff-holdout-v1/source/selected-package.zip": "20170ede4ef5ca0573d6503c8a9c33c087835e8ba270f9bc67cdf8219315b6d9",
+    "successors/nasa-cutoff-holdout-v1/study.py": "642bcfda2d8586700224adca7cbc083b2d3bf8f627689484ea33e9b51e1eb9c0",
+    "successors/nasa-cutoff-holdout-v1/tests/test_study.py": "70c85701f618361ccf6f0944a570690ad285a1f9e5349f19b79ce3b5650ded37"
+  },
+  "freeze_sha256": "a159047e1960e8f963cc0e4eae87d42c77b00c1acdea25edc445ddd0f235f86e",
+  "historical_trace_hashes": 400,
+  "observed_dispositions": {
+    "at_or_below_initial": 25,
+    "crossed": 72,
+    "right_censored": 3
+  },
+  "parent_owner_receipt_sha256": "c283365c833df0adba4136d6d435904afa316a172925eebc22e81bb9dd5749ee",
+  "status": "PASS",
+  "replay": {
+    "Python 3.11.16": {
+      "status": "PASS",
+      "cells": 4,
+      "discharges": 100,
+      "scientific_sha256": {
+        "study": "30f66f33ccde5d2d144d9597f98746c8003fa0c04601bc8d30cc70eee71a81d1",
+        "audit": "9cdbba8f20b3ddfe579da613e0d06151a32053e583ce8b4b6c5f32d578e29392"
+      }
+    },
+    "Python 3.12.14": {
+      "status": "PASS",
+      "cells": 4,
+      "discharges": 100,
+      "scientific_sha256": {
+        "study": "30f66f33ccde5d2d144d9597f98746c8003fa0c04601bc8d30cc70eee71a81d1",
+        "audit": "9cdbba8f20b3ddfe579da613e0d06151a32053e583ce8b4b6c5f32d578e29392"
+      }
+    }
+  },
+  "checks": {
+    "holdout_unit_tests_per_runtime": 4,
+    "owner_unit_tests": 25,
+    "workspace_unit_tests": 18,
+    "git_diff_check": "PASS",
+    "markdown_links_and_source_whitespace": "PASS"
+  },
+  "claim_scope": "Previously unused cells within the NASA program, conditional on recorded current and initial measured voltage. No prospective current or pack validation."
+}

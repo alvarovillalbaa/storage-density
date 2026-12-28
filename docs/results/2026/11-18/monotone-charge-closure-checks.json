@@ -1,0 +1,142 @@
+{
+  "all24_git_checks": [
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "FND-01"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "FND-02"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "EN-01"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "EN-02"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "EN-03"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "EN-04"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "EN-05"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-01"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-02"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-03"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-04"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-05"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-06"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-07"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-08"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AI-01"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AI-02"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AI-03"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AI-04"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AI-05"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "LEGACY-CYBER"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "LEGACY-LLM"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "LEGACY-LOWLEVEL"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "LEGACY-FINANCE"
+    }
+  ],
+  "exact_rational_and_CSV_readback_predicates": 8141,
+  "explicit_navigation_edits": [
+    "README.md",
+    "research-workspace.json",
+    "storage-density/README.md"
+  ],
+  "new_stage_AST_parsed_files": 6,
+  "new_stage_strict_JSON_files": 17,
+  "owner_prior_non_navigation_bytes_and_mtime_unchanged": 772,
+  "owner_receipt_then_consistent_inventory": "pending_final_closure",
+  "prior_raw_bindings": 2731,
+  "root_unit_check": {
+    "exit_code": 0,
+    "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 1.124s\n\nOK\n",
+    "stdout": ""
+  },
+  "status": "PASS",
+  "unchanged_prior_raw_bindings": 2728
+}

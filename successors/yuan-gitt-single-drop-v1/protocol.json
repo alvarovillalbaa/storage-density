@@ -1,0 +1,13 @@
+{
+  "study": "en02/yuan-gitt-single-drop/1.0.0",
+  "parent_receipt_sha256": "9174d09ba7f506182036530fb744980713c0dfe00ac2414efee7a799a037b8a8",
+  "prefix_s": 7200,
+  "stride_s": 600,
+  "early_windows_s": [0, 60],
+  "backups_s": [null, 7199],
+  "reading_halfwidth_mV": 1,
+  "discard_budgets": [0, 2],
+  "primary": "For every registered clock, remove no reading or exactly one known scheduled reading at each possible time. Count the rests that retain three-hour midpoint precision within 10 mV under every single loss with two additional arbitrary readings allowed. Separately count persistent zero-discard exclusions. Compare clocks with and without the last-second backup.",
+  "controls": "Reproduce the two unaugmented no-loss clocks against the pinned sampling outcome. Verify exact endpoint certificates and attainable held-out matches after each deletion, preserve all original rests and assert widening under deletion.",
+  "scope": "Retrospective fixed times and an observed missing sample identity. The two arbitrary readings are additional to the known loss. The three-hour observation is withheld until scoring. Design comparisons apply to the prescribed clocks and archived specimens."
+}

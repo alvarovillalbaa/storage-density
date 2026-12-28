@@ -1,0 +1,68 @@
+{
+  "study": "en02/gitt-joint-current/1.0.0",
+  "status": "PASS",
+  "source": {
+    "doi": "10.17632/98thdkgp8z.1",
+    "dataset": "https://data.mendeley.com/datasets/98thdkgp8z/1",
+    "licence": "CC BY 4.0",
+    "cell": "1 Ah NMC811/graphite",
+    "parent_charge_offset_receipt_sha256": "1cbcddbe4c556610636f148c6c400057d95ffecea637326252cdd72bc393532f",
+    "selected_windows": 39,
+    "files": 5,
+    "residual_budget_V": "1/2000",
+    "rest_labels_minutes": [4, 8, 10, 16, 32]
+  },
+  "primary": {
+    "max_half_step_offset_span_mAh": 12.5,
+    "flexible_uncapped_joint_minimum_span_mAh_at_reference": 0,
+    "flexible_uncapped_trapezoid_minimum_span_mAh_at_reference_rounded": 5.046910,
+    "flexible_local_cap_joint_minimum_span_mAh_at_reference_rounded": 213.874080,
+    "flexible_local_cap_parent_pairwise_necessary_span_mAh_at_reference_rounded": 19.617789,
+    "flexible_local_cap_joint_half_step_rate_multiple_rounded": 2.008869,
+    "flexible_local_cap_parent_pairwise_half_step_rate_multiple_rounded": 1.183363,
+    "half_step_decisions_by_reference_multiplier": {
+      "1": {"compatible": 2, "excluded": 4, "unresolved": 0},
+      "2": {"compatible": 2, "excluded": 4, "unresolved": 0},
+      "4": {"compatible": 6, "excluded": 0, "unresolved": 0}
+    },
+    "earlier_open_decisions_resolved": {"compatible": 1, "excluded": 4},
+    "maximum_directed_span_bracket_width_mAh_upper": 3e-12,
+    "maximum_directed_half_step_rate_bracket_width_uV_per_sqrt_s_per_mAh_upper": 5e-12
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 4,
+    "focused_runtimes": ["3.11.16", "3.12.14"],
+    "independent_current_rows": 176320,
+    "independent_pulse_start_charge_intervals": 190,
+    "independent_directed_span_and_rate_arms": 24,
+    "independent_strict_difference_matrix_states": 316,
+    "independent_rate_classifications": 18,
+    "pinned_inputs": 43,
+    "isolated_study_export": {
+      "files": 52,
+      "logical_bytes": 4904004,
+      "byte_identical_replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "denial_probes": 5,
+      "tamper_refusals": 5
+    },
+    "native_unit_tests": 25,
+    "native_unit_test_python": "3.12.14",
+    "native_full_verifier_python": "3.14.7",
+    "native_exact_study_rows": {"pilot": 8, "main": 816},
+    "native_fnd01_envelopes": 31,
+    "native_maximum_normalized_decimal_residual": 4.092728e-13,
+    "workspace_unit_tests": 18,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/gitt-joint-current-v1/freeze.json": "db10fef867ebf66083e01fcac7efae8c19d4380136888f93e9e52961c63e00e6",
+    "successors/gitt-joint-current-v1/results/first-attempt.json": "b859668459f6013ad4fcc168ae0d831897d84bb31836ea30064613dcf211c209",
+    "successors/gitt-joint-current-v1/results/study.json": "08b06fa2fdd523d8331a4612538f0424229b0a5e587d79d4d5848904fd53f883",
+    "successors/gitt-joint-current-v1/results/audit.json": "c3d9c483e3fbfb85b36c77e35a9e49d69970816668f89f40f2d894e8a2101b7f",
+    "successors/gitt-joint-current-v1/results/export-manifest.json": "779aa20d31ad76b98b897c753e56c6df851de7837d4aaaa980d3745cb7ef94cb",
+    "docs/results/2026/11-27/gitt-joint-current-findings.md": "8ad08b5e110176ebfc12a436282f0b329aa96b70f488a9ab7902868124fa3d8b"
+  },
+  "scope": "Exact current-path and voltage-slope sensitivities conditional on adjacent current bounds and selected retrospective windows. Actual current interpolation, absolute starting charge, physical electrode diffusion and causal rest effects remain unverified."
+}

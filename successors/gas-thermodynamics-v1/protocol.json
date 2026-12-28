@@ -1,0 +1,31 @@
+{
+  "protocol_id": "en02-gas-thermodynamics-v1",
+  "schema_version": "en02/gas-thermodynamics/1.0.0",
+  "question": "How do temperature and ideal-gas pressure activities change gross reversible H2/O2 water-gas work, entropy and heat, before separately accounting for same-temperature pressure conditioning?",
+  "classification": "Sourced thermodynamic reference extension; central fitted coefficients, zero new measured devices or independent confirmatory units; exposed development fixtures are not blinded confirmation",
+  "reference_card_sha256": "b7572fcab0ab06146c669eac1f6fd7bdfbb74d172fc54546f2e048381052379e",
+  "temperatures_K": ["500", "700", "1000"],
+  "species_order": ["H2_g", "O2_g", "H2O_g"],
+  "pressure_profiles_Pa": {
+    "reference": {"H2_g": "100000", "O2_g": "100000", "H2O_g": "100000"},
+    "all_low": {"H2_g": "10000", "O2_g": "10000", "H2O_g": "10000"},
+    "all_high": {"H2_g": "1000000", "O2_g": "1000000", "H2O_g": "1000000"},
+    "hydrogen_high": {"H2_g": "1000000", "O2_g": "100000", "H2O_g": "100000"},
+    "oxygen_high": {"H2_g": "100000", "O2_g": "1000000", "H2O_g": "100000"},
+    "water_high": {"H2_g": "100000", "O2_g": "100000", "H2O_g": "1000000"}
+  },
+  "profile_order": ["reference", "all_low", "all_high", "hydrogen_high", "oxygen_high", "water_high"],
+  "case_ids": ["T500-reference", "T500-all_low", "T500-all_high", "T500-hydrogen_high", "T500-oxygen_high", "T500-water_high", "T700-reference", "T700-all_low", "T700-all_high", "T700-hydrogen_high", "T700-oxygen_high", "T700-water_high", "T1000-reference", "T1000-all_low", "T1000-all_high", "T1000-hydrogen_high", "T1000-oxygen_high", "T1000-water_high"],
+  "scheduled_outputs": 18,
+  "conditions": "All3pure ideal-gas reservoirs at one commonT, p0=100000Pa, eachspeciesp=10000..1000000Pa. Fixed1H2+.5O2→1H2O(g), n=2; no actual-air mixture, fugacity, phase stability, equilibrium speciation or liquid product.",
+  "enthalpy_convention": "h_i(T)=1000*(Shomate H coefficient+published sensible increment), fixed298 reference. Water anchor−241826.4J/mol is the fitH parameter, separate from old JANAF298 reference and rounded WebBook summary rows. Elemental h(T) includes sensible enthalpy rather than being resetzero.",
+  "equations": ["a_i=p_i/p0", "s_actual=s_standard−R*ln(a_i)", "mu_i=h_i−T*s_actual_i", "deltaH=sum(nu*h)", "deltaS=sum(nu*s_actual)", "deltaG=deltaH−T*deltaS", "deltaG_pressure=R*T*sum(nu*ln(a))", "W_reversible=−deltaG", "Q_rejected=−T*deltaS", "enthalpy_release=W_reversible+Q_rejected", "E_reversible=−deltaG/(2F)"],
+  "branch_policy": "O2 upper700-2000 branch at700; H2 lower298-1000 branch including1000; watergas500-1700. Retain both O2 evaluations at700 as a fit-knot diagnostic, with no offset, clipping or interpretation as a physical discontinuity/uncertainty.",
+  "mass_boundary": "Complete consumed2.01588g H2+.5*31.99880g O2=18.01528g water. No installed mass/volume, onboard-only denominator, supply/retention assumption or chemistry ranking.",
+  "arithmetic": "Fully specified private Decimal70context, bounded decimal-string inputs, exactSI R=N_A*k_B and F=N_A*e, cached import-time source SHA and fixed reference-card SHA. Long decimals are arithmetic precision, not physical uncertainty.",
+  "checks": ["Independent Fraction polynomial evaluation and NIST displayed Cp/S/Hincrement rounding bounds", "Independent log evaluation and h/S temperature derivative identities inside each fit", "Pressure entropy/Gibbs/Nernst signs, 2F and heat/work/mu closure", "Exact mass/atoms and fixed electron basis", "Private-context invariance and input immutability", "Reject unsupported T,p,units,phase,gas model,basis,nonfinite and source/card drift", "Old frozen studies and outcomes unchanged"],
+  "failure_policy": "Freeze reviewed producer and AE03 consumer computational source/protocol/contracts before first registered18-output producer capture. One attempt for every case; retain failures without retry/substitution/filtering. Any scientific correction after capture requires a new version and preserved prior evidence.",
+  "downstream_question": "AE03 independently recomputes producer data, then checks sameT ideal reversible feed compression/product expansion. Gross pressure-work gains must be compared with signed conditioning work over identicalp0 endpoints. Nonunit directional efficiencies are explicitly hypothetical; no actual stack, air, heating, shaft, hardware or aircraft performance follows.",
+  "source_rights": "Selected factual transcriptions and citations only; NIST SRD compilation copyright is acknowledged. No blanket open-license, bulk database/page copy or new acquired experiment.",
+  "limits": "Reference model of pure ideal gases only. No off-domain extrapolation, real-gas/phase/kinetic validation, gasfeed preparation from cryogenic storage, actual fuel-cell voltage/efficiency, installation density, empirical uncertainty, physical operation or publication. Existing pack, chemistry, measured-intake and298.15K thermodynamic evidence remain unchanged."
+}

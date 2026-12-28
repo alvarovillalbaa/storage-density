@@ -1,0 +1,36 @@
+{
+  "artifact_id": "en02-binary-global-v1",
+  "artifact_type": "BinaryGlobalEpsilonSupportingPlane",
+  "evidence_class": "derived",
+  "limitations": [
+    "Model-only epsilon supporting-plane and candidate-gap bounds conditional on full partition, tail gates and trusted interval implementation; not exact coexistence or a machine-checked formal proof.",
+    "No empirical validation, parameter fit, independent measurement holdout, physical uncertainty interval, recovered source reduction or corrected temperature scale.",
+    "Only the six reused nonreacting binary O2/water PR cases, with H2 absent, and arbitrarily many binary phases at fixed T/P/species totals. No reaction, other species, kinetics, adiabatic trajectory or device inference.",
+    "Partition guidance uses exposed parent phase solutions. Directed evaluation encloses serialized candidate states; it does not infer observed bulk composition or phase amounts.",
+    "Frozen parent code, protocols, first outcomes, finite-grid diagnostic scope, empirical discrepancies and earlier failures remain immutable.",
+    "Storage Guard fails. Use bounded stdlib computation in existing runtimes; no installation, source export, fresh-installation, provider, publication or hardware authority.",
+    "FND validates schema and raw integrity only;not interval mathematics or physical truth."
+  ],
+  "payload_path": "successors/binary-global-v1/results/study.json",
+  "payload_schema": "en02/binary-global/1.0.0",
+  "payload_sha256": "9edb3df7089021c441ee11dae3a372eb499f1c7a3e840837e9e84b8dcd6cd7df",
+  "producer_version": "1.0.0",
+  "project_id": "EN-02",
+  "provenance": {
+    "created_at": "2026-11-17T23:56:04.515666+00:00",
+    "parent_artifact_ids": [
+      "en02-oxygen-vle-v1"
+    ],
+    "producer_revision": "sha256:659c4caabd6c5dfbdd0cc964beed006fe5dd752e192d15d6d9f8ef7f26f28377",
+    "source_refs": [
+      "urn:sha256:687b5fdbd5a8fa9979e62e9289a5898803c1691a2e3019a1b677b9e39ff04e65",
+      "urn:sha256:62d6f542f181912eb8776241f92d2b31c0f09ae9dd63e3bd3b6cfd9f5f3d5779"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "composition": "mol/mol",
+    "free_energy_gap": "dimensionless",
+    "volume_coordinate": "dimensionless"
+  }
+}

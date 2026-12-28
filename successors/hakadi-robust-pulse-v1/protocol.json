@@ -1,0 +1,12 @@
+{
+  "study": "en02/hakadi-robust-pulse/1.0.0",
+  "alignment_receipt_sha256": "9bc81a7465ff104466260e02efe28ac3c7a6d0e3e83c5be734a9f8da2f91359d",
+  "width_target_V": "1/1000000",
+  "maximum_rounds_per_fit": 12,
+  "interior_cut_bits": 24,
+  "primary": "In each archived cell and pulse window, minimize the continuous maximum voltage error over 0.15 to 1.20 Ah and every common shift within plus or minus 50 mAh. A single nominal-charge affine background and one nonnegative gain must serve the entire joint domain. Compare its bracket with the certified fixed zero-gain optimum and the inherited 25 mV threshold.",
+  "refit_controls": "Refit one affine background and nonnegative gain at each extreme shift and the inherited worst zero-gain shift. The largest of those lower bounds, the robust fixed witness and the inherited zero-gain upper bound enclose the worst individually refitted optimum across all shifts.",
+  "method": "Start from the eight nominal anchors at the extreme shifts and at zero for the robust fit. Use both signed two-point vertical contrasts and signed three-charge affine contrasts to solve each finite minimax problem exactly over nonnegative gain. Add one continuous maximizer or its local dyadic approximation per round. Verify continuous bounds along both sloped shift boundaries and constant-nominal-charge faces through the pulse knots and domain endpoints.",
+  "audit": "Reconstruct charge, voltage, current and pulse resistance from literal source rows. Verify every dual using signed point weights and affine cancellation. Verify the whole-strip maximum independently from all fixed-charge faces and midpoint quadratics on each admitted shift boundary.",
+  "scope": "Two archived sodium-ion cells and within-archive interpolation. Charge translation applies to both static traces of a cell. Measured alignment, new specimens and physical operating limits require separate evidence."
+}

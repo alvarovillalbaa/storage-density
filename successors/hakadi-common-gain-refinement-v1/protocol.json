@@ -1,0 +1,12 @@
+{
+  "study": "en02/hakadi-common-gain-refinement/1.0.0",
+  "previous_receipt_sha256": "0378e97fedda594b3cc76645a3202376db50b971198ce285b4841a33c63913d2",
+  "separate_width_V": "1/200000",
+  "shared_width_V": "1/40000",
+  "maximum_additional_separate_splits": 384,
+  "maximum_additional_shared_splits": 1536,
+  "maximum_contrast_interval_Ah": "1/1000",
+  "contrast_refinement_rounds": 2,
+  "primary": "Enclose the minimum worst-cell increase in the maximum absolute voltage residual above each specimen's exact separate optimum, with one nonnegative gain per window and independent shift, offset and slope across specimens.",
+  "scope": "Reuse of the two published Hakadi specimens, the eight frozen charge anchors, the measured pulse profiles and the archived 1C and 2C discharges. This successor changes the numerical bounds while preserving the previous model, specimens and first results."
+}

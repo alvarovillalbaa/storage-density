@@ -1,0 +1,28 @@
+{
+  "NASA_catalog_review": {
+    "URL": "https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/",
+    "current_catalog_still_lists_battery_archive": true,
+    "raw_binary_acquired_via_web_tool": false,
+    "registered_object_ETag_verified": false,
+    "registered_source_README_inspected": false,
+    "section": "5. Batteries"
+  },
+  "new_cell_registration_sha256": "369b7c0933f9fee45389f8b038b0f0c49a4151dd8c8ac2debf8bdafbed9e5409",
+  "new_numeric_values_decoded": 0,
+  "new_source_payload_bytes": 0,
+  "recorded_at": "2026-11-18T22:04:24.851892+00:00",
+  "returncode": 6,
+  "sandbox_escalation_retried": false,
+  "source_HEAD_command": [
+    "curl",
+    "-sS",
+    "-I",
+    "--connect-timeout",
+    "10",
+    "--max-time",
+    "20",
+    "https://phm-datasets.s3.amazonaws.com/NASA/5.%20Battery%20Data%20Set.zip"
+  ],
+  "status": "SOURCE_ACQUISITION_PENDING",
+  "stderr": "curl: (6) Could not resolve host: phm-datasets.s3.amazonaws.com\n"
+}

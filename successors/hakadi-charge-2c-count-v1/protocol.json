@@ -1,0 +1,11 @@
+{
+  "study": "en02/hakadi-charge-2c-count/1.0.0",
+  "history_verification_sha256": "b79a64a04ad662f54848c698d63ee791401dc73a94b32a9a843ddbabeb511e44",
+  "preceding_discharge_label_C": 2,
+  "cell_caps_ticks_descending": [40760, 40400],
+  "maximum_count": 128,
+  "maximum_subdivisions_per_probe": 8192,
+  "question": "How many parallel two-cell strings are required when both archived recharge windows must follow a 2C discharge?",
+  "method": "Keep the history study's fixed 10 s windows, quarter-current limit, static sensor biases, voltage caps and power floor including reserve. Inherit verified exclusions at each cap and pass any exclusions at the higher cap to the lower cap. Seek a witness using doubling offsets from the initial excluded count. Bisect between the greatest excluded count and the first known witness. Preserve unresolved probes and retain open brackets when necessary.",
+  "scope": "A count sensitivity at fixed nominal starts in two separately measured recharge traces. A count is minimal for this charge screen if attested by a witness at that count and an exclusion at the previous count. The comparison uses even division of the terminal-power requirement across identical modeled strings."
+}

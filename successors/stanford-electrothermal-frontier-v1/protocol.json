@@ -1,0 +1,11 @@
+{
+  "study": "en02/stanford-electrothermal-frontier/1.0.0",
+  "parent_receipt_sha256": "6a69af76b02c7772860d0f1fd062f926e1891344d8da32c581ab1432c525156a",
+  "duration_s": [15, 60, 120, 300, 600],
+  "primary_duration_s": 60,
+  "comparisons_W_per_kg": [0, 300, 325],
+  "comparisons_K": [null, 2, 5],
+  "shared_rate": "At each dwell and sensing arm intersect all six specimen regions at one common recorded rate then union across the two recorded rates. Also intersect the per-specimen two-rate unions as a descriptive upper region. Keep both rate-labeled intersections even if dominated.",
+  "frontier": "Compute earliest extrema on the full linearly reconstructed prefix. Work in exact rational seconds, K and W/kg. At each issue preserve the opening sample, truncate exactly at the dwell and include interior extrema of terminal V times discharged I. Reject a prefix if it ends before the dwell or first touches the voltage cutoff earlier. Equality in power or rise qualifies only when the first touch is at the dwell. Report nondominated power-ceiling and rise-floor pairs with their open or closed endpoints and report both inverse slices.",
+  "scope": "Three commercial models. Two fixed C-rate labels and two chamber temperatures in the verified local extract. All eighteen observed specimens. Independent surface-channel error corners and per-trace constant voltage offset corners inherited from EN-02. No new cell observations, current interpolation, temperature or cutoff recommendations, or physical pack validation."
+}

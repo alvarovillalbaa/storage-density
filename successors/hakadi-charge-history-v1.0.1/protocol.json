@@ -1,0 +1,17 @@
+{
+  "study": "en02/hakadi-charge-history/1.0.1",
+  "start_jitter_verification_sha256": "e9962b3b88a583fe5760fe4806418099b7ab1c77eb04ad456f6de0cc20e651fc",
+  "preceding_discharge_labels_C": [
+    1,
+    2
+  ],
+  "zero_radius_subdivisions": 8192,
+  "question": "At each inherited count and cap, how does restricting each cell's archive to a fixed preceding discharge label change the attainable start-time radius?",
+  "method": "Test all four ordered label pairs. Keep the two cell roles, duration, current and voltage bias bounds, quarter tolerance, reserve and 0.1 ms timing grid. Discard a stratum only with an exclusion proof. At radius zero first enclose maximum voltage-constrained pair power without imposing current compatibility. Inherit any pooled boundary witness wholly contained in the stratum. For the other strata, certify a zero-radius witness or exclusion, then reuse the sealed radius search with the pooled maximum as the ceiling.",
+  "scope": "Conditional reuse of the same four traces. The labels describe the preceding discharge of each archived cell, with no transfer to unobserved states, chronologies or populations. A conditional power-only count is a necessary lower bound for that archive stratum at the fixed terminal floor.",
+  "superseded_attempt_sha256_from_workspace": {
+    "storage-density/successors/hakadi-charge-history-v1/freeze.json": "6a52a0ca0166e0a38e26be5ba251a4df0e84d82026ccfe0370e5bd42d88ca3c0",
+    "storage-density/successors/hakadi-charge-history-v1/results/first-attempt.json": "3df9e42e44ed7ed9d3c2e984047f8d97f6f38c9cda5fb87f09e66deb93d89dff",
+    "storage-density/successors/hakadi-charge-history-v1/results/failure.json": "6565be6d5f6a206c49939da5de8b0bd4b2faa4d3e2596dbd7e14ff30790d46e1"
+  }
+}

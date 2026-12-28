@@ -1,0 +1,40 @@
+{
+  "source": "MaxMax-embedded/hakadi_soidum_ion_18650",
+  "commit": "a13c42d6191927a813bdb9e4ea525579c1c8a130",
+  "source_path": "Measurement_Data/static_capacity_tests",
+  "license": "CC0-1.0",
+  "rows": [
+    {
+      "name": "static_test_1c-1-1.csv",
+      "pin": "ed82e41bb41190f69a9d8969f89cb0ca59f0b630",
+      "bytes": 3890199,
+      "samples": 36591,
+      "cell": 1,
+      "label_rate_C": 1
+    },
+    {
+      "name": "static_test_1c-2-1.csv",
+      "pin": "a822bd8a14c2b9138ac9cc95a5026e3fd1edcd84",
+      "bytes": 2355801,
+      "samples": 34920,
+      "cell": 2,
+      "label_rate_C": 1
+    },
+    {
+      "name": "static_test_2c-1-1.csv",
+      "pin": "97c8f03822d461702818d511a02270fd5e040d33",
+      "bytes": 1826065,
+      "samples": 17540,
+      "cell": 1,
+      "label_rate_C": 2
+    },
+    {
+      "name": "static_test_2c-2-1.csv",
+      "pin": "00829c08b878cdb747c82a0d9d4edc94794e340c",
+      "bytes": 1779402,
+      "samples": 17312,
+      "cell": 2,
+      "label_rate_C": 2
+    }
+  ]
+}

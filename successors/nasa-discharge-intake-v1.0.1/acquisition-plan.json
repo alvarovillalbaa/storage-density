@@ -1,0 +1,37 @@
+{
+  "acquisition": "Strict HTTP range retrieval of archive central directory and selected FY08Q4 member only;If-Match and Content-Range required. Never download entire outer archive.",
+  "analysis_before_scientific_code_freeze": "Read format/schema/documentation only;no cycle quality,capacity/energy calculation or model fitting. Registered analysis starts only after subsequent source/code seal.",
+  "dependencies": "No SciPy,Octave or MATLAB available;no installation allowed. Use a narrowly supported MAT5 reader grounded in the format documentation with distinct synthetic binary fixtures and a separate decoding check.",
+  "deviation": "Resource-only pre-acquisition reselection. B0005/B0006 package required56,531,301 bytes and was not fetched. Preserve v1plan and directory;do not reinterpret this as the same untouched cell sample.",
+  "new_physical_model_or_calibration": false,
+  "observed_ETag": "\"d97c40652800c2cce87ad16b0ff15dff-13\"",
+  "observed_archive_bytes": 209708670,
+  "official_archive_URL": "https://phm-datasets.s3.amazonaws.com/NASA/5.%20Battery%20Data%20Set.zip",
+  "official_catalog_dataset_citation": "B.Saha and K.Goebel(2007),Battery Data Set,NASA Prognostics Data Repository,NASA Ames Research Center,Moffett Field,CA",
+  "planned_outputs": [
+    "Complete operation/count/chronology and V/I/T discharge audit",
+    "Complete-cycle duplicate comparison between selected cells",
+    "Full recorded and2.7V-clipped coulomb/terminal-energy ledgers;source-capacity comparison retained separately",
+    "Quality limitations and specimen/source-history boundaries"
+  ],
+  "predecessor": "nasa-discharge-intake-v1",
+  "raw_transfer_cap_bytes": 16777216,
+  "rights": "Official portal says license not specified. Public primary-source acquisition for local research only;do not infer a redistribution license or erase attribution.",
+  "roles": {
+    "B0025": "development-designated;quality audit only",
+    "B0026": "reserved-validation-designated;quality audit exposed;not untouched holdout"
+  },
+  "schema_version": "nasa-discharge-acquisition-plan/1.0.1",
+  "selected_cells": [
+    "B0025",
+    "B0026"
+  ],
+  "selected_compressed_bytes": 11126114,
+  "selected_outer_CRC32": "c16d4cb5",
+  "selected_outer_member": "5. Battery Data Set/2. BatteryAgingARC_25_26_27_28_P1.zip",
+  "selected_uncompressed_bytes": 11123439,
+  "selection": "First two source-labeled cells in the smallest earlier-indexed package that fits the unchanged16MiB transfer cap:BatteryAgingARC_25_26_27_28_P1. No source numeric payload was fetched or inspected before this selection. No cycle/quality/outcome-dependent replacement.",
+  "source_catalog": "https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/",
+  "stage": "before source payload acquisition",
+  "temporary_plus_retained_byte_cap": 33554432
+}

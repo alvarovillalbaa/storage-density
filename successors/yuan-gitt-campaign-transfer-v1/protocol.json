@@ -1,0 +1,12 @@
+{
+  "study": "yuan-gitt-campaign-transfer-v1",
+  "parent_receipt_sha256": "113eba93afd52d411fa2ca107eccb908cae2b60fb29bc943202265122d1a7a94",
+  "cell_labels": ["11", "13", "14", "15", "16"],
+  "directions": ["charge", "discharge"],
+  "shared_delay_s": 1800,
+  "reference_s": 10800,
+  "pulses_per_direction": 20,
+  "comparison_band_mV": 10,
+  "charge_coordinate": "Sum magnitude of logged pulse-end capacity since the start of each polarity. Require zero capacity at the beginning of each signed CC pulse.",
+  "translation_halfwidth": "Smaller first-pulse capacity of the two runs at the same polarity. The short-run knot cohort fits inside the long-run charge hull for every translation in the band."
+}

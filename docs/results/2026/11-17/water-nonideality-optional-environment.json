@@ -1,0 +1,10 @@
+{
+  "core_standard_library_replay_passed": true,
+  "installation_attempted": false,
+  "jsonschema_available": false,
+  "python": "3.11.16",
+  "recorded_at": "2026-11-17T08:22:41.846386+00:00",
+  "referencing_available": false,
+  "schema": "en02-water-optional-FND-environment-v1",
+  "scope": "Dependency discovery only; optional FND validator not executed in this base runtime."
+}

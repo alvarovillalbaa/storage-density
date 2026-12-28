@@ -1,0 +1,38 @@
+{
+  "artifact_id": "en02-reactive-mixture-v1",
+  "artifact_type": "ConditionalHomogeneousReactiveMixtureReference",
+  "evidence_class": "derived",
+  "limitations": [
+    "Binary interactions are authored sensitivities,not fitted mixture data or uncertainty bounds.",
+    "Same-composition cubic-root admission and local Gibbs checks do not certify global/multiphase equilibrium.",
+    "Only H2/O2/H2O and one reaction coordinate at externally fixed T/P;no radical species,kinetics,adiabatic path or operating authority.",
+    "Trace unreacted fractions and model-form differences are not delivered energy,device efficiency or installed storage improvement.",
+    "FND checks envelope/raw payload integrity,not physics,calibration or source authenticity."
+  ],
+  "payload_path": "successors/reactive-mixture-v1/results/study.json",
+  "payload_schema": "en02/reactive-mixture/1.0.0",
+  "payload_sha256": "ae1f3ba05c7319777b000710f742dd869fb75a940652af938ac1c2c8ed2efc3c",
+  "producer_version": "1.0.0",
+  "project_id": "EN-02",
+  "provenance": {
+    "created_at": "2026-11-17T20:30:24.195639+00:00",
+    "parent_artifact_ids": [
+      "en02-cubic-gas-thermodynamics-v1"
+    ],
+    "producer_revision": "sha256:4ef788e39031f80bed9da0174701818f20ab4d737251c7f06b83a1d7fb70b74b",
+    "source_refs": [
+      "urn:sha256:40bc7332ab88a8a8b072f1036a8d32f3853559bd6c05faed82c9d89452e7516e",
+      "urn:sha256:220bc9e7849e6f92d7c084987c4743aa475c6d259e59d0ff11d2064c8db5e28c"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "amount": "mol",
+    "chemical_potential": "J/mol",
+    "depletion": "dimensionless",
+    "parcel_energy": "J",
+    "parcel_entropy": "J/K",
+    "temperature": "K",
+    "total_pressure": "Pa"
+  }
+}

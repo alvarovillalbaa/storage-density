@@ -1,0 +1,14 @@
+{
+  "study": "en02/gitt-rest-voltage-alignment/1.0.0",
+  "current_width_receipt_sha256": "961d5ecdb283c4d624f98f7b07107a82e1f45ffef53a0c891ccfb95837f9dc87",
+  "joint_current_receipt_sha256": "85d5afaa3aa2aafc11f4d808859485c8cbcbc99b62bd1a1c54a31fa1f08e79aa",
+  "delays_seconds": [60, 180],
+  "rest_abs_current_ceiling_A": "1/100",
+  "voltage_error_halfwidth_mV": ["2", "5", "10", "20"],
+  "model_roles": ["order_relaxation", "finite_droop"],
+  "finite_maximum_droop_mV_per_mAh": "64",
+  "primary": "For each fixed-delay landmark and for both delays sharing one charge path, recover the exact feasible range of relative starting-charge span. Compare a necessary nonincreasing voltage order relaxation with an attainable monotone curve whose droop is at most 64 mV/mAh. Keep one endpoint-bounded intersample current trajectory and one initial offset per record.",
+  "selection": "After each of 190 frozen active pulse cores, use the first contiguous run inside the rested-current band before the next active pulse or end of file. Take the first actual sample in that run at or after each fixed delay from its first sample. Retain exact row identities and integrate signed discharge to the voltage reading itself.",
+  "certificate": "Positive cycles exclude a graph. For each feasible graph, one coordinate potential per file and a tight path for every pair of file origins certify the whole offset range. At finite droop, a maximum of downward clipped cones supplies attainable voltage values. Check whether the strongest compatible voltage-only span bound permits the inherited local-cap slope fit at its original reference.",
+  "scope": "Post-outcome reanalysis of five files from the same published full-cell study. The landmark delays, voltage allowances and slope ceiling are authored sensitivity settings. Finite rest voltage can depend on history and temperature. Offsets are relative discharged charge, not absolute SOC or an equilibrium calibration."
+}

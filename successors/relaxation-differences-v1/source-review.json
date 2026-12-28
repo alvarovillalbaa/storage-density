@@ -1,0 +1,9 @@
+{
+  "reviewed_on": "2026-11-19",
+  "primary_mathematical_sources": [
+    {"url":"https://dlmf.nist.gov/3.3","inspected":"Section3.3iii,formulas3.3.34recursive,3.3.35explicit,3.3.36derivative mean-value relation","use":"Standard divided-difference identities;application to positive exponentials is derived locally."},
+    {"url":"https://ftp.cs.wisc.edu/Approx/divdif.pdf","author":"Carl de Boor","date_in_document":"10 November2004","inspected":"Author/title/abstract and Genocchi-Hermite passage located;not a complete paper review","use":"Context only;no source data or coefficients imported."}
+  ],
+  "empirical_sources": "Only the exact four CSV bodies already acquired and exposed by ocv-relaxation-v1;new binding pins every inherited source file and parent freeze/results. No new source download or physical review.",
+  "not_claimed": ["new mathematical priority","independent physical source review","instrument uncertainty","equilibrium voltage","RC realization","chemical or pack identification"]
+}

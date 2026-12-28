@@ -1,0 +1,21 @@
+{
+  "version": "en02/gitt-thermal-intake/1.0.0",
+  "question": "Does the complete indexed publisher object admit every paired raw sensor-voltage/electrical record, and what do the literal source clocks support without calibration or synchronization assumptions?",
+  "cohort_minutes": [4, 8, 10, 16, 32],
+  "expected_thermal_rows": [27333, 45298, 53568, 79925, 151706],
+  "expected_electrical_rows": [12480, 21603, 26135, 39805, 76297],
+  "whole_archive_sha256": "5e4ff4ddbfa6e51263f08ea1b3722e0dd3e30d526f2cf7b82ab345f6e37f71c1",
+  "whole_archive_bytes": 16213529,
+  "source": "Thenaisie, Guillaume; Ahmad, Abdul Muiz; Lee, Sang-Gug (2022), Electro-thermal measurements of an NMC811/graphite cell, Mendeley Data V1, DOI10.17632/98thdkgp8z.1; publisher page declares CC BY4.0. No independent rights review or publication.",
+  "units": {"thermal": ["time declared seconds", "sensor_top declared volts", "sensor_bottom declared volts"], "electrical": ["time declared seconds", "current declared amperes", "voltage declared volts"]},
+  "clock_rule": "Preserve all finite source-order binary64 values, including duplicates and reversals. Exact binary-rational differences and ranges. Refuse pairing if either clock reverses; otherwise compare only literal timestamps under a hypothetical shared origin. No offset estimation, correction, interpolation, smoothing, resampling or physical synchronization claim.",
+  "pair_counts": "electrical_rows_inside_closed_thermal_span counts rows; electrical_rows_at_thermal_timestamp counts electrical rows whose literal time exists; unique_shared_timestamps counts distinct equal times; equal_timestamp_row_pairs sums products of both multiplicities. bracketed_electrical_rows excludes exact matches and counts electrical rows with strictly smaller and larger thermal times. maximum_bracket_width_s is the largest exact bounding thermal gap used, null if no such row. No channel values are paired or fitted.",
+  "channel_rule": "Thermal sensors are raw voltage channels. No W/V coefficients, temperature, heat flow, energy, entropy variation, uncertainty, mechanism, physical cell identity, current polarity or actuator timing inferred. Same suffix is source association only.",
+  "integrity_rule": "Whole publisher digest and length, all12 retained directory identities and CRCs before decoding. All five electrical compressed ranges must equal retained originals in place. Every electrical numeric cell must equal the old full hex tape. Every thermal numeric cell gets a canonical hexadecimal tape; no source code or arbitrary unpickling.",
+  "audit": "Independent lexical hexadecimal-to-Fraction reader, table/index/range/cadence recomputation and binary-search clock pairing versus primary merge scan. Binary object decoder safety profile is explicitly shared; no source-decoder independence claimed.",
+  "exposure": "Old electrical values/results, all17 source notebook cells and10 NPY header shapes exposed before this protocol. No thermal numeric rows decoded before freeze. Authored T2 controls exposed. Local freeze is not external preregistration or an untouched holdout.",
+  "maximum_canonical_table_bytes": 41943040,
+  "maximum_compressed_table_bytes": 8388608,
+  "maximum_new_evidence_bytes": 50331648,
+  "limits": ["No calibrated calorimetry", "No synchronized clock claim", "No new measurements or held-out confirmation", "No native pack-model admission", "No physical validation, operational or hardware authority", "Article full text unavailable403; not retried", "Browser response headers not observed; whole-byte digest admits saved object only"]
+}

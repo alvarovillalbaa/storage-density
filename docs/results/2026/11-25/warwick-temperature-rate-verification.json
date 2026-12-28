@@ -1,0 +1,77 @@
+{
+  "schema_version": "en02/warwick-temperature-rate-verification/v1",
+  "study": "en02/warwick-temperature-rate/1.0.1",
+  "status": "PASS",
+  "source": {
+    "dataset_doi": "10.5281/zenodo.4864437",
+    "version": "v1.0",
+    "article_doi": "10.1016/j.electacta.2021.138524",
+    "archive_bytes": 23155564,
+    "archive_sha256": "3848d0eb1d70e4fc86cc77c272433053760b0bdfe25825ef652135edc43275b8",
+    "publisher_md5": "f9306803d4a2e2a5e27ad9b43596fa12",
+    "verified_csv_members": 24,
+    "distinct_cells": 8,
+    "discharge_repeats": 47,
+    "temporary_archive_removed": true
+  },
+  "lineage": {
+    "predecessor": "en02/warwick-temperature-rate/1.0.0",
+    "predecessor_stage": "refused tied timestamp in intake before pair scoring",
+    "tied_timestamps": 657,
+    "tied_voltage_changes": 5,
+    "max_tie_step_V": "0.00078",
+    "accepted_version_retains_source_chronology": true
+  },
+  "primary": {
+    "cold_C": 0,
+    "cutoff_V": "3.0",
+    "available_first_cycle_pairings": 16,
+    "nominal_overestimates": 16,
+    "charge_term_dominates": 16,
+    "uniformly_positive_under_cutoff_offsets": 3,
+    "uniformly_positive_under_offsets_and_repeat_choices": 2,
+    "primary_criterion_met": true
+  },
+  "independent_decimals": {
+    "status": "PASS",
+    "loaded_samples": 124305,
+    "integrated_endpoints": 423,
+    "pairing_roles": 96,
+    "checked_cycle_scores": 168,
+    "offset_and_repeat_vertices": 23040,
+    "clock_ties": 657,
+    "clock_ties_with_voltage_changes": 5
+  },
+  "isolated_replay": {
+    "capture_python": "3.12.14",
+    "replay_python": "3.11.16",
+    "export_files": 11,
+    "export_bytes_without_external_publisher_archive": 222231,
+    "test_count_each_runtime": 5,
+    "denied_socket_and_dns_probes": 2,
+    "byte_identical_results": true,
+    "rejected": [
+      "wrong freeze pin",
+      "repeat capture",
+      "changed publisher archive"
+    ]
+  },
+  "native": {
+    "unit_tests": 25,
+    "pilot_rows_replayed": 8,
+    "main_rows_replayed": 816,
+    "workspace_unit_tests": 18,
+    "git_diff_check": "PASS"
+  },
+  "artifacts_sha256": {
+    "successors/warwick-temperature-rate-v1/freeze.json": "03c9d6afa92293c36ac3b13c21e692d53e9e2709ca0f3582721d823c722503ef",
+    "successors/warwick-temperature-rate-v1/results/first-attempt.json": "47a501e9e0eab8d786b0c44a59db4c7736e1a7c30985adf3c5eea2227595c00e",
+    "successors/warwick-temperature-rate-v1/results/failure.json": "c9cc82885519c2f7be12d827e715ce5f92138c8c3239efdbcb949a254b1e1b0f",
+    "successors/warwick-temperature-rate-v1.0.1/source-manifest.json": "08b4e5a8282cde8253f81018291e11f14ed5729a844a98f28d05e9e405cc8921",
+    "successors/warwick-temperature-rate-v1.0.1/freeze.json": "334ec8386efae554bf5b21e6fde5bc82df0f398997754f504427f8724fc2c9de",
+    "successors/warwick-temperature-rate-v1.0.1/results/first-attempt.json": "eefdc3cfccc6bee1140a940e41280d589fdab71f6c92764f3b97b3d284c6dd74",
+    "successors/warwick-temperature-rate-v1.0.1/results/study.json": "9cf83c522a0e7daf044a682db176ce0a978c48fab0f232f49dd9503da49a8f4d",
+    "docs/results/2026/11-25/warwick-temperature-rate-findings.md": "d117a7fe175c0861ff422a81e0e773ff70f005f242e2caba0471401d3c2b74e2"
+  },
+  "scope": "Independent Warwick archive, same-cell temperature pairing with non-overlapping 1C and 2C cohorts. Cutoff-specific results do not identify causal rate interaction or validate pack transfer."
+}

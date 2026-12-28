@@ -1,0 +1,17 @@
+{
+  "version": "en02/nasa-cutoff-gain-window/1.0.0",
+  "question": "How many 2.7 V crossings can a single nonnegative drop gain time correctly, and does choosing it specifically for timing on the nominal 1 A records help at nominal 2 A?",
+  "parent_owner_receipt_sha256": "0fca0a0b8ae689d033406c8f40f29ba5356ef1580d3a9ce19e4f7fd276bd73a3",
+  "cohorts": {
+    "nominal_1_A": ["B0045", "B0046", "B0047", "B0048"],
+    "nominal_2_A": ["B0049", "B0050", "B0051", "B0052"]
+  },
+  "expected_records": {"nominal_1_A": 288, "nominal_2_A": 100},
+  "threshold_V": "2.7",
+  "half_window_s": 60,
+  "arithmetic": "Evaluate the four inherited model paths with the inherited binary64 kernels and first measured anchor. Then treat the resulting voltage knots, source measured voltage and time knots, and inherited binary64 cutoff as exact rationals. Interpolate linearly and consider the time interval clipped to recorded support.",
+  "censoring": "Initial-low and insufficient records do not constrain timing. Require no predicted crossing at any point in measured right-censored records for constrained optimization. Report the unconstrained optimum and false stops for every selected or baseline gain.",
+  "comparison": "Report numbers of individually reachable events, all-data single-gain maxima with and without censoring constraints in each cohort, and the sum of independently optimized cell-specific maxima on the nominal 2 A cohort. For each model choose the nominal 1 A gain by maximizing the registered timely count under its censoring constraints, and evaluate without adjusting it on all nominal 2 A records. Compare the five earlier fixed gains on that target. Keep all records and report cells separately for the transfer arm.",
+  "tie_break": "Among equally scoring gains prefer the midpoint of the widest nonempty open slab between consecutive endpoints. Rank unbounded slabs first and represent one by its left endpoint plus one. Break ties toward the smaller representative. If only isolated endpoints attain the maximum choose the smallest point.",
+  "limits": "The nominal 2 A records have already been exposed. Oracle counts use their outcomes; these are upper bounds within a frozen scalar family. Transfer uses their current path and first terminal voltage and chooses the gain only from nominal 1 A outcomes. This is exploratory same-program evidence, with no prospective operating or pack claim."
+}

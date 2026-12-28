@@ -1,0 +1,13 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "1ed876cd36ca1b448159fc16096c30b6a5f348d5c936a53cdaa2f9b2be72414a",
+    "audit.py": "8e81b35063613ce2dabf142add77be291f9185eb878a95234e915102e3fbada3",
+    "model.py": "76b9008efc760c02d57c6a882467da384928b574ae8d3c178d9880ed54af6765",
+    "protocol.json": "85f69d891e68cda9574792e4501ec2d13e98627ee0f5dd59e3577180777b3e37",
+    "run.py": "91f00b1d4b3813074c1b408b44b96ca443979e04c01da75f4a6bf8907b66e014",
+    "tests/test_model.py": "2573d93495a33b9fa770c2caa308fc7f5116393ed9066b91289f8ac1ff238422"
+  },
+  "recorded_at": "2026-11-25T05:06:49.633095+00:00",
+  "version": "en02/nasa-current-law/1.0.0"
+}

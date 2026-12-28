@@ -1,0 +1,49 @@
+{
+  "coverage": "Jet gradients,Helmholtz partial fugacity/T/V derivatives,pure limit,extensivity,affinity-vs-Gibbs stationary composition,ideal depletion cubic,positive traces,atom identities,invalid inputs,private context and independent factorial99/63 counts.",
+  "early_fixture_failure": {
+    "correction_before_freeze": "Use exact finite-decimal precision for closed stoichiometric amounts and atom sums;serialize amounts and total in full,thermodynamic values at60-digit formatting.",
+    "issue": "Finite-precision stoichiometric amount construction produced a1e-89 atom-sum rounding residual.",
+    "registered_mixture_outcomes_already_captured": false
+  },
+  "empirical_validation": false,
+  "fixtures": {
+    "chemical_references": "Synthetic zero h/s/mu and a separate synthetic-180000J/mol water reference;not registered NIST results.",
+    "interaction_H2_H2O": "0.03",
+    "pressure_Pa": "275000",
+    "pseudo_species_parameters": {
+      "H2O_g": [
+        "400",
+        "6000000",
+        "0.2"
+      ],
+      "H2_g": [
+        "100",
+        "5000000",
+        "0.12"
+      ],
+      "O2_g": [
+        "200",
+        "4500000",
+        "0.05"
+      ]
+    },
+    "temperature_K": "640"
+  },
+  "performed_before_seal_and_registered_mixture_matrix": true,
+  "runtime_tests": {
+    "3.11": {
+      "failures": 0,
+      "tests": 10
+    },
+    "3.12": {
+      "failures": 0,
+      "tests": 10
+    }
+  },
+  "schema_version": "reactive-mixture-development/1",
+  "source_reads": [
+    "NIST TDE original nontranslated PR mixing rules",
+    "IDAES mixture fugacity/departure expressions",
+    "Cantera fixed-T/P Gibbs equilibrium discussion"
+  ]
+}

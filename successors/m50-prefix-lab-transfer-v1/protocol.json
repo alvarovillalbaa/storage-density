@@ -1,0 +1,14 @@
+{
+  "study": "en02/m50-prefix-lab-transfer/1.0.0",
+  "parent_receipt_sha256": "c869e2981a575498ba9e12502e737a896421636e785bfa007d6f17232d87559b",
+  "cohorts": {"stanford": 6, "chen": 3},
+  "mean_current_A": ["99/20", "101/20"],
+  "nominal_temperature_C": 25,
+  "early_window_V": ["39/10", "37/10"],
+  "evaluation_cutoffs_V": ["18/5", "7/2", "17/5", "33/10", "16/5", "31/10", "3"],
+  "models": ["absolute", "prefix_shift", "prefix_scale"],
+  "comparisons": ["cross_lab", "same_lab"],
+  "primary": "At 3.2 V, compare mean absolute energy error in both cross-lab directions. Use a measured target prefix ending at first 3.7 V contact. Report whether each prefix method improves both directions.",
+  "sampling": "Bound each stop by its neighboring sample works. Propagate those brackets conservatively through predicted and observed energy. Retain near ties and censored cases. Read voltage and current as affine in each time interval.",
+  "fitting": "Use the median of donor forecasts at each cutoff. Cross-lab donors are all cells in the other archive. Same-lab donors exclude the entire target cell. The target's later samples enter scoring only."
+}

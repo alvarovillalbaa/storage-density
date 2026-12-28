@@ -1,0 +1,18 @@
+{
+  "files": {
+    "README.md": "28a085ca08f4552b946ee90a88759981694c2c3f0c1c1a79af45f2a1733e8ef8",
+    "audit.py": "6b9c49a6f15185bad08edcaf8dbd892d7007dbdb94e462ed3cf7833683636bb8",
+    "development.json": "6fe3b83f5aea27b21277a58a0d19481e390a8f8d06c717a9e0c2f65ff872b6e8",
+    "henry.py": "5cc99c403f96aaefafb2e99ff8da1cfe1a2df90f58b8856ed3c9aef61018150a",
+    "iapws-card.json": "81d4e4bebcaba505d1d188f2007a26374a94166d5f4661198493a4778418c8da",
+    "protocol.json": "104aaec40eebf45646e655c6f816ab0214d7e6b01e73cbd7ba06fdeabd98b84a",
+    "reference.md": "2bc3bf90609e99f5ad2729b64a2dc1bc94ba92e8c03986b69b36a39aaef138e2",
+    "reference.py": "d87420dda330af7faec514579b618c58eff62385b663bf65699836856fd40447",
+    "source-audit.json": "1628258b0bbd35b9f90b2acd07b87495212ac551e03c297460aab8498b65d299",
+    "source-contract.json": "0b0c66243edfd89a825358b7f0a7122bf15a2f8ce6addf19daabeaef2810d3c3",
+    "sources/HenGuide.pdf": "1e258e8d68e02ec7fb207f99c8e344ee41c13b28302165b262853096eead42b5",
+    "study.py": "0edb84b88c6e9f326d00d9b54e63476700385cf6fd1b3b5f392ba9169c944a1f",
+    "tests/unit/test_henry.py": "b719836d49e9257f00d8771e3324815c032e85da1a9a5c1d01b848cdc4583461"
+  },
+  "version": "en02/henry-comparison/1.0.0"
+}

@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "studies": ["en02/gitt-charge-offset/1.0.0", "en02/gitt-half-step-rate/1.0.0"],
+  "source": {
+    "doi": "10.17632/98thdkgp8z.1",
+    "dataset": "https://data.mendeley.com/datasets/98thdkgp8z",
+    "licence": "CC BY 4.0",
+    "cell": "1 Ah NMC811/graphite",
+    "parent_pooling_receipt_sha256": "5e6702aff85ee3074e31da5e3d821c819ce0370c4e86357f9963bf4ea12a1dde",
+    "selected_primary_windows": 39,
+    "residual_budget_V": "1/2000",
+    "rest_labels_minutes": [4, 8, 10, 16, 32]
+  },
+  "primary": {
+    "offset_scope": "Spread of one shared starting-charge offset per file",
+    "half_step_offset_span_mAh": 12.5,
+    "flexible_history_uncapped_at_reference_trapezoid_span_mAh_rounded": 5.046910,
+    "flexible_history_local_cap_at_reference_trapezoid_span_mAh_rounded": 219.611441,
+    "flexible_history_local_cap_at_reference_intersample_lower_span_mAh_rounded": 19.617789,
+    "flexible_history_local_cap_half_step_trapezoid_rate_multiple_rounded": 3.144265,
+    "flexible_history_local_cap_half_step_intersample_lower_rate_multiple_rounded": 1.183363,
+    "reference_rate_half_step_trapezoid_decisions": {"compatible": 1, "excluded": 5, "unresolved": 0},
+    "reference_rate_half_step_intersample_decisions": {"compatible": 1, "excluded": 4, "unresolved": 1},
+    "four_times_reference_half_step_constructive_models": 6,
+    "maximum_trapezoidal_rate_bracket_width_upper_uV_per_sqrt_s_per_mAh": 6e-12
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_spans_tests_per_runtime": 4,
+    "focused_inverse_tests_per_runtime": 3,
+    "focused_test_runtimes": ["3.11.16", "3.12.14"],
+    "independent_raw_current_rows": 176320,
+    "independent_pulse_start_charge_intervals": 190,
+    "independent_exact_span_models": 54,
+    "independent_span_difference_bound_probes": 5880,
+    "independent_inverse_rate_arms": 18,
+    "independent_inverse_difference_bound_probes": 2170,
+    "exact_prior_rate_limit_controls": 54,
+    "isolated_study_export": {
+      "files": 40,
+      "logical_bytes": 4635832,
+      "byte_identical_replays": 2,
+      "independent_audits": 2,
+      "replay_runtime": "3.11.16",
+      "audit_runtime": "3.12.14",
+      "denial_probes": 5,
+      "tamper_refusals": 4
+    },
+    "native_unit_tests": 25,
+    "native_unit_test_python": "3.12.14",
+    "native_full_verifier_python": "3.14.7",
+    "native_exact_study_rows": {"pilot": 8, "main": 816},
+    "native_fnd01_envelopes": 31,
+    "native_maximum_normalized_decimal_residual": 4.092728e-13,
+    "workspace_unit_tests": 18,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/gitt-charge-offset-v1/freeze.json": "0b229158e8dc1cc4e628c8ad0389f1b9c3be9485ccad04111d07ef3f8b17045a",
+    "successors/gitt-charge-offset-v1/results/first-attempt.json": "74dba28b02a8ed0412fd594e69e7a6a619f5b15eb1ef8292193893ba0c1d05f2",
+    "successors/gitt-charge-offset-v1/results/study.json": "acf895a513803cc6b125ea301d47cad87fac2ea85a29ace98229d90832e6e3f5",
+    "successors/gitt-charge-offset-v1/results/audit.json": "2fd752a57a2587cff9364a7f17991f7227090e23e17cf87616f439e371a32894",
+    "successors/gitt-charge-offset-v1/half-step-rate-v1/freeze.json": "452dc78d30cb39fe92a807dc67801fd212a8271e223c2714083cc76517d1f4bd",
+    "successors/gitt-charge-offset-v1/half-step-rate-v1/results/first-attempt.json": "0afc8add1677fc5dd11886c8d7ded17c8352c85d84ba48887f91e41a8be8a819",
+    "successors/gitt-charge-offset-v1/half-step-rate-v1/results/study.json": "138d4f575af26e1ac2f1bc0b1347f78cc5108c505e20a726cef63a8eab7cb8b0",
+    "successors/gitt-charge-offset-v1/half-step-rate-v1/results/audit.json": "83ca1ab917bde2c2ec5975cbc092202d4e8ebedb87da0ac41b6410aac00c9393",
+    "successors/gitt-charge-offset-v1/half-step-rate-v1/results/export-manifest.json": "9e310c3fb557b237a137e38e5a1ea175ac484165d89351c7f73bf76a9710a1c1",
+    "docs/results/2026/11-27/gitt-charge-offset-findings.md": "9792995e7d031e1d5592148922b2a3e0ed2fcaee72c7c147126acf175a9e434c"
+  },
+  "scope": "Exact benchmark charge-alignment and smoothness sensitivities on selected retrospective full-cell windows. The intersample model gives a necessary pairwise lower bound and admits no inference of actual initial SOC, physical slope smoothness, causal rest effect or electrode diffusion."
+}

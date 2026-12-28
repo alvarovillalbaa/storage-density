@@ -1,0 +1,141 @@
+{
+  "checker_sha256": "220dfa716ecc802c2618f588a707d1169881af9e040d80a33cdc88e54bc9d714",
+  "checks": [
+    {
+      "case": "block-missing-row",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "global_energy_refused",
+          "message": "source/scope/denominator mismatch"
+        }
+      ],
+      "version": "base"
+    },
+    {
+      "case": "block-false-node-cost",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "global_energy_refused",
+          "message": "independent integer coefficient mismatch"
+        }
+      ],
+      "version": "base"
+    },
+    {
+      "case": "block-false-state-digest",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "global_energy_refused",
+          "message": "full Bellman relaxation row mismatch: w=201/100;delta=1/256:N4:K16"
+        }
+      ],
+      "version": "base"
+    },
+    {
+      "case": "block-erased-source-refusal",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "global_energy_refused",
+          "message": "source/scope/denominator mismatch"
+        }
+      ],
+      "version": "base"
+    },
+    {
+      "case": "moment-missing-certificate",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "global_energy_refused",
+          "message": "analytic scope/denominator"
+        }
+      ],
+      "version": "refined"
+    },
+    {
+      "case": "moment-false-root",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "global_energy_refused",
+          "message": "invalid convex polynomial lower certificate"
+        }
+      ],
+      "version": "refined"
+    },
+    {
+      "case": "moment-false-lower-support",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "global_energy_refused",
+          "message": "invalid convex polynomial lower certificate"
+        }
+      ],
+      "version": "refined"
+    },
+    {
+      "case": "profile-false-upper-energy",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "global_energy_refused",
+          "message": "analytic complete report mismatch"
+        }
+      ],
+      "version": "refined"
+    },
+    {
+      "case": "exact-global-promotion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "global_energy_refused",
+          "message": "analytic scope/denominator"
+        }
+      ],
+      "version": "refined"
+    },
+    {
+      "case": "physical-promotion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "global_energy_refused",
+          "message": "analytic scope/denominator"
+        }
+      ],
+      "version": "refined"
+    },
+    {
+      "case": "zero-suboptimality-promotion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "global_energy_refused",
+          "message": "analytic complete report mismatch"
+        }
+      ],
+      "version": "refined"
+    },
+    {
+      "case": "missing-profile",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "global_energy_refused",
+          "message": "analytic complete report mismatch"
+        }
+      ],
+      "version": "refined"
+    }
+  ],
+  "complete_report_corruptions_refused": 12,
+  "refinement_study_sha256": "358c8e47184d4a4540fa77182be8451414036c6a9b7467b8bbc000b5559d3a4d",
+  "status": "PASS",
+  "study_sha256": "dd467f5a48baec607494ea05e7ad2d945deb1f6207b80dcb571ac89494140025"
+}

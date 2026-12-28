@@ -1,0 +1,60 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 1588,
+      "mtime_ns": "1795175498202027414",
+      "sha256": "cb42cf9630e6a8f527e08f5c760c81db28a47979933f9381c3c65d42ff93a867"
+    },
+    "audit.py": {
+      "bytes": 10295,
+      "mtime_ns": "1795175408701242243",
+      "sha256": "d7b5b3215f852fbfe4e762cd827b84d21f30f26d6aa50eafb26f72bac9352d9a"
+    },
+    "deviation.md": {
+      "bytes": 763,
+      "mtime_ns": "1795175498224391590",
+      "sha256": "33a057e6b47e6d9f5b810832931bc1e53b4b840e0b0e520a34c34891b454d605"
+    },
+    "freeze.json": {
+      "bytes": 1122,
+      "mtime_ns": "1795175547211125346",
+      "sha256": "6d1d6a46f2cce7df0b17c7931073691a655823fae6c4b6d6a8d39f1366057c72"
+    },
+    "model.py": {
+      "bytes": 5452,
+      "mtime_ns": "1795175408658171444",
+      "sha256": "f53daae5b6f3780399a82b36e153e4661231818fb512f456fd8bdb553bbd58ec"
+    },
+    "protocol.json": {
+      "bytes": 3870,
+      "mtime_ns": "1795175324327078817",
+      "sha256": "52be61fa30b12b594393da4e7d645d1b9ce64f727e102111d2894e22d512089f"
+    },
+    "record.py": {
+      "bytes": 2103,
+      "mtime_ns": "1795175324263222811",
+      "sha256": "5e7c12b79237f0e06e3b81e5516ac6c2cc36c2adcd73fcff0c45137ca6c36c26"
+    },
+    "reference.md": {
+      "bytes": 5860,
+      "mtime_ns": "1795175546069677445",
+      "sha256": "eb23e890f351a9fe7ddb766a80a4fda4a8c0b58308106a2493fd46e16c8d3d95"
+    },
+    "source-binding.json": {
+      "bytes": 217603,
+      "mtime_ns": "1795175547204108846",
+      "sha256": "da9f285e6ecaad02d798959e140b9d7f132a2b916fc60614b86b3810e4990b2d"
+    },
+    "study.py": {
+      "bytes": 919,
+      "mtime_ns": "1795175324305531605",
+      "sha256": "69e86ec6e0d28a125a67d69af947ac6cb29e8ff6f121a6d1b0d354f7d8a79951"
+    },
+    "tests/unit/test_zero.py": {
+      "bytes": 3206,
+      "mtime_ns": "1795175498180055325",
+      "sha256": "47b5b2e992ed3a6e340ac05124ae9130e96aca27ceae65c362d6e159b1ccef8e"
+    }
+  },
+  "freeze_sha256": "6d1d6a46f2cce7df0b17c7931073691a655823fae6c4b6d6a8d39f1366057c72"
+}

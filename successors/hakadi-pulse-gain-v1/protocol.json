@@ -1,0 +1,18 @@
+{
+  "study": "en02/hakadi-pulse-gain/1.0.0",
+  "pulse_transfer_receipt_sha256": "6f468ad069f52c71716b949a3d6e7a208351b06c87cba8fa446ab79beb189dfd",
+  "pulse_study_sha256": "bc55e7cacdfcdb8036b87ee5b0334124c36dbfc71480bf3a22aeb0c2749fed5f",
+  "cell_ids": [1, 2],
+  "pulse_charge_model": "recorded",
+  "response_windows": ["early", "end"],
+  "charge_anchors_Ah": ["3/20", "3/10", "9/20", "3/5", "3/4", "9/10", "21/20", "6/5"],
+  "shared_shift_radius_Ah": "1/20",
+  "minimum_gain": 0,
+  "maximum_gain": null,
+  "fit_width_target_V": "1/2000",
+  "comparison_residual_V": "1/40",
+  "maximum_shift_splits": 1024,
+  "primary": "At the end window, enclose the minimum maximum voltage residual after allowing any nonnegative pulse-response gain, a free constant bias and one shared charge translation per specimen. Compare with the pinned unit-gain result and the 25 mV descriptive target.",
+  "secondary": "Apply the same test to the early pulse window. Retain all four measured roles and all budget-limited enclosures.",
+  "audit": "Reconstruct both pulse and static coordinates from the published archives. For each translation interval, verify the affine constraints and a weighted pair certificate for the lower bound. Independently evaluate each attaining witness."
+}

@@ -1,0 +1,88 @@
+{
+  "all_refusals_structured": true,
+  "canonical_outputs_modified": false,
+  "checks": [
+    {
+      "denied": true,
+      "forgery": "leaf_erased",
+      "structured_errors": [
+        "partition_refused:incomplete or mixed-axis partition"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "numerical_bound_forged",
+      "structured_errors": [
+        "leaf_bound_readback"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "monotone_face_trace_forged",
+      "structured_errors": [
+        "leaf_derivation_readback"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "domain_shrunk",
+      "structured_errors": [
+        "registered_domain_and_tolerance"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "tolerance_widened",
+      "structured_errors": [
+        "registered_domain_and_tolerance"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "tail_forged",
+      "structured_errors": [
+        "analytic_tail_readback"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "incomplete_certificate_with_null_gap",
+      "structured_errors": [
+        "complete_and_honest_status",
+        "actual_resource_limit"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "empirical_validation_promoted",
+      "structured_errors": [
+        "no_physical_or_exact_promotion"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "exact_coexistence_promoted",
+      "structured_errors": [
+        "no_physical_or_exact_promotion"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "candidate_gap_forged",
+      "structured_errors": [
+        "candidate_global_gap_upper"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "unregistered_claim_injected",
+      "structured_errors": [
+        "case_shape"
+      ]
+    }
+  ],
+  "negative_payloads": 11,
+  "pristine_first_case_certified": true,
+  "pristine_first_case_checks": 1220,
+  "status": "PASS"
+}

@@ -1,0 +1,86 @@
+{
+  "files": {
+    "docs/references/model.md": {
+      "bytes": 5820,
+      "sha256": "acad2805512cba62c77d5697477c5be8d6f3a445d7c54dbee25f66f297485294"
+    },
+    "docs/sources/EN-02-storage-density.md": {
+      "bytes": 14152,
+      "sha256": "735fff24a05820b5fae6cc264c772207dc534555c632d9332b55684b561dc973"
+    },
+    "successors/monotone-charge-v1/freeze.json": {
+      "bytes": 1044,
+      "sha256": "f4a87dc2d749f224bef0c4a8568b42a1e618abf179ffe91da09b8bc89f31236b"
+    },
+    "successors/monotone-charge-v1/model.py": {
+      "bytes": 3761,
+      "sha256": "bb580a068da448400921a14f96014d5952d6fc399012dc79744feefac089b045"
+    },
+    "successors/monotone-charge-v1/protocol.json": {
+      "bytes": 2689,
+      "sha256": "0491a1e5ed628193d1fe9912f7205c0d76e03f0971d123e8435730c9a365b556"
+    },
+    "successors/monotone-charge-v1/reference.py": {
+      "bytes": 5444,
+      "sha256": "bd7acfbcda42bfd43f2e1ed387dcb7b717c4413712f91bc3851fbc823cf8b4f7"
+    },
+    "successors/monotone-charge-v1/results/evaluation-audit.json": {
+      "bytes": 826,
+      "sha256": "338e687737e1715a81a5e63a582c96886dcf7145762e33a59491534027d94f7b"
+    },
+    "successors/monotone-charge-v1/results/evaluation.json": {
+      "bytes": 276596,
+      "sha256": "2d2d34d21c1f7df2a335f0d7a8846062ce4b812c1dbcc86cb6c4248c34ff7119"
+    },
+    "successors/monotone-charge-v1/results/fit-audit.json": {
+      "bytes": 3008,
+      "sha256": "c3666de6ae8b42d66cf51c01b64eaa5fa32daa9d8073ed8e3d24f6570c779300"
+    },
+    "successors/monotone-charge-v1/results/fit.json": {
+      "bytes": 7381,
+      "sha256": "7187afac8c7eba91dec4950a6ff991476540a19ca5d1045e81b847d01f0f381d"
+    },
+    "successors/nasa-discharge-intake-v1.0.1/mat5.py": {
+      "bytes": 5612,
+      "sha256": "218a2a5f4a40af7d4212d27fc36a6ca1dc675caf8683908f4808bfa59cf9a01f"
+    },
+    "successors/nasa-discharge-intake-v1/source/outer-central-directory.bin": {
+      "bytes": 910,
+      "sha256": "67a2603c036cb530f5e1d7c27a5c981fa2178586ffde5e738aebcb80d5393017"
+    },
+    "successors/nasa-voltage-model-v1/freeze.json": {
+      "bytes": 1291,
+      "sha256": "b94f803ee701cd8a46fab4f2c7a63193d5fc9f582e6c7824ac44a9d9884480a9"
+    },
+    "successors/nasa-voltage-model-v1/model.py": {
+      "bytes": 2668,
+      "sha256": "49a921fc86eed955e2de84dd4be1342b567eb7f2cbd6213046f9e7de44ee3885"
+    },
+    "successors/nasa-voltage-model-v1/protocol.json": {
+      "bytes": 4849,
+      "sha256": "ed39fe1bea4a7be6b72aa3aa5495edcbfa3f1b3b1501a13fa8615d6f2033b8a4"
+    },
+    "successors/nasa-voltage-model-v1/reference.py": {
+      "bytes": 4332,
+      "sha256": "f6677c745bce4bb55e0954dea7fcc22d207aee207ea861cf6809b796abf3c0de"
+    },
+    "successors/nasa-voltage-model-v1/results/evaluation-audit.json": {
+      "bytes": 1286,
+      "sha256": "8c88930c0b0d21b97e4225a71d8cdefc2ced84a3f26eef92c67c8e188769ee1d"
+    },
+    "successors/nasa-voltage-model-v1/results/evaluation.json": {
+      "bytes": 68592,
+      "sha256": "addef2df6ae816f5fb21ea69e6ed3947e39394ef63bbac49df9bc8372f297b17"
+    },
+    "successors/nasa-voltage-model-v1/results/fit-audit.json": {
+      "bytes": 2454,
+      "sha256": "91ba2c21b1c697548f57ab930a75b11751d980f1214c5628514cc6867d537306"
+    },
+    "successors/nasa-voltage-model-v1/results/fit.json": {
+      "bytes": 87113,
+      "sha256": "80e2bb56e3676e41552c117c557f623f3e7be0c682e9111b29900afcc2bf48b1"
+    }
+  },
+  "schema_version": "new-cell-transfer-source-contract/1.0.0",
+  "scope": "Existing frozen model coefficients,primary/reference kernels,decoder,prior exposures and retained directory only. New raw source must enter separate SHA-bound admission;no current-source or physical-authenticity claim."
+}

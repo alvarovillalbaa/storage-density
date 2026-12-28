@@ -1,0 +1,10 @@
+{
+  "first_voltage_contacts_checked": 12,
+  "merged_knots_checked_across_supports": 19684,
+  "no_correction_fit_checks": 32,
+  "optimal_fits_checked": 64,
+  "source_intervals_checked": 5450,
+  "status": "PASS",
+  "study_sha256": "3fc71812c029aa8f30251ad27c10e7a60a79fbd439691b63ba6d2bac94218e72",
+  "temperature_profiles_checked": 12
+}

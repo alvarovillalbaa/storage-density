@@ -1,0 +1,12 @@
+{
+  "study": "en02/yuan-gitt-block-bias/1.0.0",
+  "sparse_reading_receipt_sha256": "f8906541efba9040389d19864cf0a6cc4c3c46ef012226e10216d488f3e93ea7",
+  "exclude_at_s": 60,
+  "fit_prefix_end_s": 7200,
+  "forecast_s": 10800,
+  "reading_halfwidth_uV": 1000,
+  "block_sizes_samples": [1, 2],
+  "primary": "Across the six original excluded rests, test a single signed voltage bias common to all readings of one consecutive block. Find the exact least absolute bias and all equally good locations at each block size. Retain the original allowance on every corrected and uncorrected reading.",
+  "block_scope": "A block beginning after second 60 cannot repair a first-minute exclusion. Test every start from second 0 through second 60, including a two-sample block crossing second 60.",
+  "endpoint_scope": "Use only prefix evidence to select and bound bias. Compare the three-hour reading with the endpoint interval conditional on each minimum-amplitude fit. No inference about the probability, source or physical reality of instrument bias."
+}

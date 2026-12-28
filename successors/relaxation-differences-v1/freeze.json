@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "a0c4b3a51a5373843994fe265ce4a60c68e4ca5f97cdd9a5f6599d5555a2179d",
+    "audit.py": "316a7dacc0a6c3afb9e82d713df379c8d92e264895a3a996ed0d7758ac28fe6b",
+    "inputs.json": "949bf0f65a72b79ab22787fcb3f78dbd44da2075dda8690e8635f7bdc1bb9f81",
+    "model.py": "0ef558ec82f441080f3c11f5284cf24cc08c82ca820090a511c6056ea966fd8e",
+    "protocol.json": "3d36f14a9e0c96f07fdd4892562cc4a9c6895379084ab8c0dd3422171b8259f5",
+    "records.py": "871aebdb21bbcffbeaffee258a6fb06b9a2708fe2460bd336419c5db5c53f53c",
+    "reference.md": "2c0709d0ef841f5111f7d6dfdbffc38eb77cae9051b5d058fc497b428e09053f",
+    "source-binding.json": "3005497a6da02ef9f3978c09a180bdc306a41076e5fb1bb606b992f74b1a7787",
+    "source-review.json": "9db6819d0dbb57c22c61ad4c4f9a226a84377cf10a4115f3390ee79e6eb8d5ed",
+    "study.py": "1563d8f432d85ee47903833f8bdbefb3d8815ad60fb501776dd1f877435f9058",
+    "tests/test_differences.py": "c10aac143e0667ec8c3862f0a253b056a99bf48d2c07c4d3edc0fc1690f7e9a3"
+  },
+  "recorded_at": "2026-11-19T12:50:23.967290+00:00",
+  "version": "en02/relaxation-differences/1.0.0"
+}

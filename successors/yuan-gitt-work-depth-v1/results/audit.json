@@ -1,0 +1,9 @@
+{
+  "merged_knots_independently_checked": 1381149,
+  "parent_windows_reconciled": 40,
+  "pulse_samples_checked": 1411624,
+  "pulses_checked": 400,
+  "source_records_checked": 3938544,
+  "status": "PASS",
+  "study_sha256": "4ddc391274fbdee965921ee1a950bbba53838ae13f07fe322f950ca7835858d8"
+}

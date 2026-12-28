@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "b8901d8de0453f4e43f3c101790653dd929ccd9c6143c7205bb1b70e1fbfc956",
+    "audit.py": "5dbfc97d63d1a28f11e3a90095e717c552d4cbb7094b3c560c52045ac27c8034",
+    "inputs.json": "442fd76a3b6d6afb33d05dd0ff4e879bb4fbb48b8995110f59a0b139c283927b",
+    "model.py": "bace2ea01a22dffa0e7f810e5a3466a2b2ce747e91c21223f332936d90fc7342",
+    "protocol.json": "82ab4797732a2e3380be9c1d62e04a412b16bc939dcf270beed44726459f2fdf",
+    "record.py": "e6b7342b771f0c744b12d9f6e024efec7817e65c929a33703515eb7c74cbf0eb",
+    "reference.md": "4ce9910a1b27d38e909ff3698b268b86b6d73d320465849eba58ba5f0a11b2bc",
+    "source-binding.json": "e281a4e1ac910db5dcd0a4b25b4aa44422dae31fac5e8e602392e7a7416ea6c1",
+    "source-review.json": "1acda57d47811784d4604fa25389e2573e6e48d6b48c72f3f9ac524add56a20a",
+    "study.py": "4378155465afc539bbf0f51f21bb4a19f6cea38101b6dbda6e497b3c0e3b7436",
+    "tests/test_passive.py": "b510ee91e0e0c71f39bd046b3f7c2bf42c55cb9011dd4233a07bcdcfd2c34514"
+  },
+  "recorded_at": "2026-11-19T11:24:36.990664+00:00",
+  "version": "en02/passive-relaxation/1.0.0"
+}

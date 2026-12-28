@@ -1,0 +1,25 @@
+{
+  "version": "en02/m50-energy-recovery/1.0.0",
+  "question": "How does cell-terminal energy recovery vary across published full LG M50 discharges followed by a complete CC/CV recharge and rest?",
+  "parent_freeze_sha256": "0c2e39b2a3fd08eb7d16c2b8b9ef6f2c2d701c62050c004ec5c1319a886f1b17",
+  "parent_result_sha256": "50cb3727028cdd7541104c97df3850444b52f53b1efe1c33e599e4bff6246d49",
+  "pv_freeze_sha256": "62d3fdea47461f8e32e7b82fd646c444082957c28beb97d054947de20336b28d",
+  "pv_result_sha256": "be1b72acbc4b2b8feaa7299f65eb3ecdc7de6dc838a49e3919e2a96578b67fc1",
+  "dataset_doi": "10.5281/zenodo.4032561",
+  "metrology": {
+    "maximum_active_interval_s": "31",
+    "maximum_cc_cv_join_s": "1/10",
+    "maximum_instage_clock_offset_spread_s": "1/1000",
+    "rest_duration_s": "7200"
+  },
+  "pairs": [
+    {"current_A": "1/2", "discharge_step": 7, "following_charge_steps": [9, 10], "final_rest_step": 11},
+    {"current_A": "5/2", "discharge_step": 12, "following_charge_steps": [14, 15], "final_rest_step": 16},
+    {"current_A": "5", "discharge_step": 17, "following_charge_steps": [19, 20], "final_rest_step": 21},
+    {"current_A": "15/2", "discharge_step": 22, "following_charge_steps": [], "final_rest_step": null}
+  ],
+  "primary": "Report recovered terminal Wh / subsequently accepted terminal Wh across nine return sequences. Test whether this ratio decreases across the three paired currents for each cell, with both sampled voltage/current integration and cycler counter changes.",
+  "secondary": "Keep both recorded rested state endpoints, coulomb and weighted-voltage factors, instrument counter differences, and the separately censored return of 7.5 A. Compare fixed and rate-specific mean recovery on whole-cell leave-one-out folds. Numerically compare the ratios with the independently bound 81% AC-bus model assumption without fitting or changing EN-03 coefficients.",
+  "verification": "Freeze all methods before scoring. Hash-bind all three publisher files and both producer studies. Require contiguous record numbers, stage identities, nonnegative magnitudes, logged zero rest current and complete CC/CV tails. Reconcile source and prior discharge energy on the prior step clock, and independently audit each active interval by Simpson and direct mean current.",
+  "boundary": "One earlier Chen lab campaign, three LG M50 cells, sequential currents, archived first-to-last active observations. Top-rest voltage and temperature agreement do not measure exact stored energy. No closed-state efficiency certification, pack loss coefficient, lifetime, or new-site claim."
+}

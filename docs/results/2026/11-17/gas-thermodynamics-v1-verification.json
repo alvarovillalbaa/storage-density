@@ -1,0 +1,240 @@
+{
+  "schema_version": "en02-gas-thermodynamics-owner-verification/1.0.0",
+  "recorded_at_utc": "2026-11-17T01:42:22Z",
+  "owner": "EN-02",
+  "paths_relative_to": "RESEARCH workspace root; canonical scientific owner is storage-density",
+  "status": "PASS_FIRST18_REFERENCE_OUTPUTS_AND_INDEPENDENT_CAPTURE_RECONSTRUCTION",
+  "scope": "Pure ideal-gas H2+0.5O2→H2O(g) sourced thermodynamic reference,500–1000K and10000–1000000Pa per species; this bounded exchange does not complete the full research objective",
+  "evidence": {
+    "producer_freeze": {
+      "path": "storage-density/successors/gas-thermodynamics-v1/freeze.json",
+      "raw_sha256": "76d8ffc88a7c5f430545ab65192a67ee38e3513abbd842d69417ac5fbca80fc2",
+      "bytes": 20717
+    },
+    "producer_first_receipt": {
+      "path": "storage-density/successors/gas-thermodynamics-v1/results/receipt.json",
+      "raw_sha256": "bfcba605a938abad4f4a0142b18fcf5caad9def54d5f644fd7bed7af7aaf0f8c",
+      "bytes": 10644
+    },
+    "fit_boundary": {
+      "path": "storage-density/successors/gas-thermodynamics-v1/results/fit-boundary.json",
+      "raw_sha256": "336decb9172794633b0574b556ddda13aa78c366d84e61582267bbcd96b6ea63",
+      "bytes": 1440
+    },
+    "producer_replay": {
+      "path": "storage-density/successors/gas-thermodynamics-v1/results/replay-verification.json",
+      "raw_sha256": "37efa9973743bbed8cd414408518a212be4b22de9674059acb1753f73d28b93a",
+      "bytes": 9027
+    },
+    "domain_and_FND": {
+      "path": "storage-density/docs/results/2026/11-17/gas-thermodynamics-artifact-verification.json",
+      "raw_sha256": "1d16c00380197bc766075727dae03d384be5ac56e04717234abda233c6864f74",
+      "bytes": 8597
+    },
+    "independent_capture": {
+      "path": "propulsion-architectures/docs/results/2026/11-17/gas-pressure-independent-capture-v1.json",
+      "raw_sha256": "cc55cf9319c2e137eaab8f0684d6fe854e123a07bd391531a75449bef14af5fa",
+      "bytes": 1142
+    },
+    "independent_first_command": {
+      "path": "propulsion-architectures/docs/results/2026/11-17/gas-pressure-independent-capture-v1-first-command.json",
+      "raw_sha256": "e7398e70836ea6e0759ef0200c6a950e4a967dd1eb8a5a3f1d7d3ccab49adf74",
+      "bytes": 2560
+    },
+    "coordinated_registration": {
+      "path": "docs/results/2026/11-17/gas-pressure-coordinated-registration.json",
+      "raw_sha256": "beaba7c295751229d000154b1afff54a71be953e2ca4a9829f5cc0599a6002bd",
+      "bytes": 1507
+    },
+    "producer_first_command": {
+      "path": "storage-density/successors/gas-thermodynamics-v1/results/first-capture.json",
+      "raw_sha256": "254f5967c40a2eea1796de3792ffff122836dc1d3bf4794d7f4a487bef3945bc",
+      "bytes": 808
+    },
+    "development_initial": {
+      "path": "storage-density/successors/gas-thermodynamics-v1/development-checks.json",
+      "raw_sha256": "d18e4ace3bd3202666b57c4ead7a2edb775ceec82a0f5e2fda3527b7898b3f91",
+      "bytes": 4960
+    },
+    "development_gate_correction": {
+      "path": "storage-density/successors/gas-thermodynamics-v1/development-checks-v1.0.1.json",
+      "raw_sha256": "355a51a3b4facff3906e3e1a47c13e2200b41aa194553a23ca2d2a95a7fdb0bf",
+      "bytes": 3204
+    },
+    "source_audit": {
+      "path": "storage-density/successors/gas-thermodynamics-v1/source-audit.json",
+      "raw_sha256": "c94609226b9e6d8171d0d2aa19103c30f2f85f39c90d3e14a14a01a3f65088bc",
+      "bytes": 2145
+    }
+  },
+  "first_capture": {
+    "scheduled": 18,
+    "attempted": 18,
+    "succeeded": 18,
+    "failed": 0,
+    "fit_boundary_status": "complete",
+    "fit_boundary_failed": false,
+    "registered_capture_attempt": 1,
+    "exit_code": 0,
+    "stderr": "",
+    "command": [
+      "python3.12",
+      "-B",
+      "successors/gas-thermodynamics-v1/scripts/study.py",
+      "run",
+      "--out",
+      "successors/gas-thermodynamics-v1/results"
+    ],
+    "first_results_absent_before_run": true,
+    "source_or_protocol_changed_after_capture": false,
+    "writer_retries": 0,
+    "new_measurements": 0,
+    "new_independent_confirmatory_units": 0
+  },
+  "verification": {
+    "producer_replays": [
+      {
+        "python": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+        "command": [
+          "/opt/homebrew/opt/python@3.12/bin/python3.12",
+          "-B",
+          "successors/gas-thermodynamics-v1/scripts/study.py",
+          "replay"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"outputs\":18,\"source_files_unchanged\":true,\"status\":\"PASS_EXACT18PAYLOAD_REPLAY\"}\n",
+        "stderr": "",
+        "exact_first_payloads": 18,
+        "fit_boundary_exact": true
+      },
+      {
+        "python": "3.11.16 (main, Aug 12 2026, 23:03:19) [Clang 21.0.0 (clang-2100.1.1.101)]",
+        "command": [
+          "/opt/homebrew/opt/python@3.11/bin/python3.11",
+          "-B",
+          "successors/gas-thermodynamics-v1/scripts/study.py",
+          "replay"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"outputs\":18,\"source_files_unchanged\":true,\"status\":\"PASS_EXACT18PAYLOAD_REPLAY\"}\n",
+        "stderr": "",
+        "exact_first_payloads": 18,
+        "fit_boundary_exact": true
+      }
+    ],
+    "source_preservation": {
+      "new_stage_files_unchanged": 13,
+      "prior_scientific_source_and_evidence_unchanged": 157,
+      "first_receipt_raw_sha256": "bfcba605a938abad4f4a0142b18fcf5caad9def54d5f644fd7bed7af7aaf0f8c",
+      "fit_boundary_raw_sha256": "336decb9172794633b0574b556ddda13aa78c366d84e61582267bbcd96b6ea63",
+      "living_owner_and_root_navigation_excluded_from_freezes": true
+    },
+    "domain_and_FND": {
+      "status": "PASS_18_DOMAIN_SCHEMAS_AND_FND01_ACTUAL_PAYLOADS",
+      "individual_payload_schemas": 18,
+      "FND_actual_payload_envelopes": 18,
+      "tamper_rejections": 4,
+      "existing_readonly_validator": true,
+      "new_environment": false
+    },
+    "independent_capture": {
+      "producer_slots": 18,
+      "producer_complete": 18,
+      "producer_failures": {},
+      "consumer_slots": 36,
+      "consumer_complete": 36,
+      "consumer_failures": {},
+      "fit_boundary_complete": true,
+      "comparisons": 5513,
+      "maximum_absolute_difference": "1.3720905324E-64",
+      "arithmetic_support": "1e-50; numerical support only, not empirical uncertainty",
+      "errors": [],
+      "arithmetic_reconstruction_pass": true,
+      "all_required_science_complete": true,
+      "new_model_imports": false,
+      "new_matrix_execution": false
+    },
+    "prior_development": {
+      "focused_methods": 14,
+      "focused_status": "PASS before source freeze;14th manufactured driver gate test preserves diagnostic failure cause and requires nonzero exit",
+      "original_native_methods": 25,
+      "original_native_status": "PASS once before freeze; not repeated after capture",
+      "unit_fixtures": 2,
+      "unit_fixtures_classification": "Exposed development payloads, not blinded or independent confirmation",
+      "first_development_checkpoint_preserved": true,
+      "versioned_gate_correction_checkpoint_preserved": true
+    },
+    "no_old_study_or_native_suite_repeated": true
+  },
+  "source_contract": {
+    "dataset_id": "nist-webbook-shomate-h2-o2-h2ogas-500-1000K-v1",
+    "reference_card_raw_sha256": "b7572fcab0ab06146c669eac1f6fd7bdfbb74d172fc54546f2e048381052379e",
+    "producer_implementation_raw_sha256": "c859428df77d5fccc6bcbe887b8fd2346e99d93f893505db5ee1450b4de12b6b",
+    "protocol_raw_sha256": "bdc957d61488718bb3e48bf7b23ad834fec38fc4aae2be2f5de3fb54af15b9a6",
+    "schema_raw_sha256": "38975ea29e33e47c53c62da77135ea3c8c50f5a5863b98ebcf52425358a95d6f",
+    "standard_pressure_Pa": "100000",
+    "branch_rule": "O2 upper700–2000 at700; H2 lower298–1000 including1000; watergas500–1700, common500–1000 only",
+    "enthalpy_reference": "h(T)=1000*(fit H coefficient+published sensible increment). Water fixed298 anchor−241826.4J/mol; not a reset elemental formation enthalpy atT or old JANAF table value.",
+    "pressure_reference": "Separate pure ideal-gas reservoir a=p/p0, Sactual=Sstandard−Rln(a), mu=h−T*Sactual. ReactionΔH pressure-independent,ΔG=ΔH−TΔS; W=−ΔG,Qout=−TΔS with no sign clipping.",
+    "mass_convention": "All consumed2.01588g H2+15.99940g O2=18.01528g water exactly under declared WebBook H2/O2 mass convention; no installed density",
+    "arithmetic": "Fresh fully specified private Decimal70 context, exactSI R=N_A*k_B,F=N_A*e, fixed card SHA and cached import-time implementation SHA"
+  },
+  "standard_pressure_reference_values": [
+    {
+      "case_id": "T500-reference",
+      "delta_g_J_mol": "-219050.8619937267078509788988900756938957663176389250570146836529867764",
+      "delta_h_J_mol": "-243825.63971875",
+      "delta_s_actual_J_mol_K": "-49.5495554500465842980422022198486122084673647221498859706326940264473",
+      "payload_id": "bbb923bf0c60453f590bf96a762125eb92b48a02436b56859f2d23942560b330",
+      "payload_raw_sha256": "e9d29581153024ca43b2fa49250f457db690913e41790ebea075bc87314dad48",
+      "reversible_electrical_work_J_mol": "219050.8619937267078509788988900756938957663176389250570146836529867764",
+      "reversible_heat_rejected_J_mol": "24774.77772502329214902110110992430610423368236107494298531634701322365",
+      "reversible_voltage_V": "1.135151101069827388538070993833387686304295835215101722072369147123551",
+      "thermoneutral_voltage_V": "1.263537339577876846685514413758510346691587027890104834439185633805717"
+    },
+    {
+      "case_id": "T700-reference",
+      "delta_g_J_mol": "-208812.4658824139850607986409846381647800663203361713015852022599996913",
+      "delta_h_J_mol": "-245633.1597721339285714285714285714285714285714285714285714285714285714",
+      "delta_s_actual_J_mol_K": "-52.6009912710284907294713292056189482733746444177144671231804448984001",
+      "payload_id": "dd9b6e7500cdd7f4779701afeffe454395ddece94252e40e190f481f072b6f9f",
+      "payload_raw_sha256": "83d7a1565ac46f3d13c545ff5621d15bfba3a746f7b19a1edf85dc2e8898828a",
+      "reversible_electrical_work_J_mol": "208812.4658824139850607986409846381647800663203361713015852022599996913",
+      "reversible_heat_rejected_J_mol": "36820.69388971994351062993044393326379136225109240012698622631142888007",
+      "reversible_voltage_V": "1.082094351997191843368373521668920882761389341611370402590718763419591",
+      "thermoneutral_voltage_V": "1.272904152199063064390050694768694772557281033828681596393621111395947"
+    },
+    {
+      "case_id": "T1000-reference",
+      "delta_g_J_mol": "-192590.3967916666666666666666666666666666666666666666666666666666666666",
+      "delta_h_J_mol": "-247855.702125",
+      "delta_s_actual_J_mol_K": "-55.2653053333333333333333333333333333333333333333333333333333333333334",
+      "payload_id": "328c04856afc6101fedf12141c5648eacb5f5e78e2fc4eaec85bbcfe9cc129cc",
+      "payload_raw_sha256": "b33f3c51daa6894c782085c27143440a0471bb84a843a3d5e47e79deda86d102",
+      "reversible_electrical_work_J_mol": "192590.3967916666666666666666666666666666666666666666666666666666666666",
+      "reversible_heat_rejected_J_mol": "55265.3053333333333333333333333333333333333333333333333333333333333334",
+      "reversible_voltage_V": "0.9980294027776813714345350681117372295410639443377747283023885513635458",
+      "thermoneutral_voltage_V": "1.284421666332846744945003737526150421885697828102066727820287903600233"
+    }
+  ],
+  "oxygen700_fit_boundary": {
+    "diagnostic_raw_sha256": "336decb9172794633b0574b556ddda13aa78c366d84e61582267bbcd96b6ea63",
+    "upper_minus_lower_cp_J_mol_K": "0.00067994165306122448979591836734693877551020408163265306122448979592",
+    "upper_minus_lower_h_J_mol": "-1.71402203214285714285714285714285714285714285714285714285714285715",
+    "upper_minus_lower_s_J_mol_K": "-0.0034461307283385641047164814029912379922864563712239230114416187801",
+    "meaning": "Unshifted published rounded-fit mismatch, not a physical discontinuity or measurement uncertainty"
+  },
+  "proof_limits": [
+    "Central sourced ideal-gas reference calculation, not physical-device voltage, kinetics, power, efficiency, phase stability, real-gas fugacity, equilibrium speciation or actual-air behavior.",
+    "Every species is at the same declaredT. No feed heating from298K, product cooling/condensation, cryogenic conditioning or installed hardware is inferred.",
+    "Gross reversible pressure-work changes must be compared with separate signed feed compression/product expansion over identical endpoints. AE03 owns that independent conditioning calculation; no delivered energy improvement is claimed here.",
+    "Source hashes and schemas bind declared local bytes and arithmetic, not provenance authenticity, rights certification, empirical uncertainty or operating authority.",
+    "Original pack/chemistry/measured-intake/standard-state outcomes and negative evidence remain unchanged. Copied source-export/fresh-install work remains gated by storage reserve; no installation, code-copy, branch, commit, publication or physical operation is part of this producer phase."
+  ],
+  "final_receipt_checks": {
+    "strict_JSON": "PASS",
+    "all_referenced_paths_and_raw_hashes": "PASS at receipt creation",
+    "whitespace": "PASS",
+    "scientific_tests_or_matrices_rerun_for_receipt": false
+  }
+}

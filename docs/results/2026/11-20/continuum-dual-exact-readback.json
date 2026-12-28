@@ -1,0 +1,10 @@
+{
+  "CSV_cells": 6222,
+  "CSV_rows": 1146,
+  "continuous_rate_partition_cells_reopened": 49671,
+  "exact_rational_predicates": 1026,
+  "improved_error_lower_bounds": 13,
+  "new_budget_exclusions": 0,
+  "physical_uncertainty_enclosed": false,
+  "status": "PASS"
+}

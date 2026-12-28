@@ -1,0 +1,14 @@
+{
+  "windows": [{"id":"full_0_24h","first_source_index":0},{"id":"tail_12_24h","first_source_index":720},{"id":"tail_23_24h","first_source_index":1380}],
+  "uniform_error_budgets_V": ["0","1/10000","1/1000"],
+  "source_traces": 18,
+  "source_samples": 25938,
+  "source_rows_each": 1441,
+  "hidden_mode_amplitudes_V": ["1/1000","1/200","1/100"],
+  "hidden_mode_tolerances_V": ["1/100000","1/10000","1/1000"],
+  "hidden_mode_horizons_h": ["1","12","24"],
+  "hidden_mode_time_constant": "tau_h=amplitude_V*horizon_h/tolerance_V",
+  "direction": "charge uses y=+V;discharge uses y=-V so the declared nonnegative RC relaxation has y=L+sum A*exp(-t/tau),A>=0,tau>0",
+  "budgets_are_authored": true,
+  "instrument_accuracy_or_rounding_coverage_inferred": false
+}

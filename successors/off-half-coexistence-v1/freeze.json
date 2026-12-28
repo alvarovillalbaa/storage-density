@@ -1,0 +1,17 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "f6133df848e088645c4e027f700a9645a99941c756d6cb1cbb4b06c7bd8adec0",
+    "protocol.json": "f4853c2fb5a760e756ca3168ddedb37eba3630c46e5e936a2b06bcfe73ce183e",
+    "record.py": "db0442858155ca93a098c4010007fa040d57b46c59a491d56b99b06787aee20e",
+    "reference.md": "36be5400574df21b09e23644c96e65169353f76dab6cecc8c21a93ca304a211d",
+    "run.py": "a2ae35742a8076c7009911b84f5f8f04c83b6e683cd2427203d8fcbfe27a21bb",
+    "source-binding.json": "f04dd733c52e279774402abeced47d396fe3bddb07938fc1ac37a79e64f1fe6b",
+    "study.py": "791c9203991d3bc5f209a46314cb30db55045f9efd96f4d278875cd311f71d34",
+    "tests/unit/test_coexistence.py": "22ef3cc4b7dab611c9baad55b2d2fcdfb983784c9eb0bfab64a42980b7df8b9e"
+  },
+  "recorded_at": "2026-11-24T17:57:10.139446+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "en02/off-half-coexistence/1.0.0"
+}

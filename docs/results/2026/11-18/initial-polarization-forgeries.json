@@ -1,0 +1,34 @@
+{
+  "schema_version": "initial-polarization-forgeries/1.0.0",
+  "status": "PASS",
+  "probes": [
+    {
+      "probe": "prefix_scalar",
+      "rejected": true,
+      "reason": "independent numeric mismatch:/prefix/p0_V:0.1000000000000002449667752177681315319525132802799050224108134628758561"
+    },
+    {
+      "probe": "future_prefix_count",
+      "rejected": true,
+      "reason": "independent count/index differs:/prefix/prefix_samples"
+    },
+    {
+      "probe": "score_boundary_index",
+      "rejected": true,
+      "reason": "independent count/index differs:/score_index_start"
+    },
+    {
+      "probe": "oracle_MSE",
+      "rejected": true,
+      "reason": "independent numeric mismatch:/scores/oneRC_suffix_oracle/MSE_V2:0.001000000000000001294151345927911405149396432512338534676559959415282070"
+    },
+    {
+      "probe": "duplicate_identity",
+      "rejected": true,
+      "reason": "record/cutoff identities differ"
+    }
+  ],
+  "method": "In-memory result-reader replacement with matching rebound external result hash; real freeze/source closure,source decoding and independent numerical audit remain active.",
+  "scope": "Five scoped numerical/identity fields only; no exhaustive authenticity or every-diagnostic claim. Original bytes unchanged.",
+  "first_study_sha256_unchanged": "f9e21b6709056ab74d49022a3f8ac3c12439a560cd5d2152c9e860c0c371bb5a"
+}

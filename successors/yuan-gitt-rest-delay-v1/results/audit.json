@@ -1,0 +1,8 @@
+{
+  "literal_delay_envelopes": 1200,
+  "rest_voltage_samples": 2160200,
+  "scored_rests": 200,
+  "source_rows": 2870415,
+  "status": "PASS",
+  "study_sha256": "bc964a2cfa80cbcdfb4bdab14b9c6d64dc168a9b6592bc772cd5b75ddf3daa0c"
+}

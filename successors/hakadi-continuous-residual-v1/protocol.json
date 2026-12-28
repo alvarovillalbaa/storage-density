@@ -1,0 +1,10 @@
+{
+  "study": "en02/hakadi-continuous-residual/1.0.0",
+  "refinement_receipt_sha256": "55356d58ebd5afb919f36aee8c8d7fc072b76f8068cf36b1ae4987cc15a1b210",
+  "primary": "Evaluate the frozen zero-gain, separate-gain and common-gain fit witnesses on the complete continuous interval from the first to last of the eight registered charge anchors. Report exact maximum absolute residual with its location in each anchor gap and overall. Compare with the predecessor's descriptive 25 mV threshold.",
+  "extension": "Use piecewise-linear interpolation of each archived 1C and 2C voltage and current at the same specimen-specific translated charge. Use the archived pulse response resistance linearly interpolated at nominal charge, without the static charge translation. Preserve the witness's gain, translation, offset and slope relative to the first anchor. The linear interpolants and their product define a piecewise-quadratic residual.",
+  "work_error": "Integrate the signed observed-minus-model voltage difference with respect to nominal extracted charge. Report each gap and aggregate, with exact pro-rata polynomial integration and directed per-segment rounding to pico watt-hours. This is the matched-charge terminal-work difference error, within the modeled charge registration.",
+  "work_units_per_Wh": 1000000000000,
+  "audit": "Reconstruct literal pulse windows, independently accumulate extracted charge, and evaluate each segment at endpoints and midpoint. Use its quadratic vertex and Simpson integration to verify exact residual extrema and work error bounds, and reconcile every archived anchor residual.",
+  "scope": "The original fitted protocol and first reported optima stay frozen. These are interpolated within-archive checks of frozen witnesses, with no dense refit, no independent specimens or extrapolation, and no new hardware or chemistry claims."
+}

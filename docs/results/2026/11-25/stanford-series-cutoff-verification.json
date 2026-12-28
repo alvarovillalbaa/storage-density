@@ -1,0 +1,62 @@
+{
+  "schema_version": "en02/stanford-series-cutoff-verification/v1",
+  "study": "en02/stanford-series-cutoff/1.0.0",
+  "status": "PASS",
+  "scope": "Exact charge-linear composition of standalone cell traces. Installation, current-history transfer, coupled effects and field validation remain open.",
+  "source": {
+    "doi": "10.17632/kxsbr4x3j2.2",
+    "license": "CC BY 4.0",
+    "parent_receipt_sha256": "9e459b54b1ce3737c4a1e079d436066e65ba645f4b444f8262980a7d8480ccd4",
+    "projection_sha256": "b0ad245b934f36bfb2184ec32f4d59eebf410c0873b0a348b47ab9a1df64490d",
+    "cells": 18,
+    "traces": 72,
+    "samples": 154170
+  },
+  "primary": {
+    "cutoff_V": 3.0,
+    "strings": 12,
+    "positive_delay_with_below_threshold": 12,
+    "initial_first_cell_trips": 2,
+    "total_voltage_censored": 0,
+    "observed_delay_Ah_rounded_range": [0.00349, 0.95627],
+    "stranded_Wh_rounded_range": [1.932, 19.451],
+    "lowest_cell_V_rounded": 2.591
+  },
+  "cutoff_sensitivity": [
+    {"cutoff_V": 2.7, "positive_delay_with_below_threshold": 12, "initial_first_cell_trips": 1, "total_voltage_censored": 2},
+    {"cutoff_V": 3.2, "positive_delay_with_below_threshold": 10, "initial_first_cell_trips": 5, "total_voltage_censored": 0}
+  ],
+  "checks": {
+    "frozen_study_files": 6,
+    "capture_python": "3.12.14",
+    "replay_python": "3.11.16",
+    "gitless_export_files": 40,
+    "gitless_export_bytes": 5966852,
+    "denied_socket_and_dns_probes": 2,
+    "byte_identical_isolated_replay": true,
+    "wrong_pin_duplicate_freeze_duplicate_capture_and_changed_protocol_refused": true,
+    "successor_unit_tests_per_interpreter": 4,
+    "independent_audit": {
+      "first_attempt": "ValueError: individual cell coverage",
+      "version": "1.0.1",
+      "status": "PASS",
+      "precision_digits": 72,
+      "absolute_comparison_tolerance": "1e-48",
+      "series_cutoff_cases": 36,
+      "standalone_cutoff_endpoints": 216,
+      "original_scientific_capture_preserved": true
+    },
+    "owner_unit_tests": 25,
+    "native_pilot_rows_replayed": 8,
+    "native_main_rows_replayed": 816,
+    "owner_git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/stanford-series-cutoff-v1/freeze.json": "5bb75d93cb8650cfdc5930b9a85cc57ec2c1992602d88b01a7c55d840eaf7d00",
+    "successors/stanford-series-cutoff-v1/results/first-attempt.json": "b6325180155cc3c06e93444fe8310690bcdd7a8cb8b70afe6d2910746b4daabb",
+    "successors/stanford-series-cutoff-v1/results/study.json": "92c8ca2ea1ea20ccfe23c6fc0a97740112b7d83b5a04c48304e0d802c03e4bb4",
+    "successors/stanford-series-cutoff-v1/audit-v1.0.1.py": "1d375daecc4cb0c093cde172a7e579a89973deee53cffd514f7d3d0318fe83b0",
+    "successors/stanford-series-cutoff-v1/audit-deviation-v1.0.1.md": "57b9233e088e0a85488a460ddb2bf23b19ec3dc7e321367f4cd4dbe4debeb572",
+    "docs/results/2026/11-25/stanford-series-cutoff-findings.md": "480cb6d5d9fdeb01b9c985701d0de3b3539c56276464421e1d9e1adbc6888ebb"
+  }
+}

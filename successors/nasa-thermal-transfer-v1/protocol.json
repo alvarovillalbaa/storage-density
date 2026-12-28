@@ -1,0 +1,33 @@
+{
+  "version": "en02/nasa-thermal-transfer/1.0.0",
+  "question": "Which simple temperature-response models generalize across NASA battery cells within a test condition, and what happens when the calibration condition changes?",
+  "registration": "The recorded histories have been exposed in the earlier voltage study. Freeze this comparison before decoding temperature records for the new analysis. The held-out cell is excluded from each fit and candidate selection.",
+  "source_files_sha256": {
+    "successors/nasa-discharge-intake-v1.0.1/source/selected-package.zip": "7fa159be0c4e78d97233ef777587f46270d1389b5d8a21d33c6e7573a8c8e3b8",
+    "successors/nasa-discharge-intake-v1.0.1/mat5.py": "218a2a5f4a40af7d4212d27fc36a6ca1dc675caf8683908f4808bfa59cf9a01f",
+    "successors/nasa-discharge-intake-v1.0.1/reference.py": "aa6e6d8c6b1a3090b7815f536db64fb398778aacc47d2fa3fc891fa6bcb14463",
+    "successors/new-cell-transfer-v1/source/selected-package.zip": "21822c9889487f8e16e210f419cc5fe803d7ef43a06cdaf33489489967a881ec",
+    "successors/nasa-voltage-model-v1/results/evaluation.json": "addef2df6ae816f5fb21ea69e6ed3947e39394ef63bbac49df9bc8372f297b17",
+    "successors/new-cell-transfer-v1/results/study.json": "a7002dcdd0efd5996c4bccdf43bafa736a2f16a09293f5cfc935fc967ad91a2e"
+  },
+  "cohorts": {
+    "24C_pulsed": {
+      "archive": "successors/nasa-discharge-intake-v1.0.1/source/selected-package.zip",
+      "ambient_C": 24,
+      "cells": ["B0025", "B0026", "B0027", "B0028"],
+      "records_per_cell": 28
+    },
+    "4C_constant": {
+      "archive": "successors/new-cell-transfer-v1/source/selected-package.zip",
+      "ambient_C": 4,
+      "cells": ["B0045", "B0046", "B0047", "B0048"],
+      "records_per_cell": 72
+    }
+  },
+  "tau_candidates_s": [20, 100, 400, 1600, 6400],
+  "model": "Temperature excess above the documented ambient is advanced by backward Euler. For elapsed dt, the new excess equals (old excess + beta*dt*I_origin^2)/(1+dt/tau). Compare first-temperature persistence, the same current heating without a heat leak, and one-pole heating with a finite tau. The measured first temperature initializes the state once per discharge. Later temperature only scores the prediction. Model inputs are elapsed time, origin current and recorded ambient. Terminal voltage, source Capacity and discharge duration do not enter any fitted feature.",
+  "fit": "For each target cell, fit once on the other three cells in its own condition and once on the four opposite-condition cells. Fit nonnegative beta by least squares at each fixed tau, weighting each discharge equally and all nonanchor points equally inside it. Select the finite tau with the smallest training MSE, breaking exact ties toward the smaller time constant. Never use the target cell in selection.",
+  "metrics": "Retain all records and compare macro RMSE over equally weighted discharges, maximum absolute error, and final signed error. Compare persistence, no-loss heating and one-pole heating in every cell and both calibration contexts. Use exact byte replay across Python runtimes and independent Decimal56 computation with registered absolute-plus-relative arithmetic tolerance.",
+  "arithmetic_tolerance": "1e-9",
+  "limits": "Exploratory, crossed source-condition and cell transfer on exposed measurements. Ambient temperature, current profiles, terminal cutoffs, cell history and source groups change together. This is a phenomenological sensor-temperature model. Thermal resistance, heat capacity, mechanism, safety thresholds and pack behavior require separate measurements."
+}

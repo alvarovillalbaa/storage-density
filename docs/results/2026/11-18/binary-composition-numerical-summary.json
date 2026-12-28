@@ -1,0 +1,63 @@
+{
+  "CSV_rows": 6,
+  "CSV_sha256": "a1747a03f65156e013e69327561969ca4f44cfc650d1a658272641a454b39503",
+  "actual_core_relative_radii_exact": [
+    {
+      "kij": "-0.05",
+      "liquid": "1/1000",
+      "observation_id": "Cramer1982-water-25",
+      "vapor": "1/1000"
+    },
+    {
+      "kij": "0",
+      "liquid": "1/1000",
+      "observation_id": "Cramer1982-water-25",
+      "vapor": "1/1000"
+    },
+    {
+      "kij": "0.05",
+      "liquid": "1/1000",
+      "observation_id": "Cramer1982-water-25",
+      "vapor": "1/1000"
+    },
+    {
+      "kij": "-0.05",
+      "liquid": "1/1000",
+      "observation_id": "Cramer1982-water-26",
+      "vapor": "8924597412250366245421035823587053516497831122135445433842371054076456699632054017133/25408474194824500732490842071647174107032995662244270890867684742108152913399264108034266"
+    },
+    {
+      "kij": "0",
+      "liquid": "1/1000",
+      "observation_id": "Cramer1982-water-26",
+      "vapor": "1/1000"
+    },
+    {
+      "kij": "0.05",
+      "liquid": "1/1000",
+      "observation_id": "Cramer1982-water-26",
+      "vapor": "1/1000"
+    }
+  ],
+  "global_gap_units": "dimensionless Gibbs/RT",
+  "inverse_proxy_ratio_all_six_exact": [
+    "1000/1001",
+    "1000/999"
+  ],
+  "inverse_proxy_relative_change_percent_exact": [
+    "-100/1001",
+    "100/999"
+  ],
+  "maximum_registered_composition_radius_relative_to_parent_guide_exact": "1/1000",
+  "physical_Henry_error_bounded": false,
+  "rounded_findings_rows": [
+    "| 25 | 513.85 | -0.05 | [0.003001969, 0.003007980] | [0.4262404, 0.4270938] | [0.4994934, 0.5005077] | 418 |",
+    "| 25 | 513.85 | 0 | [0.002654228, 0.002659543] | [0.4271978, 0.4280531] | [0.4994942, 0.5005068] | 436 |",
+    "| 25 | 513.85 | 0.05 | [0.002347034, 0.002351734] | [0.4281835, 0.4290408] | [0.4994949, 0.5005061] | 443 |",
+    "| 26 | 561.15 | -0.05 | [0.007748486, 0.007764000] | [0.3047945, 0.3050088] | [0.4998068, 0.5001934] | 670 |",
+    "| 26 | 561.15 | 0 | [0.007067387, 0.007081537] | [0.3055681, 0.3061799] | [0.4994768, 0.5005243] | 597 |",
+    "| 26 | 561.15 | 0.05 | [0.006446934, 0.006459841] | [0.3065916, 0.3072055] | [0.4994790, 0.5005221] | 574 |"
+  ],
+  "rounding": "Exact rational floor/ceiling outward;liquid9,vapor7,mole-weight7 decimal places. Rounded rows are wider than frozen intervals.",
+  "status": "PASS"
+}

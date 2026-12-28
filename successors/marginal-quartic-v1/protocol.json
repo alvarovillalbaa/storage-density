@@ -1,0 +1,22 @@
+{
+  "version": "en02/marginal-quartic/1.0.0",
+  "question": "At the inherited first-mode marginal stiffness,does fourth-order reduction prove a strict local uniform minimum or an arbitrarily small lower-energy perturbation,and where does the quartic sign change continuously with mean?",
+  "registration": "Locally freeze theorem,code and source-free controls before the complete147view matrix. Same exposed seven interactions and21means;reuse all1470state dispositions without changing them. Mathematical continuation,not new physical states,measurements,untouched confirmation or novelty priority.",
+  "functional": "Same dimensionless closed regular-solution functional and fixed mean. At b0=2w-1/[m(1-m)]>0,only the first Neumann mode is marginal. If b0<=0,no positive-stiffness first-mode marginal state exists;do not call the b0=0case positive.",
+  "reduction": "Let phi=cos(pi*s). For c=m+a*phi+d*a^2*cos(2pi*s),the quartic energy at b0 is f4/64+f3*d/8+3b0*d^2/4. Minimizing over the full mean-zero,first-mode-orthogonal second-order correction gives d=-f3/(12b0) and Q4=f4/64-f3^2/(192b0). Only mode2 couples at this order;the infinite remaining complement is coercive. Q4>0 proves strict H1local uniform minimality by square completion and a little-o remainder;Q4<0 proves it is not local minimal. Q4=0remains unresolved;no sixth-order branch or dynamics is inferred.",
+  "finite_negative_witness": "For negative Q4,try a=min(m,1-m)/2^k,k=2..60. Require rho=a+abs(d*a^2)<min(m,1-m)/2. Integrate the full fourth Taylor polynomial by exact Laurent constant coefficients and bound the fifth remainder by[6/(m-rho)^4+6/(1-m-rho)^4]*rho^5/120. Stop at first strictly negative upper bound. K=a^2/4+(d*a^2)^2;at btop=b0-upper/(2K),energy upper=upper/2<0. The open interval(b0,btop)therefore has strict local but non-global uniform minima. This is a sufficient trial band,not a maximal band or stationary solution.",
+  "continuous_locus": "For w>2,let q=m(1-m). Q4 changes sign at the unique root in(1/(2w),1/4)of36w*q^2-(12w+22)*q+7=0. The smaller root is14/[12w+22+sqrt((12w+22)^2-1008w)]. Enclose both reflected composition roots and the b0positive-domain boundary. Between a spinodal edge and the nearest zero-quartic root,Q4<0;between the two zero-quartic roots,Q4>0. Root endpoints remain quartic-zero nonlinear-unresolved. For w<=2,no positive marginal domain exists.",
+  "audit": "Import neither primary model nor study. Rejoin all147views and1470old dispositions. Use closed-form rational derivatives,independent cos2=2t^2-1moments and sixth Taylor polynomial with seventh remainder to check every finite energy interval. Verify polynomial root signs,composition containment,reflections and dyadic widths directly. Written normal-form/coercivity theory and source cards are shared;this is not a formal proof checker.",
+  "amplitude_step_cap": 60,
+  "root_bits": 80,
+  "limits": [
+    "Dimensionless known closed regular-solution model at fixed inventory. No physical coefficient,new measured specimen,temperature,size,mobility or kinetic time is identified.",
+    "Strict local minimality refers to the written H1functional neighborhood,not dynamic attraction,global minimality,finite barrier,escape time,hysteresis,OCV or battery performance.",
+    "Quartic-zero points remain nonlinear-unresolved. No tricritical branch,sixth-order sign or full finite-domain phase map is claimed.",
+    "Finite two-mode fields are admissible competitors,not stationary solutions or global optimizers. Their open b-bands need not exceed the earlier ramp catalog bands.",
+    "All1470original source-state labels,earlier global critical intervals,stationary questions,sign indeterminacies,failed audits and measured-model negatives remain unchanged.",
+    "No physical validation,hardware,publication,recovered-laptop merge or operating authority. Source export/fresh installation remain storage-gated."
+  ],
+  "failure_policy": "Exclusive first outcomes;caps fail rather than remove a case or retune the theorem. Corrections after the complete matrix require a successor/deviation.",
+  "resource_scope": "Offline existing stdlib runtimes only;bounded in-place evidence,no source acquisition,install,environment,copy,provider,database or actuator."
+}

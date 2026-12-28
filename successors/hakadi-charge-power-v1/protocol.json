@@ -1,0 +1,10 @@
+{
+  "study": "en02/hakadi-charge-power/1.0.0",
+  "source_manifest_sha256": "00516a19dfb574aa40aec6dee68a66c43103994224190e03b2b75b8bb7782e3b",
+  "selection": {"step": "3", "mode": "1"},
+  "maximum_observed_gap_ms": 102,
+  "window_ms": 10000,
+  "primary": "Use all four commit-pinned static-test logs. Integrate signed charge and input work over the uninterrupted post-discharge recharge stage. Bound maximum instantaneous and ten-second mean terminal charge power. Use each cell's most generous bound across the two previous-discharge labels, then sum the two cell bounds for a series pair without imposing matched timing.",
+  "integration": "Treat reported voltage and current as linear between adjacent observations. Reflect no measurement uncertainty beyond the interpolation and continuous-window enclosure. Preserve signed current and avoid extrapolation across phase boundaries.",
+  "scope": "Room-temperature recharge traces for two cells after two prior discharge-rate labels. The summed power is a necessary upper bound for two individual trace envelopes, not a simultaneous charging witness, current capability, or round-trip efficiency."
+}

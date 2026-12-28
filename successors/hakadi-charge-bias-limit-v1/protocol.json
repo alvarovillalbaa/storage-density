@@ -1,0 +1,16 @@
+{
+  "study": "en02/hakadi-charge-bias-limit/1.0.0",
+  "bias_reserve_verification_sha256": "db5b0288ab2d8316fbb7e5f7219938becfa3c049105401b3d7bc8cafa24bfa10",
+  "target_bracket_width_A": "1/10000000",
+  "outer_current_units_per_A": 1000000,
+  "maximum_subdivisions_per_case": 20000,
+  "cases": [
+    {"count": 80, "cap_ticks": 40760, "seed_mode": "independent"},
+    {"count": 81, "cap_ticks": 40400, "seed_mode": "shared"},
+    {"count": 82, "cap_ticks": 40400, "seed_mode": "independent"}
+  ],
+  "question": "What is the largest independent current-bias radius compatible with the 1 W terminal reserve and 100 microamp quarter-current difference at the selected caps under the inherited voltage-bias bound?",
+  "method": "Fix each cell at the negative voltage offset for the lower power calculation and restrict the window domain by the positive voltage offset. At rational starts, the maximum feasible current-bias radius is the smaller of half the remaining quarter-current difference budget and the terminal power surplus divided by the summed mean voltage at the negative voltage offset. Use exact current intervals, cubic power bounds and the lower rolling mean voltage to upper-bound this radius on pairs of start pieces. Bisect promising boxes and retain an attaining rational pair and a rigorously enclosed maximum.",
+  "audit": "Reparse the observed traces and repeat with exact power quadrature, independent current interpolation and the reverse sweep. Recompute the mean voltage and maximum voltage separately over each attaining window and check both worst-case requirements.",
+  "scope": "A deterministic calibration sensitivity over independently recorded charge windows. The voltage bias is inherited. A connected pack, time-varying errors and a calibrated uncertainty distribution require separate evidence."
+}

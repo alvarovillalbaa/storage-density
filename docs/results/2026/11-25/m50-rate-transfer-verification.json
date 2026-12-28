@@ -1,0 +1,54 @@
+{
+  "schema_version": "en02/m50-rate-transfer-verification/v1",
+  "study": "en02/m50-rate-transfer/1.0.0",
+  "status": "PASS",
+  "evidence_class": "Retrospective whole-query-trace holdout within one archived campaign",
+  "source": {
+    "doi": "10.5281/zenodo.4032561",
+    "license": "CC BY 4.0",
+    "specimens": 3,
+    "throughput_parent_receipt_sha256": "a5809399c3977aa97332082f51b4994c27c22a3bbe4ca879d454c41ed1444826",
+    "exact_parent_discharge_interval_reconciliations": 5450,
+    "preserved_missing_recharges": 3
+  },
+  "capture": {
+    "python": "3.12.14",
+    "freeze_sha256": "9cb5082b4ba5249b56f620fdc1ecf178b30c9fcbb6565595e897d9e375e6c829",
+    "forecast_cases": 6,
+    "frozen_files": 5
+  },
+  "independent_numeric_audit": {
+    "status": "PASS",
+    "source_roles": 12,
+    "voltage_profiles": 24,
+    "cutoff_roles": 48,
+    "paired_cutoff_errors": 48
+  },
+  "replay": {
+    "python": "3.11.16",
+    "gitless_export_files": 23,
+    "gitless_export_bytes": 1987169,
+    "network_probes_denied": 2,
+    "first_attempt_and_study_byte_identical": true,
+    "focused_tests_per_python": 3,
+    "verification_deviation": "The first export matched the scientific result but its independent checker had invalid generator syntax. Only that unfrozen checker was corrected. The subsequent export passed both checks."
+  },
+  "integrity": {
+    "wrong_pin_and_repeat_capture_rejected": 2,
+    "summary_arms_rechecked": 16,
+    "earlier_owner_replay": {
+      "pilot": 8,
+      "main": 816
+    },
+    "owner_unit_tests": 25,
+    "owner_git_diff_check": "PASS"
+  },
+  "scope": "The evaluated cell contributes anchor discharges. The two other cells contribute query-current records. The fixed sequence and shared lab limit claims about causality, new lots, protocols and packs.",
+  "sha256": {
+    "successors/m50-rate-transfer-v1/freeze.json": "9cb5082b4ba5249b56f620fdc1ecf178b30c9fcbb6565595e897d9e375e6c829",
+    "successors/m50-rate-transfer-v1/results/first-attempt.json": "d96ee33011b25dbacbb5ce2b38433c74490285d38ee331e223284a65a6f7e4d6",
+    "successors/m50-rate-transfer-v1/results/study.json": "a513595674b5c487d6307a4a4d765783f8e9c7b91d04f5d75ccf95b924c9c8ea",
+    "successors/m50-rate-transfer-v1/verify.py": "08461fb04508f749d64791807b0247d29e89e540d64ad09fd2e2567f81e95fbe",
+    "docs/results/2026/11-25/m50-rate-transfer-findings.md": "0b85bbf73ff8429adbdc166816c007824dc64092c1b75d296b8eee092d0a72cb"
+  }
+}

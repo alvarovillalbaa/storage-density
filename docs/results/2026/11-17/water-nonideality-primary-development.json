@@ -1,0 +1,92 @@
+{
+  "authored_numerical_checks": [
+    "Same-reference ideal+residual additivity; g=h-Ts and u=h-pv with exact MPa/kJ unit conversion.",
+    "Physical finite differences dg/dT=-s,dh/dT=cp,dg/dp_MPa=1000v at650K/.05MPa.",
+    "IF97 ideal h/u/cp pressure independence,ideal entropy pressure shift and dilute-pressure residual limit.",
+    "Saturation/B23 numerical boundary bands,constant100MPa limit,helper ranges and input/type refusals.",
+    "Fullyprivate Decimal70 context under hostile callerprecision/traps; exact raw coefficient hash drift refusal."
+  ],
+  "checks": [
+    {
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "command": [
+        "python3.12",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "successors/water-nonideality-v1/tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stderr": "test_b23_numerical_boundary_band (test_thermodynamics.Thermodynamics.test_b23_numerical_boundary_band) ... ok\ntest_constant_pressure_ceiling_and_temperature_endpoints (test_thermodynamics.Thermodynamics.test_constant_pressure_ceiling_and_temperature_endpoints) ... ok\ntest_exact_raw_coefficient_pin_refuses_even_whitespace_drift (test_thermodynamics.Thermodynamics.test_exact_raw_coefficient_pin_refuses_even_whitespace_drift) ... ok\ntest_gibbs_enthalpy_and_pressure_volume_identities (test_thermodynamics.Thermodynamics.test_gibbs_enthalpy_and_pressure_volume_identities) ... ok\ntest_ideal_pressure_independence_and_entropy_shift (test_thermodynamics.Thermodynamics.test_ideal_pressure_independence_and_entropy_shift) ... ok\ntest_invalid_types_domains_and_helpers_refuse (test_thermodynamics.Thermodynamics.test_invalid_types_domains_and_helpers_refuse) ... ok\ntest_official_b23_program_verification (test_thermodynamics.Thermodynamics.test_official_b23_program_verification) ... ok\ntest_official_region2_program_verification (test_thermodynamics.Thermodynamics.test_official_region2_program_verification) ... ok\ntest_official_saturation_program_verification (test_thermodynamics.Thermodynamics.test_official_saturation_program_verification) ... ok\ntest_physical_pressure_derivative_and_MPa_conversion (test_thermodynamics.Thermodynamics.test_physical_pressure_derivative_and_MPa_conversion) ... ok\ntest_physical_temperature_derivatives (test_thermodynamics.Thermodynamics.test_physical_temperature_derivatives) ... ok\ntest_private_context_metadata_and_caller_state (test_thermodynamics.Thermodynamics.test_private_context_metadata_and_caller_state) ... ok\ntest_residual_dilute_pressure_limit (test_thermodynamics.Thermodynamics.test_residual_dilute_pressure_limit) ... ok\ntest_same_reference_additive_properties (test_thermodynamics.Thermodynamics.test_same_reference_additive_properties) ... ok\ntest_saturation_numerical_boundary_band (test_thermodynamics.Thermodynamics.test_saturation_numerical_boundary_band) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 0.020s\n\nOK\n",
+      "stderr_sha256": "77cdb998478ac931aed4dc2aba91b41e17843b9cf34fb5d97b077225ce966271",
+      "stdout": "",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "test_methods": 15
+    },
+    {
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "command": [
+        "python3.11",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "successors/water-nonideality-v1/tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stderr": "test_b23_numerical_boundary_band (test_thermodynamics.Thermodynamics.test_b23_numerical_boundary_band) ... ok\ntest_constant_pressure_ceiling_and_temperature_endpoints (test_thermodynamics.Thermodynamics.test_constant_pressure_ceiling_and_temperature_endpoints) ... ok\ntest_exact_raw_coefficient_pin_refuses_even_whitespace_drift (test_thermodynamics.Thermodynamics.test_exact_raw_coefficient_pin_refuses_even_whitespace_drift) ... ok\ntest_gibbs_enthalpy_and_pressure_volume_identities (test_thermodynamics.Thermodynamics.test_gibbs_enthalpy_and_pressure_volume_identities) ... ok\ntest_ideal_pressure_independence_and_entropy_shift (test_thermodynamics.Thermodynamics.test_ideal_pressure_independence_and_entropy_shift) ... ok\ntest_invalid_types_domains_and_helpers_refuse (test_thermodynamics.Thermodynamics.test_invalid_types_domains_and_helpers_refuse) ... ok\ntest_official_b23_program_verification (test_thermodynamics.Thermodynamics.test_official_b23_program_verification) ... ok\ntest_official_region2_program_verification (test_thermodynamics.Thermodynamics.test_official_region2_program_verification) ... ok\ntest_official_saturation_program_verification (test_thermodynamics.Thermodynamics.test_official_saturation_program_verification) ... ok\ntest_physical_pressure_derivative_and_MPa_conversion (test_thermodynamics.Thermodynamics.test_physical_pressure_derivative_and_MPa_conversion) ... ok\ntest_physical_temperature_derivatives (test_thermodynamics.Thermodynamics.test_physical_temperature_derivatives) ... ok\ntest_private_context_metadata_and_caller_state (test_thermodynamics.Thermodynamics.test_private_context_metadata_and_caller_state) ... ok\ntest_residual_dilute_pressure_limit (test_thermodynamics.Thermodynamics.test_residual_dilute_pressure_limit) ... ok\ntest_same_reference_additive_properties (test_thermodynamics.Thermodynamics.test_same_reference_additive_properties) ... ok\ntest_saturation_numerical_boundary_band (test_thermodynamics.Thermodynamics.test_saturation_numerical_boundary_band) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 0.050s\n\nOK\n",
+      "stderr_sha256": "543eda80189e028bc9179e08ac5837af21ec6f15026d43b30182ee4e0b682103",
+      "stdout": "",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "test_methods": 15
+    }
+  ],
+  "coefficient_text_review": {
+    "b23_coefficients_compared": 3,
+    "differences_found": 0,
+    "ideal_rows_compared": 9,
+    "method": "Independently read official extracted text Tables10/11/1/34 and compared every coefficient/exponent row against the coordinator-authored JSON. No second visual audit claimed.",
+    "residual_rows_compared": 43,
+    "saturation_coefficients_compared": 10,
+    "source_pdf_sha256": "c92f887e989cbf074af1fa982083dc54195d57691eab4fbc950ef6098d4cf1f4",
+    "source_url": "https://iapws.org/public/documents/UWTF-/IF97-Rev.pdf",
+    "standard_ideal_coefficients_not_metastable_footnote": true
+  },
+  "dependencies_or_environment_created": false,
+  "development_failures": [],
+  "diff_check": {
+    "command": [
+      "git",
+      "diff",
+      "--check"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  "files_sha256": {
+    "benchmarks.json": "782399e9866c4492ad1db2faa3b4818b31a6148a196b6462ba62d9a35728bd35",
+    "coefficients.json": "0e5e2e4f9e1abc1ab3b2ad6f1124e2cd3e89f7e2416f524d6a748e7d999a01b2",
+    "tests/test_thermodynamics.py": "28c44f0c46d83d2f15487cc27c9c70a6ebacf64c294eb857122bd1e3c3ae2dfc",
+    "thermodynamics.py": "906555abd9e4d0eaa7486861433e4bd2a685430749468f98db702bd2241c301e"
+  },
+  "new_measurements": 0,
+  "program_verification": {
+    "B23_point": 1,
+    "Table15_states": 3,
+    "Table35_saturation_points": 3,
+    "gates": "Each published displayed center with its half-last-place rounding bound from benchmarks.json; not physical uncertainty.",
+    "properties_per_state": 6
+  },
+  "recorded_at_utc": "2026-11-17T08:14:46.658751+00:00",
+  "reference_boundary": "Mass-specific IF97 kJ/kg and ownR.461526/reference offsets only; no Shomate/molar/reaction/device correction.",
+  "registered_cases_evaluated": 0,
+  "schema": "en02-water-nonideality-primary-development/1.0.0",
+  "source_copies": false,
+  "status": "OFFICIAL_AND_AUTHORED_CHECKS_PASS_NO_REGISTERED_MAIN"
+}

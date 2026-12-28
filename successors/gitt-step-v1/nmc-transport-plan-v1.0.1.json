@@ -1,0 +1,6 @@
+{
+  "reason": "The two version-specific NMCmetadata calls ended with curl28/HTTP000/zero bytes,not a401/403. Preserve their terminal failures. Read one alternative public record route over explicit HTTP1.1to distinguish a source-version metadata route/transport failure from global source unavailability.",
+  "request": {"id":"nmc-public-record-http1","url":"https://data.mendeley.com/public-api/datasets/98thdkgp8z","maximum_bytes":1048576,"http_version":"1.1"},
+  "policy": "One HTTPSGET,TLS verified,no redirects/retries/authentication,30smaximum. This route may return latest metadata:admit only exact id98thdkgp8z,version1,DOI10.17632/98thdkgp8z.1and explicit rights/file identities. No numerical acquisition or source-version substitution.",
+  "separate_permission_boundary": "Do not reuse or retry the LFParchive403signed route. This is another explicitly public dataset/record endpoint. No complete source cohort has been declared acquired."
+}

@@ -1,0 +1,15 @@
+{
+  "owner_files": {
+    "AGENTS.md": "bccf778f7d13a18353974094284aa1652724e09b64b3405ef0c765a31c04d87e",
+    "docs/references/model.md": "acad2805512cba62c77d5697477c5be8d6f3a445d7c54dbee25f66f297485294",
+    "docs/results/2026/11-19/ocv-relaxation-findings.md": "83d119de162edf84ea13a55e23de36fefd03cb91700ddd9afc674f4fc60011ec",
+    "docs/sources/EN-02-storage-density.md": "735fff24a05820b5fae6cc264c772207dc534555c632d9332b55684b561dc973",
+    "src/storage_density/model.py": "29b909d29a4d2358fc8dba1f969ed53c2ca0e32aa534474319c4e4d0b13d2cbf",
+    "successors/regular-solution-v1/freeze.json": "4d1e811df13be49d56d9dd68d63f1920b6a12dc69ab93d941e5cbd644bb5299f",
+    "successors/regular-solution-v1/inputs.json": "a473d0e6100091534246ac79f3558279e2633460286ae9b409b559d7273efdf3",
+    "successors/regular-solution-v1/protocol.json": "15aef14226ccd45fbe81635fc000767023b1b388a7b935a135ec934d323005f6",
+    "successors/regular-solution-v1/results/audit.json": "758832b3312691e5542b434a514bd23b8803275e4f8475c4097100da8cc6c633",
+    "successors/regular-solution-v1/results/study.json": "ff48c44a5a90732f745f02b4dbd42c2797f1478540eb9e8ab0116b0d1ea49153"
+  },
+  "scope": "Same seven authored bulk interactions;new closed one-dimensional gradient functional and normalized linear dynamics. No material,source-measured relaxation,physical size,mobility,OCV or pack parameters imported."
+}

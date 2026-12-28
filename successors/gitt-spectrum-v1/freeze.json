@@ -1,0 +1,18 @@
+{
+  "before_first_complete_new_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "96d7cbb86b2323101df2ed798794c3b4d94ca214b4e92f7721e0b136d7e2c64b",
+    "kernel.py": "1999be31f9d0586b794b9acf556cdf00a63a857f2dea766ed1093c396f6c417c",
+    "protocol.json": "d747afae183bb2dc3b0a46633066731ae4021e2018fc742d713bfdce94d71d6f",
+    "record.py": "f51f20a5dfd1c54563e739925022e8da17a1517e1e574235be7e057a9264b973",
+    "reference.md": "1a61cd0608f1a01997ab722428f640e472fc45ae7b820a1fcab404cdfe83bdc9",
+    "source-binding.json": "db706d8c15f57c28f3f4b1ebd3ec1b2221e7927023cbcc7485aa51ce037760a1",
+    "source-review.md": "6f30ac8edf5ff38cc7a5eb21a30afb23f6a661ecc10df0d3b0c89f494100b84d",
+    "study.py": "5dd26128a027badba9298570acd4f846639744af3a411c346822f6fd23429952",
+    "tests/unit/test_gitt_spectrum.py": "fa62196d83c9c6331f3cb4ced9406e6e972d0fa23a4033130b4d6be39e6b1206"
+  },
+  "old_source_outcomes_and_first_rest_design_pilot_exposed": true,
+  "recorded_at": "2026-11-21T14:11:17.823096+00:00",
+  "version": "en02/gitt-spectrum/1.0.0"
+}

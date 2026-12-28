@@ -1,0 +1,13 @@
+{
+  "version":"en02/binary-global/2.0.0",
+  "parent_version":"en02/binary-global/1.0.0",
+  "parent_freeze_sha256":"687b5fdbd5a8fa9979e62e9289a5898803c1691a2e3019a1b677b9e39ff04e65",
+  "parent_study_sha256":"9edb3df7089021c441ee11dae3a372eb499f1c7a3e840837e9e84b8dcd6cd7df",
+  "parent_audit_sha256":"356ecb1b8918fcdab2c1fad006d48125fd32306d152ef7aafbd4118de8780967",
+  "observed_parent_outcome":"Six indeterminate budget outcomes;24554 accepted partial leaves,44 unresolved cells,52.019%..55.029% unresolved compact area. The depth cap was not reached and every unresolved set included x>=0.5.",
+  "reason":"V1 used natural bounds only at composition boundaries and depth-first traversal could exhaust the budget before visiting large siblings. Redundant alternate-form logarithms also amplify interval AD dependencies.",
+  "changes":["Monotone minimizing-face reduction and finite lower entropy curvature at composition boundaries","Closed analytic derivatives with exact rational quadratic ranges,alongside retained simplified-expression AD and an alternate scalar value enclosure","FIFO traversal with variation-based split choice","Strict case/certificate shapes and structured incomplete-promotion rejection","Compact JSON within the same report cap and out-of-band progress"],
+  "unchanged":["All prior code,protocols,first outcomes and failed evidence","Six exposed cases,physical constants,interaction cards,source plane and endpoint mapping","Tolerance1e-6,full domain,analytic tails,8191 visits/case,depth40 and8MiB cap","No fit,new observation,physical validation or operating authority"],
+  "confirmation_status":"Exploratory successor on already exposed inputs and outcomes;not a new independent confirmation.",
+  "registered_case_evaluations_before_freeze":0
+}

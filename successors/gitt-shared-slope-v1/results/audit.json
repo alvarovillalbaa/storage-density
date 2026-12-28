@@ -1,0 +1,21 @@
+{
+  "arithmetic": "86-bit dyadic root enclosures with independently rationalized support pair gaps",
+  "audited_support_pairs": 7200,
+  "audited_voltage_witness_points": 339570,
+  "counts": {
+    "paired_window_roles": 380,
+    "pulses": 190,
+    "role_statuses": {
+      "ACTIVE_WINDOW_UNAVAILABLE": 10,
+      "EVALUATED": 360,
+      "MISSING_ONSET": 10
+    },
+    "screen_decisions": 1800,
+    "source_rows": 176320,
+    "traces": 5
+  },
+  "freeze_sha256": "08933bd14185b4227b12cf4b2b906c46f532e9eab0ccb4b70db6a312678e1a14",
+  "independent_numeric_fields": 528960,
+  "independent_source_roles": 380,
+  "status": "PASS"
+}

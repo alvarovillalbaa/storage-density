@@ -1,0 +1,8 @@
+{
+  "schema_version": "en02-oxygen-metrology-integration-deviation/1.0.0",
+  "first_native_command": "docs/results/2026/11-18/oxygen-metrology-native-checks.json",
+  "failure": "Native check_freeze() scans scripts/*.py;the newly authored analysis helper was added there between initial and later freeze checks during verification.",
+  "correction": "Moved only the newly created helper into successors/oxygen-metrology-v1/analysis.py and adjusted its owner path. Native frozen source,inputs,protocol and new scientific freeze/outcomes unchanged.",
+  "scope": "Post-capture readback helper is bound by final verification receipt,not by the pre-capture scientific source freeze.",
+  "first_failure_preserved": true
+}

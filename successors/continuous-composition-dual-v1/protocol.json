@@ -1,0 +1,13 @@
+{
+  "study": "en02/continuous-composition-dual/1.0.0",
+  "parent_verification_sha256": "989764aa85d202ea984c986bd58ee921554cd6444212ce24a9fb05cb949aa4df",
+  "expected_canonical_targets": 2,
+  "expected_open_grid_cases": 4,
+  "certificate_mesh_denominator": 1024,
+  "slope_units": 4194304,
+  "surrogate_cells_per_interval": 40,
+  "golden_section_steps": 30,
+  "offset_search_steps": 18,
+  "maximum_rectangle_splits_per_path": 12,
+  "fallback_upper_fraction": "1/4"
+}

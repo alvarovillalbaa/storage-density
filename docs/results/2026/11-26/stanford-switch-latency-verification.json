@@ -1,0 +1,65 @@
+{
+  "study": "en02/stanford-switch-latency/1.0.1",
+  "status": "PASS",
+  "source": {
+    "dataset_doi": "10.17632/kxsbr4x3j2.2",
+    "raw_projection_sha256": "b0ad245b934f36bfb2184ec32f4d59eebf410c0873b0a348b47ab9a1df64490d",
+    "prior_work_receipt_sha256": "039a0b3eb2eeafa68d367b2164f8118307741c334b8824430502e998a0005935",
+    "raw_samples": 154170,
+    "traces": 72,
+    "eligible": 67,
+    "right_censored": 0,
+    "opening_below_floor": 5
+  },
+  "primary": {
+    "floor_V": 3.0,
+    "static_bias_halfwidth_mV": 25,
+    "threshold_grid_mV": 1,
+    "full_roster_in_domain": false,
+    "common_threshold_on_eligible_subset_at_1_s_mV": 3040,
+    "mean_early_corner_foregone_work_at_1_s_uWh": 779509,
+    "mean_extra_foregone_work_vs_trace_specific_guards_at_1_s_uWh": 188091,
+    "infeasible_even_at_origin_on_eligible_subset_at_5_s": 2,
+    "infeasible_even_at_origin_on_eligible_subset_at_10_s": 3,
+    "earliest_floor_touch_on_eligible_subset_s_rounded": 2.910392
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "owner_unit_tests": 25,
+    "focused_tests_per_interpreter": 6,
+    "git_diff_check": "PASS",
+    "independent_raw_decimal_audit": {
+      "status": "PASS",
+      "verified_opening_failures": 5,
+      "eligible_traces": 67,
+      "bias_endpoint_checks": 2512,
+      "predecessors_rejected": 464,
+      "common_certificates": 87,
+      "misses_even_at_opening": 5,
+      "inverse_per_trace_checks": 335
+    },
+    "separate_gitless_source_tree": {
+      "python": "3.11.16",
+      "read_only_hardlinked_files": 23,
+      "logical_source_bytes": 4275429,
+      "source_manifest_sha256": "a66079e0770c4a8378e80dbc8ccb8255337930dc7b614c668c62c71a4dbdfd5c",
+      "source_hash_readback": "PASS",
+      "byte_exact_replay": "PASS",
+      "independent_audit": "PASS",
+      "runtime_guards": ["socket creation denied", "DNS lookup denied", "file writes denied", "original workspace path denied"],
+      "negative_controls_rejected": ["wrong freeze pin", "changed latency method", "changed prior result", "changed raw projection",
+        "changed exclusive-capture declaration", "false inverse delay certificate"],
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/stanford-switch-latency-v1/freeze.json": "1ad13f3df51ab4738b4d6db5c2a1d4762fd4f3d4fb9ce4e516d5b37e61093e61",
+    "successors/stanford-switch-latency-v1/results/first-attempt.json": "81b5360d199841c8e931005d7cb10f69540d6e05703174d8e08824e59fd532ec",
+    "successors/stanford-switch-latency-v1/results/first-attempt-failure.json": "c29a478c49cf65f2d2dde1c73627dce9b45b3dec1f52aecbccd3ff6dede4fa44",
+    "successors/stanford-switch-latency-v1.0.1/freeze.json": "3d309cf02a1c9b62a450d17c1656b6c99c8c3d0b32fed5922948541312e531dd",
+    "successors/stanford-switch-latency-v1.0.1/results/first-attempt.json": "071b66432fee321f923e7bbcb5ad086c776688ad2a721bfd3de474788096de3e",
+    "successors/stanford-switch-latency-v1.0.1/results/study.json": "6c8d0b4c33b2db5fa0b93e2da3d23a335f5adb8be8e0d26db0d1a4de54fe21c2",
+    "docs/results/2026/11-26/stanford-switch-latency-findings.md": "12929d60c8aeb7c88e73c72c09709e75016772eb1c4dbca42624c54bd99b2283"
+  },
+  "scope": "Retrospective timing sensitivity with a continuous comparator, static bias and fixed modeled delay on standalone interpolated traces. No pre-sample or connected-pack certificate."
+}

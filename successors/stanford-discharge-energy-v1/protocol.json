@@ -1,0 +1,18 @@
+{
+  "study": "stanford-discharge-energy-v1",
+  "source_doi": "10.17632/kxsbr4x3j2.2",
+  "article_doi": "10.1016/j.dib.2021.106894",
+  "models": {
+    "LFP": {"model": "ANR26650m1-b", "nominal_ah": 2.5, "listed_mass_kg": 0.076},
+    "NCA": {"model": "NCR18650B", "nominal_ah": 3.35, "listed_mass_kg": 0.0475},
+    "NMC": {"model": "INR21700-M50", "nominal_ah": 4.85, "listed_mass_kg": 0.06925}
+  },
+  "cells": [1, 2, 3, 4, 5, 6],
+  "ambient_c": [5, 25],
+  "label_rates_c": [1, 3],
+  "cutoffs_v": [2.7, 3.0, 3.2],
+  "maximum_check_gap_s": 2.1,
+  "maximum_mean_current_deviation_fraction": 0.10,
+  "independent_energy_agreement_wh": 1e-10,
+  "independent_time_agreement_s": 1e-9
+}

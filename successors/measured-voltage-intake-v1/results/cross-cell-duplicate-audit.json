@@ -1,0 +1,8 @@
+{
+  "check": "Independent direct CSV first-run pair-string comparison; no parser state or hash code reused",
+  "compared_pairs_per_source": 3764,
+  "conclusion": "The first discharge trace is identical across source-labeled cells and crosses the proposed whole-cell partition. Independence and reserved validation readiness are denied; no cause is inferred.",
+  "duplicate_numeric_trace_sha256": "7137394b5945462ed99f625786c2d4bdddf3d5249465bb94b4eb39c129e39f2f",
+  "equal_complete_run1_pairs": true,
+  "source_bytes_preserved": true
+}

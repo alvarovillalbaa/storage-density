@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "4793a8deea1b9301185ff37918f2c1e3359bc8e1f0059c99628e8496b0ef6bcb",
+    "audit.py": "9b656ab3004d3c0d3d713f2839b8a136b614e9fc683c21178192b8f065975e7f",
+    "endpoint_audit.py": "25efc0dcc468ba3cc3810e72d9a54d1e71008ca69a680a6f46e1e0a5da94b51e",
+    "endpoint_inputs.py": "5b72abc1cd1ced040c9372ccda3cf4119ba32993747cdb8a9c42f833f2aa3518",
+    "endpoint_math.py": "d750b1c3daccc6799f8172298f31fb23c7c9738e90300286a49f59efa218f9f0",
+    "endpoint_records.py": "42b187a403148bd51cfe2ea751ffd00b6e5810096d80a60d6d293d6ab19aaaca",
+    "protocol.json": "06c2ee384c3e93496ee383c148f0474be9dbd433f5c430af1dcc0b1265612516",
+    "reference.md": "f48ba05dc8ddcd049d82a649103afae5bf0ef84074c32a6a1d9689b1d6e155cf",
+    "source-binding.json": "6c3e62b6ebed858fc9460a60c08b8208ef50e3062a64d818ecfb62535323537c",
+    "study.py": "d9bc127f616c12363cc2fc5ecf3ffe18b68674a5116d77bdff3c2f6085c7561e",
+    "tests/unit/test_endpoints.py": "6469d6d66114b14ad0edab765b923173710bb6fc3e75f55212b94363161f599b"
+  },
+  "recorded_at": "2026-11-19T22:07:39.999083+00:00",
+  "version": "en02/asymmetric-endpoints/1.0.0"
+}

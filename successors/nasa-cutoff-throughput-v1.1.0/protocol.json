@@ -1,0 +1,9 @@
+{
+  "version": "en02/nasa-cutoff-throughput/1.1.0",
+  "design_freeze_sha256": "7052f38be0b8f330aa65ea098f661b195dd9cc736242979b2d29ba7cc2160f63",
+  "change": "Replace the repeated global arrangement scan with one exact overlap sweep along each measured event's closed late boundary. The first arrangement capture remained active when this execution was registered, and its scientific result had not been opened.",
+  "preserved": "Same source records, measured 2.7 V first crossing, closed 60 s margin, two nonnegative coefficients, 4 C cohort split, censoring constraint, scalar comparison, and 1 A selection before 2 A evaluation.",
+  "selection": "Use the inherited ascending seed mixtures as incumbents. Visit each late boundary in source record order. Keep the incumbent on a tie. On a boundary, maximize overlap in mixture, prefer the widest open slab, then the smaller representative. Where the entire family ties the scalar maximum, retain the earlier scalar gain.",
+  "proof": "Any nonempty set of timed events at fixed mixture can be attained at the smallest closed late boundary among those events. Moving inverse magnitude upwards preserves all earlier and censor conditions. Trace every such boundary across all mixtures. Within each pair of events, break at actual envelope kinks and solve affine inequalities exactly, then sweep disjoint event intervals in mixture. Check every nonzero boundary maximum with the original slice-membership rule and directly recompute selected first crossings from independently decoded samples.",
+  "limits": "The unchanged exploratory current-conditioned benchmark uses previously exposed NASA traces. Parameter representatives can differ at tied optima from the parent arrangement order. Optimal counts cover the same entire two-parameter family."
+}

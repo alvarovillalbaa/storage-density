@@ -1,0 +1,12 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "4b4777af8d3463f591e4e37046b030808449c9d895dc5152abc6132fbbb11a34",
+    "protocol.json": "5e492c843eefa9d9809f18f948648ca9f850515023ce8ff8a01a904049ca7dc6",
+    "run.py": "c3a33a176aa2b8d2f81a2497f2781a41249dc7af3d9383db5254024e49e65d23",
+    "tests/test_rate_transfer.py": "9b769a0106debfcf884c65a02d4e744c6ad5c9739d63f1f0c4fdf8424ea58788",
+    "verify_transfer.py": "34f1e469fcfa0c0e4139c114cb0f2a6d935a620013c65cc2e97b6383bba22425"
+  },
+  "recorded_at": "2026-11-25T03:58:37.079838+00:00",
+  "version": "en02/gitt-rate-transfer/1.0.0"
+}

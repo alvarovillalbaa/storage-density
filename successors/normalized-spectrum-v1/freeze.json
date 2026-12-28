@@ -1,0 +1,20 @@
+{
+  "all_prior_results_exposed": true,
+  "before_first_complete_reconciliation": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "b1882823637ed81feecbdbf187e748afd8eda5b83a5b1dc7cd99b0d49951a092",
+    "audit.py": "e3790f0003e4d88260fec9af89da04de9635c253cf63c9a94c18f87ca78fe606",
+    "inherited.py": "22e6b0af7e558a9eafd928ad297439e2029a12315392e6bbe6fc97f762991129",
+    "kernel.py": "570bd1aca579adc2ebec7fb2d0a0fe9cd182c306f87b66148f7965afbab403e1",
+    "protocol.json": "0c959234ec96401413aadccaa02e0883e83d522cb450b1f09de21e08ffb62979",
+    "record.py": "e1d8815425bf4561e0025cfa6021f2adae5e314418002a897223a235a5c7d2c3",
+    "reference.md": "861ba8d5cbaba6568da4f332bb358a78b9befd020075ba2530f74fb9718a726d",
+    "source-binding.json": "73248645875a73c27dd55cafa87896a739ca5d7d4907daf99f05e60abc494848",
+    "source-review.json": "099249f71c0fd2ec6bcae555dc910f22e483fdfb197949964480f6f084f4ec6b",
+    "study.py": "e6c70f1e43300c94a42563d2f6a8ad3e28a0d629f602d124bdec738fdfd06b3d",
+    "tests/unit/test_normalized.py": "d8429c1859fececd0229628bc2205bb281dabbf2ec3d7290b7f6d9119f270df5"
+  },
+  "recorded_at": "2026-11-20T21:43:56.937053+00:00",
+  "version": "en02/normalized-spectrum/1.0.0"
+}

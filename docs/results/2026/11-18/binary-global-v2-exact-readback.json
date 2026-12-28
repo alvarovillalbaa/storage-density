@@ -1,0 +1,85 @@
+{
+  "cases": [
+    {
+      "accepted_leaves": 402,
+      "candidate_global_gap_upper": "0.0000010000000000000000000000000000000000398251159787080154478564",
+      "compact_area_exact": "44",
+      "kij": "-0.05",
+      "maximum_depth": 26,
+      "minimum_leaf_lower_exact": "-17748660185646080739469200696751067562198190039990457406193227/20000000000000000000000000000000000000000000000000000000000000000000",
+      "observation_id": "Cramer1982-water-25",
+      "pending_area_exact": "0",
+      "status": "CERTIFIED_EPSILON_PLANE",
+      "unresolved_cells": 0,
+      "visited_cells": 803
+    },
+    {
+      "accepted_leaves": 418,
+      "candidate_global_gap_upper": "0.00000100000000000000000000000000000000001713955204767640864927407",
+      "compact_area_exact": "44",
+      "kij": "0",
+      "maximum_depth": 26,
+      "minimum_leaf_lower_exact": "-18892716698267899024451600070185561692462202256608451337500313/50000000000000000000000000000000000000000000000000000000000000000000",
+      "observation_id": "Cramer1982-water-25",
+      "pending_area_exact": "0",
+      "status": "CERTIFIED_EPSILON_PLANE",
+      "unresolved_cells": 0,
+      "visited_cells": 835
+    },
+    {
+      "accepted_leaves": 427,
+      "candidate_global_gap_upper": "9.999999999999999999999999999999999931324213221802857832662E-7",
+      "compact_area_exact": "44",
+      "kij": "0.05",
+      "maximum_depth": 26,
+      "minimum_leaf_lower_exact": "-802264459824607226824352876828063303104041541417340807439846613/1000000000000000000000000000000000000000000000000000000000000000000000",
+      "observation_id": "Cramer1982-water-25",
+      "pending_area_exact": "0",
+      "status": "CERTIFIED_EPSILON_PLANE",
+      "unresolved_cells": 0,
+      "visited_cells": 853
+    },
+    {
+      "accepted_leaves": 654,
+      "candidate_global_gap_upper": "9.9999999999999999999999999999999997471399536594329243812403E-7",
+      "compact_area_exact": "44",
+      "kij": "-0.05",
+      "maximum_depth": 28,
+      "minimum_leaf_lower_exact": "-490138001127358685065280434699345148064325470918142781101775049/500000000000000000000000000000000000000000000000000000000000000000000",
+      "observation_id": "Cramer1982-water-26",
+      "pending_area_exact": "0",
+      "status": "CERTIFIED_EPSILON_PLANE",
+      "unresolved_cells": 0,
+      "visited_cells": 1307
+    },
+    {
+      "accepted_leaves": 579,
+      "candidate_global_gap_upper": "0.0000010000000000000000000000000000000000278726560891577380032019",
+      "compact_area_exact": "44",
+      "kij": "0",
+      "maximum_depth": 29,
+      "minimum_leaf_lower_exact": "-10130353490371243808763559103160634842506663112072255771538463/20000000000000000000000000000000000000000000000000000000000000000000",
+      "observation_id": "Cramer1982-water-26",
+      "pending_area_exact": "0",
+      "status": "CERTIFIED_EPSILON_PLANE",
+      "unresolved_cells": 0,
+      "visited_cells": 1157
+    },
+    {
+      "accepted_leaves": 556,
+      "candidate_global_gap_upper": "0.00000100000000000000000000000000000000000780897287678921748221559",
+      "compact_area_exact": "44",
+      "kij": "0.05",
+      "maximum_depth": 29,
+      "minimum_leaf_lower_exact": "-95664626661504770645298044736951708570554539466665030429049189/100000000000000000000000000000000000000000000000000000000000000000000",
+      "observation_id": "Cramer1982-water-26",
+      "pending_area_exact": "0",
+      "status": "CERTIFIED_EPSILON_PLANE",
+      "unresolved_cells": 0,
+      "visited_cells": 1111
+    }
+  ],
+  "exact_rational_predicates": 3088,
+  "scope": "Exact dyadic coverage,resources,saved lower bounds and candidate-gap arithmetic;the frozen audit separately recomputes both interval channels. No new physical observation.",
+  "status": "PASS"
+}

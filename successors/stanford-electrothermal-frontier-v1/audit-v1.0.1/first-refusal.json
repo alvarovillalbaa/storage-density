@@ -1,0 +1,13 @@
+{
+  "result": "REFUSED",
+  "method": "../audit_frontier.py",
+  "original_freeze_sha256": "53eb7d093b2401e006524f735e280a40d1e9d8a802ffe69b5cdae53a42bcc99d",
+  "primary_study_sha256": "0e586dfd12b1061ccf202ddbe80a453f856f046bfd15f2e53c3e6635ac004927",
+  "exception": "ValueError: exact independent extrema and eligibility LFP_k1_1C_05degC.xlsx 15 adverse",
+  "first_mismatch": {
+    "field": "first-attainment seconds of the minimum terminal voltage and power",
+    "primary_value": "15",
+    "first_audit_value": 15,
+    "meaning": "The numeric time, extrema, and inclusion flags match on the refused arm. Canonical encodings differ."
+  }
+}

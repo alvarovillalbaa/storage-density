@@ -1,0 +1,26 @@
+{
+  "study": "en02/hakadi-pulse-transfer/1.0.0",
+  "static_parent_receipt_sha256": "f5956f5e94be251e88773173664b252894aa951907c54cb8ba7ca6a268bba832",
+  "pulse_source_sha256": {
+    "1": "8965d3884f59e0736776146afa08a7ee90187d5d58f37728cf8586017fd67238",
+    "2": "962789d2da3f6f4ff979448409059db3e806031656b922a9115bc23e8c912314"
+  },
+  "discharge_pulse_steps": [3, 9, 15, 21, 27, 33, 39, 45, 51, 57],
+  "pulse_mode": 2,
+  "rest_mode": 0,
+  "maximum_sample_gap_ms": 150,
+  "pre_pulse_rest_ms": 1000,
+  "early_sample_window_ms": [750, 1250],
+  "end_sample_window_ms": 1000,
+  "charge_anchors_Ah": ["3/20", "3/10", "9/20", "3/5", "3/4", "9/10", "21/20", "6/5"],
+  "alignment_radius_Ah": "1/20",
+  "alignment_models": ["shared", "independent"],
+  "pulse_charge_models": ["recorded", "idle_zero"],
+  "pulse_response_windows": ["early", "end"],
+  "uniform_residual_width_target_V": "1/2000",
+  "comparison_residual_V": "1/40",
+  "maximum_box_splits": 512,
+  "primary": "For each of two matched cell labels, reconstruct the terminal response at early and end windows of ten published nominal 10-second discharge pulses. For eight fixed extracted-charge anchors test transfer of the end-pulse response to sustained 1C versus 2C voltage difference. Allow shared and independent continuous initial-charge translations of both static curves by up to 50 mAh and one free uniform differential voltage offset per specimen. Give certified lower and attaining upper bounds on the minimum maximum residual.",
+  "secondary": "Repeat with early pulse response and with idle current set to zero only for charge accounting. Retain actual measured current for all pulse resistance estimates. Record zero-shift error with and without a uniform offset and all maximizing anchors. Use 25 mV as a descriptive error target.",
+  "scope": "Published room-temperature bench traces, matched by source label. A pulse ratio transfers only through the declared interpolation, origin, constant voltage offset and current scaling model. It is not an equilibrium resistance, a calibrated error distribution, a mechanism, or a packed-cell operating recommendation."
+}

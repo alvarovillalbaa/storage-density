@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "study": "en02/m50-lab-transfer/1.0.0",
+  "chen_source": {
+    "doi": "10.5281/zenodo.4032561",
+    "license": "CC BY 4.0",
+    "manifest": "successors/m50-lab-transfer-v1/source-manifest.json",
+    "files_verified_against_publisher_sizes_and_md5": 3,
+    "frozen_by_sha256": true,
+    "total_source_bytes": 1784476
+  },
+  "stanford_source": {
+    "doi": "10.17632/kxsbr4x3j2.2",
+    "frozen_extract_sha256": "b0ad245b934f36bfb2184ec32f4d59eebf410c0873b0a348b47ab9a1df64490d",
+    "freeze_sha256": "592d25e97e58d1dcc6621825fd5a6b8115013dcc23867c9edcd15164effafbdd",
+    "first_result_sha256": "ca3620e209de1c765fa4b96184674210a2d1b6b5b9c538fae9dcd9735a809851",
+    "matching_rows_reproduced_exactly": 18
+  },
+  "freeze": {
+    "path": "successors/m50-lab-transfer-v1/freeze.json",
+    "sha256": "0c2e39b2a3fd08eb7d16c2b8b9ef6f2c2d701c62050c004ec5c1319a886f1b17",
+    "before_first_cutoff_calculation_on_matched_archives": true
+  },
+  "first_attempt": {
+    "path": "successors/m50-lab-transfer-v1/results/first-attempt.json",
+    "sha256": "6122b3654831019a293818788a478193d99c80479646c85dacb8f237dc904901"
+  },
+  "result": {
+    "path": "successors/m50-lab-transfer-v1/results/study.json",
+    "sha256": "50cb3727028cdd7541104c97df3850444b52f53b1efe1c33e599e4bff6246d49",
+    "chen_cells": 3,
+    "chen_full_discharge_traces": 12,
+    "chen_selected_samples": 5462,
+    "stanford_matched_traces": 6,
+    "stanford_native_selected_samples": 20550,
+    "stanford_decimated_traces": 6,
+    "stanford_decimated_samples": 692,
+    "cutoffs_checked_by_independent_simpson_integration": 72,
+    "max_allowed_energy_difference_wh": 1e-10,
+    "max_allowed_stop_time_difference_s": 1e-9
+  },
+  "checks": {
+    "owner_unit_tests_passed": 25,
+    "workspace_unit_tests_passed": 18,
+    "focused": ["source schema and ordered step indices", "synthetic exact cutoff", "stop interval relations", "retention bounds"],
+    "wrong_external_pin_rejected": true,
+    "changed_source_bytes_rejected": true,
+    "owner_git_diff_check_passed": true
+  },
+  "gitless_export": {
+    "files": 17,
+    "bytes": 5164128,
+    "capture_python": "3.12",
+    "replay_python": "3.11.16",
+    "socket_and_dns_probes_denied": true,
+    "result_byte_identical": true
+  },
+  "scope": "Published LG M50 discharge traces. Matched current and nominal temperature setting. Stop brackets condition on recorded neighboring samples. Protocol, thermal history, specimen lot and instrument differences remain confounded."
+}

@@ -1,0 +1,38 @@
+{
+  "artifact_id": "en02-reduction-inversion-v1",
+  "artifact_type": "ConditionalOxygenReductionInverse",
+  "evidence_class": "derived",
+  "limitations": [
+    "Only the six source nominal T/P/interaction cases and inherited model liquid-composition boxes. Parent phase proofs are reused by raw hash and are not recalculated by this stage.",
+    "N0=serialized parent proxy times serialized candidate liquid fraction;phi0=N0/(P*y0);w0=P*(1-y0). These define an exact serialized numerical benchmark,not exact PR/IAPWS physical properties or original chart/water-pressure inputs.",
+    "Required pressure or fugacity changes are conditional inverse diagnostics,not fitted or recommended physical corrections. A negative required water pressure is retained.",
+    "Source means are reduced experimental summaries;printed rounding,instrument error,unknown correlations,temperature-scale conversion,raw repeats and source-fit-family overlap remain unresolved. No measurement uncertainty or physical confidence interval is propagated.",
+    "No original generalized chart or Keenan-Keyes reduction reconstruction,new observation,independent holdout,parameter calibration,physical accuracy,hydrogen,reaction,hardware,storage/device performance or operating authority.",
+    "Exact cross-multiplied identities independently check new algebra;the source reduction relation,model derivation and inherited directed Decimal/PR phase proof remain trusted assumptions. No independent formal proof checker.",
+    "Storage Guard fails;no installation,dependency change,current copied source export,fresh-install proof,publication or infrastructure action.",
+    "FND checks integrity/structure only;it does not establish physical validity or source-processing truth."
+  ],
+  "payload_path": "successors/reduction-inversion-v1/results/independent.json",
+  "payload_schema": "en02/reduction-inversion-audit/1.0.0",
+  "payload_sha256": "ffc249c5c458e2b6534d5e077dd1b3ba24b3958265e0b5ea8d9f9b994d01f032",
+  "producer_version": "1.0.0",
+  "project_id": "EN-02",
+  "provenance": {
+    "created_at": "2026-11-18T07:33:59.348689+00:00",
+    "parent_artifact_ids": [
+      "en02-binary-composition-v1",
+      "en02-oxygen-vle-v1"
+    ],
+    "producer_revision": "sha256:2b7e45f188b84dc592ae55c78b0251fb883747a3b160b0572910ce23cbbf0208",
+    "source_refs": [
+      "urn:sha256:934a673d4b426dbb7046a0c3cbecef1020e67d3870aa3b89a1dfce86d55be8a9",
+      "urn:sha256:4d330423119af674e5ae595ded35b1ea055c13224987da67b27223b3043b6a89"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "composition": "mole_fraction",
+    "fugacity_coefficient": "dimensionless",
+    "pressure": "Pa"
+  }
+}

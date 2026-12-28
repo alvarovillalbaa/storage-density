@@ -1,0 +1,12 @@
+{
+  "study": "en02/stanford-power-floor/1.0.0",
+  "source_freeze_sha256": "592d25e97e58d1dcc6621825fd5a6b8115013dcc23867c9edcd15164effafbdd",
+  "cutoff_V": 3.0,
+  "voltage_offsets_V": [-0.025, 0, 0.025],
+  "power_floor_grid_W_per_kg": {"start": 0, "stop": 700, "step": 25},
+  "primary_floor_W_per_kg": 300,
+  "report_floors_W_per_kg": [0, 150, 300, 600],
+  "comparison_margin_Wh_per_kg": 1e-8,
+  "audit_energy_tolerance_Wh_per_kg": 1e-8,
+  "audit_time_tolerance_s": 1e-8
+}

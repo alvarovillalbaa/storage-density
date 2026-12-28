@@ -1,0 +1,19 @@
+{
+  "version": "en02/nasa-cutoff-calibration/1.0.0",
+  "question": "Can a single voltage-drop scale fitted to other cells recover the first 2.7 V stop, and does an event-specific fit improve the stopping time?",
+  "registration": "Use the exposed 400 records and four frozen voltage shapes. Freeze the calibration objectives, holdouts and timing comparison before fitting gains or scoring the new predictions.",
+  "parent_files_sha256": {
+    "freeze.json": "7dc460f317f3723f789f573f3475a39652ca746df4a1f0069d37a43da656eb63",
+    "results/study.json": "9b12440d4bf27f6fb4168f7bb409746ec54a02d619433a4c7c0cb2adbbde1d36",
+    "results/audit.json": "bf708c4c091b897070e2999c96e53d91c69095aaabe3a4ec003074c5a777171a"
+  },
+  "parent_owner_receipt_sha256": "0b9bc2513daa7f7b2050ce440fff72a78b181d3ed971c8f3b4ca3a1246f3831f",
+  "cutoff_V": "2.7",
+  "arrival_tolerance_s": 60,
+  "audit_relative_and_absolute_tolerance": "1e-8",
+  "arms": ["frozen", "within_voltage", "within_cutoff", "opposite_cutoff"],
+  "model": "For frozen voltage V(t) and measured anchor V0, the calibrated model is V0 minus g times (V0 minus V(t)), with g nonnegative. Do not re-fit the frozen coefficients or use another anchor. Compare unchanged gain one, a full-curve voltage gain fitted on the other cells of the same condition, a cutoff gain fitted on those same cells, and a cutoff gain fitted on the opposite condition.",
+  "training": "A whole target cell is excluded from every fit. The voltage gain minimizes per-record mean squared error over nonanchor voltages, with equal weight per discharge. For the cutoff gain, x is the maximum modeled voltage drop up to the measured crossing, or up to record end for right-censored observations. Its target y is V0 minus 2.7 V. Use squared (g*x-y) for observed crossings and squared positive part of (g*x-y) for censored cases. Records at or below cutoff at initialization have no event timing constraint. Use equal weights per discharge and the smallest nonnegative optimum if a flat region occurs.",
+  "scoring": "Use the earlier affine interpolation, signed terminal work, first-crossing rule and right censoring. Report timely predictions within 60 seconds among all observed crossings, reconstructed crossings, extra predicted stops in measured right-censored records, and conditional time and energy MAE. Retain every operating condition and model shape independently.",
+  "limits": "Same-condition and opposite-condition archives differ in loading, temperature, cell-specific terminal cutoffs and history. This is an exploratory, current-conditioned leave-one-cell-out study on exposed data, not a new prospective acquisition or physical qualification. The one-minute screen is a registered comparison, not a hardware tolerance."
+}

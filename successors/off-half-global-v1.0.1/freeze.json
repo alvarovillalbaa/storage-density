@@ -1,0 +1,15 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "ffebbba40ca164375844af9865d0df2c7dba46e85856afad4c9ee153b86853cd",
+    "deviation.md": "73bbb8579a472ea4262e52002e030132fb7db9eb7c28b52ada4b2d1244fb7e7c",
+    "record.py": "e6790113d3b1adcbb2c0efe2892f46b01a4fd0f0f3512812d247b34e14664987",
+    "run.py": "515793a5416630b4dea9df7bfbab1cb6b2bd3190a1d6a91cb35e113e93c0d50c",
+    "source-binding.json": "e158fe9126accd10b5ca4634b750b6f4da27ece21cda376eb8ddf55c0003e1b9",
+    "tests/unit/test_source.py": "fd2cca5d9cc54da78573f84922988e21dea1ccf81e660c6d89aa8865fdf943c5"
+  },
+  "recorded_at": "2026-11-24T19:47:40.064120+00:00",
+  "source_outcomes_and_floating_pilot_already_exposed": true,
+  "version": "en02/off-half-global/1.0.1"
+}

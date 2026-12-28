@@ -1,0 +1,184 @@
+{
+  "status": "PASS",
+  "study": "en02/m50-temperature-voltage-envelope/1.0.1",
+  "date": "2026-11-28",
+  "checkout_head": "1c5ff09917a07c2445f23d378ee9869cae766311",
+  "source": {
+    "dataset": "https://doi.org/10.5281/zenodo.4032561",
+    "article": "https://doi.org/10.1149/1945-7111/ab9050",
+    "nominal_rates_A": [
+      "1/2",
+      "5/2",
+      "5",
+      "15/2"
+    ],
+    "temperature_columns": [
+      "Temperature Cell [degC]",
+      "Temperature Chamber [degC]"
+    ]
+  },
+  "deviation": {
+    "version": "1.0.0",
+    "failure_path": "successors/m50-temperature-voltage-envelope-v1/results/capture-failure.json",
+    "failure_sha256": "9be75f38edd834d1b003937dc8474e186ef119a0bea24bd6681b19aa2dd8fcff",
+    "outcome": "First attempt aborted at inherited full-window parity. Per-trace reflected charge grid corrected in 1.0.1."
+  },
+  "diagnostic": {
+    "absolute_coefficient_box_V_per_K": "1/200",
+    "voltage_target_V": "1/100",
+    "voltage_contact_V": "3"
+  },
+  "shared_coefficient": {
+    "end": {
+      "full": {
+        "cell_over_chamber": {
+          "bounded": {
+            "beta_V_per_K": "1/200",
+            "meets_target": false,
+            "residual_V": "1882111099054032396127/79149718930012500000000"
+          },
+          "free": {
+            "beta_V_per_K": "178179661936685166108223850519018369/11867398561624807204418687260685556233",
+            "meets_target": false,
+            "residual_V": "96740469668225747142089069192662814000802759793/4087132064623583601201795892580105566645200000000"
+          },
+          "zero_coefficient_error_V": "5131123366456018515401/215287235489634000000000"
+        },
+        "cell_temperature": {
+          "bounded": {
+            "beta_V_per_K": "1/200",
+            "meets_target": false,
+            "residual_V": "5097846110913192231401/215287235489634000000000"
+          },
+          "free": {
+            "beta_V_per_K": "178179661936685166108223850519018369/12717239603402049812974497676724513505",
+            "meets_target": false,
+            "residual_V": "833258904144411738560261468174488188501679171/35608270889525739476328593494828637814000000000"
+          },
+          "zero_coefficient_error_V": "5131123366456018515401/215287235489634000000000"
+        }
+      },
+      "until_3V": {
+        "cell_over_chamber": {
+          "bounded": {
+            "beta_V_per_K": "1/200",
+            "meets_target": false,
+            "residual_V": "1882111099054032396127/79149718930012500000000"
+          },
+          "free": {
+            "beta_V_per_K": "1241052221256182418861214270922168743/82291692256631609935333259619769681884",
+            "meets_target": false,
+            "residual_V": "6817107131450258777886981195019602161560749007/288020922898210634773666408669193886594000000000"
+          },
+          "zero_coefficient_error_V": "5131123366456018515401/215287235489634000000000"
+        },
+        "cell_temperature": {
+          "bounded": {
+            "beta_V_per_K": "1/200",
+            "meets_target": false,
+            "residual_V": "5097846110913192231401/215287235489634000000000"
+          },
+          "free": {
+            "beta_V_per_K": "320563930471726229658315972887898547/22497401728601011399068521055820511250",
+            "meets_target": false,
+            "residual_V": "535858563663759115670491709885978320661669/22906445396393757060869766893199066000000000"
+          },
+          "zero_coefficient_error_V": "5131123366456018515401/215287235489634000000000"
+        }
+      }
+    },
+    "start": {
+      "full": {
+        "cell_over_chamber": {
+          "bounded": {
+            "beta_V_per_K": "1/200",
+            "meets_target": false,
+            "residual_V": "86098111525057342711571/769834960747160000000000"
+          },
+          "free": {
+            "beta_V_per_K": "1655128183732176170642259034627546201/27083339183738805348172273161025174727",
+            "meets_target": false,
+            "residual_V": "3176384861017394132048942324581761646212029689/40625008775608208022258409741537762090500000000"
+          },
+          "zero_coefficient_error_V": "1063442773101288119849/9238019528965920000000"
+        },
+        "cell_temperature": {
+          "bounded": {
+            "beta_V_per_K": "1/200",
+            "meets_target": false,
+            "residual_V": "85920114684490302931571/769834960747160000000000"
+          },
+          "free": {
+            "beta_V_per_K": "831381432489741722285112468666628351/14952628291632960640768176604058267777",
+            "meets_target": false,
+            "residual_V": "10045678048094920173751168245853000717844141/128165385356853948349441513749070866660000000"
+          },
+          "zero_coefficient_error_V": "1063442773101288119849/9238019528965920000000"
+        }
+      },
+      "until_3V": {
+        "cell_over_chamber": {
+          "bounded": {
+            "beta_V_per_K": "1/200",
+            "meets_target": true,
+            "residual_V": "152150890151038472163/18426145659415527343750"
+          },
+          "free": {
+            "beta_V_per_K": "983617199119036851575132548110627261/104519685120864050669328992048701042744",
+            "meets_target": true,
+            "residual_V": "269322055254648338237577214830408986235037939/34295521680283516625873575515980029650375000000"
+          },
+          "zero_coefficient_error_V": "6188880101686462577/437455376127000000000"
+        },
+        "cell_temperature": {
+          "bounded": {
+            "beta_V_per_K": "1/200",
+            "meets_target": true,
+            "residual_V": "4309164767100484861189/515932078463634765625000"
+          },
+          "free": {
+            "beta_V_per_K": "36293871936388148562396167009409823/4159314490644820718327289824252319273",
+            "meets_target": true,
+            "residual_V": "213346080498662180588670300792770852253523237/27295501344856635964022839471655845229062500000"
+          },
+          "zero_coefficient_error_V": "6188880101686462577/437455376127000000000"
+        }
+      }
+    }
+  },
+  "checks": {
+    "focused_tests": {
+      "3.11.16": 5,
+      "3.12.14": 5
+    },
+    "random_hull_cases_per_runtime": 40,
+    "owner_unit_tests": 25,
+    "workspace_unit_tests": 23,
+    "independent_audit": {
+      "first_voltage_contacts_checked": 12,
+      "merged_knots_checked_across_supports": 19684,
+      "no_correction_fit_checks": 32,
+      "optimal_fits_checked": 64,
+      "source_intervals_checked": 5450,
+      "status": "PASS",
+      "study_sha256": "3fc71812c029aa8f30251ad27c10e7a60a79fbd439691b63ba6d2bac94218e72",
+      "temperature_profiles_checked": 12
+    },
+    "gitless_stage_files": 54,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "docs/results/2026/11-28/m50-affine-current-envelope-verification.json": "e6734a2cdf4b6f4023727d55876bb19bbd9e5220a356f295c041cb9004bfdd95",
+    "successors/m50-temperature-voltage-envelope-v1/freeze.json": "c0e8322bd0adca2b024788fe57905ca44e4d29335ae4df4edc20a934b1a98d38",
+    "successors/m50-temperature-voltage-envelope-v1/results/first-attempt.json": "b4e28b916774c7297602de044e8572ed6c4bab8f53709d3fc95f7026bf53392f",
+    "successors/m50-temperature-voltage-envelope-v1/results/capture-failure.json": "9be75f38edd834d1b003937dc8474e186ef119a0bea24bd6681b19aa2dd8fcff",
+    "successors/m50-temperature-voltage-envelope-v1.0.1/README.md": "d09667e36c2c00b558997beae329e58861d3a9c436195fd117ec6ac3f6829d0d",
+    "successors/m50-temperature-voltage-envelope-v1.0.1/protocol.json": "a824f7b1717eb74ca894b0846ac5980420b9453c8c00328e3cf85e31e1b837cf",
+    "successors/m50-temperature-voltage-envelope-v1.0.1/freeze.json": "617b35618b5567d275dee284ff008d38702bd5537c9ddc6cfd48a5f0de81e2c8",
+    "successors/m50-temperature-voltage-envelope-v1.0.1/results/first-attempt.json": "3474c4e4f1d8a0d6655f35bd717550d74a78791e6ba521ed02ad270fb215572e",
+    "successors/m50-temperature-voltage-envelope-v1.0.1/results/study.json": "3fc71812c029aa8f30251ad27c10e7a60a79fbd439691b63ba6d2bac94218e72",
+    "successors/m50-temperature-voltage-envelope-v1.0.1/results/audit.json": "6d55c0b08bb454a03078280aebab060d7ffc23f74a0ccd5ef07044beb7a40ba5",
+    "successors/m50-temperature-voltage-envelope-v1.0.1/results/export-manifest.json": "027af8653cfab2ce9eb6710d2095b9967c6c7ad5484ff5eb586b0674653820b5",
+    "docs/results/2026/11-28/m50-temperature-voltage-envelope-findings.md": "b77f83d40ed1b4c8c57799d4224edb9ca344a74d117452889a8d965071324c5d"
+  }
+}

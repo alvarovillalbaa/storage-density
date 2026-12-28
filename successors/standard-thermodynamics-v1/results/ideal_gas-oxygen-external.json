@@ -1,0 +1,106 @@
+{
+  "conditions": {
+    "activities": "unity",
+    "gas_reference": "ideal_gas",
+    "standard_pressure_Pa": "100000",
+    "temperature_K": "298.15",
+    "water_product_phase": "ideal_gas"
+  },
+  "dataset": {
+    "dataset_id": "nist-janaf-fourth-edition-298.15K-v1",
+    "dataset_version": "NIST-JANAF Thermochemical Tables, Fourth Edition, Chase1998; selected online298.15K rows accessed2026-11-16",
+    "mass_convention": "NIST WebBook H2/O2 identity-header molecular weights interpreted as g/mol; water molar mass derived by exact stoichiometric closure, not independently rounded WebBook water mass. Bookkeeping convention, not isotope/metrology precision.",
+    "mass_source_urls": [
+      "https://webbook.nist.gov/cgi/cbook.cgi?ID=C1333740&Mask=1",
+      "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7782447&Mask=1"
+    ],
+    "source_urls": [
+      "https://janaf.nist.gov/tables/H-050.html",
+      "https://janaf.nist.gov/tables/O-029.html",
+      "https://janaf.nist.gov/tables/H-064.html"
+    ],
+    "transcription_sha256": "73905059084b61a8cd8efb12e612a6d01ab31200f50094316b8f25df2cbdbc19"
+  },
+  "evidence_class": "sourced_standard_state_calculation",
+  "faraday_C_mol_exact": "96485.3321233100184",
+  "input_sha256": "35d49c2a280d7f15dfd918921d793e3e1bc5659eafa5dfe017ef76d14a2bede0",
+  "mass_accounting": {
+    "all_consumed_reactants_kg_per_mol_water": "0.01801528",
+    "enthalpy_release_Wh_per_kg_all_consumed_reactants": "3728.7174492369193756016497600308676239774729501228",
+    "enthalpy_release_Wh_per_kg_onboard_consumed_reactants": "33322.364867397309804595952580951688041395762093423",
+    "external_consumed_reactants_kg_per_mol_water": "0.0159994",
+    "onboard_consumed_reactants_kg_per_mol_water": "0.00201588",
+    "reactant_product_mass_residual_kg_per_mol_water": "0.00000000",
+    "reversible_electrical_Wh_per_kg_all_consumed_reactants": "3524.5131120020831698918300958346963737942951144189",
+    "reversible_electrical_Wh_per_kg_onboard_consumed_reactants": "31497.455491591210235177137968970816164101478703538",
+    "water_product_kg_per_mol_water": "0.01801528"
+  },
+  "producer_code_sha256": "4efcfda54707625ecceed19d1586bc4c44456b5799604a75f41b36410ff06d63",
+  "producer_project": "EN-02",
+  "reaction_basis": {
+    "H2O_produced_mol": "1",
+    "H2_consumed_mol": "1",
+    "O2_consumed_mol": "0.5",
+    "electron_mol": "2"
+  },
+  "schema_version": "en02/standard-thermodynamics/1.0.0",
+  "species_ledger": [
+    {
+      "mass_g": "2.01588000",
+      "molar_mass_g_mol": "2.01588",
+      "moles": "1",
+      "phase": "ideal_gas",
+      "role": "reactant",
+      "source_table": "H-050",
+      "source_url": "https://janaf.nist.gov/tables/H-050.html",
+      "species_id": "H2_g",
+      "standard_entropy_J_mol_K": "130.680",
+      "standard_formation_enthalpy_J_mol": "0",
+      "supply": "onboard"
+    },
+    {
+      "mass_g": "15.9994000",
+      "molar_mass_g_mol": "31.99880",
+      "moles": "0.5",
+      "phase": "ideal_gas",
+      "role": "reactant",
+      "source_table": "O-029",
+      "source_url": "https://janaf.nist.gov/tables/O-029.html",
+      "species_id": "O2_g",
+      "standard_entropy_J_mol_K": "205.147",
+      "standard_formation_enthalpy_J_mol": "0",
+      "supply": "external"
+    },
+    {
+      "mass_g": "18.01528000",
+      "molar_mass_g_mol": "18.01528",
+      "moles": "1",
+      "phase": "ideal_gas",
+      "role": "product",
+      "source_table": "H-064",
+      "source_url": "https://janaf.nist.gov/tables/H-064.html",
+      "species_id": "H2O_g",
+      "standard_entropy_J_mol_K": "188.834",
+      "standard_formation_enthalpy_J_mol": "-241826",
+      "supply": null
+    }
+  ],
+  "thermodynamics": {
+    "enthalpy_release_J_mol_water": "241826.0",
+    "reaction_enthalpy_J_mol_water": "-241826.0",
+    "reaction_entropy_J_mol_water_K": "-44.4195",
+    "reaction_gibbs_J_mol_water": "-228582.326075",
+    "reversible_electrical_work_J_mol_water": "228582.326075",
+    "reversible_heat_rejection_J_mol_water": "13243.673925",
+    "reversible_voltage_V": "1.1845444330484741884411516533041159283556079185045",
+    "thermoneutral_voltage_V": "1.2531749369476282204902308290237357472412064765549"
+  },
+  "uncertainty_status": "central_tabulated_values_only_no_uncertainty_model",
+  "unsupported_claims": [
+    "No delivered battery/fuel-cell efficiency, power, kinetics, reversible hardware or pack performance.",
+    "Ideal-gas water is a standard reference, not stable1bar steam operation at298.15K.",
+    "No LH2 feed conditioning, actualair, tank, volume, installation mass, product retention or mission feasibility.",
+    "Onboard-only denominator excludes declared external oxidizer; all-consumed-reactant mass remains separately reported.",
+    "Central tabulated values only; decimal arithmetic precision is not physical uncertainty."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "checks": [
+    {
+      "exit_code": 0,
+      "runtime": "3.12.14",
+      "seconds": 0.822,
+      "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.609s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "runtime": "3.11.16",
+      "seconds": 0.83,
+      "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.642s\n\nOK\n",
+      "stdout": ""
+    }
+  ],
+  "negative_control": "A genuine single-well oracle is not forced into two phases;missing curvature,weak energy separation,unproved compactness,partition tampering and physical-Henry promotion are rejected.",
+  "new_dependencies_or_environments": 0,
+  "positive_control": "Quartic [(x-.3)(x-.7)]^2+w^2 has two exact zero-energy states. A deliberately loose nonpoint value enclosure forces anchored proofs;the source mock parent bounds are exact polynomial minima.",
+  "preseal_test_failures": [],
+  "registered_case_fresh_evaluations_before_freeze": 0,
+  "source_export_or_fresh_install": false,
+  "stage": "preseal",
+  "status": "PASS",
+  "tests_per_runtime": 22,
+  "tiers": "T1 exact rational constrained quadratics/coercivity and theorem guards;T2 analytic polynomial double-well and single-well oracles,distinct from registered PR fluids.",
+  "version": "en02/binary-composition/1.0.0"
+}

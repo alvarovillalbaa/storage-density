@@ -1,0 +1,42 @@
+{
+  "coverage": [
+    "exact unit conversion",
+    "independent conversion",
+    "domain exclusions",
+    "no validation or holdout promotion",
+    "wrong units and invalid row refusals",
+    "relative-difference arithmetic",
+    "distinct logarithmic ratio",
+    "descriptive screen scope"
+  ],
+  "empirical_validation": false,
+  "fixtures": {
+    "C": "245.2",
+    "P_MPa": "7.2",
+    "excluded_C": "36.2",
+    "excluded_P_MPa": "2.4",
+    "mean_MPa": "2800"
+  },
+  "new_dependencies_or_environments": 0,
+  "parameters_fitted": false,
+  "performed_before_freeze_and_registered_evaluation": true,
+  "registered_PR_conditions_evaluated_in_development": false,
+  "runtime_tests": [
+    {
+      "exit_code": 0,
+      "runtime": "3.12",
+      "stderr": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.001s\n\nOK\n",
+      "stdout": "",
+      "tests": 10
+    },
+    {
+      "exit_code": 0,
+      "runtime": "3.11",
+      "stderr": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.001s\n\nOK\n",
+      "stdout": "",
+      "tests": 10
+    }
+  ],
+  "schema_version": "en02/oxygen-observation-development/1",
+  "source_means_exposed": true
+}

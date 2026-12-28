@@ -1,0 +1,23 @@
+{
+  "version": "en02/coupled-entropy/1.0.0",
+  "question": "Can entropy-support and Neumann spectral-gap coupling tighten all-field critical stiffness upper bounds without selecting composition profiles?",
+  "registration": "Freeze derivation,source bindings,code and small controls before complete147view/1470state analysis. Parent outcomes are exposed;no empirical holdout,external preregistration or material measurement.",
+  "parent_report": "successors/gradient-thresholds-v1/results/study.json",
+  "parent_audit": "successors/gradient-thresholds-v1/results/audit.json",
+  "views": 147,
+  "source_states": 1470,
+  "open_target_views": 56,
+  "reused_identified_views": 91,
+  "model": "Unchanged unit-interval fixed-mean H1functional E_b=int[h(c)+w*c*(1-c)+b*c_s^2/(2*pi^2)]ds,0<=c<=1,h=c*ln(c)+(1-c)*ln(1-c),free endpoint compositions. No periodic/Dirichlet constraint,physical material coefficient,kinetics or finite profile catalogue optimization.",
+  "entropy_remainder": "For m!=1/2,d=1-2m and kappa=2*ln((1-m)/m)/d,the quadratic h(m)+hprime(m)*(c-m)+kappa*(c-m)^2/2 matches h,hprime at m and1-m. Generalized Rolle gives remainder hfourth(xi)*(c-m)^2*(c-(1-m))^2/24>=4/3times that product. The half-mean case is its Taylor limit. Endpoint c follows by continuity.",
+  "spectral_coupling": "For u=c-m,A=int u^2>0,phi=sqrt(2)*cos(pi*s),u=a*phi+v,t=norm(v)/sqrt(A)in[0,1],int u_s^2/pi^2>=A*(1+3*t^2). Bounded composition gives A<=m*(1-m),norm(u)_infty<=M=max(m,1-m). The exact cubic difference yields |int u^3|<=A*C*t,C=M+(sqrt(2)+sqrt(3/2))*sqrt(m*(1-m)). Thus int u^2*(u-d)^2/A>max(0,d^2-2*abs(d)*C*t)for every nonconstant mean-zero field. Strictness uses int u^4>0 on the positive branch and the mean constraint on the zero branch.",
+  "all_field_bound": "Put D=2*w-kappa,L=8*d^2/3,K=16*abs(d)*C/3,t0=L/K. Uniform is uniquely global for b>=U=max(0,sup_t>=0 [D-max(0,L-K*t)]/(1+3*t^2)). For the56open off-half targets,D>0,K>0,t0in(0,1). The maximum is on[0,t0];tail maximum is D/(1+3*t0^2). Use rational D_upper from the accepted parent enclosure and C_upper from new certified roots;these are conservative. This is a sufficient upper bound,not the exact critical stiffness or a nonuniform minimizing field.",
+  "scalar_certificate": "On[0,t0]write A0=D_upper-L. If K-6*A0*t0-3*K*t0^2>=0,the maximum is at t0. Otherwise it is(A0+sqrt(A0^2+K^2/3))/2. Carry a rational t witness and outward supremum bracket. Audit upper validity by the quadratic U*(1+3*t^2)-A0-K*t at both endpoints and its possible minimum,plus the tail boundary. A scalar witness is not a composition-field witness or critical lower bound.",
+  "new_bands": "When new_upper<old sufficient-bound lower endpoint,retain the positive gain and midpoint b=(new_upper+old_lower_endpoint)/2. For every admissible field,E_b-E_b[m]>=(b-new_upper)*int(c-m)^2/2. This is an authored stiffness/coercivity certificate,not a new source state or physical length/energy.",
+  "preservation": "Reuse every old critical lower bound,87exact-zero and4exact-positive identifications without globally recomputing their proofs. Retain all1470old state statuses verbatim;report new sufficient uniform certificates separately and refuse contradiction with any accepted non-global state. Do not claim the56remaining all-field phase intervals are exactly solved.",
+  "primary": {"sqrt_bits":96,"output_bits":96,"maximum_auxiliary_supremum_width":"1/100000000000000000000"},
+  "audit": {"sqrt_bits":128,"log_series_terms":160,"method":"No primary kernel/study imports. Independent signed power-of-two logarithm/positive atanh tails check all21parent kappa intervals. Decimal root proposals certified by integer squares check C. Separate exact endpoint/vertex quadratic duals certify the whole scalar domain and its rational witness. Rebuild all critical intervals,coercivity bands and1470state flags. Source IO,written theory and old lower-bound/identified-case proofs are shared/reused;not formal proof or independent physical validation."},
+  "phase_wall_seconds":600,
+  "maximum_report_bytes":8388608,
+  "limits": {"new_measurements":0,"physical_validation":false,"material_gradient_coefficient_identified":false,"stationary_optimizer_computed":false,"full_phase_map_solved":false,"kinetics_or_nucleation_barrier":false,"battery_energy_or_power_improvement":false,"native_consumer_admission":false,"formal_proof_checker":false,"parent_proofs_globally_recomputed":false,"operating_authority":"none"}
+}

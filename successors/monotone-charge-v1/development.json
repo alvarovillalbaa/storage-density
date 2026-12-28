@@ -1,0 +1,11 @@
+{
+  "schema_version": "monotone-charge-development/1.0.0",
+  "data_tier": "T2 authored numerical fixtures;no source matrix fit or evaluation before freeze",
+  "controls": 15,
+  "initial_unit_run": "14 controls,13 passed;unobserved-column check compared coefficient text to exactly1 and observed1.0000000000000002",
+  "pre_freeze_correction": "Assert coefficient within14decimal places of1 and retain exact zero for unobserved column;scientific thresholds unchanged",
+  "additional_control": "Known full-rank10parameter authored current/charge recovery,including independent Decimal80 fit",
+  "final_python312_unit_run": "15 PASS",
+  "source_outcomes_already_exposed": "Parent voltage,continuous circuit and initial-prefix studies across all four source-labeled NASA cells",
+  "design_choices": "Fixed0.25Ah knots through1.75Ah with final tail,fixed inherited100s tau,all coefficient nonnegativity,no target-driven knot/tau/model selection"
+}

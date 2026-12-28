@@ -1,0 +1,15 @@
+{
+  "version": "en02/stanford-bypass-headroom/1.0.0",
+  "question": "At which bus floors can bypass yield strictly positive work for every, some, or none of the independent guarded cell readout biases?",
+  "parent_receipt_sha256": "bf1a0b4892a879323baf222112a0c153dc5c66b8f57123a6dee56c97777aab55",
+  "dataset_doi": "10.17632/kxsbr4x3j2.2",
+  "registration": "Reuse the entire exposed guarded cohort, error widths, losses and bus floors. The target is sign of paired gain across the continuous bias box. Close the parent inconclusive labels without fitting, sampling the bias vector or changing scenarios.",
+  "cutoff_V": "3",
+  "bias_halfwidths_V": ["0", "0.01", "0.025", "0.05"],
+  "drops_V": ["0", "0.10"],
+  "bus_floors_V": ["12", "15", "18"],
+  "first_event": "Allow simultaneous first hits. A nonzero-charge hit must be a strict new voltage record low inside the closed threshold band. At zero charge any cell initially at or below the top of the band may trip. For any first event, cells with a latest cutoff at that charge must trip, and other eligible cells may trip independently.",
+  "gain_test": "Strict positive gain at a bus floor requires the full string to remain strictly above that floor through its first event and the post-bypass right limit to be strictly above it. Using exact piecewise-linear voltage, report the sharp infimum, whether attained, and the sharp supremum of this headroom over all independent biases. An infimum at equality is sufficient only if never attained.",
+  "primary": "At ±25 mV compare exact guaranteed, bias-sensitive and impossible counts for 12, 15 and 18 V under both losses. Resolve the 25 °C, 3C NCA row at 12 V. Retain parent classifications and confirm every previously guaranteed and impossible result.",
+  "limits": "Same stand-alone charge traces, matched 3 V cell floor, known bus voltage, permanent instantaneous bypass and constant loss per bypassed cell. This determines the sign only. Amounts of recovered work, timing faults, converter dynamics and connected-pack validation remain separate."
+}

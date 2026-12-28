@@ -1,0 +1,16 @@
+{
+  "study": "en02/lfp-temperature-transfer/1.0.0",
+  "quartic_verification_sha256": "7444313c57321490f5df019229808964d67beefc95cfe893f3d97dd3accfbc14",
+  "quintic_verification_sha256": "fc833466612f303838ed3a3142d8b07ef2bba741c16e40ae2b6582da4f56ca4c",
+  "reference_temperature_C": "260",
+  "kelvin_offset": "273.15",
+  "figure6": {
+    "source_sha256": "d7ce72cfbc496f571ee24c4898a8bb8969c96fae850b071eaa6e408a6315a580",
+    "pdf_page_one_based": 4,
+    "apex_C": {"left": ["310", "320"], "right": ["276", "286"]},
+    "reading": "At 144 dpi the temperature axis runs from about y=469 at 0 C to y=205 at 350 C. The left apex is about y=232 and the right apex about y=257. Read about 315 and 281 C and retain an outward graphical sensitivity of about 5 C on either side."
+  },
+  "maximum_composition_cell_width": "0.00001",
+  "maximum_cover_depth": 20,
+  "maximum_visited_cells_per_gap": 4095
+}

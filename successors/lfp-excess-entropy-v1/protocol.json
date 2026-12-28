@@ -1,0 +1,23 @@
+{
+  "study": "en02/lfp-excess-entropy/1.0.0",
+  "temperature_transfer_receipt_sha256": "3247f73d26361ef757ec73328d75bdee0fa730e24095b1301a8973f356e01e2d",
+  "source": {
+    "url": "https://authors.library.caltech.edu/records/366zs-pk669",
+    "figure": 6,
+    "pdf_page_one_based": 4,
+    "pdf_sha256": "d7ce72cfbc496f571ee24c4898a8bb8969c96fae850b071eaa6e408a6315a580",
+    "apex_temperature_C": {"left": ["310", "320"], "right": ["276", "286"]},
+    "fit_temperature_C": {"left": "315", "right": "281"},
+    "apex_composition": {"left": ["0.30", "0.37"], "right": ["0.71", "0.79"]},
+    "graphical_reading": "Render page A154 at 144 dpi. The composition axis spans page-image x pixels 209 through 626. The tops of the solid arcs are near x pixels 347 and 521. Use the outward intervals to cover ambiguity in the flattened dome tops. Apex compositions do not enter coefficient selection. The temperature bands are inherited."
+  },
+  "mesh_segments_per_gap": 256,
+  "slope_search_interval": ["-64", "64"],
+  "slope_search_bisections": 24,
+  "coefficient_rounding_denominator": 1000000,
+  "maximum_composition_cell_width": "0.0000002",
+  "maximum_cover_depth": 24,
+  "maximum_visited_cells_per_gap": 4095,
+  "quadratic_exclusion_witness": "midpoint of the prior Li-poor closure-composition certificate for the selected branch",
+  "unresolved_rule": "Retain attempts where the positive warming, coefficient or extremum certificates do not close"
+}

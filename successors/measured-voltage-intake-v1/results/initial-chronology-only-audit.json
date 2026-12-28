@@ -1,0 +1,130 @@
+{
+  "accepted_voltage_trace_count": 6,
+  "acquisition_sha256": "b8b64e23f09b9e8fb7da0febbfbbae2c332a6b7493b724b607a6b7634e7aa9c3",
+  "blinded_holdout": false,
+  "cells": [
+    {
+      "cell_id": "APREH171000701957",
+      "csv_data_rows": 30528,
+      "error_count": 0,
+      "errors": [],
+      "file": "charge_discharge_voltage_curves__dchg_apreh171000701957.csv",
+      "partition": "development",
+      "status": "accepted",
+      "traces": [
+        {
+          "end_h": 1.04557781416667,
+          "max_V": 3.39,
+          "max_interval_s": 1.003118000000347,
+          "min_V": 2.014,
+          "min_interval_s": 0.8559870000000012,
+          "run": 1,
+          "samples": 3764,
+          "start_h": 0.0,
+          "trailing_blank_rows": 26764
+        },
+        {
+          "end_h": 4.34198810166667,
+          "max_V": 3.38,
+          "max_interval_s": 1.0032650000027177,
+          "min_V": 2.004,
+          "min_interval_s": 0.9951050000000016,
+          "run": 2,
+          "samples": 15627,
+          "start_h": 0.0,
+          "trailing_blank_rows": 14901
+        },
+        {
+          "end_h": 8.48260648444444,
+          "max_V": 3.329,
+          "max_interval_s": 1.0032070000320914,
+          "min_V": 2.004,
+          "min_interval_s": 0.8494930000000008,
+          "run": 3,
+          "samples": 30528,
+          "start_h": 0.0,
+          "trailing_blank_rows": 0
+        }
+      ]
+    },
+    {
+      "cell_id": "APREH171000707901",
+      "csv_data_rows": 34432,
+      "error_count": 0,
+      "errors": [],
+      "file": "charge_discharge_voltage_curves__dchg_apreh171000707901.csv",
+      "partition": "reserved_validation",
+      "status": "accepted",
+      "traces": [
+        {
+          "end_h": 1.04557781416667,
+          "max_V": 3.39,
+          "max_interval_s": 1.003118000000347,
+          "min_V": 2.014,
+          "min_interval_s": 0.8559870000000012,
+          "run": 1,
+          "samples": 3764,
+          "start_h": 0.0,
+          "trailing_blank_rows": 30668
+        },
+        {
+          "end_h": 3.77983716333333,
+          "max_V": 3.329,
+          "max_interval_s": 1.0030640000004754,
+          "min_V": 2.004,
+          "min_interval_s": 0.7722680000000004,
+          "run": 2,
+          "samples": 13604,
+          "start_h": 0.0,
+          "trailing_blank_rows": 20828
+        },
+        {
+          "end_h": 9.56728089333333,
+          "max_V": 3.421,
+          "max_interval_s": 1.0031850000014941,
+          "min_V": 2.004,
+          "min_interval_s": 0.9219359999999988,
+          "run": 3,
+          "samples": 34432,
+          "start_h": 0.0,
+          "trailing_blank_rows": 0
+        }
+      ]
+    }
+  ],
+  "claim_limit": "Measured voltage/time intake only; current and cell-temperature channels absent. Declared ambient conditions are metadata, not measured per-row temperature. No Ah, Wh, Rint, thermal, lifetime, chemistry-superiority or pack-feasibility estimate.",
+  "integrity": [
+    {
+      "bytes": 1529,
+      "file": "SOURCE-LICENSE.txt",
+      "git_blob_sha1": "72e0747575098ffbf6276ce24f52d702b78cb196",
+      "sha256": "39a6c6bae7fa41b0391153c681381c22799350eec6816621b5256f434545edd3"
+    },
+    {
+      "bytes": 9723,
+      "file": "SOURCE-README.md",
+      "git_blob_sha1": "695cac0275d8d14649e24e460ada481427cb6591",
+      "sha256": "df4ffbf17177a72d98e2acd6ee9b1d2f6811a17f40d157a7501d0bf156ab1750"
+    },
+    {
+      "bytes": 1215894,
+      "file": "charge_discharge_voltage_curves__dchg_apreh171000701957.csv",
+      "git_blob_sha1": "3dd10b5624fe2a7fdb409cfbb8d878d8edb3b291",
+      "sha256": "da720079824b33f1bceb7b18399f3a9396c6d2ee0124aa3cb8892b00e71f3e50"
+    },
+    {
+      "bytes": 1276664,
+      "file": "charge_discharge_voltage_curves__dchg_apreh171000707901.csv",
+      "git_blob_sha1": "8ede443892f69af904f1c3a313c62adb52f61d24",
+      "sha256": "ce5d8daef7738fcd81fe83f34a243aeaff217e114bf2cf7725207870d585b8f7"
+    }
+  ],
+  "limitation_discovered_after_first_audit": "This initial audit checked source bytes, column units and per-trace chronology only. Subsequent cross-cell duplicate analysis found shared run1. Do not use its accepted status as independence or validation readiness.",
+  "measured_physical_cells_acquired": 2,
+  "model_calibration_or_validation_completed": false,
+  "protocol_id": "en02-measured-voltage-intake-v1",
+  "protocol_sha256": "5cb7dfd355636a7a72de4f62b394205ae7d5a62548f376a3753959ebd525a802",
+  "schema_version": "measured-voltage-intake/1.0.0",
+  "source_voltage_trace_count": 6,
+  "status": "accepted"
+}

@@ -1,0 +1,12 @@
+{
+  "bounded_optima_checked": 24,
+  "distinct_aligned_cell_knots": 8969,
+  "full_cell_folds": 12,
+  "primary_improvements": 3,
+  "query_metric_records_checked": 72,
+  "residual_constraints_decoded": 107628,
+  "source_cells": 3,
+  "source_discharge_traces": 12,
+  "status": "PASS",
+  "study_sha256": "cfb27d26d7e58c6efb011e8c4fd462ff7fca50afa19f9f84d089ad03c0babcbd"
+}

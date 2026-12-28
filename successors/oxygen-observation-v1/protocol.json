@@ -1,0 +1,21 @@
+{
+  "version":"en02/oxygen-observation/1.0.0",
+  "question":"What can the complete published Cramer1982 pure-water oxygen mean table support,and how do unretuned PR liquid trace references at reported total pressure differ from saturation-only calculations and the nominal published means?",
+  "registration":"All26 source means and the prior IAPWS disagreements are exposed before registration.This is an exploratory external reported-mean comparison,not an independent validation or blinded test.Freeze numerical diagnostics and interpretations before calculation.",
+  "eligible_source_rows":[25,26],
+  "descriptive_fractional_screen":"0.20",
+  "trace_fractions":["0.00001","0.0000001","0.000000001"],
+  "counts":"26 complete Water-block source means;24 outside existing500..600K kernel domain,two nominal-reference rows.Seven exposed interaction cards give14 comparisons,not14 independent observations.Each comparison retains nominal reported-pressure,saturation-only and4 instrument-error corners=84 PR states.Independent zero-card finite-dilution checks add6 states.",
+  "comparison":"PR lim(fO2/xO2) on the pure-water dense branch at reported nominalT,totalP is compared descriptively with the published modified Henry mean.The report inferred vapor composition and used a generalized-chart pure-gas fugacity reduction,not measured mixture fugacity.Our nominal difference does not establish the physical model error.No vapor reconstruction,finite-concentration conversion,temperature-scale correction or parameter fitting.",
+  "instrument_corners":"Evaluate +/-2K and+/-0.068MPa from source Table6 at four corners only.These are source-listed instrument maximum-error scenarios,not combined uncertainty of the published mean.Print rounding,correlations and other error contributions are not absorbed into this set.Corner extrema are neither continuous-domain bounds nor confidence intervals.The5.8% source estimated experimental error is metadata only.",
+  "lineage":"Cramer1982 source family contributed15 considered/13 accepted points to the exposed2003 IAPWS correlation.Exact individual row membership remains unknown.No point in this family is designated an independent reference holdout.",
+  "gates":{"primary_reference_scaled_gap":"0.000000000000000000000000000000000000000001","finest_trace_log_error":"0.000001","complete_source_admission":true,"no_validation_promotion":true,"inactive_pairs_exact":true},
+  "proof_limits":[
+    "Published means retain source experimental content but no raw replicates,individual counts or measured vapor composition are available.",
+    "Nominal PR liquid infinite-dilution references and source reduced means have unresolved vapor-reduction,finite-concentration and temperature-scale mismatches;the signed difference is not established physical model error.",
+    "Two source mean rows,not14 independent measurements;source-family overlap prevents independent IAPWS-reference holdout claims.",
+    "Instrument-corner scenarios omit other errors,rounding and unknown correlations;their extrema and the source5.8% error are not confidence or continuous-domain bounds.",
+    "No fitted interaction,finite-phase validation,storage-energy advantage,reactive kinetics,device qualification or operating authority follows.",
+    "Earlier Henry negatives,phase candidates and seed failures remain immutable.No new environment,source-export or fresh-install claim under failed Storage Guard."
+  ]
+}

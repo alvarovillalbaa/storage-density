@@ -1,0 +1,24 @@
+{
+  "version": "en02/sensor-affinity/1.0.0",
+  "question": "For each complete literal thermal trace,what is the globally smallest maximum bottom-voltage residual over every real affine function of top voltage?",
+  "registration": "Before first complete new fit;all raw thermal rows and earlier clock/electrical studies exposed. Reused finite samples,not new specimens or confirmation.",
+  "cohort_minutes": [4, 8, 10, 16, 32],
+  "expected_rows": [27333, 45298, 53568, 79925, 151706],
+  "maximum_hull_vertices": 2000,
+  "maximum_new_evidence_bytes": 16777216,
+  "authored_bottom_channel_budgets_V": ["0", "0.000001", "0.00001", "0.0001"],
+  "model": "Finite literal paired coordinates x=sensor_top_V,y=sensor_bottom_V from all357830thermal rows. Minimize max_i|y_i-a*x_i-b| over unrestricted real a,b separately per source label. Both channels are recorded numbers;the target residual is vertical voltage distance with x held at its literal value. No sensor error or uncertainty is inferred.",
+  "primary": "Scale exact dyadic coordinates to integers. Monotone-chain convex hull and nonvertical hull-edge slopes enumerate breakpoints of width(a)=max(y-a*x)-min(y-a*x). If x is constant,use a=0. Minimize exact width over candidate slopes,break ties by smallest slope,and center the strip. A complete raw-row scan verifies extrema. A signed dual over at most four actual rows cancels constant and x moments with absolute mass<=1 and objective equal to the primal error.",
+  "dual_theorem": "For any signed weights with sum(w)=sum(w*x)=0 and sum|w|<=1,sum(w*y)=sum(w*(y-a*x-b))<=max_i|y_i-a*x_i-b| for every real a,b. A matching full-row primal bound and dual objective prove global finite-sample optimality without trusting the optimizer or convex-hull algorithm.",
+  "audit": "Independently parse all1073490hexadecimal numeric cells using lexical integer powers of two,not float.fromhex. Check every source index/digest,all357830primal residuals,actual dual row coordinates,cancellations,norm,objective and all20budget roles. Do not import kernel/study or run a second optimizer. Source bytes,Fraction arithmetic and written model remain shared;not a formal proof of the program.",
+  "unit_roles": {"sensor_top": "V", "sensor_bottom": "V", "offset": "V", "residual": "V", "slope": "V/V", "time": "s"},
+  "limits": [
+    "The five source rest labels are reused records,not five verified independent cells. No pooling,row exclusion,smoothing,resampling,training/holdout split or new data acquisition.",
+    "Exact global optimum concerns literal finite paired voltages and an instantaneous affine target regression. No metrological uncertainty,calibrated sensor gain,dynamic transfer function,temperature,heat flow,energy or entropy inference.",
+    "Authored0/1/10/100microvolt bottom-channel residual budgets are sensitivity scenarios,not source sensor error specifications. Predictor-channel uncertainty is not modeled.",
+    "Nonzero residual or failure at an authored budget does not identify physical causes,sensor defects,thermal gradients,lag,cell chemistry or model credibility. Compatible finite data do not prove a physical common state.",
+    "No common electrical/thermal clock,cell serial identity,calorimeter calibration,physical qualification,native pack admission,hardware or operating authority.",
+    "Full article was not read;prior journal403is not retried. Public metadata and notebook declarations supply context only. Fresh source export/install remain storage-gated;no publication or recovered-laptop merge."
+  ],
+  "failure_policy": "Exclusive first capture/audit. Keep all five complete traces and every authored budget outcome. Preserve failed numerical/source outcomes;post-freeze scientific changes require a successor and deviation."
+}

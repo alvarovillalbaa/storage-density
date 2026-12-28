@@ -1,0 +1,15 @@
+{
+  "study": "en02/hakadi-charge-half-window/1.0.0",
+  "matched_mean_receipt_sha256": "39c5d01b78e72b1caf2131da40ccf5d67358ae63217b283547d5ec80be4cd18f",
+  "voltage_checkpoints_ticks": [40704, 41000, 42000],
+  "strings": 80,
+  "refinement_voltage_ticks": 40704,
+  "refinement_limit": 2048,
+  "mean_current_tolerance_A": "1/1000000",
+  "continuity_candidates": 16,
+  "inverse_bisections": 28,
+  "primary": "At the 80-string TalTech power floor, require exactly equal ten-second mean current and find a bound on the smallest possible difference in five-second mean current. Because the complete-window means agree, the differences over the two equal halves have equal magnitude and opposite sign. Report exact half-window agreement only if continuity gives an attaining proof.",
+  "method": "Cover all voltage-eligible start intervals with the original quadratic and cubic pieces, and split power-relevant pieces at the five-second-shifted current knots. Pair pieces only if their full-window current ranges overlap and their summed power upper bound reaches the service floor. The interval gap in first-half current lower-bounds the discrepancy. When the summed lower power bound reaches the floor, any shared complete-window mean in the overlap gives a witness with discrepancy no larger than the largest endpoint difference. On the first cap, refine the lowest-bound pairs adaptively. Test promising intervals for a sign change in first-half current difference as shared complete-window current varies along invertible traces.",
+  "audit": "Reparse the original recharge data. Reconstruct the full-window bounds by Simpson quadrature, and the five-second extrema by independent quadratic interpolation from two endpoints and the midpoint. Reproduce the complete constrained comparison and exact witness decisions.",
+  "scope": "A first-half and second-half charge matching screen on independently recorded trajectories. Matching the average of each half still permits differences in the instantaneous currents. Hardware operation and a synchronized state-of-charge trajectory remain unverified."
+}

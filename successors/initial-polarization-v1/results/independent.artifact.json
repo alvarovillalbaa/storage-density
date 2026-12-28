@@ -1,0 +1,35 @@
+{
+  "artifact_id": "EN-02:initial-polarization-audit:8cf04c9021588eb49080064ac0c79de221e0220f687e8874321ef00ca6359b18",
+  "artifact_type": "IndependentPrefixConditioningAudit",
+  "evidence_class": "derived",
+  "limitations": [
+    "All112source discharges and four cells already exposed;336record/cutoff comparisons are overlapping diagnostics,not independent validation or population replicates.",
+    "New per-record prefix scalars and bias use additional voltage observations; parent global coefficients/tau remain frozen. Oracle uses future labels and is not a forecast.",
+    "Unrestricted signed scalar fits are conditional on an empirical voltage trend; no physical initial polarization,OCV,SOC,material,thermal/life or pack identification.",
+    "Known full current path remains a condition; source metrology,rights,prior histories,shared MAT traversal and physical waveform errors unresolved. Original NOT_MET and continuous-energy outcomes unchanged."
+  ],
+  "payload_path": "independent.json",
+  "payload_schema": "en02/initial-polarization/1.0.0",
+  "payload_sha256": "8cf04c9021588eb49080064ac0c79de221e0220f687e8874321ef00ca6359b18",
+  "producer_version": "en02/initial-polarization/1.0.0",
+  "project_id": "EN-02",
+  "provenance": {
+    "created_at": "2026-11-18T10:50:16.191635Z",
+    "parent_artifact_ids": [
+      "EN-02:initial-polarization:f9e21b6709056ab74d49022a3f8ac3c12439a560cd5d2152c9e860c0c371bb5a"
+    ],
+    "producer_revision": "ffcbd3a678b697e8bc9dc53b09b8b8da90b9b5e4438ae6fb1eaedd54d4c3eb82",
+    "source_refs": [
+      "freeze.json SHA256 53cbf2de65b4f9458e95ee4809b2db0c1d4cecb2ddb5f08177ba3bbcdb59c320",
+      "parent fit SHA256 80e2bb56e3676e41552c117c557f623f3e7be0c682e9111b29900afcc2bf48b1",
+      "source-contract.json SHA256 6c9b28105d8530b1eefc18ca6ee94e3f2a1be7580a055a3bd0a1e11f35a16757"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "MSE": "V2",
+    "conditioning_gain": "dimensionless",
+    "time": "s",
+    "voltage": "V"
+  }
+}

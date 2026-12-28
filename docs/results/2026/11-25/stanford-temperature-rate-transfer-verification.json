@@ -1,0 +1,59 @@
+{
+  "schema_version": "en02/stanford-temperature-rate-transfer-verification/v1",
+  "study": "en02/stanford-temperature-rate-transfer/1.0.0",
+  "status": "PASS",
+  "primary_comparison_met": false,
+  "source": {
+    "doi": "10.17632/kxsbr4x3j2.2",
+    "license": "CC BY 4.0",
+    "parent_receipt_sha256": "9e459b54b1ce3737c4a1e079d436066e65ba645f4b444f8262980a7d8480ccd4",
+    "cells": 18,
+    "discharges": 72,
+    "samples": 154170,
+    "original_time_linear_reconciliations": 216,
+    "nominal_crossing_energy_checks": 216,
+    "offset_endpoint_energy_values": 432,
+    "parent_residual_intervals_reconciled": 54
+  },
+  "capture": {
+    "python": "3.12.14",
+    "freeze_sha256": "aa9b46439c3c33eb2f73994f37d7b07733a9dc10ff5b190b92c3651174ca3e02",
+    "frozen_files": 6
+  },
+  "independent_audit": {
+    "affine_region_vertices": 1447,
+    "donor_memberships": 918,
+    "forecast_folds": 108,
+    "status": "PASS"
+  },
+  "isolated_replay": {
+    "python": "3.11.16",
+    "files": 38,
+    "bytes": 6080210,
+    "denied_socket_and_dns_probes_per_invocation": 2,
+    "byte_identical_study": true,
+    "focused_tests_per_interpreter": 4,
+    "negative_controls": [
+      "wrong freeze pin",
+      "repeat capture",
+      "altered source projection"
+    ]
+  },
+  "native": {
+    "unit_tests": 25,
+    "pilot_rows": 8,
+    "main_rows": 816,
+    "fnd01_envelopes": 31,
+    "archived_report_exact": true,
+    "contract_payload_tamper_rejected": true
+  },
+  "workspace_tests": 18,
+  "git_diff_check": "PASS",
+  "artifacts_sha256": {
+    "successors/stanford-temperature-rate-transfer-v1/freeze.json": "aa9b46439c3c33eb2f73994f37d7b07733a9dc10ff5b190b92c3651174ca3e02",
+    "successors/stanford-temperature-rate-transfer-v1/results/first-attempt.json": "9928e43e7aa9248e1cd3f3d92cf0abcd6a19eb9106216d952a47d78540272ebd",
+    "successors/stanford-temperature-rate-transfer-v1/results/study.json": "2ccab72b4f14a39d92892ad3c9ffaf91156931201eb044deedce1de8fd638840",
+    "docs/results/2026/11-25/stanford-temperature-rate-transfer-findings.md": "1e331cafc33d91e4081634be9bf19877c52bdbbc208c1c1f5a6b260c9ebba306"
+  },
+  "scope": "Archived cell and model folds of one campaign, with exact paired bounds over a declared cutoff energy box. Independent lots, duty-cycle transfer, electrochemical attribution and installed use remain unverified."
+}

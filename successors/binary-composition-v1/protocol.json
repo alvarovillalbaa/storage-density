@@ -1,0 +1,30 @@
+{
+  "version":"en02/binary-composition/1.0.0",
+  "question":"Can anchored exterior separation and strict convex cores enclose the unique model equilibrium phase pair and fixed-processing inverse-composition proxy for the six retained binary PR cases?",
+  "registration":"All source conditions,means,parent solutions and v1/v2 outcomes are exposed. Freeze all new proof code and controls before fresh registered-case evaluation. This is a derived exploratory model proof,not new independent physical confirmation.",
+  "domain":["0","1","-32","12"],
+  "relative_composition_radius":"0.001",
+  "w_radius":"0.001",
+  "parent_margin_fraction":"0.5",
+  "exterior_threshold":"0.000000000001",
+  "minimum_phase_mole_weight":"0.1",
+  "maximum_cells":8191,
+  "maximum_depth":40,
+  "maximum_report_bytes":8388608,
+  "decimal_precision":64,
+  "counts":"Two exposed nominal T/P anchors times three unchanged O2/water interaction cards. H2 absent. Reuse admitted positive v2 leaves;both channels must freshly admit other exterior cells and core curvature.",
+  "cores":"Each guide lies strictly inside one face-free parent leaf whose two methods are convex. Radius is min(target,half nearest parent-face margin). The two core parents are distinct and composition boxes are ordered/disjoint. No outcome-driven change of radii or threshold.",
+  "partition":"Every v2 leaf is a root. Each of the two guide leaves is carved into9 exact rectangles around its core;all other roots remain whole. FIFO processing;dyadic subdivision inside a root uses failing v2 variation scores,or normalized root-relative side length on a zero-score tie. The cell cap counts inherited,core and freshly considered nodes;prior proof work and four core proof precomputations remain explicit.",
+  "inference":"At constructed midpoint bulk,verify compact model attainment,finite-phase reduction,exterior mole-weight bound,lower bounds on both two-phase weights,support-line separation and strict convexity. Exact rational arithmetic checks lever and inverse-composition proxy bounds independently. No exact guide/root assumption.",
+  "proxy":"K=Nstar/x_liquid,where Nstar=the exact serialized parent proxy K times its retained liquid composition. The ratio x_parent/x_liquid freezes every other processing factor. It is not physical Henry uncertainty or reproduction of original source processing.",
+  "resource_rule":"At most8191 considered nodes/case and40 additional dyadic depth within each root. Compact JSON within8MiB. Preserve all first outcomes;no silent budget/radius/threshold expansion. Stderr progress is not scientific output.",
+  "proof_limits":[
+    "Only the six fixed serialized PR T/P/interaction cases and nonreacting binary O2/water under additive homogeneous-phase Gibbs minimization at fixed species totals,T and external P. No total-volume constraint,interfaces,reaction,H2,other species,kinetics or device inference.",
+    "Numerical premises and the documented compactness,reduction,support-line and strict-convexity argument determine model phase-pair enclosures. The derivation and shared Decimal/PR interval implementation remain trusted assumptions;no independent formal proof checker or physical validation is claimed.",
+    "Inherited parent proofs are acknowledged reused evidence,not freshly recalculated bounds or new confirmation. Fresh anchored bounds receive separate readback and independent exact rational quadratic/coercivity checks.",
+    "Model phase compositions and lever fractions are enclosures of exact minimizers under these assumptions,not exact point coordinates,observed phase amounts,confidence intervals or physical-parameter uncertainty.",
+    "The fixed-processing inverse-composition proxy does not bound physical Henry error,an infinite-dilution limit,the unknown original vapor chart or water-pressure reduction. Raw repeats,temperature scale,source-family overlap and independent mixture data remain unresolved.",
+    "All earlier frozen protocols,first outcomes,failed evidence and physical-model disagreements remain immutable. Cases are exposed;there is no parameter fit,new observation or measurement holdout.",
+    "Storage Guard fails. Use bounded stdlib computation and existing read-only runtimes;no environment/dependency installation,source export,fresh-installation,publication or physical operating authority."
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 1371,
+      "mtime_ns": "1795261434170845331",
+      "sha256": "8baa456f8e87df4cc1b58ef340f4489385b8690e0ee26093f349735a2ca9b0aa"
+    },
+    "audit.py": {
+      "bytes": 9441,
+      "mtime_ns": "1795261271424093191",
+      "sha256": "8c11423fde270f7453f4b093f144af7e3cbdbdfca45686b50509ef886ffdbe30"
+    },
+    "freeze.json": {
+      "bytes": 1144,
+      "mtime_ns": "1795261435537113032",
+      "sha256": "d53b32f343a364108c9152136477d79e67ecd38588f259809fc0da06a2f05341"
+    },
+    "kernel.py": {
+      "bytes": 6465,
+      "mtime_ns": "1795261155844986015",
+      "sha256": "a9a3debd30021e28d921449653333990113f733521bbb1e6b3029538886bac0d"
+    },
+    "protocol.json": {
+      "bytes": 3744,
+      "mtime_ns": "1795261155744365160",
+      "sha256": "df07155ac43a950d1a2a20c92b84d0b839a1336fc0e9ad2bc7789ead55e3b011"
+    },
+    "record.py": {
+      "bytes": 3179,
+      "mtime_ns": "1795261155796386144",
+      "sha256": "77803d210017f175adc2b9571a7586d70acb9b033376a41c7834ca4bcdd221a4"
+    },
+    "reference.md": {
+      "bytes": 9113,
+      "mtime_ns": "1795261434140779075",
+      "sha256": "965d870833924c51253ec760ee1980e0ca13b7316080f60eca7419c678100e17"
+    },
+    "source-binding.json": {
+      "bytes": 280378,
+      "mtime_ns": "1795261435533975213",
+      "sha256": "b806768db9a363bab5588cc8151456ce0d71ab96753f62bd581d5c5c8eb385b7"
+    },
+    "source-review.md": {
+      "bytes": 1824,
+      "mtime_ns": "1795261434201400174",
+      "sha256": "54c2bf0c73daff75468f0dd5e188b8e66abeadb23521cc3114cf4b887f484bf5"
+    },
+    "study.py": {
+      "bytes": 900,
+      "mtime_ns": "1795261155892362252",
+      "sha256": "ebd739df263d59d005d3ae93c4d03ff9d0e635dddd6e28bd2afa4bd48bb34324"
+    },
+    "tests/test_reflection.py": {
+      "bytes": 3845,
+      "mtime_ns": "1795261434105939862",
+      "sha256": "1f04955ef707f669182a13eda270096adeb5860ecc76f9c5a7fca8cab018106f"
+    }
+  },
+  "freeze_sha256": "d53b32f343a364108c9152136477d79e67ecd38588f259809fc0da06a2f05341"
+}

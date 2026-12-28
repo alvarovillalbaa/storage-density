@@ -1,0 +1,73 @@
+{
+  "allocation": {
+    "0": {
+      "best_gain_halfwidth_supremum": [
+        "6179/100000",
+        "309/5000"
+      ],
+      "common_halfwidth": "0",
+      "independent_halfwidth": "29/20000",
+      "lower_bound_pair": [
+        "9/40",
+        "2637/6400"
+      ],
+      "witness_guaranteed_differential_gap_J_mol": "4"
+    },
+    "0.25": {
+      "best_gain_halfwidth_supremum": [
+        "6179/100000",
+        "309/5000"
+      ],
+      "common_halfwidth": "29/80000",
+      "independent_halfwidth": "87/80000",
+      "lower_bound_pair": [
+        "9/40",
+        "2637/6400"
+      ],
+      "witness_guaranteed_differential_gap_J_mol": "4"
+    },
+    "0.50": {
+      "best_gain_halfwidth_supremum": [
+        "6179/100000",
+        "309/5000"
+      ],
+      "common_halfwidth": "29/40000",
+      "independent_halfwidth": "29/40000",
+      "lower_bound_pair": [
+        "9/40",
+        "2637/6400"
+      ],
+      "witness_guaranteed_differential_gap_J_mol": "4"
+    },
+    "0.75": {
+      "best_gain_halfwidth_supremum": [
+        "6179/100000",
+        "309/5000"
+      ],
+      "common_halfwidth": "87/80000",
+      "independent_halfwidth": "29/80000",
+      "lower_bound_pair": [
+        "9/40",
+        "2637/6400"
+      ],
+      "witness_guaranteed_differential_gap_J_mol": "4"
+    },
+    "1": {
+      "best_gain_halfwidth_supremum": [
+        "6179/100000",
+        "309/5000"
+      ],
+      "common_halfwidth": "29/20000",
+      "independent_halfwidth": "0",
+      "lower_bound_pair": [
+        "9/40",
+        "2637/6400"
+      ],
+      "witness_guaranteed_differential_gap_J_mol": "4"
+    }
+  },
+  "freeze_sha256": "a5a31cf6dec05e031a32a748478a28ec53c6b04177f46dbfe11eeda3cab25c57",
+  "grid_points": 46,
+  "pairs_evaluated_per_allocation": 720,
+  "study": "en02/lfp-calorimetry-composition-bias/1.0.0"
+}

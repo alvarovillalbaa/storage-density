@@ -1,0 +1,212 @@
+{
+  "dataset_doi": "10.5281/zenodo.4864437",
+  "published_version": "v1.0",
+  "article_doi": "10.1016/j.electacta.2021.138524",
+  "source_url": "https://zenodo.org/records/4864437/files/brosaplanella/TEC-reduced-model-v1.0.zip?download=1",
+  "archive_bytes": 23155564,
+  "publisher_md5": "f9306803d4a2e2a5e27ad9b43596fa12",
+  "archive_sha256": "3848d0eb1d70e4fc86cc77c272433053760b0bdfe25825ef652135edc43275b8",
+  "archive_license": {
+    "identifier": "BSD-3-Clause",
+    "member": "brosaplanella-TEC-reduced-model-978f8c3/LICENSE",
+    "sha256": "3f99e2fadccd0ee3ad6e0420411a7c5b1711ef9c19d3c57adb743b6e9459b40e"
+  },
+  "author_parser": {
+    "member": "brosaplanella-TEC-reduced-model-978f8c3/tec_reduced_model/process_experimental_data.py",
+    "sha256": "c04e4a90518125d2775a00200f0d8dd159a1c9fa3cb293533d51043536c8b286"
+  },
+  "members": [
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/0degC/Cell789_1C_0degC.csv",
+      "cell": 789,
+      "temperature_C": 0,
+      "rate_C": 1,
+      "bytes": 6874643,
+      "sha256": "914d23b4455e01747bfec89ceb49d3ed5fa3423abc9ec986712eb24d211c27f5"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/0degC/Cell790_1C_0degC.csv",
+      "cell": 790,
+      "temperature_C": 0,
+      "rate_C": 1,
+      "bytes": 5249755,
+      "sha256": "b6a1be2cfaa0cbcaf9d74ba798c4be5bb82e012789226476f3d17b9ab18f4850"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/0degC/Cell791_1C_0degC.csv",
+      "cell": 791,
+      "temperature_C": 0,
+      "rate_C": 1,
+      "bytes": 5252007,
+      "sha256": "4b27aaa1e0a4a726bd1a97b11b26f25ac011461ae4ff9a6872973e6b459aeec7"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/0degC/Cell792_1C_0degC.csv",
+      "cell": 792,
+      "temperature_C": 0,
+      "rate_C": 1,
+      "bytes": 5243720,
+      "sha256": "6c6782e9f4e6d7e41defcb3f6a5aafa0be0db8887c4f50bb7182a431ad2ad621"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/0degC/Cell793_2C_0degC.csv",
+      "cell": 793,
+      "temperature_C": 0,
+      "rate_C": 2,
+      "bytes": 6723825,
+      "sha256": "4c3d2d8222a75b855c7c27bcd4b023010227e91d196881600a77d25cd40c193d"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/0degC/Cell794_2C_0degC.csv",
+      "cell": 794,
+      "temperature_C": 0,
+      "rate_C": 2,
+      "bytes": 5011165,
+      "sha256": "9c6109b3b6f986f814d0b976815b6bcca43237b00e32275b4f52548c1fd1c677"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/0degC/Cell795_2C_0degC.csv",
+      "cell": 795,
+      "temperature_C": 0,
+      "rate_C": 2,
+      "bytes": 4997714,
+      "sha256": "4cfd3b714f1a37816c685fcb9524df492aa825bbd5940f5dc34e2572211a7615"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/0degC/Cell796_2C_0degC.csv",
+      "cell": 796,
+      "temperature_C": 0,
+      "rate_C": 2,
+      "bytes": 6244937,
+      "sha256": "e972b34da14668c06de4c068b5c965dc8075fe67a880b05de4a8bcdbb9232b81"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/10degC/Cell789_1C_10degC.csv",
+      "cell": 789,
+      "temperature_C": 10,
+      "rate_C": 1,
+      "bytes": 7013347,
+      "sha256": "c69fe472e6534ac036a8727e418cd470f56e645643a675ce7980381a7e335849"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/10degC/Cell790_1C_10degC.csv",
+      "cell": 790,
+      "temperature_C": 10,
+      "rate_C": 1,
+      "bytes": 6460727,
+      "sha256": "3583da02ed8fa29d8dc9aa76a815b92bbec7a4963c1b48ccd9f30b9617ddb85c"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/10degC/Cell791_1C_10degC.csv",
+      "cell": 791,
+      "temperature_C": 10,
+      "rate_C": 1,
+      "bytes": 5223963,
+      "sha256": "d57dfd420f44ff830ab28b03d6a4a65a0d7ea356141e5236510e903597fb7b08"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/10degC/Cell792_1C_10degC.csv",
+      "cell": 792,
+      "temperature_C": 10,
+      "rate_C": 1,
+      "bytes": 6462994,
+      "sha256": "5b8c1b6691c9ee7bfe3abb03cb32cf90a68ee724ee506fe695be31cdd5f3fe03"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/10degC/Cell793_2C_10degC.csv",
+      "cell": 793,
+      "temperature_C": 10,
+      "rate_C": 2,
+      "bytes": 6647627,
+      "sha256": "f5cc95a0309babbc72554bc10fc3fc773f19ffb9c219394e1c9731608a11677b"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/10degC/Cell794_2C_10degC.csv",
+      "cell": 794,
+      "temperature_C": 10,
+      "rate_C": 2,
+      "bytes": 4929647,
+      "sha256": "1a044b8ca3ce444c7ca27caab1861da8e1e4280839fd7fca3bc9cf86ec72bb48"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/10degC/Cell795_2C_10degC.csv",
+      "cell": 795,
+      "temperature_C": 10,
+      "rate_C": 2,
+      "bytes": 4919834,
+      "sha256": "b84a97d3141cdd3917e21d574b95d209c8591a69fbabb93112ac37ef0018f9e9"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/10degC/Cell796_2C_10degC.csv",
+      "cell": 796,
+      "temperature_C": 10,
+      "rate_C": 2,
+      "bytes": 6106405,
+      "sha256": "e860bdf17f8be9bbb31838f37f4e4a5593c0ad52297447663df5f713d59165f6"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/25degC/Cell789_1C_25degC.csv",
+      "cell": 789,
+      "temperature_C": 25,
+      "rate_C": 1,
+      "bytes": 5758101,
+      "sha256": "641c89e6a5221939cc20e194c1e8565a71c4e3fbc7a870f935f5b787db9c3713"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/25degC/Cell790_1C_25degC.csv",
+      "cell": 790,
+      "temperature_C": 25,
+      "rate_C": 1,
+      "bytes": 4928577,
+      "sha256": "d50ad6da00d54d7aadf8e7c680f4885580e8bce263756fe8bfd4c0ec0720a4f5"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/25degC/Cell791_1C_25degC.csv",
+      "cell": 791,
+      "temperature_C": 25,
+      "rate_C": 1,
+      "bytes": 4923055,
+      "sha256": "6823c6812b5d8afb76091a11f156613b0c7a619882d944dbec61768934386e7f"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/25degC/Cell792_1C_25degC.csv",
+      "cell": 792,
+      "temperature_C": 25,
+      "rate_C": 1,
+      "bytes": 4928787,
+      "sha256": "52fa3f318ce2d96ed70468ace6c941f4b9a505c6615cbd4ebb6c36b78c9a3afa"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/25degC/Cell793_2C_25degC.csv",
+      "cell": 793,
+      "temperature_C": 25,
+      "rate_C": 2,
+      "bytes": 5361309,
+      "sha256": "a08459e63be8fadf155f65c1f80de294989ade52e6b2a7076046159140dd445b"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/25degC/Cell794_2C_25degC.csv",
+      "cell": 794,
+      "temperature_C": 25,
+      "rate_C": 2,
+      "bytes": 4559617,
+      "sha256": "beee0a5d6f2a96806eb52212f3a4e4061bcdfef9b39e22e26a4eab00ac1a77f0"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/25degC/Cell795_2C_25degC.csv",
+      "cell": 795,
+      "temperature_C": 25,
+      "rate_C": 2,
+      "bytes": 4556006,
+      "sha256": "39cbc59e7b343050f0804fe1a3d45a1c47290b676eeb916ff98f8e87fe893ee7"
+    },
+    {
+      "member": "brosaplanella-TEC-reduced-model-978f8c3/data/25degC/Cell796_2C_25degC.csv",
+      "cell": 796,
+      "temperature_C": 25,
+      "rate_C": 2,
+      "bytes": 1480069,
+      "sha256": "2ca02a7654dbb2692a8a1cf59051206c2fc7ef9c09f96c2abe17cc0cbb438cad"
+    }
+  ]
+}

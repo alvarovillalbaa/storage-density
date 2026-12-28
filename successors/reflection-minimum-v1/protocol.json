@@ -1,0 +1,20 @@
+{
+  "version":"en02/reflection-minimum/1.0.0",
+  "question":"Which accepted symmetric stationary fundamentals are global mean-half energy minima, and where is the reflection argument insufficient?",
+  "registration":"Freeze before the complete42card/126replication/70mean-half-state/36sharpness-probe matrix. All older inputs,outcomes and authored controls exposed;no external preregistration or protected confirmation.",
+  "functional":"E[c]=integral_0^1[f_w(c)+b*c_s^2/(2*pi^2)]ds,f_w(c)=c*ln(c)+(1-c)*ln(1-c)+w*c*(1-c),0<=c<=1,c in H1,mean1/2,b>0,free endpoint compositions. Same closed authored dimensionless model as the parents.",
+  "reflection_theorem":"Write u=c-1/2,v=(u(s)+u(1-s))/2,z=(u(s)-u(1-s))/2 and A=w-2. Then E[1/2+u]-E[1/2+z]>=(2b-A)*integral v^2+(4/3)*integral v^4+8*integral v^2*z^2. Since v is reflection-even and mean zero,its Neumann-form spectral gap is4*pi^2. For b>=A/2 the inequality is strict unless v=0. No derivative boundary condition is imposed on arbitrary H1trials.",
+  "class_minimizer_theorem":"For w>2 and0<b<2w-4,the unique reflected pair of symmetric monotone stationary fundamentals minimizes over the entire antisymmetric H1class. Direct existence,absolute-value/clipping and the mixed Dirichlet-center/Neumann-end Euler problem reduce every class minimizer to the accepted unique period branch. For b>=2w-4 the uniform state is uniquely global. Combining with reflection proves the fundamental pair globally minimal over every mean-half field for (w-2)/2<=b<2w-4.",
+  "limits_of_gate":"The reflection projection gate is sharp as a universal energy-reduction criterion:for b<(w-2)/2,a sufficiently small even cosine lowers energy below its zero odd projection. This does not disprove fundamental global minimality below the gate. No general-global assertion there or off half mean follows.",
+  "cohort":{"stationary_amplitude_cards":42,"replication_slots":126,"accepted_source_views":147,"accepted_source_states":1470,"half_mean_source_states":70,"sharpness_probes":36},
+  "gate_rule":"Apply the global projection theorem at the exact accepted branch stiffness only when the lower b endpoint is >=(w-2)/2. Preserve interval-straddling uncertainty and below-gate class-only status. The strict upper b<2w-4 follows from the accepted whole period theorem,not the midpoint of a numerical b interval.",
+  "probe_interactions":["201/100","3","4","6"],
+  "probe_gate_multipliers":["1/2","1","2"],
+  "probe_amplitudes":["1/256","1/64","1/16"],
+  "primary":{"entropy_terms":48,"outward_dyadic_bits":96},
+  "audit":{"interval_bits":192,"logarithm_terms":64,"scope":"Independent closed-form cosine entropy using integer root and logarithm bounds,not a second period solve or formal proof assistant."},
+  "probe_identity":"For c=1/2+e*cos(2*pi*s),E[c]-E[1/2]=(b-w/2)*e^2+H(e). Primary H=sum_(n>=1)binomial(2n,n)*e^(2n)/[2n(2n-1)]. Audit H=ln((1+sqrt(1-4e^2))/2)+1-sqrt(1-4e^2). Keep every sign including unresolved results.",
+  "units":{"composition":"1","interaction":"1","stiffness":"1","normalized_energy":"1","projection_gap":"1","amplitude":"1"},
+  "limits":{"physical_validation":false,"new_measurements":0,"new_empirical_source_bodies":0,"new_stationary_or_period_solve":false,"accepted_period_and_replica_certificates_reused":true,"all_mean_half_stiffnesses_globally_classified":false,"off_half_phase_map":false,"old_state_labels_rewritten":false,"old_six_numeric_energy_signs_repaired":false,"physical_gradient_length_temperature_or_interface_calibration":false,"dynamics_mobility_time_stress_or_lifetime":false,"electrode_voltage_or_battery_pack_improvement":false,"native_or_consumer_admission":false,"formal_proof_checker":false,"operating_authority":"none"},
+  "maximum_new_evidence_bytes":25165824
+}

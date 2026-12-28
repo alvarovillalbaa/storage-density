@@ -1,0 +1,17 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "0c9cc9a1b65545deb1dabc568b2949b6b15eb8561c803469c38a2ec90868f470",
+    "kernel.py": "2ccf522bd009b816d887bcc81bac5c19131cd7690bb8b853f4bd848e5693e3ab",
+    "protocol.json": "7408632347117eef7cddf4725706a14e2b2df82df71e685618bd39b2e194a097",
+    "record.py": "340f7fb56e32a6cf8cac7e7879d0d482829d14a01ab717a5032fe5d18acf8324",
+    "reference.md": "ba422bfb7d8624458167606792d50a80560787480db13cf446be90a0fcc9100e",
+    "source-binding.json": "a6fed031bdf74780fa3a3ea630d21f6acc56d13d5704a38734a0ea8d78d213ce",
+    "study.py": "1114cefa46bc38af7e11ab357201dfc3e5fec8b7d0abeec2d42fbb26956373ad",
+    "tests/unit/test_finite_wall.py": "793184b6df8f975111a2bda8f23a0d803c5ee54b0dec663d1b5d79b27e89f706"
+  },
+  "recorded_at": "2026-11-22T09:02:13.410323+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "en02/finite-wall/1.0.0"
+}

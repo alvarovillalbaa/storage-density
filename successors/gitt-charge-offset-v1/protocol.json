@@ -1,0 +1,14 @@
+{
+  "study": "en02/gitt-charge-offset/1.0.0",
+  "parent_receipt_sha256": "5e6702aff85ee3074e31da5e3d821c819ce0370c4e86357f9963bf4ea12a1dde",
+  "budget_V": "1/2000",
+  "labels_minutes": [4, 8, 10, 16, 32],
+  "families": ["ZERO_HISTORY", "EQUAL_HISTORY", "COMMON_ZERO_TO_TWO"],
+  "policies": ["without_rate_cap", "local_rate_cap"],
+  "slope_rate_multiples": ["1", "2", "4"],
+  "threshold_span_mAh": "25/2",
+  "primary": "Across all 39 selected windows at 0.5 mV and each history family and cap policy, find the minimum span across one starting-charge offset per file for a common charge-indexed slope curve. Calibrate the slope variation rate to the largest minimum within-file variation over inner projections at exact trapezoidal charge. Compare one, two and four times this rate. Also retain the minimum slope-variation rate at zero offsets on inner and outer projections.",
+  "arms": "Independent no-overshoot intersample current paths give a pairwise necessary lower bound on offset span, using outer projections. Exact trapezoidal charges give lower and upper span bounds with the outer and inner projections. Save attaining offset vectors and the inner/outer fixed-charge slope witnesses. Classify compatibility at half the nominal 25 mAh pulse step using each scope explicitly.",
+  "units": "Discharged charge and normalized starting offsets in mAh. Root-time voltage slope in microvolts per square root second. Slope variation rate per mAh.",
+  "scope": "Post-outcome charge sensitivity using one exposed full-cell archive and the same midpoint-clock slope model. The smoothness reference is benchmark-calibrated and neither initial states nor intersample paths were measured."
+}

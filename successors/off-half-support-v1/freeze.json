@@ -1,0 +1,20 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "dfcaed8ee9e878155e9e56782af04fd7899322fd37e8bae280f6033ca4f99345",
+    "audit.py": "0b91e3912da38f460ea8123f484a7f00251376f71135e5b5db23ac3e57901027",
+    "protocol.json": "1fdd598e6ffe28839bc28bd2d5a81f38ac5e5edda9d674d515d7b4198075169e",
+    "reference.md": "f00cf3f6edc631d8c85ec07aaf0d6122f8f4a92327601dd9b39b2c31e2377c5a",
+    "source-binding.json": "3cb0f00da69e0b4ad72c98a929c0c4854f35912540714761feb331bce431c296",
+    "source-review.json": "c5b3ec6ab3ad854630e464024814b71a27d5e00c0031bfd545ce85729281ff09",
+    "study.py": "59b5197700e70b67730706c4f5cc4515256370637d2ce0303658d1e6612d444f",
+    "support_audit.py": "b5b33222a45a812225de7173e13b434cef18353b49cf39001949a977d475bf4e",
+    "support_inputs.py": "b7a4bd54c7b0e78c8afd7c88342405b296ab0074e21fc7a0eaf30b3ceac34dce",
+    "support_math.py": "8116f955e76b4f499a72c03b7b39e9ca3eb410986188ef6b70360e648e44b112",
+    "support_records.py": "b50da948de33c5fd14a14302dd1318a3bc1c95223d48bc91f3b4bc50ec3dd16e",
+    "tests/unit/test_support.py": "5be854be67ddc63e813ca7bf032aa1e57ea79b3509691c610aed93c19b11d299"
+  },
+  "recorded_at": "2026-11-19T19:46:12.672971+00:00",
+  "version": "en02/off-half-support/1.0.0"
+}

@@ -1,0 +1,20 @@
+{
+  "fixture_scope": "Analytic RC step/ramp/decay/semigroup,incremental-Ah units,known passive regression,boundary resistance solution,independent Decimal fit/energy,initial anchor,future-voltage/Capacity/temperature feature non-use,and whole-cell read/partition guards.",
+  "new_dependencies_or_environments": 0,
+  "preseal_unit_failures": [],
+  "real_source_cells_decoded_by_this_stage": [],
+  "registered_fits_or_evaluations_executed": 0,
+  "runtimes": [
+    "Python 3.12.14",
+    "Python 3.11.16"
+  ],
+  "source_reader_shared_with_prior_intake": true,
+  "stage": "before first registered fit/evaluation",
+  "test_outcomes": [
+    "PASS30",
+    "PASS30"
+  ],
+  "test_sha256": "79190e1886ecdbd057e4167923449961260cf999db9b07fab8e05b741a58bcf8",
+  "tests_per_runtime": 30,
+  "version": "en02/nasa-voltage-model/1.0.0"
+}

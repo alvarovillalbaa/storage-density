@@ -1,0 +1,20 @@
+{
+  "version": "en02/gitt-pulse/1.0.0",
+  "source_labels_min": [4, 8, 10, 16, 32],
+  "source_rows_by_label": [12480, 21603, 26135, 39805, 76297],
+  "source_pulses_per_label": 38,
+  "active_abs_current_min_A": "1/2",
+  "literal_current_near_minus_one_tolerance_A": "1/200",
+  "windows_s_from_first_active": {"full": ["0", null], "0-30": ["0", "30"], "10-30": ["10", "30"], "10-60": ["10", "60"]},
+  "screen_budgets_V": ["1/10000", "1/2000", "1/1000"],
+  "root_grid_bits": 54,
+  "maximum_phase_splits": 44,
+  "maximum_optimum_width_V": "1/100000000",
+  "units": {"time": "s", "current": "A", "voltage": "V", "root_time_slope": "V/s^0.5", "linear_time_slope": "V/s"},
+  "limits": [
+    "Five exposed NMC811/graphite GITT records. Every active core and all four window roles are retained.",
+    "Fits use literal voltage and sample-clock values. Both signs of the fitted slope are allowed.",
+    "An onset bracket uses the preceding nonactive sample and first active sample. It is a conditional sample rule, without authenticated actuator timing.",
+    "No diffusion coefficient, equilibrated voltage, temperature calibration, independent cell replication, chemistry ranking, pack admission or operating authority."
+  ]
+}

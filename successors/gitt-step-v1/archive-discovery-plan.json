@@ -1,0 +1,7 @@
+{
+  "reason": "The complete source-declared GITTcohort has four files. C/6is68378136bytes,while the other three total541171bytes. Do not silently drop C/6or relabel a three-rate subset complete. Inspect the official public download-all archive metadata for bounded lossless compressed-member range acquisition.",
+  "observed_public_route": "Retained public-client.js links download-all to /public-api/zip/${id}/download/${version}.",
+  "request": {"id":"archive-head-v2","method":"HEAD","url":"https://data.mendeley.com/public-api/zip/68rs3d99zc/download/2","maximum_redirects":3},
+  "policy": "Public HTTPS/TLS verified,no authentication/retries,30smaximum. Headers only,no archive/numerical body yet. Retain status/destination/size/range support. Any401/403is a permission boundary,not a retry prompt.",
+  "conditional_next_step": "Only if a bounded range-readable archive exists,register central-directory/member requests before acquisition. All four original numerical-file SHA256must match after lossless in-memory decoding. Keep transferred/persisted compressed source within8MiBand new total evidence within16MiB;no large on-disk decoded copies,new dependencies or reserve bypass. Otherwise retain the complete-cohort acquisition as unavailable."
+}

@@ -1,0 +1,19 @@
+{
+  "study": "en02/stanford-thermal-minimax/1.0.0",
+  "dataset_doi": "10.17632/kxsbr4x3j2.2",
+  "producer_receipt_sha256": "4079ebe9e2953b8756b3cd6b9601e8365b3a4f6a50cc419f8608fa20cec3b39f",
+  "producer_manifest_sha256": "284a333e65939ef68753653ae334e8b0b27077437fc7db0814b73ae677b282c9",
+  "temperatures_C": [5, 25],
+  "models": ["LFP", "NCA", "NMC"],
+  "rate_labels_C": [1, 2, 3],
+  "cells_per_model": 6,
+  "times_s": [0, 30, 60, 90, 120, 150, 180, 210, 240],
+  "sample_error_budgets_K": ["1/4", "1/2"],
+  "retention_bisection_steps": 32,
+  "error_enclosure_width_K": "1/1000000",
+  "question": "What uniform surface-reading error is necessary and sufficient on the first four-minute grid for a passive one-state constant-source response in each measured trace?",
+  "admission": "Use the same 108 registered workbook identities. Align each trace at its first step-5 sample. Read and interpolate surface temperature exactly using the archived decimal values. Retain short trace records without extrapolation.",
+  "comparison": "Fit each trace independently across the full geometric-retention domain. Use the most permissive signed effective source and an uncertain opening temperature. Include closed zero-retention and no-loss endpoints. Recompute the straight-line and constant-model comparators. Report minimum-error brackets and all compatible, excluded or open counts by model, chamber setting and labelled discharge rate.",
+  "verification": "Independent lexical decimal parser and sweep, closed-form ratio evaluation, directional lower certificate over the entire retention domain, and direct prediction check at each reported upper-bound witness.",
+  "limits": "Retrospective comparison of discrete interpolated surface samples from one experimental campaign. Budgets are sensitivity assumptions. The result does not identify a heat-generation process, core temperature, calibration, an unsampled temperature trajectory, a transferable thermal model or chemistry-wide performance."
+}

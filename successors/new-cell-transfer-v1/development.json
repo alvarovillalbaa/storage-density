@@ -1,0 +1,11 @@
+{
+  "schema_version": "new-cell-transfer-development/1.0.0",
+  "data_tier": "T2 invented HTTP responses,ZIP members,MAT tree objects and score packets;no new source acquisition or numerical decoding",
+  "authored_controls": 14,
+  "observed_python312_result": "14 PASS",
+  "current_scientific_runs": 0,
+  "runtime_boundary": "Frozen producer numeric kernels reused;no new model fit or numeric algorithm",
+  "checks_cover": ["Metadata inspection does not decode opaque MAT bytes", "Missing and foreign cell refusal", "ZIP path refusal", "Member byte caps", "HTTP206 and object/range identity before body read", "Exact If-Match and byte range", "DEFLATE length and CRC", "Transfer cap before request", "Complete discharge identities", "Invalid chronology retained", "Mismatched channels retained", "Empty discharge nonacceptance", "New/prior exact duplicate denial", "Mean-voltage success cannot clear extreme-error failure and zero comparator is indeterminate"],
+  "not_verified": "New NASA archive retrieval,source README conditions,new MAT parsing,complete empirical comparison,audit or replay",
+  "source_gate": "Externally bound admitted source required before scientific attempt marker or numerical reader"
+}

@@ -1,0 +1,1432 @@
+[
+  {
+    "source": "docs/results/2026/11-25/gitt-monotone-drift-corrected-development.json",
+    "original_sha256": "5134875b2f34f56ee7b1684b1d2e7ab38ffb0cf2a8ac44a0e669b5bed5da4ea4",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/storage-density/successors/gitt-monotone-drift-v1.0.1/tests"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.468s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/storage-density/successors/gitt-monotone-drift-v1.0.1/tests"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.421s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-monotone-drift-corrected-first.json",
+    "original_sha256": "b49c22146bf79996bb6b26c908f61edf6face6e6eb4fbfafa884d700342182eb",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/storage-density/successors/gitt-monotone-drift-v1.0.1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "c6c42879df3d4fadc5895f545a2da32869c3758ab736ff3028ee6b10f6bee68c"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"COMPATIBLE\": 219, \"decisions\": 73, \"earlier_no_fit\": 11, \"earlier_no_fit_resolved_by_shape\": 11, \"earlier_no_fit_resolved_in_common_family\": 11, \"full_clock_box_exclusions\": 0}, \"scientific_sha256\": {\"audit\": \"c33f0c6fe3d2361729fe05b1a679be506e5e00970d723dfade8723af16ecde12\", \"study\": \"eb6ef2065885cb165fa1e97c00dad5a4d1676f6083957337432af4d035070ec8\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-monotone-drift-development.json",
+    "original_sha256": "af33c838b7d779a2100683ca91f912255a76052168ef928ba19eaa11c41a3ac8",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/storage-density/successors/gitt-monotone-drift-v1/tests"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.296s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/storage-density/successors/gitt-monotone-drift-v1/tests"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.258s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-monotone-drift-first.json",
+    "original_sha256": "065253fe553502817e676eec857ff2da973f0ac455125170d4804097ef269fe9",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/storage-density/successors/gitt-monotone-drift-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "51c2dd4c9a8b9ecb7e31dc31e249251cc44f6325d51a460934a86b81d0a39cdf"
+          ],
+          "cwd": "storage-density",
+          "returncode": 1,
+          "stderr": "Traceback (most recent call last):\n  File \"{workspace}/storage-density/successors/gitt-monotone-drift-v1/run.py\", line 80, in <module>\n    main()\n  File \"{workspace}/storage-density/successors/gitt-monotone-drift-v1/run.py\", line 72, in main\n    study = compute(protocol,args.freeze_sha256)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/storage-density/successors/gitt-monotone-drift-v1/run.py\", line 22, in compute\n    need(all(row['witness'] is None or cell['status']=='COMPATIBLE'\n  File \"{workspace}/storage-density/successors/gitt-voltage-drift-v1/source.py\", line 16, in need\n    raise ValueError(message)\nValueError: nested constant-rate model\n",
+          "stdout": ""
+        }
+      ],
+      "status": "FAIL"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-monotone-drift-native.json",
+    "original_sha256": "3198d1ab33ed0db104b86c4c5a7a4a5e14774f41f30b2aeafd75e62481aa6439",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.075s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.074s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'status': 'PASS', 'stage': 'pilot', 'scheduled_count': 8}\n{'status': 'PASS', 'stage': 'main', 'scheduled_count': 816}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "scripts.verify"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.063s\n\nOK\n",
+          "stdout": "{\n  \"status\": \"PASS\",\n  \"unit_tests\": 25,\n  \"replay\": [\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"pilot\",\n      \"scheduled_count\": 8\n    },\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"main\",\n      \"scheduled_count\": 816\n    }\n  ],\n  \"main_status_counts\": {\n    \"feasible\": 632,\n    \"infeasible\": 184,\n    \"invalid_input\": 0\n  },\n  \"main_rows_independently_accounted\": 816,\n  \"maximum_normalized_decimal_residual\": 4.092728e-13,\n  \"v1_to_current_numerical_outcomes_unchanged\": true,\n  \"fnd01_envelopes\": 31,\n  \"contract_payload_tamper_rejected\": true,\n  \"report_table_figure_exact\": true,\n  \"provider_calls\": 0,\n  \"fresh_installation\": false\n}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-monotone-drift-python311.json",
+    "original_sha256": "ffb5a976309c6d53fe8c1b5ee063f6682cf29c4c6aef8c98674f6883e056be45",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/storage-density/successors/gitt-monotone-drift-v1.0.1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "c6c42879df3d4fadc5895f545a2da32869c3758ab736ff3028ee6b10f6bee68c"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"COMPATIBLE\": 219, \"decisions\": 73, \"earlier_no_fit\": 11, \"earlier_no_fit_resolved_by_shape\": 11, \"earlier_no_fit_resolved_in_common_family\": 11, \"full_clock_box_exclusions\": 0}, \"scientific_sha256\": {\"audit\": \"c33f0c6fe3d2361729fe05b1a679be506e5e00970d723dfade8723af16ecde12\", \"study\": \"eb6ef2065885cb165fa1e97c00dad5a4d1676f6083957337432af4d035070ec8\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-monotone-drift-python312.json",
+    "original_sha256": "0a7e116cd415cd355ea60abb70c77eb1411e137e1c79173261a76f30290ab69f",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/storage-density/successors/gitt-monotone-drift-v1.0.1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "c6c42879df3d4fadc5895f545a2da32869c3758ab736ff3028ee6b10f6bee68c"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"COMPATIBLE\": 219, \"decisions\": 73, \"earlier_no_fit\": 11, \"earlier_no_fit_resolved_by_shape\": 11, \"earlier_no_fit_resolved_in_common_family\": 11, \"full_clock_box_exclusions\": 0}, \"scientific_sha256\": {\"audit\": \"c33f0c6fe3d2361729fe05b1a679be506e5e00970d723dfade8723af16ecde12\", \"study\": \"eb6ef2065885cb165fa1e97c00dad5a4d1676f6083957337432af4d035070ec8\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-rate-transfer-development.json",
+    "original_sha256": "fc490fa1c1cf5baabf6bd146e06e5e1e487970faadc276eb36bf1db098c23b8a",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/storage-density/successors/gitt-rate-transfer-v1/tests"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/storage-density/successors/gitt-rate-transfer-v1/tests"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-rate-transfer-first.json",
+    "original_sha256": "384d72fb537cbec0c9ad5a0164f65256bfe9fcdb19fecb1eefa3cd22b7b4a81a",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/storage-density/successors/gitt-rate-transfer-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "a0c684aef5b56c689240bb4c8965a12d0cff64994d5b873904fab31f0e3801da"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"COMPATIBLE\": 206, \"EXCLUDED\": 13, \"INDETERMINATE\": 0, \"certified_narrower_than_uncapped\": 100, \"certified_wider_than_local_cap\": 206, \"decisions\": 73, \"roles\": 219}, \"scientific_sha256\": {\"audit\": \"f38c012c5c5e93dd46a390b00d786714fd4e9e278ede22ea7f50ebfa5dd61bab\", \"study\": \"eced8de19550cedd85315088d907ce65338bf5cb080460db35add49cb0dbbafe\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-rate-transfer-native.json",
+    "original_sha256": "32db5b532c7b62fb867079bd7699fe16b7b1b786109f5ce2c62ebc303b13f6f5",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.305s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.314s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'status': 'PASS', 'stage': 'pilot', 'scheduled_count': 8}\n{'status': 'PASS', 'stage': 'main', 'scheduled_count': 816}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "scripts.verify"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.409s\n\nOK\n",
+          "stdout": "{\n  \"status\": \"PASS\",\n  \"unit_tests\": 25,\n  \"replay\": [\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"pilot\",\n      \"scheduled_count\": 8\n    },\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"main\",\n      \"scheduled_count\": 816\n    }\n  ],\n  \"main_status_counts\": {\n    \"feasible\": 632,\n    \"infeasible\": 184,\n    \"invalid_input\": 0\n  },\n  \"main_rows_independently_accounted\": 816,\n  \"maximum_normalized_decimal_residual\": 4.092728e-13,\n  \"v1_to_current_numerical_outcomes_unchanged\": true,\n  \"fnd01_envelopes\": 31,\n  \"contract_payload_tamper_rejected\": true,\n  \"report_table_figure_exact\": true,\n  \"provider_calls\": 0,\n  \"fresh_installation\": false\n}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-rate-transfer-python311.json",
+    "original_sha256": "8c72dbcdbb9891ef8cabd23e21b7111f0974a3929de1c22867f7265c82b4818c",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/storage-density/successors/gitt-rate-transfer-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "a0c684aef5b56c689240bb4c8965a12d0cff64994d5b873904fab31f0e3801da"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"COMPATIBLE\": 206, \"EXCLUDED\": 13, \"INDETERMINATE\": 0, \"certified_narrower_than_uncapped\": 100, \"certified_wider_than_local_cap\": 206, \"decisions\": 73, \"roles\": 219}, \"scientific_sha256\": {\"audit\": \"f38c012c5c5e93dd46a390b00d786714fd4e9e278ede22ea7f50ebfa5dd61bab\", \"study\": \"eced8de19550cedd85315088d907ce65338bf5cb080460db35add49cb0dbbafe\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-rate-transfer-python312.json",
+    "original_sha256": "2714870965a3d91ec990422e0b33f12b8b9e8dc10d1a3098dd264ee2937b73a2",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/storage-density/successors/gitt-rate-transfer-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "a0c684aef5b56c689240bb4c8965a12d0cff64994d5b873904fab31f0e3801da"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"COMPATIBLE\": 206, \"EXCLUDED\": 13, \"INDETERMINATE\": 0, \"certified_narrower_than_uncapped\": 100, \"certified_wider_than_local_cap\": 206, \"decisions\": 73, \"roles\": 219}, \"scientific_sha256\": {\"audit\": \"f38c012c5c5e93dd46a390b00d786714fd4e9e278ede22ea7f50ebfa5dd61bab\", \"study\": \"eced8de19550cedd85315088d907ce65338bf5cb080460db35add49cb0dbbafe\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-slope-range-development.json",
+    "original_sha256": "039f92a1d1af437ea6b5c434bb19c3cedb7917aefc00f7a408892a564a224630",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/storage-density/successors/gitt-slope-range-v1/tests"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.006s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/storage-density/successors/gitt-slope-range-v1/tests"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.004s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-slope-range-first.json",
+    "original_sha256": "e0c90f3b265c59de0b211c9c977ac13753f18c50b4d8eb3fd33ed0651e6a9c7a",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/storage-density/successors/gitt-slope-range-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "c6ee6fdca12847712b740dbbafb732ed3d40b4a9e6b2fe020dfa662fcbe941c7"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"CAPPED_common_extends_zero\": 0, \"CAPPED_disjoint_zero_equal\": 73, \"UNCAPPED_common_extends_zero\": 73, \"UNCAPPED_disjoint_zero_equal\": 8, \"certified_wider_without_cap\": 219, \"decisions\": 73, \"history_fits\": 219, \"positive_capped_inner_width\": 219, \"slope_projections\": 438}, \"scientific_sha256\": {\"audit\": \"b7c4bfe2747d3aec771052acc36d4950c9a050fa5965447f5fb3e8ba9f5970c6\", \"study\": \"3368a0c59c6843c4e00466b6ad8aaacff97e3dd19637f4e177e294636a2615ca\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-slope-range-native.json",
+    "original_sha256": "bbc026de8c2147d16b632733bbf450fc500b62c2a0312121099484807b51d492",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.067s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.063s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'status': 'PASS', 'stage': 'pilot', 'scheduled_count': 8}\n{'status': 'PASS', 'stage': 'main', 'scheduled_count': 816}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "scripts.verify"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.063s\n\nOK\n",
+          "stdout": "{\n  \"status\": \"PASS\",\n  \"unit_tests\": 25,\n  \"replay\": [\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"pilot\",\n      \"scheduled_count\": 8\n    },\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"main\",\n      \"scheduled_count\": 816\n    }\n  ],\n  \"main_status_counts\": {\n    \"feasible\": 632,\n    \"infeasible\": 184,\n    \"invalid_input\": 0\n  },\n  \"main_rows_independently_accounted\": 816,\n  \"maximum_normalized_decimal_residual\": 4.092728e-13,\n  \"v1_to_current_numerical_outcomes_unchanged\": true,\n  \"fnd01_envelopes\": 31,\n  \"contract_payload_tamper_rejected\": true,\n  \"report_table_figure_exact\": true,\n  \"provider_calls\": 0,\n  \"fresh_installation\": false\n}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-slope-range-python311.json",
+    "original_sha256": "5c1d262dd600568e0180cebd27c4b08e6cd092bf3a03c39d9e38a22eb11a2d54",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/storage-density/successors/gitt-slope-range-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "c6ee6fdca12847712b740dbbafb732ed3d40b4a9e6b2fe020dfa662fcbe941c7"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"CAPPED_common_extends_zero\": 0, \"CAPPED_disjoint_zero_equal\": 73, \"UNCAPPED_common_extends_zero\": 73, \"UNCAPPED_disjoint_zero_equal\": 8, \"certified_wider_without_cap\": 219, \"decisions\": 73, \"history_fits\": 219, \"positive_capped_inner_width\": 219, \"slope_projections\": 438}, \"scientific_sha256\": {\"audit\": \"b7c4bfe2747d3aec771052acc36d4950c9a050fa5965447f5fb3e8ba9f5970c6\", \"study\": \"3368a0c59c6843c4e00466b6ad8aaacff97e3dd19637f4e177e294636a2615ca\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-slope-range-python312.json",
+    "original_sha256": "04f55441dc493bf5ea11f654218ab5224b9d4094847f7413e058aeb623471bac",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/storage-density/successors/gitt-slope-range-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "c6ee6fdca12847712b740dbbafb732ed3d40b4a9e6b2fe020dfa662fcbe941c7"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"CAPPED_common_extends_zero\": 0, \"CAPPED_disjoint_zero_equal\": 73, \"UNCAPPED_common_extends_zero\": 73, \"UNCAPPED_disjoint_zero_equal\": 8, \"certified_wider_without_cap\": 219, \"decisions\": 73, \"history_fits\": 219, \"positive_capped_inner_width\": 219, \"slope_projections\": 438}, \"scientific_sha256\": {\"audit\": \"b7c4bfe2747d3aec771052acc36d4950c9a050fa5965447f5fb3e8ba9f5970c6\", \"study\": \"3368a0c59c6843c4e00466b6ad8aaacff97e3dd19637f4e177e294636a2615ca\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-voltage-drift-development.json",
+    "original_sha256": "d502bf7fdb051e83281a23411e3851eb1897ea95499ef0b9ddc1de43245c278a",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/storage-density/successors/gitt-voltage-drift-v1/tests"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.010s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/storage-density/successors/gitt-voltage-drift-v1/tests"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.008s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-voltage-drift-first.json",
+    "original_sha256": "37a924fe79a0bfc003de9adff54b4fb49b85d0fbf1d622826b0a53c013945584",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/storage-density/successors/gitt-voltage-drift-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "bc45d57fdb028e4760de016178a29e3a1d0480ed213ec3978b6abd7b0bf7202e"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"decisions\": 73, \"finite_ratio_0\": 62, \"finite_ratio_1\": 60, \"finite_witness_decisions\": 62, \"no_selected_finite_witness\": 11}, \"scientific_sha256\": {\"audit\": \"108251f884dc4497d16113931532f6e360688fdfd80eecdd793418cbb84327cc\", \"study\": \"ea7de84a99c10c80546aac1da99f43fe3b174cd376e880a9567ef3d8829243c3\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-voltage-drift-native.json",
+    "original_sha256": "78a3814cb999bd8e93712e97d0b744ed5168063ae1e6835bf9d8b9252d105c11",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.450s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.290s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'status': 'PASS', 'stage': 'pilot', 'scheduled_count': 8}\n{'status': 'PASS', 'stage': 'main', 'scheduled_count': 816}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "scripts.verify"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.293s\n\nOK\n",
+          "stdout": "{\n  \"status\": \"PASS\",\n  \"unit_tests\": 25,\n  \"replay\": [\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"pilot\",\n      \"scheduled_count\": 8\n    },\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"main\",\n      \"scheduled_count\": 816\n    }\n  ],\n  \"main_status_counts\": {\n    \"feasible\": 632,\n    \"infeasible\": 184,\n    \"invalid_input\": 0\n  },\n  \"main_rows_independently_accounted\": 816,\n  \"maximum_normalized_decimal_residual\": 4.092728e-13,\n  \"v1_to_current_numerical_outcomes_unchanged\": true,\n  \"fnd01_envelopes\": 31,\n  \"contract_payload_tamper_rejected\": true,\n  \"report_table_figure_exact\": true,\n  \"provider_calls\": 0,\n  \"fresh_installation\": false\n}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-voltage-drift-python311.json",
+    "original_sha256": "a09fd182d7b7827991a0485f5a9596b47690ffde52f767c883bdec1f1b367645",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/storage-density/successors/gitt-voltage-drift-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "bc45d57fdb028e4760de016178a29e3a1d0480ed213ec3978b6abd7b0bf7202e"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"decisions\": 73, \"finite_ratio_0\": 62, \"finite_ratio_1\": 60, \"finite_witness_decisions\": 62, \"no_selected_finite_witness\": 11}, \"scientific_sha256\": {\"audit\": \"108251f884dc4497d16113931532f6e360688fdfd80eecdd793418cbb84327cc\", \"study\": \"ea7de84a99c10c80546aac1da99f43fe3b174cd376e880a9567ef3d8829243c3\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gitt-voltage-drift-python312.json",
+    "original_sha256": "c0d33b6a809bc97939e68dbbe6b1504c37c29530f981341deb21cc8c1dbf76ea",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/storage-density/successors/gitt-voltage-drift-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "bc45d57fdb028e4760de016178a29e3a1d0480ed213ec3978b6abd7b0bf7202e"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"decisions\": 73, \"finite_ratio_0\": 62, \"finite_ratio_1\": 60, \"finite_witness_decisions\": 62, \"no_selected_finite_witness\": 11}, \"scientific_sha256\": {\"audit\": \"108251f884dc4497d16113931532f6e360688fdfd80eecdd793418cbb84327cc\", \"study\": \"ea7de84a99c10c80546aac1da99f43fe3b174cd376e880a9567ef3d8829243c3\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nasa-current-law-development.json",
+    "original_sha256": "51ef42eb946e2620f2b0a339cae05ea76fa54fc219493b116e94effa693b60c4",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/storage-density/successors/nasa-current-law-v1/tests"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/storage-density/successors/nasa-current-law-v1/tests"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nasa-current-law-first.json",
+    "original_sha256": "3961c1f2392c3d0cdd02f1978a7cb634aa54d3592e8d881cfaaf0b4cd9b5663d",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/storage-density/successors/nasa-current-law-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "3214c3f8cb67733814bd1b159e24932aebdd23c34c75ca0a5b0afdd6147f5a08"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"calibration_roles\": 16, \"cells\": 8, \"forecast_comparisons\": 978168, \"recorded_samples\": 163428, \"scored_model_roles\": 48, \"source_discharges\": 400}, \"scientific_sha256\": {\"study\": \"e9580bac331428f04c361eb946cba0bd1b673f0a3bca2451d1179539129d578b\", \"audit\": \"18329b554233d6e62061055186a74aa8c96fbe3aff17de878007605b9b3d7ef9\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nasa-current-law-native.json",
+    "original_sha256": "f8e83df7f8b45ce7471c1e161949b917aafe78b16b0087bd63ab55db07430b23",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.323s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.325s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'status': 'PASS', 'stage': 'pilot', 'scheduled_count': 8}\n{'status': 'PASS', 'stage': 'main', 'scheduled_count': 816}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "scripts.verify"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.309s\n\nOK\n",
+          "stdout": "{\n  \"status\": \"PASS\",\n  \"unit_tests\": 25,\n  \"replay\": [\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"pilot\",\n      \"scheduled_count\": 8\n    },\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"main\",\n      \"scheduled_count\": 816\n    }\n  ],\n  \"main_status_counts\": {\n    \"feasible\": 632,\n    \"infeasible\": 184,\n    \"invalid_input\": 0\n  },\n  \"main_rows_independently_accounted\": 816,\n  \"maximum_normalized_decimal_residual\": 4.092728e-13,\n  \"v1_to_current_numerical_outcomes_unchanged\": true,\n  \"fnd01_envelopes\": 31,\n  \"contract_payload_tamper_rejected\": true,\n  \"report_table_figure_exact\": true,\n  \"provider_calls\": 0,\n  \"fresh_installation\": false\n}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nasa-current-law-python311.json",
+    "original_sha256": "2f55eb1720d3584e961629d92560d8790f5c6c313708be2ee8e74c5d43d4d8ad",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/storage-density/successors/nasa-current-law-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "3214c3f8cb67733814bd1b159e24932aebdd23c34c75ca0a5b0afdd6147f5a08"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"calibration_roles\": 16, \"cells\": 8, \"forecast_comparisons\": 978168, \"recorded_samples\": 163428, \"scored_model_roles\": 48, \"source_discharges\": 400}, \"scientific_sha256\": {\"study\": \"e9580bac331428f04c361eb946cba0bd1b673f0a3bca2451d1179539129d578b\", \"audit\": \"18329b554233d6e62061055186a74aa8c96fbe3aff17de878007605b9b3d7ef9\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nasa-current-law-python312.json",
+    "original_sha256": "dcdc152879f87067feee9fe8946ad654dbbce4ed22c18eb625d45e57007b1629",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/storage-density/successors/nasa-current-law-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "3214c3f8cb67733814bd1b159e24932aebdd23c34c75ca0a5b0afdd6147f5a08"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"calibration_roles\": 16, \"cells\": 8, \"forecast_comparisons\": 978168, \"recorded_samples\": 163428, \"scored_model_roles\": 48, \"source_discharges\": 400}, \"scientific_sha256\": {\"study\": \"e9580bac331428f04c361eb946cba0bd1b673f0a3bca2451d1179539129d578b\", \"audit\": \"18329b554233d6e62061055186a74aa8c96fbe3aff17de878007605b9b3d7ef9\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nasa-cutoff-calibration-development.json",
+    "original_sha256": "e4a9ab4bd8d9893448bc0221d8e2c3709f1f799c59c182467a90b7e527049046",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/storage-density/successors/nasa-cutoff-calibration-v1/tests"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/storage-density/successors/nasa-cutoff-calibration-v1/tests"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nasa-cutoff-calibration-first.json",
+    "original_sha256": "52e3559724c1ff46d211c71297637950230cdb7ca5ba9d6d7a9a496b76f19864",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/storage-density/successors/nasa-cutoff-calibration-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "5212221df0d744c09ada43279116def83b422a43943b39c50d533ad05a721d3c"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"cells\": 8, \"discharges\": 400, \"fit_gains\": 96, \"cutoff_roles\": 6400}, \"scientific_sha256\": {\"study\": \"83d90c2f79d20950b2d699c7fb02622b3c2c1ac18e3be47315ff9368d5d7679e\", \"audit\": \"d9e0a39f4f4f0057bf2e2f78a9fee579fc8e2416b6410a9f37e99912143d91e0\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nasa-cutoff-calibration-native.json",
+    "original_sha256": "77d50aafbe5456642b0b75251c43bce17ac83e416cb0815253746a3861319a73",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.078s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.065s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'status': 'PASS', 'stage': 'pilot', 'scheduled_count': 8}\n{'status': 'PASS', 'stage': 'main', 'scheduled_count': 816}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "scripts.verify"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.064s\n\nOK\n",
+          "stdout": "{\n  \"status\": \"PASS\",\n  \"unit_tests\": 25,\n  \"replay\": [\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"pilot\",\n      \"scheduled_count\": 8\n    },\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"main\",\n      \"scheduled_count\": 816\n    }\n  ],\n  \"main_status_counts\": {\n    \"feasible\": 632,\n    \"infeasible\": 184,\n    \"invalid_input\": 0\n  },\n  \"main_rows_independently_accounted\": 816,\n  \"maximum_normalized_decimal_residual\": 4.092728e-13,\n  \"v1_to_current_numerical_outcomes_unchanged\": true,\n  \"fnd01_envelopes\": 31,\n  \"contract_payload_tamper_rejected\": true,\n  \"report_table_figure_exact\": true,\n  \"provider_calls\": 0,\n  \"fresh_installation\": false\n}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nasa-cutoff-calibration-python311.json",
+    "original_sha256": "06317d9e31675fe559448a985a3fffb2ca2dc29ad1ac58eede4d7632623ae5f1",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/storage-density/successors/nasa-cutoff-calibration-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "5212221df0d744c09ada43279116def83b422a43943b39c50d533ad05a721d3c"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"cells\": 8, \"discharges\": 400, \"fit_gains\": 96, \"cutoff_roles\": 6400}, \"scientific_sha256\": {\"study\": \"83d90c2f79d20950b2d699c7fb02622b3c2c1ac18e3be47315ff9368d5d7679e\", \"audit\": \"d9e0a39f4f4f0057bf2e2f78a9fee579fc8e2416b6410a9f37e99912143d91e0\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nasa-cutoff-calibration-python312.json",
+    "original_sha256": "336338a50b2d96a9b5d534a33c13dbb02baf4d118e930191f6e1098dbacf0b69",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/storage-density/successors/nasa-cutoff-calibration-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "5212221df0d744c09ada43279116def83b422a43943b39c50d533ad05a721d3c"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"cells\": 8, \"discharges\": 400, \"fit_gains\": 96, \"cutoff_roles\": 6400}, \"scientific_sha256\": {\"study\": \"83d90c2f79d20950b2d699c7fb02622b3c2c1ac18e3be47315ff9368d5d7679e\", \"audit\": \"d9e0a39f4f4f0057bf2e2f78a9fee579fc8e2416b6410a9f37e99912143d91e0\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nasa-cutoff-energy-development.json",
+    "original_sha256": "ca7e1437ed3ba9bf27f3ec025183fbbb398dfebc9f968fb903c2aaf5359cc958",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/storage-density/successors/nasa-cutoff-energy-v1/tests"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/storage-density/successors/nasa-cutoff-energy-v1/tests"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nasa-cutoff-energy-first.json",
+    "original_sha256": "6dee816a2d5ba124353c4c29fa4b05cb518fcaddd5e868782d12912e40b8aefb",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/storage-density/successors/nasa-cutoff-energy-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "7dc460f317f3723f789f573f3475a39652ca746df4a1f0069d37a43da656eb63"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"cells\": 8, \"discharges\": 400, \"recorded_samples\": 163428, \"model_cutoff_roles\": 4800}, \"scientific_sha256\": {\"study\": \"9b12440d4bf27f6fb4168f7bb409746ec54a02d619433a4c7c0cb2adbbde1d36\", \"audit\": \"bf708c4c091b897070e2999c96e53d91c69095aaabe3a4ec003074c5a777171a\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nasa-cutoff-energy-native.json",
+    "original_sha256": "6fd05e58a4da6b721b99d5ae9a41f6e2dc0a2a1f3b9044c2302b337f5f2a07d7",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.235s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.190s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'status': 'PASS', 'stage': 'pilot', 'scheduled_count': 8}\n{'status': 'PASS', 'stage': 'main', 'scheduled_count': 816}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "scripts.verify"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.129s\n\nOK\n",
+          "stdout": "{\n  \"status\": \"PASS\",\n  \"unit_tests\": 25,\n  \"replay\": [\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"pilot\",\n      \"scheduled_count\": 8\n    },\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"main\",\n      \"scheduled_count\": 816\n    }\n  ],\n  \"main_status_counts\": {\n    \"feasible\": 632,\n    \"infeasible\": 184,\n    \"invalid_input\": 0\n  },\n  \"main_rows_independently_accounted\": 816,\n  \"maximum_normalized_decimal_residual\": 4.092728e-13,\n  \"v1_to_current_numerical_outcomes_unchanged\": true,\n  \"fnd01_envelopes\": 31,\n  \"contract_payload_tamper_rejected\": true,\n  \"report_table_figure_exact\": true,\n  \"provider_calls\": 0,\n  \"fresh_installation\": false\n}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nasa-cutoff-energy-python311.json",
+    "original_sha256": "4b6591b6628814e5354f4771a41bdbc8fe454e6c338958c689b861c22ab609cb",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/storage-density/successors/nasa-cutoff-energy-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "7dc460f317f3723f789f573f3475a39652ca746df4a1f0069d37a43da656eb63"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"cells\": 8, \"discharges\": 400, \"recorded_samples\": 163428, \"model_cutoff_roles\": 4800}, \"scientific_sha256\": {\"study\": \"9b12440d4bf27f6fb4168f7bb409746ec54a02d619433a4c7c0cb2adbbde1d36\", \"audit\": \"bf708c4c091b897070e2999c96e53d91c69095aaabe3a4ec003074c5a777171a\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nasa-cutoff-energy-python312.json",
+    "original_sha256": "b2253ca6a042c3af63d877408431d1360729251b076a0665226cd27d94bacf87",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/storage-density/successors/nasa-cutoff-energy-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "7dc460f317f3723f789f573f3475a39652ca746df4a1f0069d37a43da656eb63"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"cells\": 8, \"discharges\": 400, \"recorded_samples\": 163428, \"model_cutoff_roles\": 4800}, \"scientific_sha256\": {\"study\": \"9b12440d4bf27f6fb4168f7bb409746ec54a02d619433a4c7c0cb2adbbde1d36\", \"audit\": \"bf708c4c091b897070e2999c96e53d91c69095aaabe3a4ec003074c5a777171a\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nasa-thermal-transfer-development.json",
+    "original_sha256": "8666a7cc98d0ce76dc33f42fdf98e0aa5e3b4bc513901b03ff82d379ff0b0482",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/storage-density/successors/nasa-thermal-transfer-v1/tests"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.025s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/storage-density/successors/nasa-thermal-transfer-v1/tests"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.023s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nasa-thermal-transfer-first.json",
+    "original_sha256": "e43487d91fe1ff6fe432a2af505472691b8407cd1b6b9fcc642f957c2f884a5d",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/storage-density/successors/nasa-thermal-transfer-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "720e550e9406b2a1a743137c836dadb44940d435a725d0bbd1fd0c59cd150909"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"cells\": 8, \"source_discharges\": 400, \"recorded_samples\": 163428, \"calibration_roles\": 16, \"scored_model_roles\": 48, \"forecast_comparisons\": 978168}, \"scientific_sha256\": {\"study\": \"89b0e6c693333d523d6c5ec47b6e265a2da137a02eac6a781f3ade4eab5d1438\", \"audit\": \"d1364d0a9de66a8106a4bbb2218d05cfade6b6803d8f3de99894cf6fa19427e3\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nasa-thermal-transfer-native.json",
+    "original_sha256": "62a6486b38de12283a6fd5d16e346cadfef27d9eb60d5de975866760554f44b1",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.192s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.178s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'status': 'PASS', 'stage': 'pilot', 'scheduled_count': 8}\n{'status': 'PASS', 'stage': 'main', 'scheduled_count': 816}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "scripts.verify"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.225s\n\nOK\n",
+          "stdout": "{\n  \"status\": \"PASS\",\n  \"unit_tests\": 25,\n  \"replay\": [\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"pilot\",\n      \"scheduled_count\": 8\n    },\n    {\n      \"status\": \"PASS\",\n      \"stage\": \"main\",\n      \"scheduled_count\": 816\n    }\n  ],\n  \"main_status_counts\": {\n    \"feasible\": 632,\n    \"infeasible\": 184,\n    \"invalid_input\": 0\n  },\n  \"main_rows_independently_accounted\": 816,\n  \"maximum_normalized_decimal_residual\": 4.092728e-13,\n  \"v1_to_current_numerical_outcomes_unchanged\": true,\n  \"fnd01_envelopes\": 31,\n  \"contract_payload_tamper_rejected\": true,\n  \"report_table_figure_exact\": true,\n  \"provider_calls\": 0,\n  \"fresh_installation\": false\n}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nasa-thermal-transfer-python311.json",
+    "original_sha256": "49086a980d626fba4db302e43e1500c47cfb813a44fe98e94c7d7d529126a2b9",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/storage-density/successors/nasa-thermal-transfer-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "720e550e9406b2a1a743137c836dadb44940d435a725d0bbd1fd0c59cd150909"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"cells\": 8, \"source_discharges\": 400, \"recorded_samples\": 163428, \"calibration_roles\": 16, \"scored_model_roles\": 48, \"forecast_comparisons\": 978168}, \"scientific_sha256\": {\"study\": \"89b0e6c693333d523d6c5ec47b6e265a2da137a02eac6a781f3ade4eab5d1438\", \"audit\": \"d1364d0a9de66a8106a4bbb2218d05cfade6b6803d8f3de99894cf6fa19427e3\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/nasa-thermal-transfer-python312.json",
+    "original_sha256": "8a80325c0c439022a123f4d9d2c838b035e36544829740e66a55d4428c4a1061",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/storage-density/successors/nasa-thermal-transfer-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "720e550e9406b2a1a743137c836dadb44940d435a725d0bbd1fd0c59cd150909"
+          ],
+          "cwd": "storage-density",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"cells\": 8, \"source_discharges\": 400, \"recorded_samples\": 163428, \"calibration_roles\": 16, \"scored_model_roles\": 48, \"forecast_comparisons\": 978168}, \"scientific_sha256\": {\"study\": \"89b0e6c693333d523d6c5ec47b6e265a2da137a02eac6a781f3ade4eab5d1438\", \"audit\": \"d1364d0a9de66a8106a4bbb2218d05cfade6b6803d8f3de99894cf6fa19427e3\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "study": "en02/m50-admissible-rest-curves/1.0.0",
+  "parent_receipt_sha256": "dffcf1e8db685c7cc1f208561980360b4112bd7fe4fb6b0f08f48b0be56a0bde",
+  "cells": ["02", "03", "04"],
+  "placement_arms": ["fixed_training_coordinates", "all_training_coordinates"],
+  "maximum_halfwidth_mV": "500",
+  "bracket_width_mV": "1/1024",
+  "scope": "Retain the Warwick cell folds, charge integration, finite droop and origin span. First minimize the held-out voltage halfwidth over all training-compatible curves at the earlier minimum training allowance. Then minimize the training halfwidth permitting the inherited GITT test allowance. Require all test charges to lie between two training charges. Compare the fixed training alignment to all admissible training alignments. Curves and test coordinates in attaining witnesses are conditional compatibility fits."
+}

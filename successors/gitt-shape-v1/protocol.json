@@ -1,0 +1,30 @@
+{
+  "version": "en02/gitt-shape/1.0.0",
+  "question": "What exact uniform monotone-concave shape distances and positive-spectrum local-closure exclusions follow on every recovered NMC rest run?",
+  "registration": "Freeze before first complete new shape/quartet matrix. All source values and prior760pair outcomes exposed. Retrospective conditional model-class study;no independent specimen,empirical holdout or external preregistration.",
+  "sources": {
+    "producer": {"path": "successors/gitt-recovery-v1/results/study.json", "sha256": "c6c0934eb21608356a8b9d35a43c97a79b0b7eed6179da284f954914ad1e2da7"},
+    "source_table": {"path": "successors/gitt-recovery-v1/results/source-rows.csv.gz", "sha256": "59b23dbb22723fda49c1cd347b3cdbad0b2c3f2ad1a3aa8f80d3e303f91f326c"},
+    "quartet_primary": {"path": "successors/quartet-moment-v1/model.py", "sha256": "ccc8264d05aa14fed8decaa28c2be498f5a13875fcf0bf08952e7cad27520a61"},
+    "quartet_audit": {"path": "successors/quartet-moment-v1/audit.py", "sha256": "c868d693c6c8944024378f94e720a74c00cefdcabcb94cb9b6919a190cf83039"},
+    "accepted_normalization_freeze": {"path": "successors/quartet-moment-v1/normalization-v1.0.1/freeze.json", "sha256": "6f7ee07dcdf7e0ac98e35cd3d4829f96d05d2e856369303f017bc90f13d44cf0"}
+  },
+  "source_labels_minutes": [4,8,10,16,32],
+  "expected_rows": [12480,21603,26135,39805,76297],
+  "source_rows": 176320,
+  "expected_rest_runs_per_trace": 38,
+  "orientations": [1,-1],
+  "uniform_voltage_error_budgets_V": ["0","1/10000","1/1000","1/100"],
+  "source_index_strides": [1,10,60],
+  "rest_selection": "Every maximal source-order run with abs(recorded I)<=1/100A. Preserve all other source rows,current magnitudes,unequal cadence and unavailable quartets. Strictly increasing exact binary64 timestamps required;no sorting,snapping,interpolation or borrowing across runs. Reconcile boundaries with the accepted producer's offset0windows.",
+  "model": "For each authored orientation s=+1,-1,z(t)=s*V(t)=U-sum A_k exp(-r_k*t),A_k>=0,r_k>0,constant parameters and zero-current/isothermal premise. Such z is nondecreasing and concave. Passivity alone does not guarantee same-sign initial modal amplitudes. Both orientations are sensitivity roles,not inferred physical current polarity.",
+  "shape": "Compute the upper concave hull through the first global maximum and extend constantly to the last time. If H is this nondecreasing concave majorant,epsilon*=max_i(H_i-z_i)/2 and H-epsilon*attains the exact uniform shape-class optimum. A maximum-gap monotonicity or chord dual proves the matching lower. Audit every sample bound,slope and dual equality without importing the hull algorithm.",
+  "quartets": "For every run/orientation/stride and every contained start,require three exactly equal positive source-time differences. Apply the unchanged pinned exact closed-Hausdorff degree2moment box solver to y=-s*V. Both source values and all four budgets scale to integers by their exact denominator LCM;no rounded resolution. Primary uses feasible(),audit uses separate line-intersection decide(). Preserve a complete candidate mask CSV,including -1for unequal clocks.",
+  "decisions": "A run/budget is REFUTED_BY_GLOBAL_SHAPE if epsilon*>budget;otherwise REFUTED_BY_LOCAL_SPECTRUM_CLOSURE if any eligible quartet box is impossible;otherwise SHAPE_COMPATIBLE_SPECTRUM_UNRESOLVED or NO_CLOCK_EXACT_QUARTETS. Local closure compatibility never establishes one global spectrum or finite positive rates. Retain both reasons and any incremental local exclusion beyond the shape gate.",
+  "units": {"source_time": "s", "source_current": "A", "source_voltage": "V", "uniform_shape_error": "V", "source_index_stride": "1", "orientation": "1"},
+  "phase_wall_seconds": 1200,
+  "maximum_report_bytes": 8388608,
+  "maximum_tape_uncompressed_bytes": 33554432,
+  "maximum_tape_compressed_bytes": 8388608,
+  "limits": {"new_measurements": 0, "new_empirical_source_bodies": 0, "budgets_are_calibrated_sensor_uncertainty": false, "physical_current_polarity_identified": false, "passivity_implies_positive_amplitudes": false, "positive_spectrum_global_existence_established": false, "finite_positive_rate_realization_established": false, "R0_RC_diffusion_equilibrium_identified": false, "physical_validation": false, "native_or_consumer_admission": false, "operating_authority": "none"}
+}

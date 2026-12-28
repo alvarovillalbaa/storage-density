@@ -1,0 +1,20 @@
+{
+  "PR_states": 21,
+  "comparisons": 42,
+  "distinct_IAPWS_references": 6,
+  "empirical_validation": false,
+  "finite_dilution_states": 126,
+  "finite_phase_predictions_validated": false,
+  "fit_parameters_changed": false,
+  "independent_checks": 1448,
+  "maximum_finest_epsilon_absolute_log_limit_error": "1.287456224401524211035252160095836554886611011577434724707598E-8",
+  "maximum_signed_relative_error": "-0.1432600583399016172158348403812172144114160633798254491901184",
+  "minimum_signed_relative_error": "-0.6719973176940616527168301246864067957220193445142315101033115",
+  "public_program_checks": 8,
+  "raw_experimental_observations_ingested": 0,
+  "reference_screen_counts": {
+    "OUTSIDE_AUTHORED_20PCT_REFERENCE_SCREEN": 41,
+    "WITHIN_AUTHORED_20PCT_REFERENCE_SCREEN": 1
+  },
+  "status": "PASS_ARITHMETIC_RETAINED_MODEL_DISAGREEMENT"
+}

@@ -1,0 +1,113 @@
+{
+  "study": "en02/m50-fixed-curve-transfer/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "81e35b8b834dd04cd7cf5d9b538c1fcc9a08b0a238611d8892b23125d95d37a0",
+  "source": {
+    "dataset": "https://zenodo.org/records/4032561",
+    "doi": "10.5281/zenodo.4032561",
+    "cells": [
+      "02",
+      "03",
+      "04"
+    ],
+    "landmarks": 24,
+    "parent_receipt": "docs/results/2026/11-27/m50-rest-alignment-verification.json",
+    "parent_receipt_sha256": "e6ebf4c86cc9ba19eab0c8e1af1cee665684057171683da680dc4b713b0a5abc"
+  },
+  "primary": {
+    "phase": "retrospective leave-one-cell-out",
+    "marginal_test_readings_within_bands": 21,
+    "all_test_readings": 24,
+    "partial_support_discharges": 12,
+    "gitt_voltage_reference_mV": "5319877059831375/562949953421312",
+    "origin_span_cap_mAh": "1393777390378341325/54043195528445952",
+    "training_halfwidths_mV": {
+      "02": [
+        "21/20",
+        "21/20"
+      ],
+      "03": [
+        "0",
+        "0"
+      ],
+      "04": [
+        "21/20",
+        "21/20"
+      ]
+    },
+    "conditional_joint_halfwidths_mV": {
+      "02": [
+        "1618625/131072",
+        "809375/65536"
+      ],
+      "03": [
+        "51375/16384",
+        "411125/131072"
+      ],
+      "04": [
+        "9625/4096",
+        "308125/131072"
+      ]
+    },
+    "folds_at_gitt_reference": {
+      "02": false,
+      "03": true,
+      "04": true
+    }
+  },
+  "checks": {
+    "reconstructed_source_rows": 18935,
+    "literal_voltage_witnesses": 24,
+    "focused_tests_per_runtime": 4,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "capture_runtime": "3.12.14",
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 132,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 9044420,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "test-cell label added to training",
+        "false interpolation support",
+        "false voltage-independent prediction"
+      ]
+    },
+    "native_unit_tests": 25,
+    "native_exact_replay_rows": {
+      "pilot": 8,
+      "main": 816
+    },
+    "native_decimal_replay_and_fnd01_python": "3.14.7",
+    "native_fnd01_envelopes": 31,
+    "fresh_installation": false,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/m50-fixed-curve-transfer-v1/freeze.json": "81e35b8b834dd04cd7cf5d9b538c1fcc9a08b0a238611d8892b23125d95d37a0",
+    "successors/m50-fixed-curve-transfer-v1/results/first-attempt.json": "cbc3f2f4006d2b125f6e6d789f2a10558f8586d9cb554d39a497f2dacc229a8d",
+    "successors/m50-fixed-curve-transfer-v1/results/study.json": "cee63232d9fec56a2c2dd80907729f8e4454630512f7952f7e7201ef9d875025",
+    "successors/m50-fixed-curve-transfer-v1/results/audit.json": "7a52ec20c41f570bfabadd9bfcfe3d33d6910c37e314b0e7c6ea585ce0020f00",
+    "successors/m50-fixed-curve-transfer-v1/results/export-manifest.json": "8f0f77d5ca816c2881930147de59cb50dced87bd7d092d45ff61019b53e6cf43",
+    "docs/results/2026/11-27/m50-fixed-curve-transfer-findings.md": "674a22390ab7b5ed2fd42644f5bc70aebfc1d893fa8a020e78bceefd9382564a"
+  },
+  "evidence_boundary": "The three archived cells are individually withheld from each fit. All were used in the earlier compatibility analysis. Prediction ranges are conditional on partial interpolation support. The joint score infers held-out origins from their voltages. A separately acquired matched GITT campaign and direct starting-SOC evidence remain open."
+}

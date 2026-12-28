@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "study": "en02/m50-energy-recovery/1.0.0",
+  "sources": {
+    "chen_doi": "10.5281/zenodo.4032561",
+    "chen_license": "CC BY 4.0",
+    "publisher_files_verified_by_bytes_md5_and_sha256": 3,
+    "parent_freeze_sha256": "0c2e39b2a3fd08eb7d16c2b8b9ef6f2c2d701c62050c004ec5c1319a886f1b17",
+    "parent_result_sha256": "50cb3727028cdd7541104c97df3850444b52f53b1efe1c33e599e4bff6246d49",
+    "pv_comparator_version": "en03/pv-matched-service/1.0.0",
+    "pv_freeze_sha256": "62d3fdea47461f8e32e7b82fd646c444082957c28beb97d054947de20336b28d",
+    "pv_result_sha256": "be1b72acbc4b2b8feaa7299f65eb3ecdc7de6dc838a49e3919e2a96578b67fc1"
+  },
+  "freeze": {
+    "path": "successors/m50-energy-recovery-v1/freeze.json",
+    "sha256": "1d4fae580a73677ee6de910e94484330997fd06f412f1b682b618930dad20f77"
+  },
+  "first_attempt": {
+    "path": "successors/m50-energy-recovery-v1/results/first-attempt.json",
+    "sha256": "a5665c2af0db2c52cc5acff406aa9ef91b40d2a96280ad3415044700cc7a7d5d"
+  },
+  "result": {
+    "path": "successors/m50-energy-recovery-v1/results/study.json",
+    "sha256": "58d86091d3ada80f6a8fecfc592ffc034edaf125697e495ed9a1af2992117caf",
+    "full_discharge_traces_reconciled_to_prior": 12,
+    "complete_discharge_subsequent_recharge_sequences": 9,
+    "missing_return_sequences": 3,
+    "independently_reconciled_active_intervals": 9905,
+    "current_ordering_agrees_with_cycler_counters": true,
+    "heldout_predictions": 9
+  },
+  "checks": {
+    "focused_unit_tests_passed": 3,
+    "owner_unit_tests_passed": 25,
+    "workspace_unit_tests_passed": 18,
+    "owner_study_replay": {"pilot_attempts": 8, "main_attempts": 816, "status": "PASS"},
+    "owner_git_diff_check": "PASS",
+    "gitless_cross_repository_export": {
+      "files": 19,
+      "bytes": 2410384,
+      "capture_python": "3.12",
+      "replay_python": "3.11.16",
+      "socket_and_dns_probes_denied": 2,
+      "result_byte_identical": true,
+      "wrong_external_pin_and_changed_source_rejected": true
+    }
+  },
+  "scope": "Cell-terminal discharge-to-subsequent-charge ratio from the logged active intervals under the recorded procedure. Exact stored-energy closure, pack conversion, auxiliary loss, lifetime and population transfer require independent evidence."
+}

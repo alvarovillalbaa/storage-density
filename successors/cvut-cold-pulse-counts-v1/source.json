@@ -1,0 +1,23 @@
+{
+  "article": "https://doi.org/10.1007/s00706-026-03469-y",
+  "article_pdf": "https://link.springer.com/content/pdf/10.1007/s00706-026-03469-y.pdf",
+  "figure_3": "https://link.springer.com/article/10.1007/s00706-026-03469-y/figures/3",
+  "data_release": "https://zenodo.org/records/17459188",
+  "workbook_roles": "https://zenodo.org/records/17459188/files/RMF-VZ1_044_021_CVUT_S.txt?download=1",
+  "license": "CC BY 4.0",
+  "evidence": "Counts and timing as reported in the published article, with workbook names and published MD5 pins from the dataset index. Raw workbook measurement rows are pending.",
+  "configured_current_A": 200,
+  "configured_pulse_s": 3,
+  "initial_rest_s": 30,
+  "between_pulses_rest_s": 300,
+  "pack_cutoff_V": "42/5",
+  "rows": [
+    {"temperature_C": -15, "configuration": "sodium_16V", "count": [0, 1], "file": "VZ1_044_021_CVUT_D_0001_v1.xlsx", "published_md5": "0d04ab461817bef013766db23b8089be"},
+    {"temperature_C": -5, "configuration": "sodium_16V", "count": [31, 31], "file": "VZ1_044_021_CVUT_D_0002_v1.xlsx", "published_md5": "694003f1d8dafed9c80344801a89be17"},
+    {"temperature_C": -15, "configuration": "sodium_14.4V", "count": [0, 1], "file": "VZ1_044_021_CVUT_D_0006_v1.xlsx", "published_md5": "140b7c5ac2bf3c30c3ae392de23e1f4c"},
+    {"temperature_C": -5, "configuration": "sodium_14.4V", "count": [14, 14], "file": "VZ1_044_021_CVUT_D_0007_v1.xlsx", "published_md5": "1f19319b01b227bfc5741ef7e95f2bed"},
+    {"temperature_C": -15, "configuration": "lead_14.4V", "count": [11, 11], "file": "VZ1_044_021_CVUT_D_00011_v1.xlsx", "published_md5": "6fd8c78fe0f4787da88817ac8378f6d7"},
+    {"temperature_C": -5, "configuration": "lead_14.4V", "count": [24, 24], "file": "VZ1_044_021_CVUT_D_00012_v1.xlsx", "published_md5": "7d1a2f50104c1053626673078bc86ddd"}
+  ],
+  "transcription_note": "The article text on page 891 gives exact counts at minus 5 C and for lead at minus 15 C. Its first-pulse failure description leaves [0,1] full sodium pulses in the count ledger. Voltage values in configuration names identify the charging regimes."
+}

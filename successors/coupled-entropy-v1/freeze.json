@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "38965fa427a6a33152af8308e8be8a24bf1515f9dd4d16d5ab75fca45ebc7e7a",
+    "audit.py": "b21e288246736954a4848cfc839d6c6c847de668de4969cbcf2ecca1b75c7588",
+    "kernel.py": "48a2ecb5baac6d209373a3eb3e1e8378bfaaa9593828779737087a2b4b3423ea",
+    "protocol.json": "700c3042c77752ea9e7c06258bf8e0924f89178091b0c918d18bc1bb105668f0",
+    "record.py": "cebc2aeaf48ff54bea5d75ffbab6cbd5a80d472dac8dbbc415e2d872030523b8",
+    "reference.md": "40d396316ec94a561d926f891f7b0cd1d1b9ce3a6fba8b63612b5245994f1db2",
+    "source-binding.json": "21c4065e30995332a8515e0bffec0f2fdbacbd92df339385d86d5d20dd6a99eb",
+    "source-review.json": "f09803e28482a715c48745cc73e22a2172453910c6c2e4fc746d3766b8c119f3",
+    "study.py": "4b2cccf0c4f0912b03a635948e3e84e2eaa806b412b3f0b3d4745c48e3240e03",
+    "tests/test_coupling.py": "5103a114fbde88b4169543c084d38fbd0eaa0891bb29014ddafd34b4aeda548c"
+  },
+  "parent_outcomes_exposed": true,
+  "recorded_at": "2026-11-21T08:15:30.599354+00:00",
+  "version": "en02/coupled-entropy/1.0.0"
+}

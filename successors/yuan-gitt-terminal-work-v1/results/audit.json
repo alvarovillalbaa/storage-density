@@ -1,0 +1,15 @@
+{
+  "archival_records_checked": 3938544,
+  "maximum_trapezoid_error": {
+    "absolute_mWh": "23458697894422343/500000000000000000000",
+    "logged_mWh": "29642768888889/2500000000000",
+    "member": "additional_cells_30minrest/15_20C_1h30min_20260507_1454.csv",
+    "pulse_end_row": 214076,
+    "trapezoid_mWh": "5928577236475694422343/500000000000000000000"
+  },
+  "partial_or_exact_cut_rows": 78,
+  "pulse_samples_integrated": 1411624,
+  "pulses_checked": 400,
+  "status": "PASS",
+  "study_sha256": "a8efe5722a80516ddd90de99ee22442d7c382b339b4303eb217ddec53034fc3d"
+}

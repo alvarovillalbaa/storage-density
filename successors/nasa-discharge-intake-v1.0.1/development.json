@@ -1,0 +1,23 @@
+{
+  "fixture_scope": "Distinct synthetic endian/small-tag/compressed/struct/cell/complex/truncation/shape matrices;analytic constant and linearly varying V/I energy,first crossings,signed current,invalid traces and independent primitive scalar decoding.",
+  "format_probes_are_new_physical_validation": false,
+  "new_dependencies_or_environments": 0,
+  "preseal_unit_failures": [],
+  "registered_quality_capacity_energy_runs": 0,
+  "runtimes": [
+    "Python 3.12.14",
+    "Python 3.11.16"
+  ],
+  "source_format_probes": [
+    "schema-probe.json",
+    "schema-probe-discharge.json"
+  ],
+  "stage": "before first scientific seal",
+  "test_results": [
+    "PASS31",
+    "PASS31"
+  ],
+  "test_sha256": "f1ab587ab0993d67025a6a870cbac3845fc5bf5b5ce0c1de494e6bd0f56df208",
+  "tests_per_runtime": 31,
+  "version": "en02/nasa-discharge-intake/1.0.1"
+}

@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "exit_code": 0,
+      "runtime": "3.12.14",
+      "seconds": 22.893,
+      "stderr": ".............\n----------------------------------------------------------------------\nRan 13 tests in 22.793s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "evidence": "direct tool command fc1468 / completion 1b13e4; final Hessian-overlap assertions included",
+      "exit_code": 0,
+      "runtime": "3.11.16",
+      "stderr": ".............\nRan 13 tests in 21.315s\nOK\n",
+      "stdout": ""
+    }
+  ],
+  "corrections_before_freeze": [
+    "Affine b=bW+(bO-bW)*x avoids spurious zero denominator from interval dependence",
+    "Test expected entropy uses exact copy_negate, avoiding ambient Decimal precision",
+    "Indeterminate outcomes carry null candidate global bound; complete certificates only carry numeric gap",
+    "Checker enforces known status, registered resources and complete certified tree visit count"
+  ],
+  "development_failure_preserved": "docs/results/2026/11-18/binary-global-development-failure-01.json",
+  "empirical_validation": false,
+  "fixtures": "T1 exact rational arithmetic and partition; T2 ideal excluded-volume analytic free energy, with invented unit constants distinct from all registered fluids.",
+  "new_environment_or_dependency": false,
+  "registered_case_evaluations_before_freeze": 0,
+  "stage": "preseal",
+  "tests_per_runtime": 13,
+  "version": "en02/binary-global/1.0.0"
+}

@@ -1,0 +1,72 @@
+{
+  "all_independent_nonlinear_solves_rerun": true,
+  "canonical_outputs_modified": false,
+  "denials": 7,
+  "pristine_baseline_checks": 556,
+  "registered_forgeries": [
+    {
+      "denied": true,
+      "errors": [
+        "two_active_fugacity_equalities",
+        "two_active_fugacity_equalities",
+        "independent_Z",
+        "independent_partial_coefficients",
+        "independent_partial_coefficients",
+        "independent_Z",
+        "independent_partial_coefficients",
+        "independent_partial_coefficients",
+        "independent_Z",
+        "independent_partial_coefficients",
+        "independent_partial_coefficients",
+        "two_solver_compositions"
+      ],
+      "forgery": "liquid_composition_forged"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "factor_decomposition",
+        "factor_sum_readback"
+      ],
+      "forgery": "mixed_vapor_correction_erased"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "independent_apparent_source_like_k_Pa"
+      ],
+      "forgery": "apparent_Henry_value_forged"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "exact_constructed_phase_totals",
+        "exact_constructed_species_balance",
+        "hydrogen_absent"
+      ],
+      "forgery": "hydrogen_injected"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "complete_six_cases"
+      ],
+      "forgery": "coexistence_case_omitted"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "unsupported_claim:source_original_reduction_reproduced"
+      ],
+      "forgery": "original_source_reproduction_claimed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "unsupported_claim:global_phase_equilibrium_certified"
+      ],
+      "forgery": "global_phase_certificate_claimed"
+    }
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,10 @@
+{
+  "study": "en02/hakadi-sodium-cutoff-skew/1.0.0",
+  "parent_freeze_sha256": "a76bfcd7683dec886a50e234593401812121dacb9a3daa9791a22fd7c0bbe496",
+  "parent_study_sha256": "c33f2b19597eccf057abdfcb0685c3a0af9dea246ea251114953a6aac22a6487",
+  "parent_audit_sha256": "06e99ff035d29f45eb0d171ca03b93f6860ea600c2f33db989ffb5a76f44671f",
+  "nominal_ticks": [20500, 25000, 27000, 30000, 32000],
+  "registration": "Follow-up registered after the coupled shared-versus-independent result and before calculating the differential cutoff boundary.",
+  "primary": "Find the exact infimum of the differential cutoff allowance permitting a nonpositive coupled contribution margin, with individual effective offsets still in plus/minus 25 mV. Resolve attainment at the boundary and retain a concrete failing pair.",
+  "scope": "A calibration sensitivity for the same four discharge histories. No additional observations, calibrated offset model or intervention limits."
+}

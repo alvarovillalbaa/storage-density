@@ -1,0 +1,9 @@
+{
+  "study": "en02/complete-composition-path/1.0.0",
+  "parent_verification_sha256": "4ad104fb955d877b23f5021a62c54ba41b39c393ea679cdd831d2cc5c33ca5b7",
+  "minimum_composition_bins": 16,
+  "expected_complementary_pairs": 10,
+  "expected_views": 147,
+  "expected_grid_rows": 1470,
+  "comparison": "Predecessor, same revised quadrature with no minimum subdivision, and full composition span with the registered minimum subdivision"
+}

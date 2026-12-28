@@ -1,0 +1,25 @@
+{
+  "archive_member_metadata_for_undecoded_files_previously_visible": true,
+  "global_prior_exposure_ruled_out": false,
+  "locally_exposed_before_model_design": [
+    "B0025",
+    "B0026"
+  ],
+  "locally_undecoded_before_fit_seal": [
+    "B0027",
+    "B0028"
+  ],
+  "model_references_read": [
+    "https://docs.pybamm.org/en/v25.12.0/source/api/models/equivalent_circuit/thevenin.html",
+    "https://docs.pybamm.org/en/v25.12.0/_modules/pybamm/models/submodels/equivalent_circuit_elements/rc_element.html"
+  ],
+  "new_sensor_calibrations": 0,
+  "new_source_downloads": 0,
+  "observed_at_UTC": "2026-11-18T08:22:47.406972+00:00",
+  "raw_package_sha256": "7fa159be0c4e78d97233ef777587f46270d1389b5d8a21d33c6e7573a8c8e3b8",
+  "reference_scope": "OCV/resistor/RC hierarchy and first-order RC ODE;PyBaMM not installed or executed. Current-conditioned proxy and all fitting/diagnostics are defined here.",
+  "schema_version": "en02-nasa-voltage-model-source-audit/1",
+  "source_histories_independent_experimental_batches": false,
+  "source_license": "Not specified in NASA portal;local research only,no redistribution rights inferred.",
+  "source_stage": "../nasa-discharge-intake-v1.0.1"
+}

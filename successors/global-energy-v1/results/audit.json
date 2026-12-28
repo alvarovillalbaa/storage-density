@@ -1,0 +1,24 @@
+{
+  "all_integer_coefficients_reconstructed": true,
+  "all_reachable_Bellman_states_reconstructed": true,
+  "exact_global_minimizer_identified": false,
+  "formal_proof_checker": false,
+  "freeze_sha256": "004ff4de4b00c213108c15a3483a985a367faa90cbd0a5b6d84e18c18ac0bfa7",
+  "physical_validation": false,
+  "primary_modules_imported": false,
+  "shared_variational_theory_and_parent_enclosures": true,
+  "status": "PASS",
+  "study_sha256": "dd467f5a48baec607494ea05e7ad2d945deb1f6207b80dcb571ac89494140025",
+  "summary": {
+    "Bellman_finite_states": 9773600,
+    "Bellman_level_digests": 532,
+    "bulk_only_rows": 0,
+    "coercive_rows": 57,
+    "eligible_profiles": 19,
+    "new_measurements": 0,
+    "parent_cards": 42,
+    "relaxation_rows": 57,
+    "source_family_refusals": 23
+  },
+  "version": "en02/global-energy/1.0.0"
+}

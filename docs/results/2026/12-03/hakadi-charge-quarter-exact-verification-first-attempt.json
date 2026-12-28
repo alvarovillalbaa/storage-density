@@ -1,0 +1,10 @@
+{
+  "error": "OSError: [Errno 28] No space left on device",
+  "exit_code": 1,
+  "failure_point": "Printing the completed verifier result to a redirected temporary file",
+  "freeze_sha256": "98253038ac52a7548b9a87cc7138273e0936cfaaf7f019f125ed78eeb327eec4",
+  "receipt_bytes_on_readback": 0,
+  "stage_on_readback": "removed",
+  "status": "receipt_write_failed",
+  "study_sha256": "39ec08698005908608b353baf21bc7fdf898c8598ed68551e31813889c398c52"
+}

@@ -1,0 +1,12 @@
+{
+  "automatic_approval_result": "Rejected: cannot ask for escalated permissions with sandbox_approval=false",
+  "earlier_results_or_scientific_sources_changed": false,
+  "escalated_command": "curl -I --max-time30 official NASA S3 archive",
+  "new_cell_source_values_decoded": 0,
+  "ordinary_command": "curl -sS -I --max-time30 official NASA S3 archive",
+  "ordinary_exit_code": 6,
+  "ordinary_stderr": "curl: (6) Could not resolve host: phm-datasets.s3.amazonaws.com",
+  "schema_version": "new-cell-transfer-access/1.0.0",
+  "source_payload_transferred_bytes": 0,
+  "status": "SOURCE_ACQUISITION_PENDING"
+}

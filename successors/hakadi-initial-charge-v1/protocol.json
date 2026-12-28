@@ -1,0 +1,12 @@
+{
+  "study": "en02/hakadi-initial-charge/1.0.0",
+  "parent_receipt_sha256": "c643d8e110d20af691daaddec9a5cc11f8c445c7e8d9ad5fb0b6c36ecf8edebb",
+  "parent_method_sha256": "a76bfcd7683dec886a50e234593401812121dacb9a3daa9791a22fd7c0bbe496",
+  "parent_study_sha256": "c33f2b19597eccf057abdfcb0685c3a0af9dea246ea251114953a6aac22a6487",
+  "shift_allowances_mAh": [0, 10, 25, 50, 100],
+  "maximum_shift_uAh": 100000,
+  "resolution_uAh": 1,
+  "signed_alignment": "Advance the origin of at most one trace by a nonnegative charge within the allowance while retaining the measured remaining portions.",
+  "endpoint_metrics": ["total_loss", "charge_reach_dominance"],
+  "registration": "After the inherited cutoff experiment and before the initial alignment comparison. No SOC calibration is assumed."
+}

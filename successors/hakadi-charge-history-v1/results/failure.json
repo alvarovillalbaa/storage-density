@@ -1,0 +1,10 @@
+{
+  "study": "en02/hakadi-charge-history/1.0.0",
+  "freeze_sha256": "6a52a0ca0166e0a38e26be5ba251a4df0e84d82026ccfe0370e5bd42d88ca3c0",
+  "status": "failed",
+  "action": "capture",
+  "exit_code": 1,
+  "completed_cases": 0,
+  "exception": "TypeError: evaluate() takes 5 positional arguments but 6 were given",
+  "deviation": "The adapter passed the zero-radius current tolerance as a positional argument. The inherited evaluator reads it from its plan. The successor corrects only the adapter interface."
+}

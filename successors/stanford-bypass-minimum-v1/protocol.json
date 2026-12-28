@@ -1,0 +1,10 @@
+{
+  "version": "en02/stanford-bypass-minimum/1.0.0",
+  "dataset_doi": "10.17632/kxsbr4x3j2.2",
+  "parent_receipt_sha256": "7544aaaaba2d549c41e038a29f515ad256b9a5a6496e1ccad59981585680b017",
+  "question": "How much extra converter-input work is guaranteed over the continuous independent readout-bias box?",
+  "cohort": "All 288 arms of the prior sharp work study, using the same archived charge trajectories, guard, converter floors and bypass drops.",
+  "primary": "At 25 mV bias halfwidth and 0.10 V per bypassed cell, report the mean sharp minimum across the 12 strings and the counts with a strictly positive work margin at each converter floor. Compare with the previous lower enclosure. Record zero infima, attainment and previous upper bounds for every arm.",
+  "method": "Use the verified headroom classifications for arms where zero gain is attainable. For guaranteed-gain arms, partition the admissible first-cut charge by connected first-hit windows. Remove every eligible cell at the first cut and move each survivor to its earliest admissible later cutoff. Treat excluded later endpoints as right limits. Evaluate each feasible partition point and the right limit of first times in each feasible open partition span.",
+  "limits": "Exact extremum for archived individual curves at a common charge coordinate with instantaneous permanent bypass and constant assumed voltage loss. Converter dynamics, fixed-power operation, bias distributions and measured connected-pack performance remain open."
+}

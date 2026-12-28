@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "in_memory_only": true,
+  "checks": [
+    {
+      "case": "omitted_model_box",
+      "rejected": true,
+      "reason": "model box omitted or duplicated"
+    },
+    {
+      "case": "duplicate_model_identity",
+      "rejected": true,
+      "reason": "model box omitted or duplicated"
+    },
+    {
+      "case": "duplicated_cell",
+      "rejected": true,
+      "reason": "continuous cover has holes/duplicates"
+    },
+    {
+      "case": "shifted_rectangle_cell",
+      "rejected": true,
+      "reason": "cell leaves rectangle"
+    },
+    {
+      "case": "nonpositive_Henry",
+      "rejected": true,
+      "reason": "invalid Henry interval"
+    },
+    {
+      "case": "unproved_mechanical_slope",
+      "rejected": true,
+      "reason": "unproved branch certificate"
+    },
+    {
+      "case": "false_20percent_pass",
+      "rejected": true,
+      "reason": "descriptive screen forged"
+    },
+    {
+      "case": "forged_global_range",
+      "rejected": true,
+      "reason": "global range differs"
+    },
+    {
+      "case": "dropped_card_alias",
+      "rejected": true,
+      "reason": "original card view omitted"
+    },
+    {
+      "case": "altered_water_root_across_interactions",
+      "rejected": true,
+      "reason": "interaction changed pure-water root proof"
+    }
+  ]
+}

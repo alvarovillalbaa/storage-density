@@ -1,0 +1,124 @@
+{
+  "denial_probes_per_process": 5,
+  "exact_replay": true,
+  "files_sha256": {
+    "docs/results/2026/12-03/lfp-gap-topology-verification.json": "fc833466612f303838ed3a3142d8b07ef2bba741c16e40ae2b6582da4f56ca4c",
+    "docs/results/2026/12-03/lfp-quartic-tolerance-verification.json": "7444313c57321490f5df019229808964d67beefc95cfe893f3d97dd3accfbc14",
+    "docs/results/2026/12-03/lfp-temperature-transfer-initial-verification.json": "7f9057c1bccf28cb824f1f51bd3e06124215ebe445c96aa6aa16fc25f69d11f2",
+    "successors/lfp-gap-topology-v1/README.md": "5781219859b46e878b4853f340beb3ed6716a1b9bc3b3063eaebaef61d17094e",
+    "successors/lfp-gap-topology-v1/audit.py": "eb23d5d12a91610b06fdfa9eef17ee2805d9ee60b2163722e8362fc439a475dc",
+    "successors/lfp-gap-topology-v1/freeze.json": "56acf68da91f8d6493cff9ca8ffd98012c974bb17bd32e0185896fd1aacaf77a",
+    "successors/lfp-gap-topology-v1/protocol.json": "e7f1756e889d4c9c4a202ed9510f623c00e9faf036b5d51c49c7542fb7b5c1ad",
+    "successors/lfp-gap-topology-v1/results/first-attempt.json": "15680b014fda08c90c681ce275cd315923218e90c1bb56ba650abff8e26e3599",
+    "successors/lfp-gap-topology-v1/results/study.json": "1a9181975152fc698cca881a5561a88cbf2ebd6841f89893a5c0663111e998af",
+    "successors/lfp-gap-topology-v1/study.py": "f5a1f2cbfd653bc714a7737d3b9307bf5b9d74194bdc7e18e7fdf5c2b52671e8",
+    "successors/lfp-quartic-tolerance-v1/README.md": "a4bfa48e50ea3c125303458d1f36da6809adf8679a5c2eee91c7996c128df7bc",
+    "successors/lfp-quartic-tolerance-v1/audit_quartic.py": "66c7ea2a3920cc3cc423e0613c0bbc12b4d25ecf0cbe001672e8003717567868",
+    "successors/lfp-quartic-tolerance-v1/freeze.json": "200494e1555c7b9818d66940873c99db96bc9255bce9ce71f93f31d7b0911fa4",
+    "successors/lfp-quartic-tolerance-v1/protocol.json": "c28d22ba93d1dd866ce470c99728f26dfd2218ed804e59b56dbc03978398dc6a",
+    "successors/lfp-quartic-tolerance-v1/results/first-attempt.json": "383533e0a8ca9bb6def79ca96b725acf15a94c958c94ecd73f21d07d1cf239f1",
+    "successors/lfp-quartic-tolerance-v1/results/study.json": "cb745941c239f841c663745b96b3f1dbd049983d5203de7930afcff65ff7412c",
+    "successors/lfp-quartic-tolerance-v1/run_quartic.py": "b497583148e61566ae835ab6f3dd77a18c443401c27abca0f1d2cd7d6b458409",
+    "successors/lfp-temperature-transfer-v1.0.1/README.md": "2b4b588b78ed016afba06379113a59ba415ef336fdac122e49beb0b498ab6ec0",
+    "successors/lfp-temperature-transfer-v1.0.1/audit_peaks.py": "6077791b7f7078473158ceee638828b9783ad1749d3c75cb01f225c5c607b202",
+    "successors/lfp-temperature-transfer-v1.0.1/freeze.json": "54a6ef43f45b11b11091b7f33a19cb077a19f0d8dff144a3140ab2165f45a2e6",
+    "successors/lfp-temperature-transfer-v1.0.1/protocol.json": "6eb8b8cbb4e058f74da39ac63fd4a609e8bb06a7ae710a7861d08c98f66e73f3",
+    "successors/lfp-temperature-transfer-v1.0.1/results/first-attempt.json": "31337e1f1900fc8f3956b81f2d7a5532a8e01c62e568562c7b01982c57d4bfee",
+    "successors/lfp-temperature-transfer-v1.0.1/results/study.json": "e77e3e5a158928960a40da3cc8760541a649839aa32237974eb72a14e54e6a8e",
+    "successors/lfp-temperature-transfer-v1.0.1/run_peaks.py": "9160a5ea66652d65fe9367bcf62264b1bd597f5a788407366b9b6fe5e55a21c0",
+    "successors/lfp-temperature-transfer-v1/README.md": "2bf677be2f829444af360d8def1d5f614cc87b09f45120812b04c5b7be66365e",
+    "successors/lfp-temperature-transfer-v1/audit_temperature.py": "45fae7fa3de8d021a5380f594d975df16ffad93d9282b94d226d987cc6ee35b7",
+    "successors/lfp-temperature-transfer-v1/freeze.json": "632667157dee7e65b730dd4f44b2e0176677213c17c5f1425f04c1d05072a69d",
+    "successors/lfp-temperature-transfer-v1/protocol.json": "509b57c381e1bb3cbac72177e73d784ef8c437632c0312854a5798af5da26eaa",
+    "successors/lfp-temperature-transfer-v1/results/first-attempt.json": "96828e5dd9f8482a3f659fb5f0453d0ee70fd71bef015db382f1372fb7fb65b9",
+    "successors/lfp-temperature-transfer-v1/results/study.json": "0b8e378d3bc91263c2ab9bef2157f7843b26df6206a92e35af35f6353e1bab5e",
+    "successors/lfp-temperature-transfer-v1/run_temperature.py": "c5117ea4390b2f922afc38bcc3ff82fc006824e663b69b69bad349927e1dd30e",
+    "tools/verify_hakadi_alignment_export.py": "8e3cef24d35f82cbbb90fe7f797673a2dc20e8da007f8217fa0cab8676238707",
+    "tools/verify_lfp_gap_topology.py": "17794ea2ca3034cf29fcf5f17e953aeb2f2ea11c68e572baa7f431e7811e837f",
+    "tools/verify_lfp_quartic_tolerance.py": "0570c0d9fba5224841d6b64d9e68f3c30f5127b08b3758b01ca3533a10221fbf",
+    "tools/verify_lfp_temperature_transfer.py": "3c6c0bcd86aa498635660f6fb99ebdb8b034ff3f858d5c54182af7640657e3fa"
+  },
+  "freeze_sha256": "54a6ef43f45b11b11091b7f33a19cb077a19f0d8dff144a3140ab2165f45a2e6",
+  "gitless": true,
+  "independent_audit": {
+    "fits": {
+      "quartic": {
+        "common_rate_intersection": false,
+        "left": {
+          "candidates": 4,
+          "figure6_intersection": true,
+          "positive_domination_margin": "1518522946800537863263213847917409032906785322179416380403019161930287632310813307278017781670888009157863/9199020995448128395436034596228728008240747414852788599179687069684368146432000000000000000000000000000000",
+          "status": "closure_certified"
+        },
+        "right": {
+          "candidates": 3,
+          "figure6_intersection": false,
+          "positive_domination_margin": "27629011924247755555911988687910972871386927060896968198294185820586602070320341739108499631117087720871/574938812215508024714752162264295500515046713428299287448730441855273009152000000000000000000000000000000",
+          "status": "closure_certified"
+        }
+      },
+      "quintic": {
+        "common_rate_intersection": false,
+        "left": {
+          "candidates": 4,
+          "figure6_intersection": false,
+          "positive_domination_margin": "27597368175739092840622444177451210308201380334607/175247201511336122483666015727124480000000000000000",
+          "status": "closure_certified"
+        },
+        "right": {
+          "candidates": 3,
+          "figure6_intersection": false,
+          "positive_domination_margin": "302466773710801044574486074158808151047010270812617/5607910448362755919477312503267983360000000000000000",
+          "status": "closure_certified"
+        }
+      }
+    },
+    "initial_certificate_rechecked": true,
+    "status": "PASS",
+    "study_sha256": "e77e3e5a158928960a40da3cc8760541a649839aa32237974eb72a14e54e6a8e"
+  },
+  "logical_bytes": 1179943,
+  "native_EN02": {
+    "contract_payload_tamper_rejected": true,
+    "fnd01_envelopes": 31,
+    "fresh_installation": false,
+    "main_rows_independently_accounted": 816,
+    "main_status_counts": {
+      "feasible": 632,
+      "infeasible": 184,
+      "invalid_input": 0
+    },
+    "maximum_normalized_decimal_residual": 4.092728e-13,
+    "provider_calls": 0,
+    "replay": [
+      {
+        "scheduled_count": 8,
+        "stage": "pilot",
+        "status": "PASS"
+      },
+      {
+        "scheduled_count": 816,
+        "stage": "main",
+        "status": "PASS"
+      }
+    ],
+    "report_table_figure_exact": true,
+    "status": "PASS",
+    "unit_tests": 25,
+    "v1_to_current_numerical_outcomes_unchanged": true
+  },
+  "payload_bytes_copied": 0,
+  "republished_source_pdf_hashes_verified": true,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 35,
+  "status": "PASS",
+  "study_sha256": "e77e3e5a158928960a40da3cc8760541a649839aa32237974eb72a14e54e6a8e",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "study",
+    "replay": "freeze"
+  }
+}

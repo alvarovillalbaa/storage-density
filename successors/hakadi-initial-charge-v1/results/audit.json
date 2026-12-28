@@ -1,0 +1,11 @@
+{
+  "certified_lower_endpoints": 29,
+  "checked_alignment_limits": 40,
+  "failure_witnesses": 40,
+  "freeze_sha256": "8d9d0865433210c389fcc673efb980ad0ac0ab3ecc8dbe73fa1df35714d29725",
+  "source_samples": 106363,
+  "status": "PASS",
+  "study_sha256": "26d1b6ed46ae49879748dad43e31487024c46ac3445b8317176b4efcfb320b6c",
+  "top_endpoints": 30,
+  "verified_interval_roles": 345000
+}

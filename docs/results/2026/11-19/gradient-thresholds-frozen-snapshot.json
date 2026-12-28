@@ -1,0 +1,65 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 1050,
+      "mtime_ns": "1795127682437841912",
+      "sha256": "bf3f7db990c7b65c005c9bb1225ffa739c8e66d6bc31bbfa29d7bde3fcdcba72"
+    },
+    "audit.py": {
+      "bytes": 1848,
+      "mtime_ns": "1795127682385712316",
+      "sha256": "c37ee2af0c9d36c16a245b8b451808cb9310cbbe38ea234e8ef98b45ae10faf8"
+    },
+    "freeze.json": {
+      "bytes": 1212,
+      "mtime_ns": "1795127817593490732",
+      "sha256": "ed7b088c1622132d2e5ddb89d67bc4c2171199ae291affc8f8b852de1570a763"
+    },
+    "protocol.json": {
+      "bytes": 4451,
+      "mtime_ns": "1795127682403196822",
+      "sha256": "1dac52287b1daf74c8b0f3d7d906d1b5d4d375ffa2929e6737f312f2303d11a2"
+    },
+    "reference.md": {
+      "bytes": 5128,
+      "mtime_ns": "1795127682420331906",
+      "sha256": "9a924baa7f52c769f91b7455fc8572dedf2feb2bf992e1d72e0f832b252db2ff"
+    },
+    "source-binding.json": {
+      "bytes": 216216,
+      "mtime_ns": "1795127817590601314",
+      "sha256": "b2d51caeb6437dffac1e5fdb03c6e75d57c16f44fc74a66acd3a21a24e25cf16"
+    },
+    "study.py": {
+      "bytes": 4004,
+      "mtime_ns": "1795127682367627967",
+      "sha256": "113b06a93256f23f7a17c70723bc38cfc0a2efc2db35bb56a55c3816555f3d30"
+    },
+    "tests/unit/test_thresholds.py": {
+      "bytes": 2898,
+      "mtime_ns": "1795127682490631894",
+      "sha256": "93a902b0b232b45058d463c42ca0b46a4a099ab04c2d17b36a40c1648907f2fa"
+    },
+    "threshold_audit.py": {
+      "bytes": 8509,
+      "mtime_ns": "1795127522674723711",
+      "sha256": "c40879afb7a05aee9e9ed7f8cef0f7334fbcedb7e7271e476c161427c1b54867"
+    },
+    "threshold_inputs.py": {
+      "bytes": 1292,
+      "mtime_ns": "1795127522639241899",
+      "sha256": "1e19d2410262fa6bb555b3f576e3d24d245434a2c0305d027d5ef0ae72473a00"
+    },
+    "threshold_math.py": {
+      "bytes": 3940,
+      "mtime_ns": "1795127522657072411",
+      "sha256": "2ef761674d751f21657ace5f5a657da19e43cc19db814a721d0e6db9402baa20"
+    },
+    "threshold_records.py": {
+      "bytes": 2312,
+      "mtime_ns": "1795127522586595586",
+      "sha256": "d89798f68527dc1fe038482f1007306ddba2171223f13333ed67242ba1999d67"
+    }
+  },
+  "freeze_sha256": "ed7b088c1622132d2e5ddb89d67bc4c2171199ae291affc8f8b852de1570a763"
+}

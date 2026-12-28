@@ -1,0 +1,9 @@
+{
+  "study": "en02/gitt-joint-current/1.0.0",
+  "parent_receipt_sha256": "1cbcddbe4c556610636f148c6c400057d95ffecea637326252cdd72bc393532f",
+  "absolute_offset_span_control_mAh": "25/2",
+  "primary": "Across all three history families and both cap policies, sharply enclose the smallest offset span at the parent's within-file reference rate and the smallest slope-variation rate at a 12.5 mAh offset span. Use one cumulative current path per file with pointwise current bounded by adjacent recorded currents. Preserve 39 windows and five relative offsets. Solve on both directed slope projections.",
+  "witnesses": "For each arm retain the initial offset, corrected charge of every selected window, a block mixing fraction reproducing those charges and one common Lipschitz curve's values inside the slope bands.",
+  "controls": "Check containment in the earlier pairwise intersample lower and trapezoidal upper bounds. Use the exact inverse results to classify the one, two and four times reference budgets at the half-step. Retain source receipt, method, first attempt and result pins.",
+  "scope": "Exploratory reanalysis of the exposed NMC811/graphite full-cell measurements. It strengthens charge-path coherence without new measurements, absolute initial SOC, calibrated current bandwidth, temperature control or electrode-specific interpretation."
+}

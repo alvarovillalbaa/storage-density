@@ -1,0 +1,14 @@
+{
+  "protocol_id": "en02-standard-thermodynamics-v1",
+  "schema_version": "en02/standard-thermodynamics/1.0.0",
+  "question": "What reversible electrical work, thermoneutral energy and reversible heat balance follow from coherent JANAF standard enthalpy/entropy for water formation, with complete consumed-reactant and onboard-only mass ledgers?",
+  "reaction": "H2(g)+0.5O2(g)->H2O(l or ideal-gas reference), one mol water basis,2mol electrons",
+  "domain": "Exactly298.15K,100000Pa standard pressure,unit activities. Pure liquid or hypothetical ideal-gas water reference at those conditions. Gas-water reference is not stable1bar steam operation at298.15K.",
+  "source_policy": "Fixed hash of reference.json, coherent JANAF4thEd online298.15K rows only for Hf/S. Separate NIST WebBook H2/O2 identity-header molar masses with exact water mass closure. Central values, no fabricated uncertainty. Selected facts/citations only, no bulk database copying.",
+  "formulas": ["deltaH=sum(nu*Hf)", "deltaS=sum(nu*S)", "deltaG=deltaH-T*deltaS", "reversible_electrical_work=-deltaG", "enthalpy_release=-deltaH", "reversible_heat_rejection=-T*deltaS=enthalpy_release-reversible_electrical_work", "Erev=-deltaG/(2F)", "Ethermoneutral=-deltaH/(2F)"],
+  "mass_boundary": "Count every consumed H2/O2 reactant even when external. Distinct onboard-only denominator is named explicitly and includes only onboard consumed reactants. H2 always onboard; O2 onboard or external. Full water product mass supplied without a retention/expulsion assumption. No tank, volume, dry hardware, air processing or mission model.",
+  "scheduled_outputs": ["liquid-oxygen-onboard", "liquid-oxygen-external", "ideal_gas-oxygen-onboard", "ideal_gas-oxygen-external"],
+  "checks": ["Independent exact Fraction reaction arithmetic", "Independent JANAF rounded Gf oracle with1J/mol arithmetic display tolerance", "2F and thermoneutral/reversible heat closure", "Exact mass/atom/electron boundary", "Both phases and O2 supply modes", "Private Decimal context unaffected by caller precision", "Reject unsupported T/p/activities/phase/electrons/mass source/nonfinite/source changes", "Original frozen study and prior successor hashes unchanged"],
+  "limits": "Sourced standard-state thermodynamic reference, not empirical battery/fuel-cell performance, reversibility demonstrated in hardware, kinetics, power, storage system density, LH2 feed conditioning, actual air, certification or aircraft feasibility. No source interval, thermal hardware, efficiency or product retention is inferred. Producer imports no portfolio consumer.",
+  "failure_policy": "Freeze source/input contract before first four-output diagnostic. Retain all failures and first outcomes; a scientific correction creates a new version. No favorable case selection or source substitution."
+}

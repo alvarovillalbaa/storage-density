@@ -1,0 +1,16 @@
+{
+  "study": "en02/hakadi-charge-quarter-tolerance/1.1.0",
+  "tolerance_study_sha256": "9048acd46d4f2ac63399f82cfe867a14a6778031c5c0d8c4475bfc2dd0fef8c9",
+  "target_bracket_width_A": "1/1000000",
+  "maximum_subdivisions_per_case": 12000,
+  "outer_current_units_per_A": 1000000,
+  "question": "What is the smallest worst-quarter difference that admits the power-only count at each cap where the 100 microamp condition excluded it?",
+  "seeds": [
+    {"cap_ticks": 40227, "count": 81, "method": "independent_power"},
+    {"cap_ticks": 40650, "count": 80, "method": "independent_power"},
+    {"cap_ticks": 40704, "count": 80, "method": "half_window_support"}
+  ],
+  "method": "Recheck the rational seed starts with both voltage and average terminal-power conditions. Run the pinned predecessor interval solver with a search tolerance equal to the exact seed mismatch plus one microamp. Intersect the interval with the seed upper bound and the verified 100 microamp exclusion. Retain the certified bracket and a rational attaining upper witness when the subdivision budget is exhausted.",
+  "prior_outcomes": "The fixed-threshold study remains the primary result. This adaptive exploratory successor uses its three previously observed exclusions without new specimens.",
+  "audit": "Recompute all seed powers and current means from literal archive rows, then replay the interval proof in the reverse sweep direction."
+}

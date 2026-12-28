@@ -1,0 +1,11 @@
+{
+  "before_first_rate_scoring": true,
+  "files_sha256": {
+    "README.md": "fcb86038f62c42eabab3320c2457866ae7c28e02edd3fd4566d077e59370f337",
+    "protocol.json": "aeab97c2097662998e32bd0fbfe2d09adc443b54c7f849713d9b9758f637a4fb",
+    "run.py": "1a036368697e6f7bf920b6c716dd7ea98e2e4ff6c5a255ef08c4521c8141dbe8",
+    "tests/test_voltage_profile.py": "b13c80cb7938e23880a49a045ecabdff7fe5da7e9ac7d052298e231324669849",
+    "voltage_profile.py": "94852aadbb5cb90a317df84a02f8f9e3c479b891f0b299392fcf9824e7a3b7e0"
+  },
+  "version": "en02/m50-rate-transfer/1.0.0"
+}

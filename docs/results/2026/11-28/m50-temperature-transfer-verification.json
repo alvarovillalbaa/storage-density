@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "study": "en02/m50-temperature-transfer/1.0.0",
+  "date": "2026-11-28",
+  "checkout_head": "1c5ff09917a07c2445f23d378ee9869cae766311",
+  "freeze_sha256": "4b50570c7847cd6246085c17496f12bd180ea3dce35b8b8ff4ce68d944ad6a59",
+  "study_sha256": "cfb27d26d7e58c6efb011e8c4fd462ff7fca50afa19f9f84d089ad03c0babcbd",
+  "source": {
+    "doi": "10.5281/zenodo.4032561",
+    "measured_cells": [
+      "02",
+      "03",
+      "04"
+    ],
+    "anchor_rates_A": [
+      0.5,
+      7.5
+    ],
+    "query_rates_A": [
+      2.5,
+      5
+    ]
+  },
+  "results": {
+    "primary_improved_cells": 3,
+    "primary_met": true,
+    "primary_worst_voltage_errors_mV": {
+      "zero": 28.294909,
+      "donor": 16.704388
+    },
+    "primary_worst_absolute_cumulative_work_errors_mWh": {
+      "zero": 76.32647,
+      "donor": 42.065034
+    },
+    "donor_fits_at_upper_bound": 12,
+    "diagnostic_voltage_target_mV": 10,
+    "donor_queries_meeting_voltage_target": 0
+  },
+  "checks": {
+    "owner_unit_tests_passed": 25,
+    "workspace_unit_tests_passed": 23,
+    "bounded_optima_checked": 24,
+    "query_metric_records_checked": 72,
+    "aligned_cell_knots": 8969,
+    "incorrect_pin_refusals": 2,
+    "export_files": 65,
+    "replay_python": "Python 3.11.16",
+    "audit_python": "Python 3.12.14"
+  },
+  "evidence_scope": "Whole-cell coefficient holdout on three previously exposed specimens. Prediction conditions use measured anchor voltages and query temperatures. Charge support uses measured horizons. Physical temperature calibration and prospective or pack validation remain open.",
+  "files_sha256": {
+    "successors/m50-temperature-transfer-v1/README.md": "7dd7138a3950ad7cde3decc9514f9d9c24c7b70cd9fad37d1e3839a991725ab8",
+    "successors/m50-temperature-transfer-v1/audit_transfer.py": "71db8856b72b7f71d3465c5688a100bd8640a380f35f46d1d94fe5c079c1d6bb",
+    "successors/m50-temperature-transfer-v1/freeze.json": "4b50570c7847cd6246085c17496f12bd180ea3dce35b8b8ff4ce68d944ad6a59",
+    "successors/m50-temperature-transfer-v1/protocol.json": "fbe3a20915453b4bae4a1bbc59c0e37fea62303abe99c6a254778da7f8f71972",
+    "successors/m50-temperature-transfer-v1/results/audit.json": "3e74717e8c1f7b6aaaba3195ae3dc66a1fb399b9a01fa4a78ec01b17bc509288",
+    "successors/m50-temperature-transfer-v1/results/export-manifest.json": "a17692b2ae754657c55aa20d79650b6c9cff9958663e0b754ee9e6d00c876c0a",
+    "successors/m50-temperature-transfer-v1/results/first-attempt.json": "619df2213c5eed9fd183de05c3d3bcc63796497f4a8b891546edc80bd1bc2269",
+    "successors/m50-temperature-transfer-v1/results/study.json": "cfb27d26d7e58c6efb011e8c4fd462ff7fca50afa19f9f84d089ad03c0babcbd",
+    "successors/m50-temperature-transfer-v1/run_transfer.py": "0400db60987a6178ac4d020b3b57f34169c8ef67d5587a231068faa2ecb2774b",
+    "docs/results/2026/11-28/m50-temperature-transfer-findings.md": "2e6e4d29589c24bd99fc96d68f8dd3a845a14362813ff3072a98973b33564f34"
+  }
+}

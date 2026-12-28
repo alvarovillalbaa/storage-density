@@ -1,0 +1,22 @@
+{
+  "version": "en02/new-cell-curl-transport/1.0.1",
+  "scientific_registration_sha256": "369b7c0933f9fee45389f8b038b0f0c49a4151dd8c8ac2debf8bdafbed9e5409",
+  "scope": "Complete the unchanged registered B0045-B0048 four-model transfer using direct public managed curl ranges instead of frozen urllib networking. No source group,model,threshold,decoder,feature or score change.",
+  "registered_source_bytes": 14715108,
+  "registered_compressed_bytes": 14718787,
+  "maximum_data_GETs": 2,
+  "maximum_transfer_bytes": 14719043,
+  "maximum_retained_new_evidence_bytes": 25165824,
+  "maximum_temporary_transfer_bytes": 33554432,
+  "request_wall_seconds": 60,
+  "phase_wall_seconds": 300,
+  "acquisition": "Exclusive first 256-byte local-header range,then exact registered compressed range. HTTPS only,no redirect,no retry,no auth or alternate host. Require206,Content-Range,total,original ETag,Content-Length when present and actual body length;DEFLATE EOF/exhaustion/CRC and original member/README checks before source admission.",
+  "order": "Freeze this transport before new range GETs. Read and bind admitted README plus applicability context before any numerical scientific capture. Preserve all initial outcomes. Execute unchanged evaluate/audit and exact3.11/3.12replays;retain failed diagnostics or parser/domain refusal without post-outcome repair.",
+  "data_policy": "Raw selected package retained once in original stage. No extracted MATor normalized sample copies on disk;compressed transfer/header/cookie files removed after terminal receipt. Existing prior sources/frozen outputs remain untouched. Public access is not inferred redistribution permission or physical authentication.",
+  "models_refitted": false,
+  "new_primary_measurements": 0,
+  "globally_untouched_holdout": false,
+  "physical_parameter_identification": false,
+  "physical_pack_thermal_lifetime_validation": false,
+  "operating_authority": "none"
+}

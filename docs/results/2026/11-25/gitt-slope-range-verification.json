@@ -1,0 +1,45 @@
+{
+  "counts": {
+    "CAPPED_common_extends_zero": 0,
+    "CAPPED_disjoint_zero_equal": 73,
+    "UNCAPPED_common_extends_zero": 73,
+    "UNCAPPED_disjoint_zero_equal": 8,
+    "certified_wider_without_cap": 219,
+    "decisions": 73,
+    "history_fits": 219,
+    "positive_capped_inner_width": 219,
+    "slope_projections": 438
+  },
+  "diffusion_coefficient_identified": false,
+  "files_sha256": {
+    "storage-density/docs/results/2026/11-25/gitt-slope-range-development.json": "039f92a1d1af437ea6b5c434bb19c3cedb7917aefc00f7a408892a564a224630",
+    "storage-density/docs/results/2026/11-25/gitt-slope-range-findings.md": "1952a5c5edba05e6d879736cee2e0fa1da3341bd52434d5b32fd7727485566e7",
+    "storage-density/docs/results/2026/11-25/gitt-slope-range-first.json": "e0c90f3b265c59de0b211c9c977ac13753f18c50b4d8eb3fd33ed0651e6a9c7a",
+    "storage-density/docs/results/2026/11-25/gitt-slope-range-native.json": "bbc026de8c2147d16b632733bbf450fc500b62c2a0312121099484807b51d492",
+    "storage-density/docs/results/2026/11-25/gitt-slope-range-python311.json": "5c1d262dd600568e0180cebd27c4b08e6cd092bf3a03c39d9e38a22eb11a2d54",
+    "storage-density/docs/results/2026/11-25/gitt-slope-range-python312.json": "04f55441dc493bf5ea11f654218ab5224b9d4094847f7413e058aeb623471bac",
+    "storage-density/docs/results/2026/11-25/gitt-slope-range-workspace.json": "7f93b72dd7fde3fcb8a723d2eaeea83b38566dd9a3d991bcdfe5ace638092650",
+    "storage-density/successors/gitt-slope-range-v1/README.md": "77d18c5fe72a614d98750f2dc473c61661a749b20f365b56a8f7378b79503d2a",
+    "storage-density/successors/gitt-slope-range-v1/freeze.json": "c6ee6fdca12847712b740dbbafb732ed3d40b4a9e6b2fe020dfa662fcbe941c7",
+    "storage-density/successors/gitt-slope-range-v1/projection.py": "7fd5232fcc58f554ce8683ffacd0a4a6ea4e8888a25d056639b5a282d89b4d39",
+    "storage-density/successors/gitt-slope-range-v1/projection_audit.py": "215638aec891a6f05b018210772a47dca207d76654254f6f8ab672a8a3670db1",
+    "storage-density/successors/gitt-slope-range-v1/projection_source.py": "a1de332670ec9f8c770b6845cace0030be158e32c8a535f67372cd4ec91b9524",
+    "storage-density/successors/gitt-slope-range-v1/protocol.json": "87d107e8e9fe98eef44deb6790497e6526fe8d9c453418d57b09b09b6339fa3a",
+    "storage-density/successors/gitt-slope-range-v1/results/audit.json": "b7c4bfe2747d3aec771052acc36d4950c9a050fa5965447f5fb3e8ba9f5970c6",
+    "storage-density/successors/gitt-slope-range-v1/results/first-attempt.json": "6e8256eab34884279fd4348c9ab8d370505533db465a0337d1649637fa914146",
+    "storage-density/successors/gitt-slope-range-v1/results/study.json": "3368a0c59c6843c4e00466b6ad8aaacff97e3dd19637f4e177e294636a2615ca",
+    "storage-density/successors/gitt-slope-range-v1/run.py": "35fbd50baccf624b7b526ee2a4a2c538a538f532aae12b70fe4cdcc1011ffad9",
+    "storage-density/successors/gitt-slope-range-v1/tests/test_projection.py": "8ddfc680e74ef46c8486166aad26b53c3bbe17617f934f227d92d3ef301716be"
+  },
+  "freeze_sha256": "c6ee6fdca12847712b740dbbafb732ed3d40b4a9e6b2fe020dfa662fcbe941c7",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 3105,
+  "scientific_sha256": {
+    "audit": "b7c4bfe2747d3aec771052acc36d4950c9a050fa5965447f5fb3e8ba9f5970c6",
+    "study": "3368a0c59c6843c4e00466b6ad8aaacff97e3dd19637f4e177e294636a2615ca"
+  },
+  "status": "PASS"
+}

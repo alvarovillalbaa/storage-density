@@ -1,0 +1,45 @@
+{
+  "study": "en02/stanford-cutoff-atlas/1.0.0",
+  "status": "PASS",
+  "artifacts_sha256": {
+    "successors/stanford-cutoff-atlas-v1/freeze.json": "a8404a9f8a5b0f94e1ff90bf0dfe5ba0b1ffbd92199f2c7390d54c78486280d7",
+    "successors/stanford-cutoff-atlas-v1/results/first-attempt.json": "4e1d67eae44c2c8b08cd7875e6cab3a172bab5a37304aadf11623da2070ae0a9",
+    "successors/stanford-cutoff-atlas-v1/results/study.json": "9e9bcf8584b1960777b18f2c57d69aaabba8edbe6b4dda56f1e50f8cac24e401",
+    "successors/stanford-cutoff-atlas-v1/verify_integer.py": "83769f89573798a5fdf543a39af7eee8d554b43f78776fd537cba0b77a2ea6cb",
+    "successors/stanford-discharge-energy-v1/freeze.json": "592d25e97e58d1dcc6621825fd5a6b8115013dcc23867c9edcd15164effafbdd",
+    "docs/results/2026/11-25/stanford-discharge-energy-first.json": "ca3620e209de1c765fa4b96184674210a2d1b6b5b9c538fae9dcd9735a809851"
+  },
+  "checks": {
+    "workbooks": 72,
+    "exact_segment_integrals_with_independent_simpson_check": 154098,
+    "inherited_first_cutoff_rows_reconciled": 216,
+    "original_group_cutoff_comparisons_reconciled": 12,
+    "voltage_partition_intervals": 333170,
+    "terminal_endpoint_checks": 12,
+    "independent_direct_scan_pair_probes": 396,
+    "independent_integer_tick_partition_intervals": 333170,
+    "independent_integer_tick_pair_states": 999546,
+    "cross_radius_nesting_checks": 633,
+    "complete_pairwise_atlases": 36,
+    "censored_spans": 0,
+    "owner_unit_tests_python_3_12": 25,
+    "focused_unit_tests_per_runtime": 4,
+    "focused_unit_test_runtimes": ["Python 3.11", "Python 3.12"]
+  },
+  "isolated_original_replay_attempts": {
+    "files": 13,
+    "bytes": 3390428,
+    "python_3_12": "The full study exceeded the 280 second process limit before a result comparison.",
+    "python_3_11": "The full study exceeded the 290 second process limit before a result comparison. The focused fixtures and refusal controls completed.",
+    "python_3_11_refusals": ["wrong freeze pin", "repeat capture", "changed parent result", "changed discharge extract", "changed first attempt"],
+    "denied_python_socket_and_dns_probes_per_export": 2
+  },
+  "isolated_independent_reconstruction": {
+    "files": 6,
+    "bytes": 3202543,
+    "runtimes_with_matching_full_state_audit": ["Python 3.11", "Python 3.12"],
+    "denied_python_socket_and_dns_probes_per_runtime": 2,
+    "byte_identical_audit_output": true
+  },
+  "scope": "Observed cell-terminal Wh per listed model kg with exact first-stopping brackets and authored independent cutoff offsets. Instrument uncertainty, independent lots and installed-pack performance remain unverified."
+}

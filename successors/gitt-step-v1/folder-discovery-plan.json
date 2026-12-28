@@ -1,0 +1,5 @@
+{
+  "purpose": "The guessed public-api folders route returned404with177retained bytes. Preserve it. Read the canonical landing HTML to inspect public server-rendered folder identities rather than probing unknown folders or bulk-downloading archives.",
+  "request": {"id":"landing-v2","url":"https://data.mendeley.com/datasets/68rs3d99zc/2","maximum_bytes":1048576},
+  "policy": "One public curl GET,HTTPS/TLS verified,no redirects/retries/authentication,30smaximum,1MiBmaximum. No numerical outcome selected. Metadata/document context only."
+}

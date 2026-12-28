@@ -1,0 +1,9 @@
+{
+  "study": "en02/yuan-gitt-shifted-work/1.0.0",
+  "parent_receipt_sha256": "f6fc9b2b5dab4181bf1b73b60704f1783b768f72c0c31515e2878504609d7f2b",
+  "branch_bias_mV": 5,
+  "primary": "For each of the same ten archived runs, find the longest nonzero interval on the matched charge-depth axis on which the nominal terminal work gap, or its worst case over independent fixed branch offsets, is nonpositive. Record a witness and exact bound for each case. Return zero when every positive-width window is strictly positive.",
+  "support": "Use each type's inherited common support across both runs and directions. Orient charging backward from reversal and discharging forward. Keep the sampled piecewise-linear work curves and check all 40 parent windows.",
+  "certificate": "Independently reconstruct work from the archive. Check the reported witness, the bound at the reported width for all starting positions, and strict positivity at every longer width. Retain exact ties at the limiting width.",
+  "evidence": "Retrospective ten-run analysis. Matched logged charge is the coordinate, with voltage offsets a sensitivity model. No new specimens, common state-of-charge claim, inferred heat, or causal rest effect."
+}

@@ -1,0 +1,58 @@
+{
+  "canonical_outputs_modified": false,
+  "denials": 6,
+  "pristine_baseline_checks": 1448,
+  "reference_cache": "Every independent trace limit and finite-dilution state computed on pristine baseline,then memoized;coverage,units,property,error,screen and proof-limit checks rerun.",
+  "registered_forgeries": [
+    {
+      "denied": true,
+      "errors": [
+        "proof_limits"
+      ],
+      "forgery": "false_experimental_validation_claim"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "unit_conventions"
+      ],
+      "forgery": "GPa_to_MPa_log_convention_forged"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "signed_relative_error",
+        "honest_reference_screen"
+      ],
+      "forgery": "model_error_and_screen_forged"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "all_physical_water_roots",
+        "exact_solvent_control",
+        "exact_solvent_control",
+        "exact_solvent_control",
+        "exact_solvent_control",
+        "exact_solvent_control",
+        "exact_solvent_control"
+      ],
+      "forgery": "physical_water_root_omitted"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "comparison_coverage"
+      ],
+      "forgery": "interaction_comparison_omitted"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "matched_saturation_pressure"
+      ],
+      "forgery": "saturation_pressure_mismatched"
+    }
+  ],
+  "status": "PASS"
+}

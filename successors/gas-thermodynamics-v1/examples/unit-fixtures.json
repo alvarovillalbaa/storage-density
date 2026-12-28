@@ -1,0 +1,23 @@
+{
+  "classification": "Exposed pre-freeze software unit payloads; not first18 registered output capture, measurement or blinded confirmation",
+  "created_at_utc": "2026-11-17T01:05:14.226801Z",
+  "fixtures": [
+    {
+      "bytes": 6523,
+      "case_id": "T500-reference",
+      "path": "examples/T500-reference.unit.json",
+      "payload_id": "bbb923bf0c60453f590bf96a762125eb92b48a02436b56859f2d23942560b330",
+      "raw_sha256": "e9d29581153024ca43b2fa49250f457db690913e41790ebea075bc87314dad48"
+    },
+    {
+      "bytes": 7177,
+      "case_id": "T700-all_high",
+      "path": "examples/T700-all_high.unit.json",
+      "payload_id": "e8c7da7bfa03c8a0989023c7bf3560ee889c5c015593c1f2008bdb1a7f54b472",
+      "raw_sha256": "d8ede6449c1bed6263003509482475064fea9956764b4b609f711b4f5bd64dfc"
+    }
+  ],
+  "reference_card_sha256": "b7572fcab0ab06146c669eac1f6fd7bdfbb74d172fc54546f2e048381052379e",
+  "registered_main": false,
+  "source_sha256": "c859428df77d5fccc6bcbe887b8fd2346e99d93f893505db5ee1450b4de12b6b"
+}

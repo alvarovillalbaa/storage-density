@@ -1,0 +1,46 @@
+{
+  "artifact_path": "docs/results/2026/11-18/binary-global-v1.artifact.json",
+  "artifact_sha256": "d06d86b31d18516f33f8c63702203506efba4b6a4ae2e1a290d963f82458ed9b",
+  "base3_11_FND_executed": false,
+  "envelopes": 1,
+  "new_dependencies_or_environments": 0,
+  "physics_validated_by_FND": false,
+  "records": [
+    {
+      "denied": true,
+      "errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "field": "payload_sha256"
+    },
+    {
+      "denied": true,
+      "errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "field": "payload_path"
+    },
+    {
+      "denied": true,
+      "errors": [
+        {
+          "code": "schema.const",
+          "message": "'0.1.0' was expected",
+          "path": "/schema_version"
+        }
+      ],
+      "field": "schema_version"
+    }
+  ],
+  "runtime": "existing Python3.12",
+  "status": "PASS",
+  "tamper_denials": 3
+}

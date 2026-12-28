@@ -1,0 +1,63 @@
+{
+  "checks": [
+    {
+      "bytes": 2753821,
+      "cycle_kind": 2,
+      "first_operation_data_fields": [
+        "Battery_current",
+        "Battery_impedance",
+        "Current_ratio",
+        "Rct",
+        "Re",
+        "Rectified_Impedance",
+        "Sense_current"
+      ],
+      "member": "B0025.mat",
+      "numeric_sample_values_or_quality_metrics_examined": false,
+      "operation_field_names": [
+        "ambient_temperature",
+        "data",
+        "time",
+        "type"
+      ],
+      "root_fields": [
+        "cycle"
+      ],
+      "root_kind": 2,
+      "root_name": "B0025",
+      "schema_decode_status": "PASS",
+      "sha256": "38894747a9c79d719e95a2e6c42be18017e29c522b760056b680a65105d1a15f"
+    },
+    {
+      "bytes": 2764789,
+      "cycle_kind": 2,
+      "first_operation_data_fields": [
+        "Battery_current",
+        "Battery_impedance",
+        "Current_ratio",
+        "Rct",
+        "Re",
+        "Rectified_Impedance",
+        "Sense_current"
+      ],
+      "member": "B0026.mat",
+      "numeric_sample_values_or_quality_metrics_examined": false,
+      "operation_field_names": [
+        "ambient_temperature",
+        "data",
+        "time",
+        "type"
+      ],
+      "root_fields": [
+        "cycle"
+      ],
+      "root_kind": 2,
+      "root_name": "B0026",
+      "schema_decode_status": "PASS",
+      "sha256": "ca5eee0b33d8070e3a6c254696444a0c65a12f40587fcfc8db858640b2e6e36c"
+    }
+  ],
+  "scientific_capacity_energy_quality_calculations_executed": 0,
+  "source_bytes_modified": false,
+  "stage": "preseal format/schema only"
+}

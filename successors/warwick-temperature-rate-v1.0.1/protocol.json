@@ -1,0 +1,17 @@
+{
+  "version": "en02/warwick-temperature-rate/1.0.1",
+  "previous_attempt": "1.0.0 refused its first archive file because some successive logger rows share a timestamp. No pair scores were evaluated. Retain file order and zero elapsed time for coincident step and program times with voltage and current differences at most one mV and one mA. Refuse descending time or larger discrepancies. Carry forward the original cohort, forecast and primary comparison.",
+  "dataset_doi": "10.5281/zenodo.4864437",
+  "nominal_capacity_Ah": 5,
+  "temperature_C": [0, 10, 25],
+  "rate_C": [1, 2],
+  "cutoffs_V": ["2.7", "3.0", "3.2"],
+  "offset_V": "0.025",
+  "primary": {"cold_C": 0, "cutoff_V": "3.0", "cycle": 1},
+  "question": "Does a cold energy-retention factor measured on the 1C cells overestimate usable energy for the independently characterized 2C cells, and is the overestimate mostly in charge to cutoff?",
+  "cohort": "Use all four published 1C cells 789-792 and all four 2C cells 793-796. Pair temperature within the same published cell identifier. The two rate groups contain different specimens. Use discharge step 11 only, cycles 1 and 2. Retain cell 791 terminal measurements and omit temperature sensor modeling. Keep absent cycle 2 of cell 796 at 25 degrees C in the roster without filling its value.",
+  "source_model": "Normalize each step to its first loaded sample. Require positive voltage and discharge current within ten percent of nominal 5 A or 10 A. Interpret current and voltage as linear in elapsed step time and integrate I and I times V to the first voltage at or below threshold. Preserve initial-at-or-below and right-censored roles. Keep measured data and derived cutoff estimates separate.",
+  "estimand": "For each of the 16 donor-target pairings, forecast cold 2C energy as the target's 25 degree C energy times the donor's cold to warm ratio. Repeat on charge and charge-weighted mean voltage independently. Allocate exact product error using the average of the two substitution orders. Primary evidence requires a positive mean error for each of the four 2C targets and an absolute charge contribution larger than the voltage contribution for a majority of overestimates. Report all signs, degrees C and cutoff conditions and rank the absolute contributions. Partitions reuse cells, so pairs are not independent replicates.",
+  "sensitivity": "At every condition compare cycle one, cycle two wherever both warm and cold endpoints exist, independent modeled threshold offsets of ±25 mV on cycle one, and the joint envelope over all available cycle choices and all offsets. The joint envelope is deterministic and uses independent choice in each of the four roles, not a confidence interval. Record missing or zero-stop cases without fabricating terminal mean voltage.",
+  "limits": "Independent experimental campaign using the same commercial cell model as one group in the earlier analysis. Temperature is a chamber setpoint. The different rate cohorts and protocol history limit causal rate attribution. No same-cell four-condition replication, absolute state of charge, pack sizing or controller qualification is implied."
+}

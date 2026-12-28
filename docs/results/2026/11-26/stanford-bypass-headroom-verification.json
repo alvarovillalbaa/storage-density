@@ -1,0 +1,67 @@
+{
+  "study": "en02/stanford-bypass-headroom/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset_doi": "10.17632/kxsbr4x3j2.2",
+    "parent_receipt_sha256": "bf1a0b4892a879323baf222112a0c153dc5c66b8f57123a6dee56c97777aab55",
+    "source_cell_traces": 72,
+    "raw_samples": 154170,
+    "string_conditions": 12
+  },
+  "primary": {
+    "independent_bias_halfwidth_V": 0.025,
+    "counts_at_both_losses_by_bus_floor_V": {
+      "12": {"guaranteed_gain": 10, "bias_sensitive": 1, "zero_gain": 1},
+      "15": {"guaranteed_gain": 3, "bias_sensitive": 8, "zero_gain": 1},
+      "18": {"guaranteed_gain": 0, "bias_sensitive": 0, "zero_gain": 12}
+    },
+    "resolved_parent_arms": 62,
+    "resolved_as_bias_sensitive": 62,
+    "preserved_parent_guaranteed_arms": 112,
+    "preserved_parent_zero_arms": 114,
+    "NCA_25C_3C_witness": {
+      "drop_per_bypassed_cell_V": 0.10,
+      "first_charge_Ah_rounded": 1.093487,
+      "removed_cells": [1, 4, 5, 6],
+      "voltage_after_removal_V_rounded": 5.826182,
+      "other_bias_late_cutoff_gain_Wh_rounded": 1.105,
+      "gain_outcomes_at_12V": ["zero_gain", "positive_gain"]
+    },
+    "strict_upper_bound_on_all_ideal_bypass_headroom_suprema_V": 17.311
+  },
+  "checks": {
+    "exact_endpoint_and_open_span_sweep": {"eligible_knots": 44424, "eligible_open_spans": 44375},
+    "independent_exact_rational_reconstruction": {
+      "arms": 288,
+      "removal_subset_checks": 232920,
+      "attained_minima_replayed": 94,
+      "excluded_infima_checked": 2
+    },
+    "successor_tests_per_interpreter": 4,
+    "parent_audited_arms": 288,
+    "parent_mixed_bias_witnesses": 24,
+    "parent_targeted_tests": 3,
+    "owner_unit_tests": 25,
+    "native_pilot_rows_replayed": 8,
+    "native_main_rows_replayed": 816,
+    "git_diff_check": "PASS",
+    "gitless_source_replay": {
+      "python": "3.11.16",
+      "verified_files": 73,
+      "bytes": 9514301,
+      "socket_and_dns_denial_probes_per_command": 2,
+      "commands": 8,
+      "exact_replay": true,
+      "independent_audit": true,
+      "expected_refusals": ["wrong pin", "changed headroom method", "changed guarded result", "changed raw archive", "changed attempt marker"],
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/stanford-bypass-headroom-v1/freeze.json": "b18f26afbde19c9040a7ff849baa3612d658a81ea44f3f38c9ffef0aca67167c",
+    "successors/stanford-bypass-headroom-v1/results/first-attempt.json": "0e096d998aa9b24648e83bbc15df4c75fedf4f6bfb43e324710a9d47530812ef",
+    "successors/stanford-bypass-headroom-v1/results/study.json": "5f8075c15418ee2fdb180350d3ff363730ca1e59d395750e45a6361c4e7d1db5",
+    "docs/results/2026/11-26/stanford-bypass-headroom-findings.md": "80db1095495eb25583da4896638629d237f1681062e971dfaa60e3451345a762"
+  },
+  "scope": "Sharp sign classification for instantaneous guarded bypass using archived stand-alone charge trajectories and independent constant biases. Work magnitudes throughout the bias box, effects of finite switching times and validation in a connected pack remain open."
+}

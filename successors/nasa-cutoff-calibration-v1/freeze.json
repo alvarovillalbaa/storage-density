@@ -1,0 +1,13 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "6f4443a371cf9052eb519f54dff5f872902394159567bfaf8c13affd8177a633",
+    "calibrate.py": "e6b2e89d9c5a353c965851bd748c8f3fd253b52a990cfedae1f00e667cf50110",
+    "gain_audit.py": "67391a55e4dfa5517336e4871a358cf6efbd6a497c9aeb8aa1528412aee7582b",
+    "protocol.json": "b0be9108552ed83ac296385ea2cf6bf04e6f4d2a1f814a7d7eb7e4be9197d283",
+    "run.py": "15a47be13cfe1a518d416b4a78eca1a3a570e8ff164c18f4be01f92e908f9fec",
+    "tests/test_calibration.py": "a9a43b5d91f6e34f75be1712bb4ca8c36cd2969ba3239a3c8e55bd476efd2dd7"
+  },
+  "recorded_at": "2026-11-25T06:15:44.440246+00:00",
+  "version": "en02/nasa-cutoff-calibration/1.0.0"
+}

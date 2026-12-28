@@ -1,0 +1,15 @@
+{
+  "study": "en02/relaxed-composition-witness/1.0.0",
+  "parent_verification_sha256": "9fba3d6e2e3aa45fcce53c74524156fd6814464adfb9c34a105ac97264cfa9db",
+  "expected_canonical_targets": 2,
+  "expected_open_grid_cases": 4,
+  "uniform_mesh_segments": 128,
+  "new_seed_high_fractions": ["1/4", "1/2", "3/4", "19/20"],
+  "new_seed_low_fraction_of_mean": "1/5",
+  "node_quantization": 10000000000,
+  "maximum_relaxation_steps": 250,
+  "maximum_line_halvings": 18,
+  "ratio_improvement_tolerance": "1/1000000000000",
+  "strict_stiffness_units": 1000000000000,
+  "outward_energy_units": 1000000000000000000
+}

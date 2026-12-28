@@ -1,0 +1,70 @@
+{
+  "created_at": "2026-11-17T08:21:10.420703+00:00",
+  "freeze_bytes": 1504,
+  "freeze_sha256": "a1cbebcddbfa04f59998a045ac0d78a5f0eafe536cf69488e5c0b637dba8c58b",
+  "results_directory_absent": true,
+  "schema": "en02-water-nonideality-seal-receipt-v1",
+  "sources": {
+    "README.md": {
+      "bytes": 2729,
+      "mtime_ns": "1794903518363575828",
+      "sha256": "c6b9b149b7774455d63caa85baca554ac8a0bc7c5a9d217a9024e6df984559e5"
+    },
+    "benchmarks.json": {
+      "bytes": 1466,
+      "mtime_ns": "1794902780146973895",
+      "sha256": "782399e9866c4492ad1db2faa3b4818b31a6148a196b6462ba62d9a35728bd35"
+    },
+    "coefficients.json": {
+      "bytes": 3821,
+      "mtime_ns": "1794902780129977907",
+      "sha256": "0e5e2e4f9e1abc1ab3b2ad6f1124e2cd3e89f7e2416f524d6a748e7d999a01b2"
+    },
+    "independent_check.py": {
+      "bytes": 39261,
+      "mtime_ns": "1794903479873624959",
+      "sha256": "2c890b7689d662e95476c32fbcb74015b86fb9e8f662f8609416e45bfdd7123b"
+    },
+    "matrix.json": {
+      "bytes": 885,
+      "mtime_ns": "1794902960929874659",
+      "sha256": "5d6d4e686e8c1247977e3c75fe3048bd944c017bcab1b7abc4851056ee1ee239"
+    },
+    "protocol.json": {
+      "bytes": 3684,
+      "mtime_ns": "1794903170043533154",
+      "sha256": "1b951eb4f800ec4ff1d146f150ff55c3bd9054465120e18c87570c2e22f118e6"
+    },
+    "reference.md": {
+      "bytes": 3412,
+      "mtime_ns": "1794902961012246861",
+      "sha256": "a427f709ece2823ee8eb50f21ff23be7b43033b67a6bb3add22fde7d57a0b5ef"
+    },
+    "source-contract.json": {
+      "bytes": 3589,
+      "mtime_ns": "1794902989570238040",
+      "sha256": "5fb0c9c125248a32bbc3a290398c0c49d46fc12603a5c6b4a2135c9cf38676a9"
+    },
+    "sources/IF97-Rev.pdf": {
+      "bytes": 406950,
+      "mtime_ns": "1794902960073021124",
+      "sha256": "c92f887e989cbf074af1fa982083dc54195d57691eab4fbc950ef6098d4cf1f4"
+    },
+    "study.py": {
+      "bytes": 27104,
+      "mtime_ns": "1794903445268613502",
+      "sha256": "b96ca4bfa4c6817bcebcaca841106c7ef2b2d4479265771b5cc871d2993e0ffc"
+    },
+    "tests/test_thermodynamics.py": {
+      "bytes": 8215,
+      "mtime_ns": "1794903161414445443",
+      "sha256": "28c44f0c46d83d2f15487cc27c9c70a6ebacf64c294eb857122bd1e3c3ae2dfc"
+    },
+    "thermodynamics.py": {
+      "bytes": 9049,
+      "mtime_ns": "1794903028448610240",
+      "sha256": "906555abd9e4d0eaa7486861433e4bd2a685430749468f98db702bd2241c301e"
+    }
+  },
+  "status": "SEALED_BEFORE_FIRST_REGISTERED_EVALUATION"
+}

@@ -1,0 +1,177 @@
+{
+  "authored_counterexample": {
+    "all_recorded_current_voltage_pairs_identical_by_analytic_identity": true,
+    "families": [
+      {
+        "R0_ohm": "0.0989949832915831942457834543097139966193",
+        "Rp_ohm": "0.1010050167084168057542165456902860033807",
+        "recorded_apparent_recovery_ratios_ohm": [
+          "0.1000000000000000000000000000000000000000",
+          "0.1009950166250831946426094022819963442228",
+          "0.1095162581964040426835750940553563378805",
+          "0.1451188363905973567371541082767432124668"
+        ],
+        "recorded_rest_voltage_V": [
+          "3.9000000000000000000000000000000000000000",
+          "3.9009950166250831946426094022819963442228",
+          "3.9095162581964040426835750940553563378805",
+          "3.9451188363905973567371541082767432124668"
+        ],
+        "unobserved_switch_delay_s": "1"
+      },
+      {
+        "R0_ohm": "0.0894829081924352375188292173509753331775",
+        "Rp_ohm": "0.1105170918075647624811707826490246668225",
+        "recorded_apparent_recovery_ratios_ohm": [
+          "0.1000000000000000000000000000000000000000",
+          "0.1009950166250831946426094022819963442228",
+          "0.1095162581964040426835750940553563378805",
+          "0.1451188363905973567371541082767432124668"
+        ],
+        "recorded_rest_voltage_V": [
+          "3.9000000000000000000000000000000000000000",
+          "3.9009950166250831946426094022819963442228",
+          "3.9095162581964040426835750940553563378805",
+          "3.9451188363905973567371541082767432124668"
+        ],
+        "unobserved_switch_delay_s": "10"
+      }
+    ],
+    "independent_Decimal80_pair_comparisons": 8,
+    "measured_data_used": false,
+    "physical_R0_identified": false,
+    "scope": "different positive R0/Rp and switch times reproduce every recorded current/voltage pair;this model example does not prove all GITT parameters unidentifiable",
+    "status": "PASS_AUTHORED_MODEL_IDENTITY"
+  },
+  "complete_measured_records": 0,
+  "empirical_parameter_fit": false,
+  "freeze_sha256": "0d038f40cdf191c51f158c985c632b52256932aeabb033b3ae03997d2ba98e66",
+  "laptop_recovery_data_inspected": false,
+  "limits": [
+    "No complete measured trace acquired or analyzed",
+    "No empirical resistance,equilibrium,OCV,SOC,diffusion,entropy,thermal,life or pack-energy calibration",
+    "No source-independent specimen validation or chemistry ranking",
+    "LFP four-rate candidate deferred in full;three small files are not substituted",
+    "No native API or downstream EN03/AE05 artifact admission",
+    "No hardware experiment,operating authority,publication or recovered-laptop merge",
+    "Synthetic controls establish their stated arithmetic only"
+  ],
+  "measured_analysis_refusal": "all five complete electrical members required; no measured analysis permitted",
+  "native_or_consumer_admission": false,
+  "new_physical_measurements": 0,
+  "operating_authority": "none",
+  "sandbox_escalation_rejections_preserved": 1,
+  "source_admission": {
+    "candidate_DOI": "10.17632/98thdkgp8z.1",
+    "complete_compressed_cohort_bytes_required": 4838334,
+    "complete_members": 0,
+    "expected_members": 5,
+    "members": [
+      {
+        "compressed_bytes_required": 375970,
+        "decoded_bytes_expected": 1335081,
+        "member": "I-V_cycler_tr_4mins.npy",
+        "numeric_rows_decoded": 0,
+        "partial_NPY_header": {
+          "descr": "|O",
+          "fortran_order": false,
+          "shape": [
+            12480
+          ]
+        },
+        "prefix_DEFLATE_end_reached": false,
+        "prefix_decoded_bytes": 153,
+        "source_header_sha256": "9a161279d32bdcb0a7ee50ea4948de572915607a65857275fd5e24fcd74b84ac",
+        "status": "REFUSED_MISSING_COMPLETE_MEMBER"
+      },
+      {
+        "compressed_bytes_required": 618986,
+        "decoded_bytes_expected": 2311260,
+        "member": "I-V_cycler_tr_8mins.npy",
+        "numeric_rows_decoded": 0,
+        "partial_NPY_header": {
+          "descr": "|O",
+          "fortran_order": false,
+          "shape": [
+            21603
+          ]
+        },
+        "prefix_DEFLATE_end_reached": false,
+        "prefix_decoded_bytes": 150,
+        "source_header_sha256": "357933b834bf686bcae3caf3620bc7df9a06b3d4a484ff2f5491022da0fbbc2c",
+        "status": "REFUSED_MISSING_COMPLETE_MEMBER"
+      },
+      {
+        "compressed_bytes_required": 735718,
+        "decoded_bytes_expected": 2796194,
+        "member": "I-V_cycler_tr_10mins.npy",
+        "numeric_rows_decoded": 0,
+        "partial_NPY_header": {
+          "descr": "|O",
+          "fortran_order": false,
+          "shape": [
+            26135
+          ]
+        },
+        "prefix_DEFLATE_end_reached": false,
+        "prefix_decoded_bytes": 149,
+        "source_header_sha256": "8f69dacc6ecc1c23541a782e8b7445817797f3b2bb5ebee8e1e2f69b032ac11c",
+        "status": "REFUSED_MISSING_COMPLETE_MEMBER"
+      },
+      {
+        "compressed_bytes_required": 1087174,
+        "decoded_bytes_expected": 4258910,
+        "member": "I-V_cycler_tr_16mins.npy",
+        "numeric_rows_decoded": 0,
+        "partial_NPY_header": {
+          "descr": "|O",
+          "fortran_order": false,
+          "shape": [
+            39805
+          ]
+        },
+        "prefix_DEFLATE_end_reached": false,
+        "prefix_decoded_bytes": 150,
+        "source_header_sha256": "c9c94a014d73e570b09fd496855931a1df77c3482b098e2c06fd451a82ac87f1",
+        "status": "REFUSED_MISSING_COMPLETE_MEMBER"
+      },
+      {
+        "compressed_bytes_required": 2020486,
+        "decoded_bytes_expected": 8163630,
+        "member": "I-V_cycler_tr_32mins.npy",
+        "numeric_rows_decoded": 0,
+        "partial_NPY_header": {
+          "descr": "|O",
+          "fortran_order": false,
+          "shape": [
+            76297
+          ]
+        },
+        "prefix_DEFLATE_end_reached": false,
+        "prefix_decoded_bytes": 149,
+        "source_header_sha256": "6dbfdd65e8ad7e3b5419a1ec1f58d6b432fe70172ed4103d4f49e96c03ea9b39",
+        "status": "REFUSED_MISSING_COMPLETE_MEMBER"
+      }
+    ],
+    "physical_parameters_identified": false,
+    "separate_thermal_members_acquired_or_used": false,
+    "source_code_executed": false,
+    "source_numeric_rows_decoded": 0,
+    "status": "REFUSED_INCOMPLETE_ELECTRICAL_COHORT",
+    "whole_archive_publisher_SHA256_verified": false
+  },
+  "source_body_DNS_failures_preserved": 5,
+  "source_context": {
+    "DOI": "10.17632/98thdkgp8z.1",
+    "notebook_CRC32": "2180a847",
+    "notebook_code_executed": false,
+    "notebook_decoded_sha256": "5d9b560443a82b5a7da1e8de5e77549e6294caeca548570d72fa8ad787fe8ece",
+    "notebook_documentation_cells_read": 17,
+    "notebook_outputs_scientifically_reviewed": false,
+    "rights": "NMCdataset_CC_BY_4.0;separate_LFPmetadata_CC_BY_NC_3.0;web_client_not_relicensed",
+    "source_metadata_sha256": "883d55036604278570809c414d1707ca1bd7713d5b7f5b23cc145a5705945d49",
+    "whole_archive_publisher_SHA256_verified": false
+  },
+  "status": "PREPARATION_VERIFIED_MEASURED_ANALYSIS_REFUSED",
+  "version": "en02/gitt-step-preparation/1.0.0"
+}

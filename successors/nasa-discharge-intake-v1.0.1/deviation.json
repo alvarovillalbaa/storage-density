@@ -1,0 +1,18 @@
+{
+  "earlier_source_duplicate_reinterpreted": false,
+  "postseal_deviations": [],
+  "predecessor": "nasa-discharge-intake-v1",
+  "preseal_changes": [
+    "Resource-only selection change from B0005/B0006 to B0025/B0026 before acquisition;the first package exceeded the unchanged16MiB cap. Original plan/outcome retained.",
+    "Header/structural schema decoded transiently before seal;no numeric outcome inspected or computed.",
+    "Schema-only discharge-field probe found Current_load/Voltage_load instead of README Current_charge/Voltage_charge. Code requires actual raw names;source text unchanged."
+  ],
+  "preseal_unit_outcomes": [
+    "28controls passed before independent controls were added",
+    "31controls passed after final code changes on Python3.12.14 and3.11.16"
+  ],
+  "registered_quality_capacity_energy_runs": 0,
+  "source_data_repairs_or_outcome_dependent_exclusions": 0,
+  "stage": "before first scientific seal",
+  "version": "en02/nasa-discharge-intake/1.0.1"
+}

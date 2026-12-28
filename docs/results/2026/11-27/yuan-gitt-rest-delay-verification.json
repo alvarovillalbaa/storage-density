@@ -1,0 +1,88 @@
+{
+  "study": "yuan-gitt-rest-delay-v1",
+  "status": "PASS",
+  "freeze_sha256": "e517155b809287286a26ffd8343aad6019302a7955d7609a514853dc7ce5e345",
+  "source": {
+    "record": "https://zenodo.org/records/17201475",
+    "doi": "10.5281/zenodo.17201475",
+    "license": "CC BY 4.0",
+    "publisher_md5": "5a4e6cd8ffc59431c52a2bae4abd521c",
+    "archive_sha256": "b4fa11eed6469c7e0bde046bcacd88495854fceb333705eb254a65ecf1061500",
+    "archive_bytes": 50062569,
+    "selected_long_rest_csvs": 5,
+    "first_transport_status": "DNS failure with zero downloaded bytes",
+    "accepted_transport_status": "HTTP 200"
+  },
+  "primary": {
+    "rests": 200,
+    "maximum_remaining_mV_at_30min": "99.7000",
+    "discharge_remaining_above_10mV_at_30min": 12,
+    "charge_remaining_above_10mV_at_30min": 0,
+    "full_pulse_remaining_above_10mV_at_30min": 8,
+    "remaining_above_10mV_at_2h": 7,
+    "last_observed_entry_to_10mV_band_s": 9037
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 4,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "literal_audit": {
+      "literal_delay_envelopes": 1200,
+      "rest_voltage_samples": 2160200,
+      "scored_rests": 200,
+      "source_rows": 2870415,
+      "status": "PASS",
+      "study_sha256": "bc964a2cfa80cbcdfb4bdab14b9c6d64dc168a9b6592bc772cd5b75ddf3daa0c"
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 12,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 50312689,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "false 30 minute envelope",
+        "false last violation"
+      ]
+    },
+    "native_unit_tests": 25,
+    "native_exact_replay_rows": {
+      "pilot": 8,
+      "main": 816
+    },
+    "native_decimal_replay_and_fnd01_python": "3.14.7",
+    "native_fnd01_envelopes": 31,
+    "native_maximum_normalized_residual": 4.092728e-13,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/yuan-gitt-rest-delay-v1/freeze.json": "e517155b809287286a26ffd8343aad6019302a7955d7609a514853dc7ce5e345",
+    "successors/yuan-gitt-rest-delay-v1/acquisition-plan.json": "a3eca3464466d57baabeeea293ed42fec20bf1c3c81e0e1c2b913f22013fa957",
+    "successors/yuan-gitt-rest-delay-v1/acquisition.json": "c78a5746c3187f19792f68bf0aa8c4bda5c144b05dff6885dc2fc6707b984817",
+    "successors/yuan-gitt-rest-delay-v1/source/varied_cell_types.zip": "b4fa11eed6469c7e0bde046bcacd88495854fceb333705eb254a65ecf1061500",
+    "successors/yuan-gitt-rest-delay-v1/results/first-attempt.json": "30dccc7098be962dfac5fbb802aed02a8f1f80fe2e25596858d5e061df21e83f",
+    "successors/yuan-gitt-rest-delay-v1/results/study.json": "bc964a2cfa80cbcdfb4bdab14b9c6d64dc168a9b6592bc772cd5b75ddf3daa0c",
+    "successors/yuan-gitt-rest-delay-v1/results/audit.json": "a72b201a08a3d5d3b300a78f30d933257e23d86bbc139fbaea552a607f524d40",
+    "successors/yuan-gitt-rest-delay-v1/results/export-manifest.json": "c077c009cfbcc6df3997f58bd6638fb2fc1497fed400cbbb74a114a605b0d106",
+    "docs/results/2026/11-27/yuan-gitt-rest-delay-findings.md": "25ae797cbcd28a9f39a21e7940508314b7d257e2322f7b76c01d3f3205d88fec"
+  },
+  "evidence_boundary": "Recorded samples through the three-hour reference on five archived files. The pulses repeat on each labeled specimen. Separate 30-minute runs, absolute SOC, equilibrium, instrument accuracy and specimen transfer remain open. Isolated source replay used same-volume hard links and existing interpreters."
+}

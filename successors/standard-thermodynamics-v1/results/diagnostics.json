@@ -1,0 +1,34 @@
+{
+  "attempted": 4,
+  "evidence_class": "sourced_standard_state_calculation",
+  "failed": 0,
+  "measured_devices": 0,
+  "rows": [
+    {
+      "independent_rounded_Gf_absolute_residual_J_mol": "0.061475",
+      "output_id": "liquid-oxygen-onboard",
+      "payload_sha256": "dbcd4a0fd605a22b46227bef1a6d4385f916901dfc8e722a64455399a9d19c5f",
+      "status": "completed"
+    },
+    {
+      "independent_rounded_Gf_absolute_residual_J_mol": "0.061475",
+      "output_id": "liquid-oxygen-external",
+      "payload_sha256": "bbc63d7813ba0f82a522e6ee71911bb3059146243b8a985d64f5f87bd047d7c2",
+      "status": "completed"
+    },
+    {
+      "independent_rounded_Gf_absolute_residual_J_mol": "0.326075",
+      "output_id": "ideal_gas-oxygen-onboard",
+      "payload_sha256": "c67754acfd50df802f8fdb6f8d0a61b3e33e5d0cdad26fa00b73bbd889891189",
+      "status": "completed"
+    },
+    {
+      "independent_rounded_Gf_absolute_residual_J_mol": "0.326075",
+      "output_id": "ideal_gas-oxygen-external",
+      "payload_sha256": "095aba5efdba25945d83532b440ff62f407a53d0d01ae7cf57af65a1c6181b78",
+      "status": "completed"
+    }
+  ],
+  "scheduled": 4,
+  "schema_version": "en02/standard-thermodynamics/1.0.0"
+}

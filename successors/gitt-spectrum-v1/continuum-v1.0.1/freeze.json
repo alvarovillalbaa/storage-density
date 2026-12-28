@@ -1,0 +1,16 @@
+{
+  "before_first_new_five_case_all_rate_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "eb9e1605fba65c658f5de081b674d02fb1f586f717f2908e742a8dbe7c5d9e30",
+    "protocol.json": "518b3278d265dc093d93d13fc3e286008d78fe42070f6da1f2e1c321cfa6843e",
+    "record.py": "7d8aa041be5036d1fe4f48fac43b1793fa21ac9fc2e4ec925069f6da2bc6a0fb",
+    "reference.md": "94f92f2179a01a16b90f718ad5d54b3b98baeaf4f56f66984e3ae3e00424e776",
+    "source-binding.json": "ca1fe43719eaff95000302216ab523600915033652753b6418202cf526a7544c",
+    "study.py": "f6f2bece7fff3cd161dbee4153c911edff1dcc92ef9ccd1c8941d598164073e5",
+    "tests/unit/test_continuum.py": "f519d40262d846588f1e6d89ed27fc7ce965f3220736cab47260e921ef69da8b"
+  },
+  "parent185_witnesses_and5_unresolved_exposed": true,
+  "recorded_at": "2026-11-21T14:17:04.747522+00:00",
+  "version": "en02/gitt-spectrum/continuum/1.0.1"
+}

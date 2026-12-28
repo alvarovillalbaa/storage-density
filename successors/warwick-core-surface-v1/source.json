@@ -1,0 +1,35 @@
+{
+  "figure_source": {
+    "authors": ["Begum Gulsoy", "Timothy A. Vincent", "J. E. H. Sansom", "James Marco"],
+    "article_doi": "10.1016/j.est.2022.105260",
+    "public_pdf": "https://wrap.warwick.ac.uk/id/eprint/167265/1/WRAP-In-situ-temperature-monitoring-of-a-lithium-ion-battery-using-an-embedded-thermocouple-for-smart-battery-applications-Gulsoy-22.pdf",
+    "public_pdf_sha256": "5b10a6fc09e766aa32984ef2204b58778e2bc48d00f720975b6386494c886965",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "page_one_based": 11,
+    "embedded_image_object": "184 0",
+    "embedded_jpeg_sha256": "9f11286460d38e32acbeb62c1b2b0e0cfd3d46f241ad2b16807a6d3c8c918fc0",
+    "figure": "17(a-c), temperature of the three instrumented cells during the last 20 cycles",
+    "operation": "Decode the original embedded image with pdfimages without rescaling. Retain the decoded P6 RGB raster, compressed with gzip.",
+    "dimensions_px": [1423,897],
+    "decoded_rgb_sha256": "e75dcfe920022d8c448bc00b9eb4905fcb6edb803660dfe64459236b2d82df09"
+  },
+  "archive_metadata_only": {
+    "dataset_doi": "10.17632/bf6fksxpp2.2",
+    "dataset_url": "https://data.mendeley.com/datasets/bf6fksxpp2/2",
+    "data_article_doi": "10.1016/j.dib.2026.113403",
+    "archive": "CoreTemperature_AgeingStudy.7z",
+    "published_archive_size_bytes": 2330010323,
+    "published_archive_sha256_unverified_as_a_whole": "973ccb4fc2ba171f57d71090c8b9de942fba9274cb88abb8115786e4601c0844",
+    "provider_file_id": "7e956baf-2380-4ffa-a06f-dd22466f0f29",
+    "readme_sha256_verified": "4e2d5e1cb56eb63b94a96108d56b92718a8e8eeb4858e618ae7ce2f83b174055",
+    "verified_content_ranges": [[0,31],[2329486035,2330010322]],
+    "leading_range_sha256": "856c79caefb5fa630d6d75274b63ce5b70f7f486761b727580f11bba7da30e12",
+    "trailing_range_sha256": "52ef4bf2dc1bb39fca4d6e03d8ff8d85b93c359c19d165fb3e1070e5913ada7a",
+    "decoded_header_sha256": "b96562986eacfe21748e700296598a12aedca24a6a4ea408448237f227f76e29",
+    "main_packed_stream_count": 1,
+    "main_folders_count": 1,
+    "main_packed_stream_bytes": 2330009757,
+    "load_profile_measurements_member_bytes": 2434522933,
+    "conclusion": "The source load-profile measurement MAT member is in one solid stream shared with the cycling files. Only the README and checked header ranges were inspected. No raw temperature samples from this release enter this result."
+  }
+}

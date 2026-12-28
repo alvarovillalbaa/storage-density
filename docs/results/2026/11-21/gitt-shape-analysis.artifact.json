@@ -1,0 +1,39 @@
+{
+  "artifact_id": "EN-02:gitt-shape:1.0.0:analysis",
+  "artifact_type": "ConditionalGITTRelaxationShape",
+  "evidence_class": "derived",
+  "limitations": [
+    "Derived conditional analysis of the complete already-recovered NMC electrical cohort;no new physical observation or independent specimen. Source attribution Thenaisie,Ahmad,Lee2022,DOI10.17632/98thdkgp8z.1,declaredCCBY4.0.",
+    "Two authored voltage orientations and0/0.1/1/10mVbudgets are sensitivity roles,not authenticated current polarity or calibrated instrument uncertainty. Physical clock,metrology and serial remain open.",
+    "Positive modal amplitudes,constant parameters,isothermal zero-current relaxation are model premises. Passivity alone does not imply same-sign amplitudes. No R0,RC,diffusion,equilibrium,chemistry or pack parameter is identified.",
+    "Exact global uniform shape optima are broader than positive spectra. Compatible closed local moment cones do not establish finite rates or one globally consistent spectrum. No native/downstream admission.",
+    "All source rows,rest runs,candidate masks,clock refusals,negative outcomes and earlier failures remain. Distinct arithmetic shares the source table,theory and stdlib;not formal proof checking,independent human review or physical validation."
+  ],
+  "payload_path": "docs/results/2026/11-21/gitt-shape-analysis.json",
+  "payload_schema": "en02/gitt-shape/analysis/1.0.0",
+  "payload_sha256": "fd9868f3a40bcaed4f2b2990ec327c2546393b04c3779329ab881f9de54994bd",
+  "producer_version": "sha256:91870f44923e184858e4a2bfdd037e6f2ef443f7f5a0753b93f3207f989b84d7",
+  "project_id": "EN-02",
+  "provenance": {
+    "created_at": "2026-11-21T12:55:14.988004+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:91870f44923e184858e4a2bfdd037e6f2ef443f7f5a0753b93f3207f989b84d7",
+    "source_refs": [
+      "urn:sha256:91870f44923e184858e4a2bfdd037e6f2ef443f7f5a0753b93f3207f989b84d7",
+      "urn:sha256:6f7ee07dcdf7e0ac98e35cd3d4829f96d05d2e856369303f017bc90f13d44cf0",
+      "urn:sha256:c6c0934eb21608356a8b9d35a43c97a79b0b7eed6179da284f954914ad1e2da7",
+      "urn:sha256:c868d693c6c8944024378f94e720a74c00cefdcabcb94cb9b6919a190cf83039",
+      "urn:sha256:ccc8264d05aa14fed8decaa28c2be498f5a13875fcf0bf08952e7cad27520a61",
+      "urn:sha256:59b23dbb22723fda49c1cd347b3cdbad0b2c3f2ad1a3aa8f80d3e303f91f326c"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "orientation": "1",
+    "source_current": "A",
+    "source_index_stride": "1",
+    "source_time": "s",
+    "source_voltage": "V",
+    "uniform_shape_error": "V"
+  }
+}

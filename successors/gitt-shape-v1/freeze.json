@@ -1,0 +1,20 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "441d741a43b12a7f75a15c2f9ca395a84ab298e37494f0f1352c335a15669ae1",
+    "audit.py": "6db177c209a7cc4da237a17a653f2ed647f3f70349d51cb8fad54026eb0bf94e",
+    "intake.py": "b43048c2c985db710610507004619fc17f5ae6d25ed317e27036a64c6827af33",
+    "kernel.py": "a3a36c7b3e55445e6a3f03756c0180f96ef3308e907b60868dfbcb7e3c630f62",
+    "protocol.json": "91c52d55a41e6e60c7ac1262fccc2d1d96138b10ee6ebcd5c7ed835c8ed9dec8",
+    "record.py": "6d15106aca6434490ad5666dbf48dc2a358f472a795274627d398a2ff9be8505",
+    "reference.md": "f5baedcf0542f983d5e8ccac1536a372f81d4accb2da08ee1c0de2c2e02b3666",
+    "source-binding.json": "c918a5bc0973ac1f7ebb0e2dc0937c2b02a2c270ec11ff2ea7d70c3da0b7cb7b",
+    "source-review.md": "105fee301442219e512ed55420a4b84bda822c0c151565cfafe5b53c372915eb",
+    "study.py": "9c04c5eff411c2516dadf22130f42b8041fc8f56d8d69ad7631d096412801ea7",
+    "tests/unit/test_gitt_shape.py": "9addaf51e5bfc3d2d5e140d8e1f35908b72c5accc5dc9143703371ee24a9908c"
+  },
+  "parent_outcomes_and_authored_controls_exposed": true,
+  "recorded_at": "2026-11-21T12:38:08.244904+00:00",
+  "version": "en02/gitt-shape/1.0.0"
+}

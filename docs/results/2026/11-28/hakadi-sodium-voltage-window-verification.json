@@ -1,0 +1,58 @@
+{
+  "audit": {
+    "bounded_contact_windows": 20,
+    "bounded_decompositions": 10,
+    "nominal_decompositions": 12,
+    "observed_contacts": 24,
+    "planned_contacts": 24,
+    "planned_decompositions": 12,
+    "samples_reintegrated": 106363,
+    "status": "PASS",
+    "study_sha256": "1598bfca5a5cf9e686960a7f9ed952d717d954ceddc286f09b53c1fba4a1b12d",
+    "traces": 4
+  },
+  "files_sha256": {
+    "successors/hakadi-sodium-voltage-window-v1/README.md": "ffe4789dfda5e34317676616d1b29e7ca40a29ab8312a2dff97a0c57ec9cf326",
+    "successors/hakadi-sodium-voltage-window-v1/audit.py": "9320157be2c170fdef9de9980945b510c3fd8137f2f72fa73f2a63f71c572c87",
+    "successors/hakadi-sodium-voltage-window-v1/discharges.csv.gz": "1e9ccc32b988a1c479cdd7c813b02f216af3c46ad02ada2189085ce5f0e1cf77",
+    "successors/hakadi-sodium-voltage-window-v1/freeze.json": "85357fd10a56fd24728e77c03ec0e4e8faa3f73a797edbdc8d4a80633fda3035",
+    "successors/hakadi-sodium-voltage-window-v1/protocol.json": "9079aead806ca801110391fc567eab52beba716a1ee4b4459885cb7e5e90a298",
+    "successors/hakadi-sodium-voltage-window-v1/results/audit.json": "c587a2cd789552876304aa55bdc71553859f5558ddedafea81235efb7bbb868f",
+    "successors/hakadi-sodium-voltage-window-v1/results/export-manifest.json": "234f007ccf673a123e45e816cac98b6941ef6ee131466609168937ffe4840b65",
+    "successors/hakadi-sodium-voltage-window-v1/results/first-attempt.json": "27fff342751f1d0b3ead5c8a7389888dd1015bcb6f7dd11292bba513642a020a",
+    "successors/hakadi-sodium-voltage-window-v1/results/study.json": "1598bfca5a5cf9e686960a7f9ed952d717d954ceddc286f09b53c1fba4a1b12d",
+    "successors/hakadi-sodium-voltage-window-v1/retention-floor/README.md": "bc460e35e7f13b849a0fe06d7c11f77b91f2fe85f121db10ced44c9854d911ec",
+    "successors/hakadi-sodium-voltage-window-v1/retention-floor/audit.json": "521eb300456dad876066b91d66ee3612fa103f587892217ffc1d201834419054",
+    "successors/hakadi-sodium-voltage-window-v1/retention-floor/first-attempt.json": "ebda2691ce23cf10f26144de2d3b00f0bdeaf107196d986ba7af23bf9c07ae71",
+    "successors/hakadi-sodium-voltage-window-v1/retention-floor/floor.py": "1013ab92de8b938dbad283a172fd0c9d0e6be77b9e97598785cd1b807fa7afbc",
+    "successors/hakadi-sodium-voltage-window-v1/retention-floor/freeze.json": "382fb54f325759f8bef1eced36621dc21f5719f198399d07531d8b616577d635",
+    "successors/hakadi-sodium-voltage-window-v1/retention-floor/result.json": "71bef895c19113833cf633ee98d8f531c523ac4c2613a209a83b35e7c5e022a6",
+    "successors/hakadi-sodium-voltage-window-v1/source.json": "00516a19dfb574aa40aec6dee68a66c43103994224190e03b2b75b8bb7782e3b",
+    "successors/hakadi-sodium-voltage-window-v1/source.py": "1037b3e7be9260bddf10cb773dd531fb6901a6422793c14a0b9a501e084717a2",
+    "successors/hakadi-sodium-voltage-window-v1/study.py": "408de274857fc8e4842c89b23060a3ed4a6b4260ded0a493e9ce2c313c64cb3d",
+    "successors/stanford-matched-charge-v1/charge.py": "2eb34e2add79f239b43922da6928c7ad6d6334487e46e5aaebfa46606d5ced31"
+  },
+  "first_capture_runtime": "Python 3.12.14",
+  "isolated_replay_runtime": "Python 3.11.16",
+  "isolation": {
+    "copied_payload_bytes": 0,
+    "files": 18,
+    "logical_bytes": 798959,
+    "probes_each_run": 5
+  },
+  "retention_audit": {
+    "contact_ratios_verified": 48,
+    "result_sha256": "71bef895c19113833cf633ee98d8f531c523ac4c2613a209a83b35e7c5e022a6",
+    "status": "PASS"
+  },
+  "scope": "Electrical measurements from two room-temperature specimens, fixed 1C and 2C trace labels, common voltage cutoffs and a post-capture retention follow-up.",
+  "source_byte_and_extract_readback": {
+    "all_bytes_and_samples_match": true,
+    "original_git_blobs": 4,
+    "retained_samples": 106363
+  },
+  "source_commit": "a13c42d6191927a813bdb9e4ea525579c1c8a130",
+  "source_license": "CC0-1.0",
+  "status": "PASS",
+  "study": "en02/hakadi-sodium-voltage-window/1.0.0"
+}

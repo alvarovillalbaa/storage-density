@@ -1,0 +1,13 @@
+{
+  "version": "en02/gitt-step-source-selection/1.0.1",
+  "selection_reason": "The four-rate LFPcandidate remains wholly unacquired as a scientific cohort;do not substitute its three small files. Inspect a separate complete electrical GITTcohort from a public NMC811/graphite electrothermal dataset for the same current-interruption/sampling question. No LFP/NMCchemistry ranking or parameter transfer.",
+  "candidate": "10.17632/98thdkgp8z.1",
+  "landing": "https://data.mendeley.com/datasets/98thdkgp8z/1",
+  "context_from_landing": "Thenaisie,Ahmad,Lee(2022),one reported1AhNMC811/graphite pouch cell,GITT1Cdischarge pulses at20Cwith multiple rest times. Current/voltage and thermal acquisition are described separately. Landing declares CCBY4.0. No raw numerical outcome inspected.",
+  "initial_requests": [
+    {"id":"nmc-snapshot-v1","url":"https://data.mendeley.com/public-api/datasets/98thdkgp8z/snapshot/1","maximum_bytes":1048576},
+    {"id":"nmc-files-root-v1","url":"https://data.mendeley.com/public-api/datasets/98thdkgp8z/files?folder_id=root&version=1","maximum_bytes":1048576}
+  ],
+  "policy": "One public HTTPSGETeach,TLS verified,no redirects/retries/authentication,30smaximum,1MiBmetadata cap. Inspect whole archive directory if needed using separately registered public range requests;do not acquire an oversized complete ZIP or omit electrical cases for favourable outcomes.",
+  "resource_and_claim_boundary": "All persisted/transferred selected source ranges stay within the existing8MiBsource scope and new evidence16MiB. No source outcome comparison before freeze. Archive-member acquisition must retain index/object identity/CRC and explicitly distinguish unverified whole-archive SHA256from verified retained-member bytes. No physical R0,equilibrium,entropy,thermal or native pack calibration claim is implied."
+}

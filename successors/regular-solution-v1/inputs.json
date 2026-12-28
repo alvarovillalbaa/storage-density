@@ -1,0 +1,7 @@
+{
+  "interaction_w": ["0", "1", "2", "201/100", "3", "4", "6"],
+  "composition_grid": {"uniform_denominator": 100, "integer_numerators": [1, 99], "additional": ["1/1000", "999/1000"]},
+  "work_anchor_compositions": ["0", "1/100", "1/10", "1/4", "1/2", "3/4", "9/10", "99/100", "1"],
+  "interpretation": "Authored dimensionless regular-solution interaction w=Omega/(RT),not material coefficients. Bulk macroscopic equilibrium with zero interfacial/elastic/surface energy;composition is fractional site occupancy,not a reconstructed NASA SOC.",
+  "physical_scales": "No temperature,Omega,reference voltage,site inventory,molar volume,cell mass or counterelectrode is selected. Report reduced potential and work-shape terms only;no full-cell voltage or Wh/kg."
+}

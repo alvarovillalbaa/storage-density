@@ -1,0 +1,352 @@
+cell,kind,value
+A1,s,Battery OCV 24h Measurements
+A10,s,Related publication
+A11,s,Keywords
+A12,s,License
+A13,s,Version
+A14,s,Data_Format
+A16,s,Battery metadata
+A17,s,Battery_Index
+A18,n,1
+A19,n,2
+A2,s,Dataset field
+A20,n,3
+A21,n,4
+A22,n,5
+A23,n,6
+A24,n,7
+A25,n,8
+A27,s,Equipment
+A28,s,Equipment_ID
+A29,s,EQ_001
+A3,s,Dataset_Title
+A30,s,EQ_002
+A31,s,EQ_003
+A32,s,EQ_004
+A33,s,EQ_005
+A34,s,EQ_006
+A38,s,Test conditions
+A39,s,Protocol_Field
+A4,s,Dataset_ID / DOI
+A40,s,Sampling Interval
+A41,s,OCV Definition
+A42,s,Ambient Temperature Setpoint
+A43,s,Ambient Relative Humidity
+A44,s,Instrument_Input_Impedance
+A45,s,Wiring Configuration
+A46,s,Data Acquisition Software
+A48,s,Acronyms
+A49,s,Name
+A5,s,Publication date
+A50,s,OCV
+A51,s,SOC
+A52,s,V
+A53,s,CHG
+A54,s,DCHG
+A55,s,h
+A56,s,C
+A57,s,BATT_00X_OCV_V_YY-SOC
+A59,s,File inventory
+A6,s,Authors / Contributors
+A60,s,Sheet
+A61,s,24h_Charge_APR
+A62,s,24h_Discharge_APR
+A63,s,24h_Charge_BSE
+A64,s,24h_Discharge_BSE
+A65,s,24h_Charge_SG
+A66,s,24h_Discharge_SG
+A67,s,24h_Charge_LG
+A68,s,24h_Discharge_LG
+A69,s,24h_Charge_OEM
+A7,s,Contact_Email
+A70,s,24h_Discharge_OEM
+A71,s,24h_Charge_LI
+A72,s,24h_Discharge_LI
+A73,s,24h_Charge_AR
+A74,s,24h_Discharge_AR
+A75,s,24h_Charge_AU
+A76,s,24h_Discharge_AU
+A8,s,Institution / Lab
+A9,s,Description / Abstract
+B10,s,"Voicila, T. I., Enache, B. A., Argyriou, V., Sarigiannidis, P., Pisla, M. A., Seritan, G. C. (2025). Enhanced OCV Estimation in LiFePO4 Batteries: A Novel Statistical Approach Leveraging Real-time Knee/Elbow Detection, MDPI Batteries-Basel, 11(5), IF 4.8, Q2. WOS:001496608900001
+https://www.mdpi.com/2313-0105/11/5/186"
+B11,s,"battery, open circuit voltage, 24h relaxation, LiFePO4, LiNiMnCoO2, LiCoO2, LiPo, NiCd, NiMH"
+B12,s,"Creative Commons Attribution 4.0 International (CC BY 4.0)
+Users must cite the dataset and related publication when using the data: DOI 10.21227/651q-8v82."
+B13,n,1
+B14,s,"XLSX, CSV"
+B17,s,Battery_ID
+B18,s,BATT_001
+B19,s,BATT_002
+B2,s,Value
+B20,s,BATT_003
+B21,s,BATT_004
+B22,s,BATT_005
+B23,s,BATT_006
+B24,s,BATT_007
+B25,s,BATT_008
+B28,s,Equipment_Type
+B29,s,DC power supply
+B3,s,24-hour OCV relaxation measurements after complete charge/discharge cycles for batteries with different chemistries
+B30,s,DC electronic load
+B31,s,Thermal chamber
+B32,s,Data acquisition system
+B33,s,Personal computer
+B34,s,State of charge measuring circuit
+B39,s,Value
+B4,s,10.21227/651q-8v82
+B40,s,60 seconds (1 minute)
+B41,s,Voltage measured after load/source disconnected
+B42,s,23 °C ± 2 °C
+B43,s,65 ± 20% RH
+B44,s,10 GΩ
+B45,s,"Tensility Int. Corp: 26AWG, 3.28',  UL1185, shielded"
+B46,s,LabView 2018 (licensed)
+B49,s,Description
+B5,s,23.05.2026
+B50,s,Open Circuit Voltage
+B51,s,State of Charge
+B52,s,Voltage
+B53,s,Charge
+B54,s,Discharge
+B55,s,hour
+B56,s,C-rate
+B57,s,"X - number of battery
+YY - SOC percentage"
+B6,s,"VOICILĂ Iulian-Teodor, ENACHE Bogdan-Adrian, VÎLCIU Irina, SERIȚAN George-Călin"
+B60,s,Description
+B61,s,Raw OCV relaxation after charge process
+B62,s,Raw OCV relaxation after discharge process
+B63,s,Raw OCV relaxation after charge process
+B64,s,Raw OCV relaxation after discharge process
+B65,s,Raw OCV relaxation after charge process
+B66,s,Raw OCV relaxation after discharge process
+B67,s,Raw OCV relaxation after charge process
+B68,s,Raw OCV relaxation after discharge process
+B69,s,Raw OCV relaxation after charge process
+B7,s,iulian.voicila@upb.ro
+B70,s,Raw OCV relaxation after discharge process
+B71,s,Raw OCV relaxation after charge process
+B72,s,Raw OCV relaxation after discharge process
+B73,s,Raw OCV relaxation after charge process
+B74,s,Raw OCV relaxation after discharge process
+B75,s,Raw OCV relaxation after charge process
+B76,s,Raw OCV relaxation after discharge process
+B8,s,National University of Science and Technology POLITEHNICA Bucharest
+B9,s,"This dataset contains 24-hour raw open-circuit voltage (OCV) relaxation measurements for eight rechargeable batteries with different chemistries, manufacturers, nominal capacities, nominal voltages, and cell formats. The tested batteries include lithium iron phosphate, lithium nickel manganese cobalt oxide, lithium cobalt oxide, lithium polymer, nickel-cadmium, and nickel-metal hydride cells. For the main measurements, each battery was fully charged from 0% to 100% state of charge (SOC) or fully discharged from 100% to 0% SOC, followed by raw OCV monitoring over a 24-hour relaxation period with a sampling interval of 1 minute.
+
+The dataset includes battery metadata, measurement equipment specifications, test conditions, acronym definitions, file inventory information, and time-series raw OCV data. In addition to the complete charge and discharge measurements, the Lithium Werks APR battery is further characterized at intermediate target SOC levels of 20%, 40%, 50%, 60%, and 80%, while BSE battery is characterized at intermediate target SOC levels of 50% and 60%. For these additional tests, the cell was charged from 0% SOC to the selected target SOC level or discharged from 100% SOC to the selected target SOC level, followed by the same 24-hour raw OCV relaxation measurement procedure.
+
+These data provide detailed information on voltage relaxation behavior after charge- and discharge-based conditioning procedures and can support battery modeling, SOC estimation, hysteresis analysis, OCV characterization, and validation of equivalent-circuit or data-driven battery models."
+C17,s,Battery_Type/Chemistry
+C18,s,LiFePO4
+C19,s,LiFePO4
+C20,s,LiNiMnCoO2
+C21,s,LiCoO2
+C22,s,LiCoO2
+C23,s,LiPo
+C24,s,NiCd
+C25,s,NiMH
+C28,s,Manufacturer
+C29,s,Tenma
+C30,s,Tenma
+C31,s,Custom-built
+C32,s,National Instruments
+C33,s,HP
+C34,s,Allegro MicroSystems
+C60,s,Battery
+C61,s,APR/BATT_001
+C62,s,APR/BATT_001
+C63,s,BSE/BATT_002
+C64,s,BSE/BATT_002
+C65,s,SG/BATT_003
+C66,s,SG/BATT_003
+C67,s,LG/BATT_004
+C68,s,LG/BATT_004
+C69,s,OEM/BATT_005
+C70,s,OEM/BATT_005
+C71,s,LI/BATT_006
+C72,s,LI/BATT_006
+C73,s,AR/BATT_007
+C74,s,AR/BATT_007
+C75,s,AU/BATT_008
+C76,s,AU/BATT_008
+D17,s,Manufacturer
+D18,s,Lithium Werks
+D19,s,BSE
+D20,s,Samsung
+D21,s,LG
+D22,s,Shenzhen
+D23,s,Liter Energy
+D24,s,ARTS Energy
+D25,s,Auchan
+D28,s,Model
+D29,s,72-2535
+D30,s,72-13200
+D31,s,-
+D32,s,NI USB-6251
+D33,s,ProDesk 400G7
+D34,s,ACS724
+D60,s,SOC levels
+D61,s,"20, 40, 50, 60, 80, 100%"
+D62,s,"0, 20, 40, 50, 60, 80%"
+D63,s,"50, 60, 100%"
+D64,s,"0, 50, 60%"
+D65,n,1
+D66,n,0
+D67,n,1
+D68,n,0
+D69,n,1
+D70,n,0
+D71,n,1
+D72,n,0
+D73,n,1
+D74,n,0
+D75,n,1
+D76,n,0
+E17,s,Acronym
+E18,s,APR
+E19,s,BSE
+E20,s,SG
+E21,s,LG
+E22,s,OEM
+E23,s,LI
+E24,s,AR
+E25,s,AU
+E28,s,Measurement_Range
+E29,s,"Voltage: 0 V - 30 V
+Current: 0 A - 3 A"
+E30,s,"150 W
+0 V - 120 V
+0 A - 30 A"
+E31,s,-55 °C and 83 °C
+E32,s,"Voltage: ±0.1 V, ±0.2 V, ±0.5 V, ±1 V, ±2 V, ±5 V,
+±10 V
+Sample rate: 1MS/s-1.25MS/s"
+E33,s,-
+E34,s,-5 A…+5 A
+E60,s,Time span
+E61,s,0-24 h
+F17,s,Battery type
+F18,n,18650
+F19,n,18650
+F20,n,18650
+F21,n,18650
+F22,n,18650
+F23,n,10450
+F24,s,AA
+F25,s,AA
+F28,s,Accuracy/Uncertainty
+F29,s,"≤0.5% + 20 mV
+≤0.5% + 5 mA"
+F30,s,"CC mode: ±(0.05% + 0.05% FS)
+CV mode: ±(0.05% + 0.025% FS)"
+F31,s, ±0.5 °C
+F32,s,"Voltage: 52 µV (0.1 V) -  1.920 µV (10 V)
+Timing accuracy: 50 ppm of sample rate"
+F33,s,-
+F34,s," ±1.5% (typ.)
+ ±2.5% (max.)"
+F60,s,Sampling
+F61,s,60 s
+G17,s,Nominal_Capacity_mAh
+G18,n,1100
+G19,n,1500
+G20,n,2500
+G21,n,1500
+G22,n,1200
+G23,n,2500
+G24,n,800
+G25,n,1500
+G28,s,Resolution
+G29,s,"10 mV
+1 mA"
+G30,s,"0.1 mA (0 A - 3 A)
+1 mA (0 A - 30 A) 0.1 mV (0 V - 18 V)
+1 mV (0 V - 120 V)"
+G31,s,0.1 °C
+G32,s,"ADC: 16 bits
+Timing resolution: 50 ns"
+G33,s,-
+G34,s,400 mV/A
+H17,s,Nominal_Voltage_V
+H18,n,3.3
+H19,n,3.2
+H20,n,3.6
+H21,n,3.65
+H22,n,3.7
+H23,n,3.7
+H24,n,1.2
+H25,n,1.2
+H28,s,Other specifications
+H29,s,-
+H30,s,-
+H31,s,-
+H32,s,"Sensitivity: 28 µV
+CMRR: 100 dB
+Impedance: 10 GΩ"
+H33,s,"Processor: i3-10100 CPU 3.6GHz
+RAM: 8 GB
+Storage: SSD 256 GB"
+H34,s,"Sensitivity error:  ±1% (typ.),  ±2% (max.)
+Voltage offset error:  ±7 mV (typ.)
+ ±15 mV (max.)"
+I17,s,Internal_resistance_mΩ
+I18,n,12.6
+I19,n,35
+I20,n,18
+I21,n,20
+I22,n,30
+I23,n,47
+I24,n,30
+I25,n,35
+J17,s,Standard_charge
+J18,s,"3.6 V
+1C
+< 50 mA"
+J19,s,"3.65 V
+0.5C
+< 15 mA"
+J20,s,"4.2 V
+0.5C
+< 125 mA"
+J21,s,"4.2 V
+0.5C
+< 50 mA"
+J22,s,"4.2 V
+0.5C
+< 120 mA"
+J23,s,"4.2 V
+0.5C
+< 150 mA"
+J24,s,"0.1 C
+16h"
+J25,s,"0.1C
+16h"
+K17,s,Standard_discharge
+K18,s,"2.0 V
+0.2C"
+K19,s,"2.5 V
+0.2 C"
+K20,s,"2.5 V
+0.2 C"
+K21,s,"2.0 V
+0.2C"
+K22,s,"3.0 V
+0.2C"
+K23,s,"2.75 V
+0.2 C"
+K24,s,"1 V
+0.2C"
+K25,s,"1 V
+0.2C"
+L17,s,Charge_conditioning
+L18,s,"Cells were charged from 0% SOC to target SOC levels of 20%, 40%, 50%, 60%, 80%, and 100%, followed by 24 h raw OCV measurement."
+L19,s,"Cells were charged from 0% SOC to target SOC levels of 50%, 60%, and 100%, followed by 24 h raw OCV measurement."
+L20,s,"Cells were charged from 0% SOC to target SOC level of 100%, followed by 24 h raw OCV measurement."
+M17,s,Discharge_conditioning
+M18,s,"Cells were discharged from 100% SOC to target SOC levels of 80%, 60%, 50%, 40%, 20%, and 0%, followed by 24 h raw OCV measurement."
+M19,s,"Cells were discharged from 100% SOC to target SOC levels of 60%, 50%, and 0%, followed by 24 h raw OCV measurement."
+M20,s,"Cells were discharged from 100% SOC to target SOC level of 0%, followed by 24 h raw OCV measurement."
+N17,s,Relaxation_duration_h
+N18,n,24

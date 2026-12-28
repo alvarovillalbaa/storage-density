@@ -1,0 +1,17 @@
+{
+  "version": "en02/stanford-series-cutoff/1.0.0",
+  "question": "How much work is stranded at the first individual cutoff in the reconstructed series string, and how much later does a total-voltage cutoff respond?",
+  "registration": "Retrospective analysis of previously screened standalone cell measurements. Freeze composition, thresholds, endpoints and audit before calculating series results.",
+  "dataset_doi": "10.17632/kxsbr4x3j2.2",
+  "parent_receipt_sha256": "9e459b54b1ce3737c4a1e079d436066e65ba645f4b444f8262980a7d8480ccd4",
+  "projection_sha256": "b0ad245b934f36bfb2184ec32f4d59eebf410c0873b0a348b47ab9a1df64490d",
+  "models": ["LFP", "NCA", "NMC"],
+  "conditions": [[5, 1], [5, 3], [25, 1], [25, 3]],
+  "cells_per_string": 6,
+  "cutoffs_V": ["2.7", "3.0", "3.2"],
+  "primary_cutoff_V": "3.0",
+  "composition": "Use all six distinct cells of each model at each same nominal chamber temperature and labeled rate from the accepted four-condition study. Align at zero extracted charge at the first retained observation. Using charge-linear chords for each observed voltage, sum the voltages only up to the shortest observed profile in the string. Uniform extracted charge represents a common series current history in the hypothetical string.",
+  "endpoints": "A cutoff takes effect at the first at-or-below value, including the initial sample and closed support endpoint. The individual rule stops if any cell reaches the cutoff. The total rule first reaches six times the cutoff. Report both stop states, supported charge and summed terminal work, and the lowest individual voltage through the total rule's stop or last supported charge. Distinguish an unobserved trip from a trip at zero. Report delay and extra delivered work as lower bounds if the total stop is censored and the individual stop is observed. Report stranded work as independently usable cell work minus work to the first trip only when all required endpoints exist. Leave the stranded fraction undefined when independently usable work is zero.",
+  "primary": "Across all 12 model-condition strings at 3.0 V, count observed positive charge delays for which an individual trace is observed strictly below threshold by the total-rule endpoint. Retain the cases with an initial individual trip and the cases without a strictly lower individual voltage. Report the observed ranges of stranded work and observed delay without pooling the four repeated conditions as independent specimens. Use 2.7 and 3.2 V as fixed sensitivity anchors.",
+  "limits": "Model compositions of reused standalone traces. A common charge coordinate does not reproduce current tracking differences, balancing, aging, load transients or thermal coupling. The cutoffs are comparison thresholds. No installation-level Wh/kg, field performance, protective set point, or population distribution is established."
+}

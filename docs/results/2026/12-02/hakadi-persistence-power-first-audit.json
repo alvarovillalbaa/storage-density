@@ -1,0 +1,17 @@
+{
+  "status": "FAILED",
+  "study": "en02/hakadi-persistence-power/1.0.0",
+  "freeze_sha256": "e02cad80f30924c9973ec23a69856b0a98d92ae2c187fc0a9d29ebeda3297826",
+  "study_sha256": "7bc051a0005eed05616f44c22f9ea3493b8a5fba14b0e6376f13de11dce29e29",
+  "entry": "tools/verify_hakadi_persistence_power_export.py",
+  "failed_check": "independent voltage floor and attainable upper bound",
+  "first_failing_probe": {
+    "rate": "1",
+    "equivalent_ms": 0,
+    "nominal_cutoff_V": "231/80",
+    "published_terminal_power_lower_nW": 8367087500,
+    "audit_lower_deficit_W_approx": 1.0141193440560414e-21
+  },
+  "cause": "When the independent charge inversion hit the target exactly, it retained an open numerical bracket instead of using the exact interpolation parameter. This put the audit's lower enclosure outside an exact integer-nanowatt boundary.",
+  "disposition": "Preserve the frozen study and original audit. Correct exact charge matches in a versioned audit adapter."
+}

@@ -1,0 +1,18 @@
+{
+  "files": {
+    "README.md": "2f23283afa09340265d6ec5be75183a6d67babd3ecc201eab63e15801ef8f3dd",
+    "development.json": "130d97e15f393c83527372205d1a2d796279adff10785e466d6d8a9c791f892f",
+    "eos.py": "5b2dc088467ade337a351e6524b273d438487c52f5baf9160e314e9272ba3851",
+    "independent.py": "7db635c7d72cfa35ac6715f86bdd75c386ee827c7e1b1b4c2a92b552f198fff2",
+    "parameters.json": "4e6b6d692242d1008fc36224ced85f6a08d2d2b0c1bc1fe15432c88b08afe5e1",
+    "protocol.json": "a1a7dc4a0afb0259ea31fc0cf2da7139ec60043f9c8b10faf640fbe6fd19eb3e",
+    "reference.md": "f2717f0443627ccd8efd1d6ff314aa2618d64a3ee0fcb1feb26640ec00d7f5bb",
+    "source-contract.json": "7e37ef725d21a43cf2457edb9180cf5bdd7d75490a52aeb32ef2dcd21c8122ba",
+    "sources/CoolProp-LICENSE": "9bf835333ef602af4cb19338b9f9d43671e174fa029b00280e9bdba6ea4719b2",
+    "sources/GeneralizedCubic.cpp": "43879b30a5c9c635c2de88df5fb229915b95b93ce042bc9b3aaa4b2c2ed09e7f",
+    "sources/all_cubic_fluids.json": "8aac1bc9d41d64e2847a6776a3a6bcad0275b4c39d951a62325db3143f3c29ef",
+    "study.py": "1b67b1b4898eeaf98e5cadd70e119b743bc5ff0c854ca6fc7a858a5833f696e4",
+    "tests/unit/test_eos.py": "ae4d5e86d7ed1f693d0ff9d14bdd5e152c4457e2ce28f3c1c0cddcfd2188f883"
+  },
+  "version": "en02/cubic-gas-thermodynamics/1.0.0"
+}

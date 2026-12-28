@@ -1,0 +1,11 @@
+{
+  "dataset": "10.17632/98thdkgp8z.1",
+  "metadata_admission": "Alternative official public record returnedHTTP200and exact version1/DOI,CCBY4.0and two ZIPfile identities. The version-specific metadata timeouts remain. No numeric archive member has been acquired.",
+  "archive_file_id": "8f1c2470-88ef-46af-9b9f-a806248b3a06",
+  "archive_filename": "raw_data_with_example_Python_usage.zip",
+  "archive_bytes": 16213529,
+  "publisher_whole_archive_sha256_not_yet_verified": "5e4ff4ddbfa6e51263f08ea1b3722e0dd3e30d526f2cf7b82ab345f6e37f71c1",
+  "request": {"id":"nmc-zip-tail","url":"https://data.mendeley.com/public-files/datasets/98thdkgp8z/files/8f1c2470-88ef-46af-9b9f-a806248b3a06/file_downloaded","range":"bytes=16147993-16213528","maximum_bytes":65536},
+  "policy": "One public HTTPSGET,HTTP1.1,TLS verified,at most3HTTPSredirects,no retries/authentication,30smaximum. Require206and exactContent-Range/objectETag/length. Preserve byte ranges and all failures. Read only central-directory names/sizes/CRC/offsets to register a complete relevant electrical cohort before numerical acquisition.",
+  "boundary": "This individually listed public ZIP is a distinct source from the refused LFPdownload-all archive. No403route is retried. Whole-archive publisherSHA256cannot be claimed verified from ranges;later retained member bytes require lossless decompression/CRC and independent local hashes."
+}

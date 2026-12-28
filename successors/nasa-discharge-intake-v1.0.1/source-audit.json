@@ -1,0 +1,25 @@
+{
+  "current_python_dependencies": "Standard library only;compatible existing interpreter environments reused read-only. SciPy/Octave/MATLAB absent and not installed.",
+  "dataset_attribution": "B.Saha and K.Goebel(2007),Battery Data Set,NASA Prognostics Data Repository,NASA Ames Research Center,Moffett Field,CA",
+  "local_source_readme": "source/SOURCE-README.txt",
+  "local_source_readme_sha256": "57bbfaac92684314304e4b49b7055458c6a82c03f3634e7fee502427a576e079",
+  "observed_at_UTC": "2026-11-18T07:55:35.851233+00:00",
+  "official_catalog": "https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/",
+  "official_portal": "https://data.nasa.gov/dataset/li-ion-battery-aging-datasets",
+  "raw_source_modified": false,
+  "redistribution_license_established": false,
+  "schema_version": "en02-nasa-source-audit/1.0.1",
+  "source_format_reference": {
+    "author": "The MathWorks,Inc.",
+    "official_direct_PDF_access": "Redirected to MathWorks sign-in;no login bypassed. Public manufacturer-authored reference copy used.",
+    "public_reference_URL": "https://moody-challenge.physionet.org/2020/matfile_format.pdf",
+    "raw_reference_bytes": 608511,
+    "raw_reference_sha256": "6e186f5e03536b032d2a253ceede2d90fd5f8c40f5874b99db3ed970029191c8",
+    "sections_read": "Header,element tags,numeric/character/complex/compressed arrays,cell and structure layout. Full manual not audited.",
+    "title": "MAT-File Format,R2020a",
+    "visual_structure_page_PDF": 23,
+    "visual_structure_page_sha256": "b8ba729063fa2508507d6fdd66dddb247bab8c4488325bdb3c66f7a5af6be5f7"
+  },
+  "source_metadata": "Package README provides pulsed discharge protocol,per-cell cutoff and channel units. Portal license is not specified. No sensor-uncertainty calibration record or authenticated serial/lot supplied by this intake.",
+  "untouched_confirmatory_holdout": false
+}

@@ -1,0 +1,8 @@
+{
+  "accessed_on": "2026-11-19",
+  "background": [{"url":"https://arxiv.org/abs/2104.12626","inspected":"Author abstract only. It discusses slow relaxation and active-particle-size distributions in its modeled cells. No full proof,parameters or physical model are transferred to these LFP records."}],
+  "failed_access": [{"url":"https://www.osti.gov/servlets/purl/1107202","outcome":"web open returned502;no full document contents inspected or used"}],
+  "data": "Existing four CSVs,README,LICENSE,CITATION and exact Git identities in ocv-relaxation-v1 are reopened in place. Source author attribution and CC-BY-4.0 remain there. No new download,source copy,Header/workbook review or publisher DOI verification.",
+  "own_derivation": "Conditional nonnegative-mode shape inequalities;exact L-infinity convex/nonincreasing primal/dual optimum;finite-window slow-mode instability. No formal proof assistant,empirical model validation or physical mechanism identification.",
+  "new_measurements": 0
+}

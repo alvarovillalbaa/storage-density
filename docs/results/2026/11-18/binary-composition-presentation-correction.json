@@ -1,0 +1,10 @@
+{
+  "corrected_CSV_sha256": "a1747a03f65156e013e69327561969ca4f44cfc650d1a658272641a454b39503",
+  "failed_draft": "binary-composition-results-draft-01.csv",
+  "failed_draft_retained": true,
+  "failed_draft_sha256": "3c611ae101293c4867918fed8fc7df6dc5664a78009ccca17a1bbfcc9128eed6",
+  "fault": "CSV generator counted leaf kind fresh,while the frozen schema names fresh terminal exterior leaves excluded. Draft showed0 instead of150 fresh terminal claims. Frozen study/audit/code unaffected.",
+  "fresh_terminal_claims": 150,
+  "frozen_scientific_files_changed": false,
+  "status": "CORRECTED_UNFROZEN_PRESENTATION"
+}

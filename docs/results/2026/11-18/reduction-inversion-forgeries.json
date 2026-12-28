@@ -1,0 +1,101 @@
+{
+  "checks": [
+    {
+      "denied": true,
+      "forgery": "water_pressure_clipped",
+      "structured_errors": [
+        "Cramer1982-water-25/-0.05: inverse pressure identities",
+        "Cramer1982-water-25/-0.05: water-only domain classification",
+        "Cramer1982-water-25/-0.05: required pressure shift"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "fugacity_factor_erased",
+      "structured_errors": [
+        "Cramer1982-water-25/-0.05: fixed-water factor"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "composition_changed",
+      "structured_errors": [
+        "Cramer1982-water-25/-0.05: input readback"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "processing_scalar_forged",
+      "structured_errors": [
+        "Cramer1982-water-25/-0.05: frozen processing scalars",
+        "Cramer1982-water-25/-0.05: inverse pressure identities",
+        "Cramer1982-water-25/-0.05: maximum water-only proxy",
+        "Cramer1982-water-25/-0.05: joint inverse identity",
+        "Cramer1982-water-25/-0.05: joint inverse identity",
+        "Cramer1982-water-25/-0.05: joint inverse identity",
+        "Cramer1982-water-25/-0.05: joint inverse identity",
+        "Cramer1982-water-25/-0.05: joint inverse identity"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "source_mean_forged",
+      "structured_errors": [
+        "Cramer1982-water-25/-0.05: exact source input"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "joint_point_erased",
+      "structured_errors": [
+        "Cramer1982-water-25/-0.05: complete tradeoff grid"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "case_erased",
+      "structured_errors": [
+        "complete six-case coverage",
+        "ordered source coverage"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "physical_validation_promoted",
+      "structured_errors": [
+        "unpromoted physical_validation"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "measurement_uncertainty_promoted",
+      "structured_errors": [
+        "unpromoted measurement_uncertainty_propagated"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "source_reconstruction_promoted",
+      "structured_errors": [
+        "Cramer1982-water-25/-0.05: scope"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "authority_promoted",
+      "structured_errors": [
+        "no new observation or authority"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "malformed_inverse_box",
+      "structured_errors": [
+        "Malformed inverse report:ValueError:not enough values to unpack (expected 2, got 1)"
+      ]
+    }
+  ],
+  "negative_payloads": 12,
+  "scope": "Full six-case source registration and unchanged complete frozen checker;canonical reports remain untouched.",
+  "status": "PASS"
+}

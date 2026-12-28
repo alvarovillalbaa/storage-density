@@ -1,0 +1,23 @@
+{
+  "new_dependencies_or_environments": 0,
+  "read_only_existing_runtimes": true,
+  "records": [
+    {
+      "kernel_path": "storage-density/successors/binary-global-v1/interval.py",
+      "kernel_sha256": "825d4657ac205d7e41bfd2f81268d8d40db0fce455f91cf1fca40f9c6150aaed",
+      "parent_bounds": "storage-density/successors/binary-global-v1/bounds.py",
+      "parent_io": "storage-density/successors/binary-global-v1/study.py",
+      "precision": 64,
+      "runtime": "3.12.14"
+    },
+    {
+      "kernel_path": "storage-density/successors/binary-global-v1/interval.py",
+      "kernel_sha256": "825d4657ac205d7e41bfd2f81268d8d40db0fce455f91cf1fca40f9c6150aaed",
+      "parent_bounds": "storage-density/successors/binary-global-v1/bounds.py",
+      "parent_io": "storage-density/successors/binary-global-v1/study.py",
+      "precision": 64,
+      "runtime": "3.11.16"
+    }
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,22 @@
+{
+  "study": "en02/lfp-entropy-degree-six/1.0.0",
+  "retuning_receipt_sha256": "eeef1cd3e4c7d3218320df5d37466a7890d3bf1a0753f1416e4e22cd94942a90",
+  "closure_targets": {
+    "left": {"x": "0.33", "temperature_C": "319.5"},
+    "right": {"x": "0.77", "temperature_C": "278"}
+  },
+  "base_rounding_denominator": 100000000,
+  "arms": {
+    "degree_five_control": {"quartic_curvature_amplitude": "0", "300_C_tilt_bracket": ["-2.94614", "-2.94609"]},
+    "degree_six_candidate": {"quartic_curvature_amplitude": "-340", "300_C_tilt_bracket": ["-3.09152", "-3.09145"]}
+  },
+  "300_C_convex_search_domains": [["0.05", "0.235"], ["0.40", "0.60"]],
+  "high_temperature_comparison": {
+    "source": "https://doi.org/10.1016/j.solidstatesciences.2005.08.019",
+    "method": "Neutron diffraction comparison from the published article abstract; samples were initially mixed from FePO4 and LiFePO4.",
+    "cases": [{"temperature_C": "350", "x": "0.50", "observed_phase": "single olivine-type phase"},
+              {"temperature_C": "370", "x": "0.75", "observed_phase": "single olivine-type phase"}]
+  },
+  "isothermal_enthalpy": {"x": "0.33", "gas_constant_J_mol_K": "8.31446261815324", "constants_source": "https://pml.nist.gov/cuu/pdf/wallet_2022.pdf"},
+  "lineage": "An exploratory graphical-band screen motivated the two apex targets, shape amplitude and trial tilt brackets. The 300 C contacts are now design constraints. The neutron observations and the enthalpy calculation did not enter coefficient selection. The sealed certificate checks continuous compositions."
+}

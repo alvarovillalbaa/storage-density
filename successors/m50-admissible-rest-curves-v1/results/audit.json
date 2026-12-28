@@ -1,0 +1,23 @@
+{
+  "at_inherited_reference": {
+    "02": {
+      "all_training_coordinates": false,
+      "fixed_training_coordinates": false
+    },
+    "03": {
+      "all_training_coordinates": true,
+      "fixed_training_coordinates": true
+    },
+    "04": {
+      "all_training_coordinates": true,
+      "fixed_training_coordinates": true
+    }
+  },
+  "independent_lower_certificates": 12,
+  "landmarks": 24,
+  "literal_voltage_witnesses": 288,
+  "source_rows_reconstructed": 18935,
+  "status": "PASS",
+  "study_sha256": "acc18c8f24684fa8ee53908cf074cd3a48a5390efb4048ecc162bc56f4cb59a3",
+  "verified_brackets": 12
+}

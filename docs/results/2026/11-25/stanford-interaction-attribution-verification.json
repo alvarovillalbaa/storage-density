@@ -1,0 +1,69 @@
+{
+  "schema_version": "en02/stanford-interaction-attribution-verification/v1",
+  "study": "en02/stanford-interaction-attribution/1.0.0",
+  "status": "PASS",
+  "source": {
+    "doi": "10.17632/kxsbr4x3j2.2",
+    "license": "CC BY 4.0",
+    "cells": 18,
+    "traces": 72,
+    "samples": 154170,
+    "parent_receipt_sha256": "9e459b54b1ce3737c4a1e079d436066e65ba645f4b444f8262980a7d8480ccd4"
+  },
+  "primary": {
+    "cutoff_V": "3.0",
+    "all_four_stops_positive": 13,
+    "zero_target_stops": 5,
+    "positive_work_errors_among_four_positive_stops": 12,
+    "reach_dominant_overestimates": 12,
+    "continuous_offset_reach_dominance_certified": 11,
+    "primary_majority_met": true
+  },
+  "audit_lineage": {
+    "original_failure": "start derivative certificate",
+    "original_cause": "Cutoff endpoints were iterated in increasing threshold order and read as increasing extracted charge.",
+    "v1_0_1_failure": "decimal.InvalidOperation: DivisionUndefined",
+    "v1_0_1_cause": "One reference stops at zero extracted charge at the 3.2 V offset endpoint, leaving the multiplicative energy ratio undefined.",
+    "accepted": "v1.0.2 audit patch against the unchanged frozen audit",
+    "corrected_audit_sha256": "1283968671e520f363b8761683631ca1372fb9f0339379a9c1c4751622a08e51",
+    "capture_and_outcomes_changed": false
+  },
+  "independent_decimal68_audit": {
+    "status": "PASS",
+    "traces": 72,
+    "source_samples": 154170,
+    "nominal_endpoints": 216,
+    "positive_stop_decompositions": 40,
+    "attained_ratio_intervals": 40,
+    "offset_energy_vertices": 848,
+    "undefined_offset_energy_ranges": 1,
+    "offset_interior_knots_certified": 13444,
+    "offset_grid_realizations": 25000,
+    "matched_charge_checks": 80
+  },
+  "verification": {
+    "capture_python": "3.12.14",
+    "gitless_replay_python": "3.11.16",
+    "gitless_source_files": 39,
+    "gitless_source_bytes": 6192769,
+    "denied_network_probes": 2,
+    "focused_tests_each_runtime": 4,
+    "wrong_freeze_pin_refused": true,
+    "repeat_capture_refused": true,
+    "byte_identical_result_and_first_attempt": true,
+    "native_unit_tests": 25,
+    "native_pilot_rows_replayed": 8,
+    "native_main_rows_replayed": 816,
+    "workspace_unit_tests": 18,
+    "git_diff_check": "PASS"
+  },
+  "artifacts_sha256": {
+    "successors/stanford-interaction-attribution-v1/freeze.json": "e551609e4a6209ab3b895b0bcb7e05d99d8affe19fcf79b72b9dd174be566b53",
+    "successors/stanford-interaction-attribution-v1/results/first-attempt.json": "0a3a37703e4f40e6ad632481c496d39cdda04bcaf88dbdff00fed70ef4da08c1",
+    "successors/stanford-interaction-attribution-v1/results/study.json": "61bb4ae5db972706c0bb033e7795c226ae450ff2b192c2c42c8a2b91d9dbac52",
+    "successors/stanford-interaction-attribution-v1/audit-v1.0.1.patch": "d942bfa80069f0e437f603710fd736865e74433f173af2fcdc7bc863493b4f81",
+    "successors/stanford-interaction-attribution-v1/audit-v1.0.2.patch": "4031c18bc5e6d8b6888a4c03c90947e8a7049d36b839009f8191f88830b110ad",
+    "docs/results/2026/11-25/stanford-interaction-attribution-findings.md": "a9ae37a37a2e69600f218147fcab16dab577179b659bdf85041d42d96de08ea9"
+  },
+  "scope": "Same-cell retrospective accounting in the Stanford archive on charge-linear terminal profiles. Cutoff offsets are modeled sensitivity. Separate causal mechanisms, absolute state of charge and independent cell, pack or duty-cycle validation remain open."
+}

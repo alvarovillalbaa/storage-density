@@ -1,0 +1,23 @@
+{
+  "version":"en02/oxygen-vle/1.0.0",
+  "question":"How do finite-composition binary O2/water coexistence and source-like vapor processing change the nominal apparent Henry comparison at the two exposed Cramer conditions?",
+  "registration":"Parent conditions,reported means and PR disagreements are exposed.No observation is held out.Freeze new binary solver/decomposition before evaluating registered cases.No interaction is fitted.",
+  "O2_water_interactions":["-0.05","0","0.05"],
+  "primary_seed":["0.002","0.5"],
+  "independent_seed":["0.001","0.7"],
+  "TPD_grid":["0.000001","0.00001","0.0001","0.001","0.003","0.01","0.03","0.1","0.2","0.3","0.4","0.5","0.6","0.7","0.8","0.9","0.97","0.99","0.999","0.9999","0.99999","0.999999"],
+  "counts":"2 exposed source anchors*3 active O2/water interaction cards=6 binary coexistence candidates.H2 absent.Inactive-pair duplicates omitted.Each candidate gets22 composition probes at all mechanically stable roots and an exact constructed midpoint parcel.No source phase fractions are inferred.",
+  "domain":"New binary wrapper only:500..600K,10kPa..12.5MPa,0<=xO2<=1,kO2water within+/-0.05.Solvers admit distinct liquid xO2 in(1e-8,0.2),vapor yO2 in(0.05,0.99),gap>0.01.All prior domains and captures stay unchanged.",
+  "primary":"Closed PR Z-root mixture fugacities,logit Newton with central1e-9 numerical Jacobian and damped line search;max80iterations,residual<1e-50.Both O2 and water fugacities equal across mechanically stable dense/dilute roots.",
+  "independent":"Physical-volume root isolation and extensive residual Helmholtz derivatives;relaxed successive K-ratio substitution with distinct seed,half updates,max500iterations,residual<1e-50.No primary endpoint supplied.",
+  "decomposition":"kapp=phi_O2_pure_PR*(P-Psat_IAPWS)/xeq;kinf=P*phi_O2_liquid_infinite.Then ln(kapp/kinf)=ln(phiLfinite/phiLinfinite)+ln(phiPure/phiVmixture)+ln(yDalton/yeq).The equality follows from phase fugacity closure.Using PR pure-gas and IAPWS saturation does not reproduce Cramer's unknown original chart/Keenan-Keyes reduction.",
+  "gates":{"log_fugacity_residual":"0.000000000000000000000000000000000000000000001","composition_gap":"0.0000000000000000000000000000000000000001","complete_six_cases":true,"exact_constructed_parcel":true,"global_or_empirical_validation_claim":false},
+  "proof_limits":[
+    "Finite binary PR stationary coexistence only;finite common-plane probes do not certify global phase equilibrium or cover all compositions.",
+    "Reported source means and conditions are exposed,with unresolved original vapor chart,water-pressure reduction,temperature scale and raw replicates;the source-like model calculation is not reproduced experimental processing or physical model accuracy.",
+    "PR pure-gas fugacity and IAPWS water saturation are explicit substitutes.No parameter is fitted and source-family overlap remains;no independent holdout.",
+    "Only nonreacting O2/water,with H2 exactly absent.No reaction,adiabatic trajectory,kinetics,other species or installed storage/device inference.",
+    "The midpoint parcel is constructed algebraic evidence,not observed bulk composition,experimental phase amount or apparatus model.",
+    "Earlier source means,Henry negatives,finite-phase candidates and failed audits remain immutable.No new environment,dependency,source export or fresh-install acceptance under failed Storage Guard."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": "en02/stanford-bypass-guard/1.0.0",
+  "question": "How much bypass gain can be guaranteed under independent voltage readout offsets once both policies guard the same 3.0 V true-cell floor?",
+  "parent_receipt_sha256": "7ba2b0c6cd1ae46221c2488920562c615f09a69e5975986f95b69b60c0dba9ef",
+  "dataset_doi": "10.17632/kxsbr4x3j2.2",
+  "cell_floor_V": "3",
+  "error_halfwidths_V": ["0", "0.01", "0.025", "0.05"],
+  "bus_floors_V": ["12", "15", "18"],
+  "bypass_drops_V": ["0", "0.10"],
+  "cohort": "All twelve exposed model, ambient-temperature and labeled current combinations at the 3.0 V cutoff. One new readout-error model applied to the same stand-alone cell profiles.",
+  "measurement_model": "Each channel reads V(q)+b_i with its own constant b_i in [-epsilon,+epsilon]. Decision threshold is 3+epsilon on both arms. The effective true threshold therefore lies in [3,3+2epsilon]. Measured archive profiles represent true voltage in this sensitivity. Bus floor is applied to true summed voltage, with no bus measurement error.",
+  "arm_bounds": "All-early and all-late cutoff vectors bound total supported work in each policy. Enclose paired gain from below by the all-early bypass work after the all-late fixed stop. Enclose it from above by all-late bypass work minus all-early fixed work. If the voltage floor is at or above the greatest possible first post-bypass voltage envelope, certify exactly zero gain.",
+  "first_jump_ceiling": "For each potential first cell, maximize the sum of all other cell voltages less one bypass drop on the interval from its earliest cutoff to the minimum of its latest cutoff and the earliest of all latest cutoffs. Skip empty intervals. Simultaneous removal only lowers the right-limit voltage. Include all chord knots in each eligible interval.",
+  "primary": "At 25 mV per channel and both bypass drop assumptions, report the count with guaranteed positive gain and the mean lower and upper bounds at 12, 15 and 18 V. Retain exact zero and unresolved cases and compare to the exposed zero-error results. Report the two globally attained bypass-work corners separately from the non-sharp paired gain interval.",
+  "mixed_controls": "At 25 mV, 12 V and 0.10 V per bypassed cell, replay the two alternating early/late six-channel patterns, reversed by cell identity. Use them only as witness checks against the envelope.",
+  "coverage": "Require positive cell voltages and all ideal latest 3 V events observed in the source. Earlier cutoffs then fall within support. If this domain check fails, do not extrapolate or issue a certificate.",
+  "limits": "Modeled offsets, zero decision latency, no electrical transients, true noiseless bus measurement, no inter-cell coupling and unchanged independent cell trajectories. No pack qualification, live switch settings or reliability probabilities."
+}

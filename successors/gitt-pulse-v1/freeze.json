@@ -1,0 +1,20 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "0abec757355559ce04434fb9995dbaa885fc3c07642a05e757166828ddc373bc",
+    "audit.py": "d0a39f44f63962dfe271962dc94abef394f3d2819ae808d3f95fc6597233fab6",
+    "kernel.py": "6e6b1c8660427fde0c2a175ab445a305deebf80f6bef9c3d0f14edaa0d6fa07a",
+    "protocol.json": "16ed17d77e6fa4babf34a3186728f55fa8ea6d11237773ac1d63d0e96d63c04c",
+    "record.py": "cc433ef20504bf18915bad88559ac640bd315e99e3786a95b47f3872b1b0397f",
+    "reference.md": "875efcff7cd7f06059e952e1a8cf9b2ce90db2f706e6c41604c94ffd02cd7b9e",
+    "run.py": "c4cca86ed04d29a7f19a188133b5d9e6b14cf49087c6099e8e1ee19d82b2e8ca",
+    "source-binding.json": "59a6e47bca2197ec3173100e76c3b68cc002da9abe32dfd37455efab30d1266d",
+    "study.py": "850f42e78786bbb24f80a272685820afb04a409279cd97c0fbd8dc1b23715c7a",
+    "tests/unit/test_pulse.py": "385ac62ab91341ebd4dafd0243e1648e91ed9b42a2a9dec213a86f43d5256d38"
+  },
+  "recorded_at": "2026-11-24T21:39:11.255975+00:00",
+  "registered_after_current_and_clock_inventory": true,
+  "source_rows_already_exposed": true,
+  "version": "en02/gitt-pulse/1.0.0"
+}

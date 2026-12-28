@@ -1,0 +1,18 @@
+{
+  "study": "en02/hakadi-charge-power-headroom/1.1.0",
+  "headroom_study_sha256": "220c640578869f467ee44ab4b87708838ae9944944f5a23a51e29c01d8b7130b",
+  "tolerance_A": "1/10000",
+  "reserve_W": "1",
+  "outer_current_units_per_A": 1000000,
+  "maximum_subdivisions_per_case": 16384,
+  "cases": [
+    {"count": 80, "quarter_witness_cap_ticks": 41000},
+    {"count": 81, "quarter_witness_cap_ticks": 40650},
+    {"count": 82, "quarter_witness_cap_ticks": 40227}
+  ],
+  "question": "At what first 0.1 mV-grid cap does each archive configuration clear the TalTech terminal power floor by at least 1 W while respecting the same quarter-current tolerance?",
+  "method": "Raise the pack-terminal threshold by 1 W. Use the fixed-cap headroom upper bounds and the earlier voltage crossover to exclude lower caps. Reuse an attaining retained headroom witness when it clears the new threshold. Otherwise check the rational centers of the inherited quarter-current support. Apply the pinned voltage crossover solver to enclose the first admissible cap.",
+  "prior_outcomes": "This exploratory extension follows the fixed-cap power headroom outcomes. The 1 W reserve is a declared sensitivity and the same archived specimens are reused.",
+  "audit": "Recompute all voltage brackets, powers and current means from the literal source rows with the reversed sweep.",
+  "scope": "A per-window archive sensitivity at fixed TalTech demand. A calibrated operating margin requires separate evidence."
+}

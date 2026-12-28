@@ -1,0 +1,9 @@
+{
+  "study": "en02/lfp-calorimetry-gain/1.2.0",
+  "bounded_gain_receipt_sha256": "17b7a17559acbba601a4a81eba6b3f542d68d4f900d7bbc7704dc885b15f37d5",
+  "registered_probes": {"0": "0.700", "0.001": "0.435", "0.00145": "0.060"},
+  "maximum_examined_boxes": 301,
+  "tangent_refinement_rounds": 22,
+  "stationary_root_rounds": 34,
+  "deviation": "Tighten the numerical enclosures of the original coexistence points. Enclose paired Gibbs and heat differences with one copy of each coefficient. Reassess the previously unresolved midpoint of each gain bracket on the same composition domain and gain grid."
+}

@@ -1,0 +1,53 @@
+{
+  "study": "en02/yuan-gitt-shifted-work/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "94a20a7beda3b12eebb62682da1be3bd3824f95526329bccc825858d5802cc8a",
+  "source": {
+    "dataset": "https://zenodo.org/records/17201475",
+    "dataset_doi": "10.5281/zenodo.17201475",
+    "license": "CC BY 4.0",
+    "archive_sha256": "b4fa11eed6469c7e0bde046bcacd88495854fceb333705eb254a65ecf1061500",
+    "parent_receipt": "docs/results/2026/11-27/yuan-gitt-work-depth-verification.json",
+    "parent_receipt_sha256": "f6fc9b2b5dab4181bf1b73b60704f1783b768f72c0c31515e2878504609d7f2b",
+    "retrospective_runs": 10
+  },
+  "primary": {
+    "nominal_positive_at_all_widths": 10,
+    "fixed_bias_mV_per_branch": 5,
+    "positive_at_all_widths_under_fixed_bias": 8,
+    "longest_nonpositive_under_fixed_bias": {
+      "type": "2032h",
+      "rest_min": 180,
+      "width_mAh": "4749547130106185252763059109387361436960549877/3933034395201073377501336716283174250000000000000",
+      "witness_nominal_mean_gap_mV": 10
+    },
+    "rounded_up_common_positive_width_uAh": "1.208"
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "byte_identical_replay_python": "3.11.16",
+    "focused_unit_tests": {"3.11.16": 4, "3.12.14": 4},
+    "exhaustive_small_curve_checks_per_runtime": 600,
+    "owner_unit_tests": 25,
+    "workspace_unit_tests": 23,
+    "independent_archive_reconstruction_and_certificate": {
+      "status": "PASS",
+      "source_rows": 3938544,
+      "pulse_samples": 1411624,
+      "run_knots_checked": 1401087,
+      "parent_windows_reconciled": 40,
+      "certified_windows": 20
+    },
+    "incorrect_pins_refused": ["freeze SHA-256", "study SHA-256"],
+    "original_capture_unchanged_after_refusals": true,
+    "git_diff_check": "PASS"
+  },
+  "evidence_boundary": "Same archived runs and piecewise-linear work model. The voltage offsets are a fixed sensitivity scenario. Matching state of charge, pack efficiency, heat, instrument uncertainty and a causal rest-duration effect remain unresolved.",
+  "files_sha256": {
+    "successors/yuan-gitt-shifted-work-v1/freeze.json": "94a20a7beda3b12eebb62682da1be3bd3824f95526329bccc825858d5802cc8a",
+    "successors/yuan-gitt-shifted-work-v1/results/first-attempt.json": "f8262227b0f8fa2c2f2443eac2b408572535ebf912e1d08543d410f75ffdceb1",
+    "successors/yuan-gitt-shifted-work-v1/results/study.json": "b4da1ae36a8cb1f1cc43d68173a1921255c6e537fd24f2abe70da5e5f4c020e9",
+    "successors/yuan-gitt-shifted-work-v1/results/audit.json": "dac50adc57422ad26ed69b6f01b3c88957e605f8bc7809effcf9ddc17403002d",
+    "docs/results/2026/11-28/yuan-gitt-shifted-work-findings.md": "6b4ae8a17888d7e82654ffd7bf7871815beeb2f63c864ac05d09d6d76abd2c3d"
+  }
+}

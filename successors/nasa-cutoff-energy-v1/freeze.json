@@ -1,0 +1,14 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "2d5551f536f57f6b9119868f75e140fff78618c416a4224a3fd65fb76c3d6cb6",
+    "cutoff_audit.py": "e26b9e1b1ed1b02a2c5216fc2bef025b211e9e053a265e6f0d0a9acc4cb0ef10",
+    "metrics.py": "3aaf571d20385a249905ceb8852b870e5922c1592dade41121d436c34123d5da",
+    "protocol.json": "4d7b494b7bab5f0988a922893e99af579f78fe00dd9734e84422cf98db0832ec",
+    "records.py": "49f87228dc4461c4e45b8b8e98d497fa22d4aa1b620d33221425bcdcd196cd7d",
+    "run.py": "03b054f93abc4a498f7d3e7b9918dcfdb66f6c9253b2bf11b556a482060450f2",
+    "tests/test_cutoff.py": "330537400bcd400912aab61d212b1a919d4e2b8cc9e5aae41e3b27afa29fb374"
+  },
+  "recorded_at": "2026-11-25T06:08:17.301980+00:00",
+  "version": "en02/nasa-cutoff-energy/1.0.0"
+}

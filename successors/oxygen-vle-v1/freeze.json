@@ -1,0 +1,15 @@
+{
+  "files": {
+    "README.md": "260279db3f5371e385c25e01ce7e7b9504f03eafa46bf9056190149ee07d0179",
+    "audit.py": "db1d74d41bd2689d223dc04c4d0c70fd5f33f77444e6f1c15876bc8b43fdc855",
+    "binary.py": "6c3c0c049f1aa9c4e6299339df764aa22dc23fde07cbd01c934dc0aa70c7c61d",
+    "development.json": "074c01ec0c116154de1e269d672282cbcd2a5082a76d73c9f5827aa575379567",
+    "protocol.json": "930c302eefd8fd5f242a4715b2153c6cd3174d4a9a02df575dfbeab365ed544d",
+    "reference.md": "cb5d326047965569c4095f2908ae18ef10bf687abd0fc0ad5765162ef2c0f9c3",
+    "reference.py": "32ce976d961f668dc4939fc30083fdd0c8d6c22480cf47f8b94f1b5f60a6bcfc",
+    "source-contract.json": "921d6e6dfcb88f518c5830859d21624b217ea39143e8836b4e7acc18d614c8b3",
+    "study.py": "152f13b096376242aed11b82af1ba76ecb20aec6cd507e830bacc0e0217d2f8c",
+    "tests/unit/test_binary.py": "c99dcf691093455daf53da49948c1ea08212093f2308773c2c1c8e7c032ff78e"
+  },
+  "version": "en02/oxygen-vle/1.0.0"
+}

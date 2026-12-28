@@ -1,0 +1,13 @@
+{
+  "study": "en02/hakadi-charge-power-headroom/1.0.0",
+  "voltage_tolerance_verification_sha256": "7c4bc30f3d5b653a67e886aa2e9314ab5789f16869612e773c6cb23b2fd316b8",
+  "case_counts": [80, 81, 82],
+  "added_cap_ticks": [0, 10],
+  "target_pack_bracket_width_W": "1/1000",
+  "outer_current_units_per_A": 1000000,
+  "maximum_subdivisions_per_case": 16384,
+  "question": "What is the maximum archive terminal-power margin at each previously certified crossover cap and at a cap one millivolt higher, with the same four-quarter current-difference requirement?",
+  "method": "Recheck the rational crossover witness at the fixed voltage cap and use its terminal power to exclude underpowered start pieces. Join the other pieces with the exact quarter-current interval relaxation. Maximize the upper cubic power bound first and test rational endpoints and midpoints for current agreement. Split surviving boxes until the pack-power bound is within one milliwatt of an attaining witness or the refinement limit is reached.",
+  "audit": "Reparse the observed traces and repeat with exact quadrature, independent current interpolation and the reverse fourth-quarter sweep. Check each resulting rational witness with a separate maximum-voltage calculation over both complete windows.",
+  "scope": "A per-window archive sensitivity at fixed TalTech demand. The additional millivolt is a change to the modeled cap. Measurement calibration, operating approval and synchronized recharge throughout the stock trajectory remain separate questions."
+}

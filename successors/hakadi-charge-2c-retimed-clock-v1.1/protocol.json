@@ -1,0 +1,10 @@
+{
+  "study": "en02/hakadi-charge-2c-retimed-clock/1.1.0",
+  "fixed_pair_verification_sha256": "78184662279eccec0e64d4085d97458b18054da5f45aa8537505889e9e790aeb",
+  "shared_fractions": ["1/4", "1/2", "3/4", "1"],
+  "radius_step_ms": "1/100",
+  "common_only_limit_ms": 128,
+  "maximum_subdivisions_per_probe": 8192,
+  "minimum_box_width_ms": "1/1048576",
+  "outer_current_units_per_A": 1000000
+}
