@@ -4,7 +4,7 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Energy
 <!-- project-family:end -->
 
-For commands that read frozen paths, use the [archived replay procedure](docs/runbooks/frozen-replay.md). The [source register](SOURCES.md) locates the same inputs in the current layout.
+Use the [source register](SOURCES.md) for new work. The [replay guide](docs/runbooks/frozen-replay.md) identifies immutable inputs and explains how to recover the original publication.
 
 Last updated: 2026-12-04
 
@@ -1624,7 +1624,7 @@ PYTHONPATH=src python3.12 -m storage_density --help
 PYTHONPATH=src python3.12 -m unittest discover -s tests/unit
 ```
 
-Read the [source specification](docs/provenance/EN-02-storage-density.md),
+Read the [source specification](docs/sources/EN-02-storage-density.md),
 [model and boundary](docs/references/model.md),
 [acceptance map](docs/references/acceptance.md) and [thesis](reports/thesis.md).
 The source permits a pack-accounting sensitivity release when available data

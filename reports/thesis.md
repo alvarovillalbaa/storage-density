@@ -13,7 +13,7 @@ chemistry ranking, battery invention, lifetime forecast or certified envelope.
 
 The catalog separates assumed parameters from an empty observed-values record.
 Primary method references and their limited use are in
-[`docs/provenance/README.md`](../docs/provenance/README.md). SAM's distinct calendar
+[`docs/sources/README.md`](../docs/sources/README.md). SAM's distinct calendar
 and cycling mechanisms motivate explicit history accounting; neither SAM nor
 PyBaMM supplies or validates the invented rates used here.
 
@@ -147,7 +147,7 @@ PYTHONPATH=src:. python3.12 scripts/study.py replay
 PYTHONPATH=src:. python3.12 scripts/render_report.py
 ```
 
-For the complete offline contract check, start from a [checkout of the frozen revision](../docs/runbooks/frozen-replay.md) with the required adjacent contract owner. Set `EN02_VALIDATOR_SITE` to an existing
+For the complete offline contract check, set `EN02_VALIDATOR_SITE` to an existing
 compatible site-packages folder containing the recorded FND-01 dependencies:
 
 ```sh

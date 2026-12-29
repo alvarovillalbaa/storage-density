@@ -7,7 +7,7 @@
 
 ## Hypotheses
 
-Working interpretation of the [study scope](../../../docs/provenance/EN-02-storage-density.md). A cell-level advantage may narrow when pack overhead is counted.
+Working interpretation of the [study scope](../../../docs/sources/EN-02-storage-density.md). A cell-level advantage may narrow when pack overhead is counted.
 
 ## Reasoning
 
