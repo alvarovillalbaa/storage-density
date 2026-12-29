@@ -4,6 +4,8 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Energy
 <!-- project-family:end -->
 
+For commands that read frozen paths, use the [archived replay procedure](docs/runbooks/frozen-replay.md). The [source register](SOURCES.md) locates the same inputs in the current layout.
+
 Last updated: 2026-12-04
 
 With ±0.00145 total composition error and ±1 J/mol per read,
@@ -1622,7 +1624,7 @@ PYTHONPATH=src python3.12 -m storage_density --help
 PYTHONPATH=src python3.12 -m unittest discover -s tests/unit
 ```
 
-Read the [source specification](docs/sources/EN-02-storage-density.md),
+Read the [source specification](docs/provenance/EN-02-storage-density.md),
 [model and boundary](docs/references/model.md),
 [acceptance map](docs/references/acceptance.md) and [thesis](reports/thesis.md).
 The source permits a pack-accounting sensitivity release when available data
@@ -1728,7 +1730,7 @@ No other research repository
 is needed for the demonstration. FND-01 validation is a separate offline check
 using its already available validator. Source export replay is not installation.
 
-Reproduce the complete retained study with:
+For complete contract verification, use the [frozen revision](docs/runbooks/frozen-replay.md). Reproduce the retained numerical study with the following command.
 
 ```sh
 PYTHONPATH=src:. python3.12 scripts/study.py replay

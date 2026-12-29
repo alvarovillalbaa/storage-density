@@ -2,13 +2,13 @@
 
 ## Study inputs
 
-The [original specification](docs/sources/EN-02-storage-density.md) records the proposed scope. Use the [current research unit](docs/research/storage-density/README.md) to distinguish proposed questions from measured outcomes.
+The [original specification](docs/provenance/EN-02-storage-density.md) records the proposed scope. Use the [current research unit](docs/research/storage-density/README.md) to distinguish proposed questions from measured outcomes.
 
-- [01-research-method.md](docs/sources/01-research-method.md)
-- [02-interface-contracts.md](docs/sources/02-interface-contracts.md)
-- [03-execution-plan.md](docs/sources/03-execution-plan.md)
-- [README.md](docs/sources/README.md)
-- [package-provenance.json](docs/sources/package-provenance.json)
+- [01-research-method.md](docs/provenance/01-research-method.md)
+- [02-interface-contracts.md](docs/provenance/02-interface-contracts.md)
+- [03-execution-plan.md](docs/provenance/03-execution-plan.md)
+- [README.md](docs/provenance/README.md)
+- [package-provenance.json](docs/provenance/package-provenance.json)
 
 ## Publication evidence
 
@@ -59,3 +59,7 @@ These entries locate review copies in the published JSON. Match the source field
 - Source `docs/results/2026/11-24/off-half-global-verification.json`
 - [Portable record](docs/results/2026/12-14/portable/11-24.json)
 - Original SHA-256 `907bb340aa14065f11a71fea7f465dc7ccc151b5116f8c4720fdc9af23fab697`
+
+## Frozen evidence
+
+The [replay guide](docs/runbooks/frozen-replay.md) maps the original inputs to their current locations. Historical paths and hashes in receipts refer to the [published snapshot](https://github.com/alvarovillalbaa/storage-density/tree/932ccd72635caec05f2bead04072f6fd01666c75).

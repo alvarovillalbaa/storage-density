@@ -1,6 +1,6 @@
 # Usable storage energy references
 
-- [Study definition](docs/sources/EN-02-storage-density.md)
+- [Study definition](docs/provenance/EN-02-storage-density.md)
 - [Research questions](docs/research/storage-density/README.md)
 - [protocols/study.json](protocols/study.json)
 - [docs/references/acceptance.md](docs/references/acceptance.md)
@@ -8,3 +8,4 @@
 - [Scope and results](README.md)
 - [Source records](SOURCES.md)
 - [Evidence limits](GAPS.md)
+- [Frozen replay and original paths](docs/runbooks/frozen-replay.md)

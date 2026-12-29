@@ -2,7 +2,7 @@
 
 Last updated: 2026-11-02
 
-Implement EN-02 only. Read README.md, docs/sources/EN-02-storage-density.md
+Implement EN-02 only. Read README.md, docs/provenance/EN-02-storage-density.md
 and docs/references/model.md before changing behavior. This is an offline
 pack-accounting sensitivity SDK. Invented parameters are never measurements,
 chemistry rankings, calibrated intervals, certification or hardware authority.
@@ -14,3 +14,5 @@ envelopes. No cyclic imports, provider, database or live actuator is needed.
 Run `PYTHONPATH=src python3.12 -m unittest discover -s tests/unit` and
 `git diff --check`. Tests use T2 invented fixtures. Respect Storage Guard;
 do not install environments or dependencies when it fails.
+
+Use the [frozen replay procedure](docs/runbooks/frozen-replay.md) before running a study that checks historical paths or file hashes. Preserve the original bindings and outcomes.
