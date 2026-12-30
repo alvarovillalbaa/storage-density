@@ -1,0 +1,12 @@
+{
+  "bound_inputs": 8,
+  "consumer_records": 48,
+  "digest_checks": 293,
+  "freeze_sha256": "d65f641e3b488c512b300b9a567dc367218971079aa6bdfb8e14bb3782d305e5",
+  "mismatches": 0,
+  "published_entries": 4327,
+  "relocated_entries": 21,
+  "revision": "932ccd72635caec05f2bead04072f6fd01666c75",
+  "study": "EN-02/source-layout-v2",
+  "symlinks": 0
+}

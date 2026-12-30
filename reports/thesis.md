@@ -13,7 +13,7 @@ chemistry ranking, battery invention, lifetime forecast or certified envelope.
 
 The catalog separates assumed parameters from an empty observed-values record.
 Primary method references and their limited use are in
-[`docs/sources/README.md`](../docs/sources/README.md). SAM's distinct calendar
+[`docs/provenance/original-register.md`](../docs/provenance/original-register.md). SAM's distinct calendar
 and cycling mechanisms motivate explicit history accounting; neither SAM nor
 PyBaMM supplies or validates the invented rates used here.
 

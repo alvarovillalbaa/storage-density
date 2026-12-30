@@ -4,6 +4,8 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Energy
 <!-- project-family:end -->
 
+Use the [source register](SOURCES.md) for new work. Run `python3 -B successors/source-layout-v2/study.py replay` to check the [version 2 study](successors/source-layout-v2/README.md). Before running historical commands below, [stage the published layout](docs/runbooks/frozen-replay.md). Commands that need Git use the pinned revision in the guide.
+
 Last updated: 2026-12-04
 
 With ±0.00145 total composition error and ±1 J/mol per read,
@@ -333,13 +335,13 @@ ten-second power ceiling per series pair. With 90% charging
 conversion that ceiling excludes 55 and 56 strings from closing
 the fixed TalTech export paths.
 [Charge measurements](docs/results/2026/12-03/hakadi-charge-power-findings.md) ·
-[TalTech comparison](../solar-capture/docs/results/2026/12-03/pv-hakadi-charge-join-findings.md)
+[TalTech comparison](https://github.com/alvarovillalbaa/solar-capture/blob/e1813c4bd050a117ab8b184f4112b044b40a8952/docs/results/2026/12-03/pv-hakadi-charge-join-findings.md)
 
 With 79 identical series strings, the exact TalTech charge threshold
 requires 11.553589 W at the terminals per string. The earlier
 11.603391 W bound allowed that rating. The dispatch witness uses
 54.338408 Wh of deliverable stock.
-[Dispatch findings](../solar-capture/docs/results/2026/12-03/pv-hakadi-charge-threshold-findings.md)
+[Dispatch findings](https://github.com/alvarovillalbaa/solar-capture/blob/e1813c4bd050a117ab8b184f4112b044b40a8952/docs/results/2026/12-03/pv-hakadi-charge-threshold-findings.md)
 
 An upward correction shared by two consecutive GITT readings
 fits all six previously excluded rests at ±1 mV. The minimum
@@ -352,7 +354,7 @@ The fixed-grid stock study bounds the maximum usable work for
 compares those bounds with the verified TalTech dispatch bracket.
 [Producer method](successors/hakadi-grid-stock-v1/README.md) ·
 [Verification](docs/results/2026/12-03/hakadi-grid-stock-verification.json) ·
-[Dispatch findings](../energy-orchestration/docs/results/2026/12-03/solar-hakadi-grid-stock-findings.md)
+[Dispatch findings](https://github.com/alvarovillalbaa/energy-orchestration/blob/ca2fbde3d0d57a7fcc58bf2f831e1f2b4c1b947a/docs/results/2026/12-03/solar-hakadi-grid-stock-findings.md)
 
 With one known missing reading, the 13-read GITT clock preserves
 190 three-hour forecasts at ±10 mV. Adding a reading at second
@@ -1102,14 +1104,14 @@ verifies voltage fits across the unknown sample onset. At 1 mV, the
 root-time fit is compatible with 30 of 185 full pulses and 170 of 180
 windows from 10 to 30 seconds. All five initial onset absences remain.
 [Findings](docs/results/2026/11-24/gitt-pulse-findings.md) ·
-[Verification](docs/results/2026/11-24/gitt-pulse-verification.json)
+[Verification](SOURCES.md#gitt-pulse-verification)
 
 The [coexistence bracket successor](successors/coexistence-brackets-v1/README.md)
 tightens both endpoints of all 20 interval-valued thresholds and resolves 12
 more grid comparisons. Ten states have unique uniform global minima and two
 have lower-energy competitors despite strict local uniform minima.
 [Findings](docs/results/2026/11-24/coexistence-brackets-findings.md) ·
-[Verification](docs/results/2026/11-24/coexistence-brackets-verification.json)
+[Verification](SOURCES.md#coexistence-brackets-verification)
 
 The [off-half global successor](successors/off-half-global-v1.0.1/README.md)
 closes the 36 remaining uniqueness questions at unequal mean. The critical
@@ -1117,7 +1119,7 @@ stiffness is exactly the linear boundary and uniform is unique at equality.
 Four formerly unresolved grid states gain a global certificate. The earlier
 20 coexistence thresholds still have interval-valued locations.
 [Findings](docs/results/2026/11-24/off-half-global-findings.md) ·
-[Verification](docs/results/2026/11-24/off-half-global-verification.json)
+[Verification](SOURCES.md#off-half-global-verification)
 
 The [off-half coexistence successor](successors/off-half-coexistence-v1/README.md)
 proves that 20 of the 56 previously bounded off-half views have at least
@@ -1126,7 +1128,7 @@ with at least one reflected pair of monotone profiles, separated from
 uniform by explicit composition bounds. Two new ramps establish a
 positive critical lower bound at interaction 2.01 and means 0.45 and
 0.55. [Findings](docs/results/2026/11-24/off-half-coexistence-findings.md) ·
-[Verification](docs/results/2026/11-24/off-half-coexistence-verification.json)
+[Verification](SOURCES.md#off-half-coexistence-verification)
 
 The half-mean global equilibrium successor resolves the four finite-profile
 gaps and 15 grid roles left by the reflection bound. Every positive stiffness
@@ -1145,7 +1147,7 @@ with zero lower gaps. An exact scaled-stiffness identity explains the sharp
 reflection penalty; positive penalty bounds do not prove non-global branches.
 All 48 finite profiles, 19 legacy controls, 12 infinite limits and 23 absences
 remain. Both runtime replays and separate reconstructions pass. The
-[owner receipt](docs/results/2026/11-22/projection-defect-verification.json)
+[owner receipt](SOURCES.md#projection-defect-verification)
 records preservation. The exact four global statuses, kinetic stability,
 physical gradient calibration and battery/pack implications remain open.
 
@@ -1155,7 +1157,7 @@ legacy period controls and 12 separately retained infinite limits. Its
 [findings](docs/results/2026/11-22/finite-scale-findings.md) apply the accepted
 reflection theorem to certify 44 global mean-half minima; four remain below
 that theorem's gate. Both full runtime replays and independent audits pass.
-The [owner receipt](docs/results/2026/11-22/finite-scale-verification.json)
+The [owner receipt](SOURCES.md#finite-scale-verification)
 records every whole-cell bound and preservation check. Physical length,
 kinetic stability and the remaining global/off-half phase map stay open.
 
@@ -1169,7 +1171,7 @@ actually cross both chosen bulk levels. Both complete runtime replays and
 independent audits pass. That successor leaves period/stiffness implicit;
 the finite-scale successor above now encloses them. Physical width and
 global minimality outside the old reflection band remain open. The
-[owner receipt](docs/results/2026/11-22/finite-wall-verification.json)
+[owner receipt](SOURCES.md#finite-wall-verification)
 records preservation and the exact proof boundary.
 
 The [stationary-interface successor](successors/interface-profile-v1/README.md)
@@ -1622,7 +1624,7 @@ PYTHONPATH=src python3.12 -m storage_density --help
 PYTHONPATH=src python3.12 -m unittest discover -s tests/unit
 ```
 
-Read the [source specification](docs/sources/EN-02-storage-density.md),
+Read the [source specification](docs/provenance/EN-02-storage-density.md),
 [model and boundary](docs/references/model.md),
 [acceptance map](docs/references/acceptance.md) and [thesis](reports/thesis.md).
 The source permits a pack-accounting sensitivity release when available data
@@ -1657,7 +1659,7 @@ The separate [gas thermodynamics producer](successors/gas-thermodynamics-v1/READ
 now evaluates cited Shomate fits over 500–1000 K with explicit ideal-gas pressure
 activities. All 18 first reference outputs and their fit-boundary diagnostic
 passed [verification](docs/results/2026/11-17/gas-thermodynamics-v1-verification.json).
-An [independent propulsion consumer](../propulsion-architectures/docs/results/2026/11-17/gas-pressure-findings-v1.md)
+An [independent propulsion consumer](https://github.com/alvarovillalbaa/propulsion-architectures/blob/bc4cafc1d7ea93d91138bc42209a8b7ec82bdaef/docs/results/2026/11-17/gas-pressure-findings-v1.md)
 accounts for compression and expansion between matched endpoints. Its reversible
 net work is pressure-invariant; authored conditioning losses reduce it. These
 are chemical reference values, with no installed storage or device ranking.
@@ -1677,7 +1679,7 @@ All 18 reused reaction conditions and nine dimensionless IF97 comparisons pass
 and exact report replay on Python 3.11 and 3.12. The largest gross reversible-work
 shift from ideal is 172.47 J/mol H2 (0.0771%). These are model-form sensitivity
 results; empirical accuracy and installed performance remain open.
-The [independent AE-03 PR consumer](../propulsion-architectures/docs/results/2026/11-17/cubic-pressure-conditioning-v1-findings.md)
+The [independent AE-03 PR consumer](https://github.com/alvarovillalbaa/propulsion-architectures/blob/bc4cafc1d7ea93d91138bc42209a8b7ec82bdaef/docs/results/2026/11-17/cubic-pressure-conditioning-v1-findings.md)
 now closes 36 matched conditioning rows with 2,052 independent checks. Complete
 reversible work is pressure-invariant at each T; real-gas enthalpy changes enter
 conditioning heat, while authored directional losses reduce net work.
@@ -1728,7 +1730,7 @@ No other research repository
 is needed for the demonstration. FND-01 validation is a separate offline check
 using its already available validator. Source export replay is not installation.
 
-Reproduce the complete retained study with:
+For complete contract verification, use the [frozen revision](docs/runbooks/frozen-replay.md). Reproduce the retained numerical study with the following command.
 
 ```sh
 PYTHONPATH=src:. python3.12 scripts/study.py replay
@@ -1741,3 +1743,5 @@ The SDK supports hypothetical inputs only; measured chemistry calibration and
 physical operating qualification require a separate evidence-backed release.
 
 No redistribution license is assigned to original code in this personal release.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
